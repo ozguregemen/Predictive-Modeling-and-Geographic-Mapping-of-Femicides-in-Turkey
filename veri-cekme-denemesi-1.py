@@ -9,9 +9,13 @@ import pandas as pd
 # isim = soup.find_all("span", attrs={"Class":"xxy"})
 # print(isim)
 
+def get_soup(TARGET_URL):
+    page = requests.get(TARGET_URL)
+    soup = BeautifulSoup(page.text, 'html.parser')
+    return soup
+
+
 url = "https://www.bilative.net/sisterslab/web_scraping"
-response = requests.get(url)
-html_icerigi = response.content
-soup = BeautifulSoup(html_icerigi, "html.parser")
-isim = soup.find_all("td", "Class":"col1")
-print(isim)
+
+soup = get_soup(url)
+print (soup)
