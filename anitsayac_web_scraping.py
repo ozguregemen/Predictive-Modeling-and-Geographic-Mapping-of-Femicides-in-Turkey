@@ -95,3 +95,23 @@ for form in forms:
                     writer.writerow(new_data)
             except:
                 pass
+
+
+translation_dict = {
+    "Reşit": "Adult",
+    "Reşit Değil": "Minor",
+    "Boşanma Talebi": "Divorce Request",
+    "Tartışma": "Argument",
+    "Kocası": "Husband",
+    "Tanımadığı Birisi": "Unknown Person",
+    "Tespit Edilemeyen": "Not Identified",
+    "Ateşli Silah": "Firearm",
+    "Kesici Alet": "Sharp Object",
+    "Boğularak": "Strangulation",
+    "İntihar": "Suicide",
+    "Tutuklu": "Arrested",
+    "Nefret Suçu": "Hate Crime",
+    "Reddedilme": "Rejection",
+    "Akrabasını Korumaya Çalışırken":"While Trying to Save Her Relative",
+    
+}
