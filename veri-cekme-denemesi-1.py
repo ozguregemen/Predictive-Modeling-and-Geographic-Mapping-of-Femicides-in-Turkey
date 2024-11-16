@@ -2,99 +2,96 @@ from bs4 import BeautifulSoup
 import requests
 import csv
 
-def kisi(id):
+def person(id):
     url = (f"https://anitsayac.com/{id}")
     verilist=[]
-# Sayfayı indir
+# We have downloaded all the necessary data on the website.
     response = requests.get(url)
 
-# Sayfa içeriklerini BeautifulSoup ile parse et
+# We have parsed the website contents by using BeautifulSoup.
     soup = BeautifulSoup(response.content, "html.parser")
 
-# Tüm bold etiketlerini buluyoruz
+# We have found all the bold tags.
     bold_tags = soup.find_all('b')
 
 
     bold_tags = soup.find_all('b')
 
-# JSON formatına dönüştürme
-# Initial values of the variables
+# We have converted them to JSON format.
+# We have defined the initial values of the variables.
     name = age = city = date = reason = murderer = Request_for_protection = Method_of_killing = Murderer_status = None
 
-# Her bir bold etiketindeki metni ve sonrasındaki metni alıp ekrana yazdırıyoruz
+# We took the text from each bold tag and the text afterward and printed it to the console.
     for tag in bold_tags:
         key = tag.text.strip(":")
         value = tag.next_sibling.strip()
         data=(f"{key},{value}")
         verilist.append(data)
         print(key)
-        if key == "Ad Soyad":
+        if key == "Name":
             name=value
         print(name)
 
-        if key == "Ad Soyad":
+        if key == "Name":
             name = value
-        elif key == "Maktülün yaşı: ":
+        elif key == "Age":
             age = value
-        elif key == "İl/ilçe: ":
+        elif key == "City":
             city = value
-        elif key == "Tarih: ":
+        elif key == "Date":
             date = value
-        elif key == "Neden öldürüldü":
+        elif key == "Reason":
             reason = value
-        elif key == "Kim tarafından öldürüldü":
-            murderer = value
-        elif key == "Korunma talebi":
+        elif key == "Relation with murderer":
+            Relation_with_murderer = value
+        elif key == "Request for Protection":
             Request_for_protection = value
-        elif key == "Öldürülme şekli":
+        elif key == "Method of killing":
             Method_of_killing = value
-        elif key == "Failin durumu: ":
+        elif key == "Murderer status":
             Murderer_status = value
 
-    # Sonuçları bir tuple olarak döndür
-    result = (name, age, city, date, reason, murderer, Request_for_protection, Method_of_killing, Murderer_status)
+    # We returned the data results as a tuple.
+    result = (name, age, city, date, reason, Relation_with_murderer, Request_for_protection, Method_of_killing, Murderer_status)
     return result
 
 
-
-
-
-# Örnek URL (değiştir)
+# Sample URL
 url = "https://anitsayac.com/"
 
-# Sayfayı indir
+# We have downloaded all the necessary data on the website.
 response = requests.get(url)
 
-# Sayfa içeriklerini BeautifulSoup ile parse et
+# We have parsed the website contents by using BeautifulSoup.
 soup = BeautifulSoup(response.content, "html.parser")
 
-# body içindeki form elemanlarını bul
+# We have found the form elements inside the body.
 forms = soup.body.find_all("form")
 
-# Her formun içindeki span'leri tara
+# We scanned the spans within each form.
 for form in forms:
     spans = form.find_all("span")
     for span in spans:
-        # Her span içindeki a etiketini bul
+        # We found the "a" tag inside each span.
         link = span.find("a")
         if link:
-            href = link.get("href")  # href değerini al
-            name = link.get_text(strip=True)  # Metin içeriğini al
-            print(f"Link: {href}, İsim: {name}")
-            result=kisi(href)
-            name , age ,city ,date ,reason ,murderer ,   Request_for_protection ,  Method_of_killing , Murderer_status = result
+            href = link.get("href")  # We got the href value.
+            name = link.get_text(strip=True)  # We got the text content.
+            print(f"Link: {href}, Name: {name}")
+            result=person(href)
+            name , age ,city ,date ,reason , Relation_with_murderer ,   Request_for_protection ,  Method_of_killing , Murderer_status = result
 
             try:
                 with open('anitsayaci.csv', 'a', newline='', encoding='utf-8') as csvfile:
-                    fieldnames = ['Name', 'Age', 'city/district','date', 'reason', 'murderer','Request for protection','Method of killing', 'Murderer status']
+                    fieldnames = ['Name', 'Age', 'City','Date', 'reason', 'Relation with murderer','Request for protection','Method of killing', 'Murderer status']
                     writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
-                    # Check if the file is empty, if so, write the header row
+                    # We verified whether the file is empty. If it is, we added the header row.
                     if csvfile.tell() == 0:
                         writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
                         writer.writeheader()
 
 
-                    new_data = {'Name':{name}, 'Age':{age}, 'city/district':{city},'date':{date}, 'reason':{reason}, 'murderer':{murderer},'Request for protection':{Request_for_protection},'Method of killing':{Method_of_killing} , 'Murderer status':{Murderer_status}}
+                    new_data = {'Name':{name}, 'Age':{age}, 'City':{city},'Date':{date}, 'reason':{reason}, 'Relation with murderer':{Relation_with_murderer},'Request for protection':{Request_for_protection},'Method of killing':{Method_of_killing} , 'Murderer status':{Murderer_status}}
                     writer.writerow(new_data)
             except:
                 pass
