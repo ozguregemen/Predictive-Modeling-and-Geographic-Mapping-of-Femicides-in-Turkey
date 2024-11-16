@@ -1,6 +1,6 @@
 from bs4 import BeautifulSoup
 import requests
-
+import csv
 def kisi(id):
     url = (f"https://anitsayac.com/{id}")
     verilist=[]
@@ -54,3 +54,12 @@ for form in forms:
             print(f"Link: {href}, İsim: {name}")
             veri=kisi(href)
             print(veri)
+            try:
+                with open('data.csv','a',newline='',encoding='utf-8') as csvfile:
+                    fieldnames = ['Name', 'Age', 'city/district','date', 'reason', 'murderer','Request for protection','Method of killing', 'Murderer status']
+                    writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+
+                    new_data = {'Name':{veri[0]}, 'Age':{veri[1]}, 'city/district':{veri[2]},'date':{veri[3]}, 'reason':{veri[4]}, 'murderer':{veri[5]},'Request for protection':{veri[6]},'Method of killing':{veri[7]} , 'Murderer status':{veri[8]}}
+                    writer.writerow(new_data)
+            except:
+                pass
