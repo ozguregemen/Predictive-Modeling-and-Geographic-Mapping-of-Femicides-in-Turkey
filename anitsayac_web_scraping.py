@@ -104,7 +104,7 @@ translation_dict = {
     "Tartışma": "Argument",
     "Kocası": "Husband",
     "Tanımadığı Birisi": "Unknown Person",
-    "Tespit Edilemeyen": "Not Identified",
+    "Tespit Edilemeyen": "Not Identifiable",
     "Ateşli Silah": "Firearm",
     "Kesici Alet": "Sharp Object",
     "Boğularak": "Strangulation",
@@ -113,5 +113,15 @@ translation_dict = {
     "Nefret Suçu": "Hate Crime",
     "Reddedilme": "Rejection",
     "Akrabasını Korumaya Çalışırken":"While Trying to Save Her Relative",
+    "Maganda Kurşunu": "Stray Bullet",
+    "Kıskançlık" : "Jealousy",
+    "Eski Sevgilisi" : "Her Ex-Boyfriend",
+    "Eski Dini Nikahlı Eşi" : "Her Ex-Husband",
+    "Darp": "Battery",
+    "Yüksek Düşme": "Fall Off",
+    "Asılarak" : "By Hanging",
+    "İntihara Teşebbüs": "Suicide Attempt",
+    "Cinsel İstismar" : "Sexual Abuse",
+    
     
 }
