@@ -19,7 +19,7 @@ def person(id):
 
 # We have converted them to JSON format.
 # We have defined the initial values of the variables.
-    name = age = city = date = reason = murderer = Request_for_protection = Method_of_killing = Murderer_status = None
+    name = age = city = date = reason = Relation_with_murderer = Request_for_protection = Method_of_killing = Murderer_status = None
 
 # We took the text from each bold tag and the text afterward and printed it to the console.
     for tag in bold_tags:
@@ -32,23 +32,23 @@ def person(id):
             name=value
         print(name)
 
-        if key == "Name":
+        if key == "Ad Soyad":
             name = value
-        elif key == "Age":
+        elif key == "Maktülün yaşı: ":
             age = value
-        elif key == "City":
+        elif key == "İl/ilçe: ":
             city = value
-        elif key == "Date":
+        elif key == "Tarih: ":
             date = value
-        elif key == "Reason":
+        elif key == "Neden öldürüldü":
             reason = value
-        elif key == "Relation with murderer":
+        elif key == "Kim tarafından öldürüldü":
             Relation_with_murderer = value
-        elif key == "Request for Protection":
+        elif key == "Korunma talebi":
             Request_for_protection = value
-        elif key == "Method of killing":
+        elif key == "Öldürülme şekli":
             Method_of_killing = value
-        elif key == "Murderer status":
+        elif key == "Failin durumu: ":
             Murderer_status = value
 
     # We returned the data results as a tuple.
@@ -79,11 +79,11 @@ for form in forms:
             name = link.get_text(strip=True)  # We got the text content.
             print(f"Link: {href}, Name: {name}")
             result=person(href)
-            name , age ,city ,date ,reason , Relation_with_murderer ,   Request_for_protection ,  Method_of_killing , Murderer_status = result
+            name , age ,city ,date ,reason , Relation_with_murderer , Request_for_protection ,  Method_of_killing , Murderer_status = result
 
             try:
                 with open('anitsayaci.csv', 'a', newline='', encoding='utf-8') as csvfile:
-                    fieldnames = ['Name', 'Age', 'City','Date', 'reason', 'Relation with murderer','Request for protection','Method of killing', 'Murderer status']
+                    fieldnames = ['Name', 'Age', 'City','Date', 'Reason', 'Relation with murderer','Request for protection','Method of killing', 'Murderer status']
                     writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
                     # We verified whether the file is empty. If it is, we added the header row.
                     if csvfile.tell() == 0:
@@ -91,7 +91,7 @@ for form in forms:
                         writer.writeheader()
 
 
-                    new_data = {'Name':{name}, 'Age':{age}, 'City':{city},'Date':{date}, 'reason':{reason}, 'Relation with murderer':{Relation_with_murderer},'Request for protection':{Request_for_protection},'Method of killing':{Method_of_killing} , 'Murderer status':{Murderer_status}}
+                    new_data = {'Name':{name}, 'Age':{age}, 'City':{city},'Date':{date}, 'Reason':{reason}, 'Relation with murderer':{Relation_with_murderer},'Request for protection':{Request_for_protection},'Method of killing':{Method_of_killing} , 'Murderer status':{Murderer_status}}
                     writer.writerow(new_data)
             except:
                 pass
