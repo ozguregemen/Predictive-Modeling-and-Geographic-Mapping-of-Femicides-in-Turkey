@@ -15,7 +15,7 @@ def get_soup(TARGET_URL):
     return soup
 
 
-url = "https://www.bilative.net/sisterslab/web_scraping"
+url = "https://anitsayac.com/?year=2024"
 
 soup = get_soup(url)
 print (soup)
