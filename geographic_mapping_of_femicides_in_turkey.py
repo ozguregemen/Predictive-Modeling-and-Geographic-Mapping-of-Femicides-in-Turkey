@@ -19,14 +19,13 @@ turkish_alphabet = "aAbBcÇçDdEeFfGgĞğHhIıİiJjKkLlMmNnOoÖöPpRrSsŞşTtUu�
 def turkish_sort_key(word):
     return [turkish_alphabet.index(char) for char in word]
 
-def fuzzy_match_city(city_name):
-    # Perform fuzzy matching and handle cases where no match is found
-    result = process.extractOne(city_name, cities_from_json.keys(), score_cutoff=80)
-    if result:
-        best_match, score = result
-        return cities_from_json[best_match]  # Return the matched city data
-    else:
-        return None  # Return None if no match is found
+
+def fuzzy_correct(value):
+    match, score = process.extractOne(value.capitalize().strip(), capitalized_city_list)
+    if score > 80:  
+        return match
+    return value.capitalize().strip()
+
 
 # Load JSON data
 json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\iller.json" 
@@ -45,12 +44,12 @@ sorted_cities = sorted(all_cities, key=locale.strxfrm)
 # Print the sorted list
 #print(sorted_cities)
 
-sorted_cities_capitalizer = [city.capitalize() for city in all_cities]
-print(sorted_cities_capitalizer)
+capitalized_city_list = [city.capitalize() for city in all_cities]
+print(capitalized_city_list)
 
 # Paths to our files
 
-# Path to our shapefile path file.
+# Path to our shapefile path file. BURAYA HENÜZ GELMEDİK. ÜÇÜNCÜ KISIMDA.
 #shapefile_path = r"C:\Users\ozgur\Desktop\kadın-cinayetlerine-yonelik-universite-tezi\turkey-shapefile"  # Update this
 
 # Path to our CSV file.
@@ -64,63 +63,17 @@ try:
     # Display available columns
     print("Available columns in the CSV:", femicide_data.columns)
 
-    # Clean the 'City' column
-    femicide_data['City'] = (
-        femicide_data['City']
-        .str.strip("{},'")  # Remove unwanted characters
-        .str.capitalize()        # Convert to capitalize for normalization
-    )
-
+    femicide_data['City'] = femicide_data['City'].apply(fuzzy_correct)
+    # print(femicide_data['City'].value_counts())
     # Count occurrences of each city
-    city_counts = femicide_data['City'].value_counts()
+    # city_counts = femicide_data['City'].value_counts()
 
-    # Filter only valid Turkish cities
-    # List of Turkish cities (Capitalize)
-    # Filter and sort city counts
-    filtered_city_counts = city_counts[city_counts.index.isin(sorted_cities_capitalizer)].sort_values(ascending=False)
-
+    filtered_city_counts = femicide_data[femicide_data.index.isin(capitalized_city_list)].sort_values(ascending=False)
     # Display the result
     print("\nCity Counts (Filtered and Sorted):")
     print(filtered_city_counts)
 
-
-    # # Read a specific column (replace 'ColumnName' with the actual name)
-    # specific_column = femicide_data['City']  # Example: Reading the "City" column
-    # print(specific_column.loc[2:5044]) #5044 toplam 5046
 except Exception as e:
     print(f"Error reading the CSV file: {e}")
 
-# # Display the counts
-# print(city_counts)
-
-print(fuzz.ratio("fuzzy wuzzy was a bear", "wuzzy fuzzy was a bear"))
-
-# # Apply the fuzzy matching function
-# femicide_data['Matched_City'] = femicide_data['City'].apply(fuzzy_match_city())
-
-# # Separate matched and unmatched cities
-# matched_cities = femicide_data[femicide_data['Matched_City'].notnull()]
-# unmatched_cities = femicide_data[femicide_data['Matched_City'].isnull()]
-
-# # Display results
-# print("Matched Cities:")
-# print(matched_cities[['City', 'Matched_City']].head())
-
-# print("\nUnmatched Cities:")
-# print(unmatched_cities['City'].value_counts())
-
-
-# femicide_data['Matched_City'] = femicide_data['City'].apply(fuzzy_match_city())
-
-# matched_cities.to_csv("matched_cities.csv", index=False, encoding='utf-8')
-# unmatched_cities.to_csv("unmatched_cities.csv", index=False, encoding='utf-8')
-
-# unmatched_cities[['City']].to_csv('unmatched_cities.csv', index=False, encoding='utf-8')
-
-# result = process.extractOne('City', cities_from_json.keys(), score_cutoff=80)
-# print(result)  # Inspect the structure of the result
-
-# # Debugging: Print the result of process.extractOne
-# city_name = "Ankara"  # Replace with an actual city name from your data
-# result = process.extractOne(city_name, cities_from_json.keys(), score_cutoff=80)
-# print(result)
+print(fuzz.ratio("fuzzy wuzzy was a bear", "wuzzy fuzzy was a bear")) # fuzzywuzzy için deneme satırı
