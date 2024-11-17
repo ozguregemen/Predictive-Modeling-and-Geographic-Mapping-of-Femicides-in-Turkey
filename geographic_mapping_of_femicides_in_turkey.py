@@ -19,7 +19,7 @@ turkish_alphabet = "aAbBcÇçDdEeFfGgĞğHhIıİiJjKkLlMmNnOoÖöPpRrSsŞşTtUu�
 def turkish_sort_key(word):
     return [turkish_alphabet.index(char) for char in word]
 
-
+# Bu fonksiyonla ilgili bir hata var.
 def fuzzy_correct(value):
     match, score = process.extractOne(value.capitalize().strip(), capitalized_city_list)
     if score > 80:  
@@ -56,10 +56,9 @@ csv_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
 try:
     # Load the entire CSV file
     femicide_data = pd.read_csv(csv_path, encoding='utf-8')  # Ensure the encoding matches your file
-
-    # Display available columns
-    print("Available columns in the CSV:", femicide_data.columns)
-
+    city_counts = femicide_data['City'].value_counts()
+    print(city_counts)
+    
     femicide_data['City'] = femicide_data['City'].apply(fuzzy_correct)
     # print(femicide_data['City'].value_counts())
     # Count occurrences of each city
