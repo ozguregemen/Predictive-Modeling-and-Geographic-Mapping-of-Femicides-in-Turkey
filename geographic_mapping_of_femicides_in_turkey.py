@@ -56,11 +56,13 @@ csv_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
 try:
     # Load the entire CSV file
     femicide_data = pd.read_csv(csv_path, encoding='utf-8')  # Ensure the encoding matches your file
+    print(femicide_data['City'].head(200))
+    
     femicide_data['City'] = femicide_data['City'].apply(fuzzy_correct)
     city_counts = femicide_data['City'].value_counts()
-    print(city_counts)
 
-    # print(femicide_data['City'].value_counts())
+
+    print(femicide_data['City'].value_counts())
     # Count occurrences of each city
     # city_counts = femicide_data['City'].value_counts()
 
