@@ -1,7 +1,7 @@
 [
 {
 "plaka": 1,
-"il_adi": "ADANA",
+"il_adi": "Adana",
 "lat": 37,
 "lon": 35.3213333,
 "northeast_lat": 37.072004,
@@ -11,7 +11,7 @@
 },
 {
 "plaka": 2,
-"il_adi": "ADIYAMAN",
+"il_adi": "Adıyaman",
 "lat": 37.7641667,
 "lon": 38.2761667,
 "northeast_lat": 37.825667,
@@ -21,7 +21,7 @@
 },
 {
 "plaka": 3,
-"il_adi": "AFYONKARAHİSAR",
+"il_adi": "Afyonkarahisar",
 "lat": 38.76376,
 "lon": 30.54034,
 "northeast_lat": 38.802105,
@@ -31,7 +31,7 @@
 },
 {
 "plaka": 4,
-"il_adi": "AĞRI",
+"il_adi": "Ağrı",
 "lat": 39.7216667,
 "lon": 43.0566667,
 "northeast_lat": 39.748605,
@@ -41,7 +41,7 @@
 },
 {
 "plaka": 5,
-"il_adi": "AMASYA",
+"il_adi": "Amasya",
 "lat": 40.65,
 "lon": 35.8333333,
 "northeast_lat": 40.672834,
@@ -51,7 +51,7 @@
 },
 {
 "plaka": 6,
-"il_adi": "ANKARA",
+"il_adi": "Ankara",
 "lat": 39.92077,
 "lon": 32.85411,
 "northeast_lat": 40.100981,
@@ -61,7 +61,7 @@
 },
 {
 "plaka": 7,
-"il_adi": "ANTALYA",
+"il_adi": "Antalya",
 "lat": 36.88414,
 "lon": 30.70563,
 "northeast_lat": 36.975178,
@@ -71,7 +71,7 @@
 },
 {
 "plaka": 8,
-"il_adi": "ARTVİN",
+"il_adi": "Artvin",
 "lat": 41.1833333,
 "lon": 41.8166667,
 "northeast_lat": 41.207078,
@@ -81,7 +81,7 @@
 },
 {
 "plaka": 9,
-"il_adi": "AYDIN",
+"il_adi": "Aydın",
 "lat": 37.8444,
 "lon": 27.8458,
 "northeast_lat": 37.870997,
@@ -91,7 +91,7 @@
 },
 {
 "plaka": 10,
-"il_adi": "BALIKESİR",
+"il_adi": "Balıkesir",
 "lat": 39.648369,
 "lon": 27.88261,
 "northeast_lat": 39.693666,
@@ -101,7 +101,7 @@
 },
 {
 "plaka": 11,
-"il_adi": "BİLECİK",
+"il_adi": "Bilecik",
 "lat": 40.150131,
 "lon": 29.983061,
 "northeast_lat": 40.197617,
@@ -111,7 +111,7 @@
 },
 {
 "plaka": 12,
-"il_adi": "BİNGÖL",
+"il_adi": "Bingöl",
 "lat": 38.885349,
 "lon": 40.498291,
 "northeast_lat": 38.897963,
@@ -121,7 +121,7 @@
 },
 {
 "plaka": 13,
-"il_adi": "BİTLİS",
+"il_adi": "Bitlis",
 "lat": 38.4,
 "lon": 42.1166667,
 "northeast_lat": 38.453638,
@@ -131,7 +131,7 @@
 },
 {
 "plaka": 14,
-"il_adi": "BOLU",
+"il_adi": "Bolu",
 "lat": 40.739479,
 "lon": 31.611561,
 "northeast_lat": 40.758004,
@@ -141,7 +141,7 @@
 },
 {
 "plaka": 15,
-"il_adi": "BURDUR",
+"il_adi": "Burdur",
 "lat": 37.726909,
 "lon": 30.288876,
 "northeast_lat": 37.76375,
@@ -151,7 +151,7 @@
 },
 {
 "plaka": 16,
-"il_adi": "BURSA",
+"il_adi": "Bursa",
 "lat": 40.18257,
 "lon": 29.06687,
 "northeast_lat": 40.297194,
@@ -161,7 +161,7 @@
 },
 {
 "plaka": 17,
-"il_adi": "ÇANAKKALE",
+"il_adi": "Çanakkale",
 "lat": 40.155312,
 "lon": 26.41416,
 "northeast_lat": 40.199462,
@@ -171,7 +171,7 @@
 },
 {
 "plaka": 18,
-"il_adi": "ÇANKIRI",
+"il_adi": "Çankırı",
 "lat": 40.6,
 "lon": 33.6166667,
 "northeast_lat": 40.655159,
@@ -181,7 +181,7 @@
 },
 {
 "plaka": 19,
-"il_adi": "ÇORUM",
+"il_adi": "Çorum",
 "lat": 40.5505556,
 "lon": 34.9555556,
 "northeast_lat": 40.609317,
@@ -191,7 +191,7 @@
 },
 {
 "plaka": 20,
-"il_adi": "DENİZLİ",
+"il_adi": "Denizli",
 "lat": 37.77652,
 "lon": 29.08639,
 "northeast_lat": 37.847366,
@@ -201,7 +201,7 @@
 },
 {
 "plaka": 21,
-"il_adi": "DİYARBAKIR",
+"il_adi": "Diyarbakır",
 "lat": 37.91441,
 "lon": 40.230629,
 "northeast_lat": 37.976174,
@@ -211,7 +211,7 @@
 },
 {
 "plaka": 22,
-"il_adi": "EDİRNE",
+"il_adi": "Edirne",
 "lat": 41.6666667,
 "lon": 26.5666667,
 "northeast_lat": 41.697939,
@@ -221,7 +221,7 @@
 },
 {
 "plaka": 23,
-"il_adi": "ELAZIĞ",
+"il_adi": "Elazığ",
 "lat": 38.680969,
 "lon": 39.226398,
 "northeast_lat": 38.713568,
@@ -231,7 +231,7 @@
 },
 {
 "plaka": 24,
-"il_adi": "ERZİNCAN",
+"il_adi": "Erzincan",
 "lat": 39.75,
 "lon": 39.5,
 "northeast_lat": 39.769164,
@@ -241,7 +241,7 @@
 },
 {
 "plaka": 25,
-"il_adi": "ERZURUM",
+"il_adi": "Erzurum",
 "lat": 39.9043189,
 "lon": 41.2678853,
 "northeast_lat": 39.954533,
@@ -251,7 +251,7 @@
 },
 {
 "plaka": 26,
-"il_adi": "ESKİŞEHİR",
+"il_adi": "Eskişehir",
 "lat": 39.784302,
 "lon": 30.51922,
 "northeast_lat": 39.816793,
@@ -261,7 +261,7 @@
 },
 {
 "plaka": 27,
-"il_adi": "GAZİANTEP",
+"il_adi": "Gaziantep",
 "lat": 37.06622,
 "lon": 37.38332,
 "northeast_lat": 37.113722,
@@ -271,7 +271,7 @@
 },
 {
 "plaka": 28,
-"il_adi": "GİRESUN",
+"il_adi": "Giresun",
 "lat": 40.912811,
 "lon": 38.38953,
 "northeast_lat": 40.927995,
@@ -281,7 +281,7 @@
 },
 {
 "plaka": 29,
-"il_adi": "GÜMÜŞHANE",
+"il_adi": "Gümüşhane",
 "lat": 40.4602778,
 "lon": 39.4813889,
 "northeast_lat": 40.471359,
@@ -291,7 +291,7 @@
 },
 {
 "plaka": 30,
-"il_adi": "HAKKARİ",
+"il_adi": "Hakkari",
 "lat": 37.5833333,
 "lon": 43.7333333,
 "northeast_lat": 37.601656,
@@ -301,7 +301,7 @@
 },
 {
 "plaka": 31,
-"il_adi": "HATAY",
+"il_adi": "Hatay",
 "lat": 36.4018488,
 "lon": 36.3498097,
 "northeast_lat": 37.014921,
@@ -311,7 +311,7 @@
 },
 {
 "plaka": 32,
-"il_adi": "ISPARTA",
+"il_adi": "Isparta",
 "lat": 37.7666667,
 "lon": 30.55,
 "northeast_lat": 37.830719,
@@ -321,7 +321,7 @@
 },
 {
 "plaka": 33,
-"il_adi": "MERSİN",
+"il_adi": "Mersin",
 "lat": 36.8,
 "lon": 34.6333333,
 "northeast_lat": 36.878272,
@@ -331,7 +331,7 @@
 },
 {
 "plaka": 34,
-"il_adi": "İSTANBUL",
+"il_adi": "İstanbul",
 "lat": 41.00527,
 "lon": 28.97696,
 "northeast_lat": 41.320786,
@@ -341,7 +341,7 @@
 },
 {
 "plaka": 35,
-"il_adi": "İZMİR",
+"il_adi": "İzmir",
 "lat": 38.41885,
 "lon": 27.12872,
 "northeast_lat": 38.506773,
@@ -351,7 +351,7 @@
 },
 {
 "plaka": 36,
-"il_adi": "KARS",
+"il_adi": "Kars",
 "lat": 40.59267,
 "lon": 43.077831,
 "northeast_lat": 40.624843,
@@ -361,7 +361,7 @@
 },
 {
 "plaka": 37,
-"il_adi": "KASTAMONU",
+"il_adi": "Kastamonu",
 "lat": 41.38871,
 "lon": 33.78273,
 "northeast_lat": 41.436059,
@@ -371,7 +371,7 @@
 },
 {
 "plaka": 38,
-"il_adi": "KAYSERİ",
+"il_adi": "Kayseri",
 "lat": 38.7333333,
 "lon": 35.4833333,
 "northeast_lat": 38.818797,
@@ -381,7 +381,7 @@
 },
 {
 "plaka": 39,
-"il_adi": "KIRKLARELİ",
+"il_adi": "Kırklareli",
 "lat": 41.7333333,
 "lon": 27.2166667,
 "northeast_lat": 41.760054,
@@ -391,7 +391,7 @@
 },
 {
 "plaka": 40,
-"il_adi": "KIRŞEHİR",
+"il_adi": "Kırşehir",
 "lat": 39.15,
 "lon": 34.1666667,
 "northeast_lat": 39.203939,
@@ -401,7 +401,7 @@
 },
 {
 "plaka": 41,
-"il_adi": "KOCAELİ",
+"il_adi": "Kocaeli",
 "lat": 40.8532704,
 "lon": 29.8815203,
 "northeast_lat": 41.20976,
@@ -411,7 +411,7 @@
 },
 {
 "plaka": 42,
-"il_adi": "KONYA",
+"il_adi": "Konya",
 "lat": 37.8666667,
 "lon": 32.4833333,
 "northeast_lat": 38.05063,
@@ -421,7 +421,7 @@
 },
 {
 "plaka": 43,
-"il_adi": "KÜTAHYA",
+"il_adi": "Kütahya",
 "lat": 39.4166667,
 "lon": 29.9833333,
 "northeast_lat": 39.442718,
@@ -431,7 +431,7 @@
 },
 {
 "plaka": 44,
-"il_adi": "MALATYA",
+"il_adi": "Malatya",
 "lat": 38.35519,
 "lon": 38.30946,
 "northeast_lat": 38.397559,
@@ -441,7 +441,7 @@
 },
 {
 "plaka": 45,
-"il_adi": "MANİSA",
+"il_adi": "Manisa",
 "lat": 38.619099,
 "lon": 27.428921,
 "northeast_lat": 38.642289,
@@ -451,7 +451,7 @@
 },
 {
 "plaka": 46,
-"il_adi": "KAHRAMANMARAŞ",
+"il_adi": "Kahramanmaraş",
 "lat": 37.5833333,
 "lon": 36.9333333,
 "northeast_lat": 37.605261,
@@ -461,7 +461,7 @@
 },
 {
 "plaka": 47,
-"il_adi": "MARDİN",
+"il_adi": "Mardin",
 "lat": 37.3122361,
 "lon": 40.735112,
 "northeast_lat": 37.330554,
@@ -471,7 +471,7 @@
 },
 {
 "plaka": 48,
-"il_adi": "MUĞLA",
+"il_adi": "Muğla",
 "lat": 37.2152778,
 "lon": 28.3636111,
 "northeast_lat": 37.22581,
@@ -481,7 +481,7 @@
 },
 {
 "plaka": 49,
-"il_adi": "MUŞ",
+"il_adi": "Muş",
 "lat": 38.7432926,
 "lon": 41.5064823,
 "northeast_lat": 38.783503,
@@ -491,7 +491,7 @@
 },
 {
 "plaka": 50,
-"il_adi": "NEVŞEHİR",
+"il_adi": "Nevşehir",
 "lat": 38.62442,
 "lon": 34.723969,
 "northeast_lat": 38.684107,
@@ -501,7 +501,7 @@
 },
 {
 "plaka": 51,
-"il_adi": "NİĞDE",
+"il_adi": "Niğde",
 "lat": 37.9666667,
 "lon": 34.6833333,
 "northeast_lat": 37.979913,
@@ -511,7 +511,7 @@
 },
 {
 "plaka": 52,
-"il_adi": "ORDU",
+"il_adi": "Ordu",
 "lat": 40.9833333,
 "lon": 37.8833333,
 "northeast_lat": 41.02034,
@@ -521,7 +521,7 @@
 },
 {
 "plaka": 53,
-"il_adi": "RİZE",
+"il_adi": "Rize",
 "lat": 41.02005,
 "lon": 40.523449,
 "northeast_lat": 41.046492,
@@ -531,7 +531,7 @@
 },
 {
 "plaka": 54,
-"il_adi": "SAKARYA",
+"il_adi": "Sakarya",
 "lat": 40.7568793,
 "lon": 30.378138,
 "northeast_lat": 40.825518,
@@ -541,7 +541,7 @@
 },
 {
 "plaka": 55,
-"il_adi": "SAMSUN",
+"il_adi": "Samsun",
 "lat": 41.292782,
 "lon": 36.33128,
 "northeast_lat": 41.344134,
@@ -551,7 +551,7 @@
 },
 {
 "plaka": 56,
-"il_adi": "SİİRT",
+"il_adi": "Siirt",
 "lat": 37.94429,
 "lon": 41.93288,
 "northeast_lat": 37.95594,
@@ -561,7 +561,7 @@
 },
 {
 "plaka": 57,
-"il_adi": "SİNOP",
+"il_adi": "Sinop",
 "lat": 42.0264222,
 "lon": 35.1550745,
 "northeast_lat": 42.032135,
@@ -571,7 +571,7 @@
 },
 {
 "plaka": 58,
-"il_adi": "SİVAS",
+"il_adi": "Sivas",
 "lat": 39.747662,
 "lon": 37.017879,
 "northeast_lat": 39.783669,
@@ -581,7 +581,7 @@
 },
 {
 "plaka": 59,
-"il_adi": "TEKİRDAĞ",
+"il_adi": "Tekirdağ",
 "lat": 40.9833333,
 "lon": 27.5166667,
 "northeast_lat": 40.996723,
@@ -591,7 +591,7 @@
 },
 {
 "plaka": 60,
-"il_adi": "TOKAT",
+"il_adi": "Tokat",
 "lat": 40.3166667,
 "lon": 36.55,
 "northeast_lat": 40.358932,
@@ -601,7 +601,7 @@
 },
 {
 "plaka": 61,
-"il_adi": "TRABZON",
+"il_adi": "Trabzon",
 "lat": 41,
 "lon": 39.7333333,
 "northeast_lat": 41.01237,
@@ -611,7 +611,7 @@
 },
 {
 "plaka": 62,
-"il_adi": "TUNCELİ",
+"il_adi": "Tunceli",
 "lat": 39.1079868,
 "lon": 39.5401672,
 "northeast_lat": 39.113477,
@@ -621,7 +621,7 @@
 },
 {
 "plaka": 63,
-"il_adi": "ŞANLIURFA",
+"il_adi": "Şanlıurfa",
 "lat": 37.15,
 "lon": 38.8,
 "northeast_lat": 37.189639,
@@ -631,7 +631,7 @@
 },
 {
 "plaka": 64,
-"il_adi": "UŞAK",
+"il_adi": "Uşak",
 "lat": 38.682301,
 "lon": 29.40819,
 "northeast_lat": 38.71588,
@@ -641,7 +641,7 @@
 },
 {
 "plaka": 65,
-"il_adi": "VAN",
+"il_adi": "Van",
 "lat": 38.4941667,
 "lon": 43.38,
 "northeast_lat": 38.580314,
@@ -651,7 +651,7 @@
 },
 {
 "plaka": 66,
-"il_adi": "YOZGAT",
+"il_adi": "Yozgat",
 "lat": 39.82,
 "lon": 34.8044444,
 "northeast_lat": 39.838423,
@@ -661,7 +661,7 @@
 },
 {
 "plaka": 67,
-"il_adi": "ZONGULDAK",
+"il_adi": "Zonguldak",
 "lat": 41.456409,
 "lon": 31.798731,
 "northeast_lat": 41.480784,
@@ -671,7 +671,7 @@
 },
 {
 "plaka": 68,
-"il_adi": "AKSARAY",
+"il_adi": "Aksaray",
 "lat": 38.36869,
 "lon": 34.03698,
 "northeast_lat": 38.446724,
@@ -681,7 +681,7 @@
 },
 {
 "plaka": 69,
-"il_adi": "BAYBURT",
+"il_adi": "Bayburt",
 "lat": 40.255169,
 "lon": 40.22488,
 "northeast_lat": 40.272636,
@@ -691,7 +691,7 @@
 },
 {
 "plaka": 70,
-"il_adi": "KARAMAN",
+"il_adi": "Karaman",
 "lat": 37.17593,
 "lon": 33.228748,
 "northeast_lat": 37.229373,
@@ -701,7 +701,7 @@
 },
 {
 "plaka": 71,
-"il_adi": "KIRIKKALE",
+"il_adi": "Kırıkkale",
 "lat": 39.846821,
 "lon": 33.515251,
 "northeast_lat": 39.872843,
@@ -711,7 +711,7 @@
 },
 {
 "plaka": 72,
-"il_adi": "BATMAN",
+"il_adi": "Batman",
 "lat": 37.881168,
 "lon": 41.13509,
 "northeast_lat": 37.947274,
@@ -721,7 +721,7 @@
 },
 {
 "plaka": 73,
-"il_adi": "ŞIRNAK",
+"il_adi": "Şırnak",
 "lat": 37.5163889,
 "lon": 42.4611111,
 "northeast_lat": 37.533572,
@@ -731,7 +731,7 @@
 },
 {
 "plaka": 74,
-"il_adi": "BARTIN",
+"il_adi": "Bartın",
 "lat": 41.6344444,
 "lon": 32.3375,
 "northeast_lat": 41.656542,
@@ -741,7 +741,7 @@
 },
 {
 "plaka": 75,
-"il_adi": "ARDAHAN",
+"il_adi": "Ardahan",
 "lat": 41.110481,
 "lon": 42.702171,
 "northeast_lat": 41.121467,
@@ -751,7 +751,7 @@
 },
 {
 "plaka": 76,
-"il_adi": "IĞDIR",
+"il_adi": "Iğdır",
 "lat": 39.9166667,
 "lon": 44.0333333,
 "northeast_lat": 39.950163,
@@ -761,7 +761,7 @@
 },
 {
 "plaka": 77,
-"il_adi": "YALOVA",
+"il_adi": "Yalova",
 "lat": 40.65,
 "lon": 29.2666667,
 "northeast_lat": 40.66806,
@@ -771,7 +771,7 @@
 },
 {
 "plaka": 78,
-"il_adi": "KARABÜK",
+"il_adi": "Karabük",
 "lat": 41.2,
 "lon": 32.6333333,
 "northeast_lat": 41.238129,
@@ -781,7 +781,7 @@
 },
 {
 "plaka": 79,
-"il_adi": "KİLİS",
+"il_adi": "Kilis",
 "lat": 36.718399,
 "lon": 37.12122,
 "northeast_lat": 36.747819,
@@ -791,7 +791,7 @@
 },
 {
 "plaka": 80,
-"il_adi": "OSMANİYE",
+"il_adi": "Osmaniye",
 "lat": 37.06805,
 "lon": 36.261589,
 "northeast_lat": 37.104061,
@@ -801,7 +801,7 @@
 },
 {
 "plaka": 81,
-"il_adi": "DÜZCE",
+"il_adi": "Düzce",
 "lat": 40.843849,
 "lon": 31.15654,
 "northeast_lat": 40.891762,
