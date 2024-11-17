@@ -38,11 +38,8 @@ cities_from_json = {city['il_adi'].lower(): city for city in city_data}
 # Create a list of all city names
 all_cities = [city_info['il_adi'] for city_info in cities_from_json.values()]
 
-# Sort the cities using Turkish locale rules
+# Sort the cities using Turkish locale alphabetic rules.
 sorted_cities = sorted(all_cities, key=locale.strxfrm)
-
-# Print the sorted list
-#print(sorted_cities)
 
 capitalized_city_list = [city.capitalize() for city in all_cities]
 print(capitalized_city_list)
