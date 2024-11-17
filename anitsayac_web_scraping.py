@@ -125,9 +125,6 @@ translation_dict = {
     "Abisini Korumaya Çalışırken" : "While Trying To Protect Her Brother",
     "Acı Çekmesin Diye" : "To End Her Pain",
     "Akrabasını Korumaya Çalışırken" : "While Trying To Protect Her Relative",
-    "Ailesinden İzinsiz Evlendiği İçin : "Marriage Without The Approval Of The Family",
+    "Ailesinden İzinsiz Evlendiği İçin" : "Marriage Without The Approval Of The Family",
     "Ailevi Nedenler" : "Familial Reasons",
-    "
-    
-    
 }
