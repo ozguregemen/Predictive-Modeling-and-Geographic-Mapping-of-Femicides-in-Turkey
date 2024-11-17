@@ -6,6 +6,15 @@ import json
 from rapidfuzz import process
 import sys
 
+def fuzzy_match_city(city_name):
+    # Perform fuzzy matching and handle cases where no match is found
+    result = process.extractOne(city_name, cities_from_json.keys(), score_cutoff=80)
+    if result:
+        best_match, score = result
+        return cities_from_json[best_match]  # Return the matched city data
+    else:
+        return None  # Return None if no match is found
+
 # Paths to oour files
 
 # Path to our shapefile path file.
@@ -48,20 +57,12 @@ with open(json_path, "r", encoding="utf-8") as file:
 # Extract and clean city names from JSON
 cities_from_json = {city['il_adi'].lower(): city for city in city_data}
 
-def fuzzy_match_city(city_name):
-    # Perform fuzzy matching and handle cases where no match is found
-    result = process.extractOne(city_name, cities_from_json.keys(), score_cutoff=80)
-    if result:
-        best_match = result[0]  # Extract only the best match (first element)
-        return cities_from_json[best_match]  # Return the matched city data
-    else:
-        return None  # Return None if no match is found
 
 # Ensure the default encoding is UTF-8
 sys.stdout.reconfigure(encoding='utf-8')
 
 # Apply the fuzzy matching function
-femicide_data['Matched_City'] = femicide_data['City'].apply(fuzzy_match_city)
+femicide_data['Matched_City'] = femicide_data['City'].apply(fuzzy_match_city())
 
 # Separate matched and unmatched cities
 matched_cities = femicide_data[femicide_data['Matched_City'].notnull()]
@@ -74,16 +75,8 @@ print(matched_cities[['City', 'Matched_City']].head())
 print("\nUnmatched Cities:")
 print(unmatched_cities['City'].value_counts())
 
-def fuzzy_match_city(city_name):
-    # Perform fuzzy matching and handle cases where no match is found
-    result = process.extractOne(city_name, cities_from_json.keys(), score_cutoff=80)
-    if result:
-        best_match, score = result
-        return cities_from_json[best_match]  # Return the matched city data
-    else:
-        return None  # Return None if no match is found
 
-femicide_data['Matched_City'] = femicide_data['City'].apply(fuzzy_match_city)
+femicide_data['Matched_City'] = femicide_data['City'].apply(fuzzy_match_city())
 
 matched_cities.to_csv("matched_cities.csv", index=False, encoding='utf-8')
 unmatched_cities.to_csv("unmatched_cities.csv", index=False, encoding='utf-8')
