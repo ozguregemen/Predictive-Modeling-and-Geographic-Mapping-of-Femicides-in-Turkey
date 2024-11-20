@@ -15,12 +15,19 @@ def normalize_city_name(city):
     city = ''.join(c for c in unicodedata.normalize('NFKD', city) if not unicodedata.combining(c))
     return city.title()  # Convert to title case for consistency
 
-# Define a function to find the best fuzzy match
-def get_fuzzy_match(city, choices, scorer=fuzz.WRatio, cutoff=80):
+# Refine fuzzy matching function
+def get_fuzzy_match(city, choices, scorer=fuzz.WRatio, cutoff=75):
+    # Use multiple fuzzy scorers to improve accuracy
     match = process.extractOne(city, choices, scorer=scorer)
-    if match and match[1] >= cutoff:  # Check if a match is found and meets the cutoff
-        return match[0]  # Return only the matched city name
-    return None  # Return None if no good match is found
+    if match and match[1] >= cutoff:  # Check if match score exceeds cutoff
+        return match[0]  # Return the matched city
+    # As a fallback, use partial ratio for looser matching
+    match = process.extractOne(city, choices, scorer=fuzz.partial_ratio)
+    if match and match[1] >= cutoff:
+        return match[0]
+    return None  # Return None if no match found
+
+
 # Set the locale to Turkish (Turkey)
 locale.setlocale(locale.LC_ALL, 'tr_TR.UTF-8')
 
@@ -83,31 +90,147 @@ result['Count'] = result['City'].map(femicide_data_city).fillna(0).astype(int)
 # Display the result
 # print(result)
 
-# Apply fuzzy matching to find the best match for each city in 'capitalized_city_list'
+# Apply improved fuzzy matching
 choices = femicide_df['City'].tolist()
 capitalized_city_list_matches = pd.DataFrame({
     'Original City': capitalized_city_list,
     'Matched City': capitalized_city_list.apply(lambda city: get_fuzzy_match(city, choices))
 })
 
-# Merge the fuzzy matches with the aggregated femicide data
+# Merge matches with femicide data
 result = pd.merge(capitalized_city_list_matches, femicide_df, how='left', left_on='Matched City', right_on='City')
+result = result[['Original City', 'Count', 'Matched City']].fillna({'Count': 0}).astype({'Count': int})
 
-# Keep only the relevant columns
-result = result[['Original City', 'Count', 'Matched City']]
+# Display unmatched cities for review
+unmatched = result[result['Matched City'].isnull()]
+print("Unmatched cities:", unmatched)
 
-# Handle NaN counts for unmatched cities
-result['Count'] = result['Count'].fillna(0).astype(int)
-
-# Drop duplicates in the final output
-result = result.drop_duplicates(subset=['Original City'])
-
-# Display the result
+# Display final result
 print(result)
 
 unmatched = result[result['Matched City'].isnull()]
 print("Unmatched cities:")
 print(unmatched)
+
+manual_overrides = {
+    'Adana': 'Adana',
+    'Adıyaman': 'Adıyaman',
+    'Afyon': 'Afyonkarahisar',
+    'Afyonkarahisar': 'Afyonkarahisar',
+    'Ağrı': 'Ağrı',
+    'Agrı': 'Ağrı',
+    'Amasya': 'Amasya',
+    'Ankara': 'Ankara',
+    'Ankarae': 'Ankara',
+    'Antalya': 'Antalya',
+    'Artvin': 'Artvin',
+    'Aydın': 'Aydın',
+    'Ayden': 'Aydın',
+    'Balıkesir': 'Balıkesir',
+    'Bilecik': 'Bilecik',
+    'Bingöl': 'Bingöl',
+    'Bingol': 'Bingöl',
+    'Bitlis': 'Bitlis',
+    'Bolu': 'Bolu',
+    'Burdur': 'Burdur',
+    'Bursa': 'Bursa',
+    'Çanakkale': 'Çanakkale',
+    'Canakkale': 'Çanakkale',
+    'Çankırı': 'Çankırı',
+    'Cankırı': 'Çankırı',
+    'Çorum': 'Çorum',
+    'Corum': 'Çorum',
+    'Denizli': 'Denizli',
+    'Diyarbakır': 'Diyarbakır',
+    'Diyarbakir': 'Diyarbakır',
+    'Düzce': 'Düzce',
+    'Duzce': 'Düzce',
+    'Edirne': 'Edirne',
+    'Elazığ': 'Elazığ',
+    'Elazig': 'Elazığ',
+    'Erzincan': 'Erzincan',
+    'Erzurum': 'Erzurum',
+    'Eskişehir': 'Eskişehir',
+    'Eskisehir': 'Eskişehir',
+    'Gaziantep': 'Gaziantep',
+    'Giresun': 'Giresun',
+    'Gümüşhane': 'Gümüşhane',
+    'Gumushane': 'Gümüşhane',
+    'Hakkari': 'Hakkari',
+    'Hatay': 'Hatay',
+    'Iğdır': 'Iğdır',
+    'Igdir': 'Iğdır',
+    'Isparta': 'Isparta',
+    'İstanbul': 'İstanbul',
+    'Istanbul': 'İstanbul',
+    'Istanboul': 'İstanbul',
+    'İzmir': 'İzmir',
+    'Izmir': 'İzmir',
+    'Kahramanmaraş': 'Kahramanmaraş',
+    'Kahramanmaras': 'Kahramanmaraş',
+    'Karabük': 'Karabük',
+    'Karabuk': 'Karabük',
+    'Karaman': 'Karaman',
+    'Kars': 'Kars',
+    'Kastamonu': 'Kastamonu',
+    'Kayseri': 'Kayseri',
+    'Kırıkkale': 'Kırıkkale',
+    'Kirikkale': 'Kırıkkale',
+    'Kırklareli': 'Kırklareli',
+    'Kirklareli': 'Kırklareli',
+    'Kilis': 'Kilis',
+    'Kocaeli': 'Kocaeli',
+    'Kütahya': 'Kütahya',
+    'Kutahya': 'Kütahya',
+    'Malatya': 'Malatya',
+    'Manisa': 'Manisa',
+    'Mardin': 'Mardin',
+    'Mersin': 'Mersin',
+    'Muğla': 'Muğla',
+    'Mugla': 'Muğla',
+    'Muş': 'Muş',
+    'Mus': 'Muş',
+    'Nevşehir': 'Nevşehir',
+    'Nevsehir': 'Nevşehir',
+    'Niğde': 'Niğde',
+    'Nigde': 'Niğde',
+    'Ordu': 'Ordu',
+    'Osmaniye': 'Osmaniye',
+    'Rize': 'Rize',
+    'Sakarya': 'Sakarya',
+    'Samsun': 'Samsun',
+    'Şanlıurfa': 'Şanlıurfa',
+    'Sanliurfa': 'Şanlıurfa',
+    'Siirt': 'Siirt',
+    'Sinop': 'Sinop',
+    'Sivas': 'Sivas',
+    'Şırnak': 'Şırnak',
+    'Sirnak': 'Şırnak',
+    'Tekirdağ': 'Tekirdağ',
+    'Tekirdag': 'Tekirdağ',
+    'Tokat': 'Tokat',
+    'Trabzon': 'Trabzon',
+    'Tunceli': 'Tunceli',
+    'Uşak': 'Uşak',
+    'Usak': 'Uşak',
+    'Van': 'Van',
+    'Yalova': 'Yalova',
+    'Yozgat': 'Yozgat',
+    'Zonguldak': 'Zonguldak'
+}
+
+# Apply manual overrides
+result['Matched City'] = result['Matched City'].fillna(result['Original City'].map(manual_overrides))
+
+# Re-map counts after manual overrides
+result['Count'] = result['Matched City'].map(femicide_data_city).fillna(0).astype(int)
+
+# Verify the updated result
+print("Unmatched cities after manual overrides:")
+print(result[result['Matched City'].isnull()])
+
+# Display final result
+print(result)
 
 result.to_csv("femicide_city_counts.csv", index=False)
 
