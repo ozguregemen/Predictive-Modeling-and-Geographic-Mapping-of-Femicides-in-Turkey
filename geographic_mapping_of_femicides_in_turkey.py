@@ -1,6 +1,6 @@
 import geopandas as gpd
 import pandas as pd
-import matplotlib as plt
+import matplotlib.pyplot as plt
 import csv
 import json
 from rapidfuzz import process, fuzz
@@ -38,30 +38,37 @@ sys.stdout.reconfigure(encoding='utf-8')
 turkish_alphabet = "aAbBcÇçDdEeFfGgĞğHhIıİiJjKkLlMmNnOoÖöPpRrSsŞşTtUuÜüVvYyZz"
 
 # Load JSON data
-json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\iller.json" 
-with open(json_path, "r", encoding="utf-8") as file:
-    city_data = json.load(file)
+try:
+    json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\iller.json" 
+    with open(json_path, "r", encoding="utf-8") as file:
+        city_data = json.load(file)
+        print("Loading operation of the iller.json data (which includes the data of cities of Türkiye) was successfull!")
+    # Extract and clean city names from JSON
+    cities_from_json = {city['il_adi'].lower(): city for city in city_data}
+    # Create a list of all city names
+    all_cities = [city_info['il_adi'] for city_info in cities_from_json.values()]
+    # Sort the cities using Turkish locale alphabetic rules.
+    sorted_cities = sorted(all_cities, key=locale.strxfrm)
+    capitalized_city_list = [city.capitalize() for city in all_cities]
+except:
+    print("Loading operation of the iller.json data (which includes the data of cities of Türkiye) was not successfull!")
 
-
-# Extract and clean city names from JSON
-cities_from_json = {city['il_adi'].lower(): city for city in city_data}
-# Create a list of all city names
-all_cities = [city_info['il_adi'] for city_info in cities_from_json.values()]
-# Sort the cities using Turkish locale alphabetic rules.
-sorted_cities = sorted(all_cities, key=locale.strxfrm)
-capitalized_city_list = [city.capitalize() for city in all_cities]
 
 # Paths to our files
 
 # Path to our shapefile path file. BURAYA HENÜZ GELMEDİK. ÜÇÜNCÜ KISIMDA.
 #shapefile_path = r"C:\Users\ozgur\Desktop\kadın-cinayetlerine-yonelik-universite-tezi\turkey-shapefile"  # Update this
 
-# Path to our CSV file.
-csv_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"  # Update the path if needed
 
-femicide_data = pd.read_csv(csv_path, encoding='utf-8')
-femicide_data_city = femicide_data['City'].value_counts()
-capitalized_city_list = pd.Series(capitalized_city_list)
+try:
+# Path to our CSV file.
+    csv_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv" 
+    femicide_data = pd.read_csv(csv_path, encoding='utf-8')
+    femicide_data_city = femicide_data['City'].value_counts()
+    capitalized_city_list = pd.Series(capitalized_city_list)
+    print("Loading operation of the anitsayaci.csv data (which includes femicide data of Türkiye in 2008-2024) was successfull!")
+except:
+    print("Loading operation of the anitsayaci.csv data (which includes femicide data of Türkiye in 2008-2024) was not successfull!")
 
 # Ensure both series have uniform case and remove unnecessary spaces
 
@@ -88,7 +95,7 @@ result = pd.DataFrame({'City': capitalized_city_list})
 result['Count'] = result['City'].map(femicide_data_city).fillna(0).astype(int)
 
 # Display the result
-# print(result)
+print(result)
 
 # Apply improved fuzzy matching
 choices = femicide_df['City'].tolist()
@@ -103,7 +110,7 @@ result = result[['Original City', 'Count', 'Matched City']].fillna({'Count': 0})
 
 # Display unmatched cities for review
 unmatched = result[result['Matched City'].isnull()]
-print("Unmatched cities:", unmatched)
+# print("Unmatched cities:", unmatched)
 
 # Display final result
 print(result)
@@ -257,6 +264,17 @@ result.to_csv("femicide_city_counts.csv", index=False)
 # except Exception as e:
 #     print(f"Error reading the CSV file: {e}")
 
-# print(fuzz.ratio("fuzzy wuzzy was a bear", "wuzzy fuzzy was a bear")) # fuzzywuzzy için deneme satırı
 
+# Path to our CSV file.
+csv_path_of_femicide_city_counts = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\femicide_city_counts.csv" 
+
+femicide_city_counts = pd.read_csv(csv_path_of_femicide_city_counts, encoding='utf-8')
+# try:
+#     femicide_city_counts_counts = femicide_city_counts['Counts'].value_counts()
+#     femicide_city_counts_counts.head()
+#     print("print(femicide_city_counts_counts) operation was successful.")
+# except:
+#     print("print(femicide_city_counts_counts) operation was not successful.")
+
+print(femicide_city_counts.to_string())
 
