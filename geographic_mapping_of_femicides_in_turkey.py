@@ -314,7 +314,7 @@ try:
     merged_data = merged_data.to_crs(epsg=3857)
 
     # Plot the map
-    plt.figure(figsize=(16, 10))
+    plt.figure(figsize=(24, 15))
     ax = merged_data.plot(
         column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
         legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"}, ax=None
