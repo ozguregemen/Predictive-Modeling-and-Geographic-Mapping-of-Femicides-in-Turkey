@@ -8,10 +8,11 @@ import sys
 import locale
 import unicodedata
 import seaborn as sns
-import numpy as np
-# Adjust console encoding for UTF-8
+
+# ----------------------------------------------- Encoding UTF-8 -----------------------------------------------
+
 try:
-    sys.stdout.reconfigure(encoding='utf-8')  # Python 3.7+
+    sys.stdout.reconfigure(encoding='utf-8')  
 except AttributeError:
     import codecs
     sys.stdout = codecs.getwriter('utf-8')(sys.stdout.buffer, 'strict')
@@ -292,4 +293,82 @@ except Exception as e:
     print(f"Error saving Femicides per City in Turkey (2008-2024) plot as png. : {e}")
     sys.exit(1)
 
-plt.show()
+# plt.show()
+
+# -------------------------------------------- Geomapping with Geopandas ------------------------------------------
+
+# try:
+#     # Load the shapefile
+#     shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"  
+#     turkey_map = gpd.read_file(shapefile_path)
+
+#     # Normalize city names in the shapefile for consistent matching
+#     turkey_map['NAME_1'] = turkey_map['NAME_1'].str.title()  # Ensure consistent title case
+#     result['Original City'] = result['Original City'].str.title()  # Ensure matching format
+
+#     # Merge the shapefile data with your results
+#     merged_data = turkey_map.merge(result, left_on='NAME_1', right_on='Original City', how='left')
+
+#     # Fill missing counts with zero (if any city is missing in the result)
+#     merged_data['Count'] = merged_data['Count'].fillna(0).astype(int)
+
+#     # Plot the map
+#     plt.figure(figsize=(16, 10))
+#     ax = merged_data.plot(column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True, 
+#                       legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"})
+
+#     # Customize the plot
+#     plt.title("Femicides per City in Turkey (2008-2024)", fontsize=16, weight='bold')
+#     ax.set_axis_off()  # Turn off axis
+#     plt.tight_layout()
+
+#     # Save the map as a PNG file
+#     plt.savefig("femicides_map_turkey.png", dpi=300)
+
+#     # Show the map
+#     plt.show()
+# except Exception as e:
+#     print(f"Error loading shapefile file: {e}")
+#     sys.exit(1)
+
+# -------------------------------------------- Geomapping with Geopandas ------------------------------------------
+
+try:
+    # Load the shapefile
+    shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
+    turkey_map = gpd.read_file(shapefile_path)
+
+    # Ensure the shapefile has a valid CRS
+    if turkey_map.crs is None:
+        turkey_map.set_crs("EPSG:4326", inplace=True)
+
+    # Normalize city names in the shapefile for consistent matching
+    turkey_map['NAME_1'] = turkey_map['NAME_1'].str.title()  # Ensure consistent title case
+    result['Original City'] = result['Original City'].str.title()  # Ensure matching format
+
+    # Merge the shapefile data with your results
+    merged_data = turkey_map.merge(result, left_on='NAME_1', right_on='Original City', how='left')
+
+    # Fill missing counts with zero (if any city is missing in the result)
+    merged_data['Count'] = merged_data['Count'].fillna(0).astype(int)
+
+    # Plot the map (Figure 3)
+    plt.figure(figsize=(16, 10))
+    ax = merged_data.plot(column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True, 
+                          legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"})
+
+    # Customize the plot
+    plt.title("Femicides per City in Turkey (2008-2024)", fontsize=16, weight='bold')
+    ax.set_axis_off()  # Turn off axis
+    plt.tight_layout()
+
+    # Save the map as a PNG file
+    plt.savefig("femicides_map_turkey.png", dpi=300)
+
+    # Show the map
+    #plt.show()
+
+except Exception as e:
+    print(f"Error loading shapefile or creating map: {e}")
+    sys.exit(1)
+
