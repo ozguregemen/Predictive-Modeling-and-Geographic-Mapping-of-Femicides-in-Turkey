@@ -418,7 +418,7 @@ try:
         ax.text(
             x, y, str(count),
             fontsize=10, ha='center', va='center', color=text_color, fontweight='bold',
-            bbox=dict(facecolor='white', edgecolor='black', alpha=0.7, boxstyle='round,pad=0.3')  # Background box
+            bbox=dict(facecolor='gray', edgecolor='black', alpha=0.7, boxstyle='circle,pad=0.3')  # Background box
         )
 
     # Customize the plot
@@ -427,7 +427,7 @@ try:
     plt.tight_layout()
 
     # Save the map as a PNG file
-    plt.savefig("femicides_map_with_enhanced_text.png", dpi=300)
+    plt.savefig("femicides_map.png", dpi=300)
 
     # Show the map
     plt.show()
