@@ -1,6 +1,7 @@
 import geopandas as gpd
 import pandas as pd
 import matplotlib.pyplot as plt
+from matplotlib import patheffects as PathEffects  # Import PathEffects for text outline
 import csv
 import json
 from rapidfuzz import process, fuzz
@@ -114,109 +115,89 @@ result = result[['Original City', 'Count', 'Matched City']].astype({'Count': int
 result.index += 1
 
 manual_overrides = {
+    # Standard mappings (existing)
     'adana': 'Adana', 'Adana': 'Adana',
-    'adıyaman': 'Adıyaman', 'Adıyaman': 'Adıyaman',
+    'adıyaman': 'Adıyaman', 'Adıyaman': 'Adıyaman', 'Adiyaman': 'Adıyaman',
     'afyon': 'Afyonkarahisar', 'Afyon': 'Afyonkarahisar',
     'afyonkarahisar': 'Afyonkarahisar', 'Afyonkarahisar': 'Afyonkarahisar',
-    'ağrı': 'Ağrı', 'Ağrı': 'Ağrı',
+    'ağrı': 'Ağrı', 'Ağrı': 'Ağrı', 'Agri': 'Ağrı',
     'agrı': 'Ağrı', 'Agrı': 'Ağrı',
     'amasya': 'Amasya', 'Amasya': 'Amasya',
     'ankara': 'Ankara', 'Ankara': 'Ankara',
     'ankarae': 'Ankara', 'Ankarae': 'Ankara',
     'antalya': 'Antalya', 'Antalya': 'Antalya',
     'artvin': 'Artvin', 'Artvin': 'Artvin',
-    'aydın': 'Aydın', 'Aydın': 'Aydın',
+    'aydın': 'Aydın', 'Aydın': 'Aydın', 'Aydin': 'Aydın',
     'ayden': 'Aydın', 'Ayden': 'Aydın',
-    'balıkesir': 'Balıkesir', 'Balıkesir': 'Balıkesir',
+    'balıkesir': 'Balıkesir', 'Balıkesir': 'Balıkesir', 'Balikesir': 'Balıkesir',
     'bilecik': 'Bilecik', 'Bilecik': 'Bilecik',
-    'bingöl': 'Bingöl', 'Bingöl': 'Bingöl',
-    'bingol': 'Bingöl', 'Bingol': 'Bingöl',
+    'bingöl': 'Bingöl', 'Bingöl': 'Bingöl', 'Bingol': 'Bingöl',
+    'bingöl': 'Bingöl',
     'bitlis': 'Bitlis', 'Bitlis': 'Bitlis',
     'bolu': 'Bolu', 'Bolu': 'Bolu',
     'burdur': 'Burdur', 'Burdur': 'Burdur',
     'bursa': 'Bursa', 'Bursa': 'Bursa',
-    'çanakkale': 'Çanakkale', 'Çanakkale': 'Çanakkale',
-    'canakkale': 'Çanakkale', 'Canakkale': 'Çanakkale',
-    'çankırı': 'Çankırı', 'Çankırı': 'Çankırı',
-    'cankırı': 'Çankırı', 'Cankırı': 'Çankırı',
-    'çorum': 'Çorum', 'Çorum': 'Çorum',
-    'corum': 'Çorum', 'Corum': 'Çorum',
+    'çanakkale': 'Çanakkale', 'Çanakkale': 'Çanakkale', 'Canakkale': 'Çanakkale',
+    'çankırı': 'Çankırı', 'Çankırı': 'Çankırı', 'Çankiri': 'Çankırı', 'Cankırı': 'Çankırı',
+    'çorum': 'Çorum', 'Çorum': 'Çorum', 'Corum': 'Çorum',
     'denizli': 'Denizli', 'Denizli': 'Denizli',
-    'diyarbakır': 'Diyarbakır', 'Diyarbakır': 'Diyarbakır',
-    'diyarbakir': 'Diyarbakır', 'Diyarbakir': 'Diyarbakır',
-    'düzce': 'Düzce', 'Düzce': 'Düzce',
-    'duzce': 'Düzce', 'Duzce': 'Düzce',
+    'diyarbakır': 'Diyarbakır', 'Diyarbakır': 'Diyarbakır', 'Diyarbakir': 'Diyarbakır',
+    'düzce': 'Düzce', 'Düzce': 'Düzce', 'Duzce': 'Düzce',
     'edirne': 'Edirne', 'Edirne': 'Edirne',
-    'elazığ': 'Elazığ', 'Elazığ': 'Elazığ',
-    'elazig': 'Elazığ', 'Elazig': 'Elazığ',
+    'elazığ': 'Elazığ', 'Elazığ': 'Elazığ', 'Elazig': 'Elazığ',
     'erzincan': 'Erzincan', 'Erzincan': 'Erzincan',
     'erzurum': 'Erzurum', 'Erzurum': 'Erzurum',
-    'eskişehir': 'Eskişehir', 'Eskişehir': 'Eskişehir',
-    'eskisehir': 'Eskişehir', 'Eskisehir': 'Eskişehir',
+    'eskişehir': 'Eskişehir', 'Eskişehir': 'Eskişehir', 'Eskisehir': 'Eskişehir',
     'gaziantep': 'Gaziantep', 'Gaziantep': 'Gaziantep',
     'giresun': 'Giresun', 'Giresun': 'Giresun',
-    'gümüşhane': 'Gümüşhane', 'Gümüşhane': 'Gümüşhane',
-    'gumushane': 'Gümüşhane', 'Gumushane': 'Gümüşhane',
+    'gümüşhane': 'Gümüşhane', 'Gümüşhane': 'Gümüşhane', 'Gumushane': 'Gümüşhane',
     'hakkari': 'Hakkari', 'Hakkari': 'Hakkari',
     'hatay': 'Hatay', 'Hatay': 'Hatay',
-    'ığdır': 'Iğdır', 'Iğdır': 'Iğdır',
-    'igdir': 'Iğdır', 'Igdir': 'Iğdır',
+    'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır',
     'ısparta': 'Isparta', 'Isparta': 'Isparta',
     'istanbul': 'İstanbul', 'Istanbul': 'İstanbul',
-    'ıstanboul': 'İstanbul', 'Istanboul': 'İstanbul',
     'izmir': 'İzmir', 'Izmir': 'İzmir',
-    'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş',
-    'kahramanmaras': 'Kahramanmaraş', 'Kahramanmaras': 'Kahramanmaraş',
-    'karabük': 'Karabük', 'Karabük': 'Karabük',
-    'karabuk': 'Karabük', 'Karabuk': 'Karabük',
+    'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 'K. Maras': 'Kahramanmaraş',
+    'karabük': 'Karabük', 'Karabük': 'Karabük', 'Karabuk': 'Karabük',
     'karaman': 'Karaman', 'Karaman': 'Karaman',
     'kars': 'Kars', 'Kars': 'Kars',
-    'kastamonu': 'Kastamonu', 'Kastamonu': 'Kastamonu',
+        'kastamonu': 'Kastamonu', 'Kastamonu': 'Kastamonu',
     'kayseri': 'Kayseri', 'Kayseri': 'Kayseri',
-    'kırıkkale': 'Kırıkkale', 'Kırıkkale': 'Kırıkkale',
-    'kirikkale': 'Kırıkkale', 'Kirikkale': 'Kırıkkale',
-    'kırklareli': 'Kırklareli', 'Kırklareli': 'Kırklareli',
-    'kirklareli': 'Kırklareli', 'Kirklareli': 'Kırklareli',
+    'kırıkkale': 'Kırıkkale', 'Kırıkkale': 'Kırıkkale', 'Kinkkale': 'Kırıkkale',
+    'kırklareli': 'Kırklareli', 'Kırklareli': 'Kırklareli', 'Kirklareli': 'Kırklareli',
     'kilis': 'Kilis', 'Kilis': 'Kilis',
     'kocaeli': 'Kocaeli', 'Kocaeli': 'Kocaeli',
-    'kütahya': 'Kütahya', 'Kütahya': 'Kütahya',
-    'kutahya': 'Kütahya', 'Kutahya': 'Kütahya',
+    'kütahya': 'Kütahya', 'Kütahya': 'Kütahya', 'Kutahya': 'Kütahya',
     'malatya': 'Malatya', 'Malatya': 'Malatya',
     'manisa': 'Manisa', 'Manisa': 'Manisa',
     'mardin': 'Mardin', 'Mardin': 'Mardin',
     'mersin': 'Mersin', 'Mersin': 'Mersin',
-    'muğla': 'Muğla', 'Muğla': 'Muğla',
-    'mugla': 'Muğla', 'Mugla': 'Muğla',
+    'muğla': 'Muğla', 'Muğla': 'Muğla', 'Mugla': 'Muğla',
     'muş': 'Muş', 'Muş': 'Muş',
-    'mus': 'Muş', 'Mus': 'Muş',
-    'nevşehir': 'Nevşehir', 'Nevşehir': 'Nevşehir',
-    'nevsehir': 'Nevşehir', 'Nevsehir': 'Nevşehir',
+    'nevşehir': 'Nevşehir', 'Nevşehir': 'Nevşehir', 'Nevsehir': 'Nevşehir',
     'niğde': 'Niğde', 'Niğde': 'Niğde',
-    'nigde': 'Niğde', 'Nigde': 'Niğde',
     'ordu': 'Ordu', 'Ordu': 'Ordu',
     'osmaniye': 'Osmaniye', 'Osmaniye': 'Osmaniye',
     'rize': 'Rize', 'Rize': 'Rize',
     'sakarya': 'Sakarya', 'Sakarya': 'Sakarya',
     'samsun': 'Samsun', 'Samsun': 'Samsun',
-    'şanlıurfa': 'Şanlıurfa', 'Şanlıurfa': 'Şanlıurfa',
-    'sanliurfa': 'Şanlıurfa', 'Sanliurfa': 'Şanlıurfa',
+    'şanlıurfa': 'Şanlıurfa', 'Şanlıurfa': 'Şanlıurfa', 'Sanliurfa': 'Şanlıurfa',
     'siirt': 'Siirt', 'Siirt': 'Siirt',
     'sinop': 'Sinop', 'Sinop': 'Sinop',
     'sivas': 'Sivas', 'Sivas': 'Sivas',
-    'şırnak': 'Şırnak', 'Şırnak': 'Şırnak',
-    'sirnak': 'Şırnak', 'Sirnak': 'Şırnak',
-    'tekirdağ': 'Tekirdağ', 'Tekirdağ': 'Tekirdağ',
-    'tekirdag': 'Tekirdağ', 'Tekirdag': 'Tekirdağ',
+    'şırnak': 'Şırnak', 'Şırnak': 'Şırnak', 'Sirnak': 'Şırnak',
+    'tekirdağ': 'Tekirdağ', 'Tekirdağ': 'Tekirdağ', 'Tekirdag': 'Tekirdağ',
     'tokat': 'Tokat', 'Tokat': 'Tokat',
     'trabzon': 'Trabzon', 'Trabzon': 'Trabzon',
     'tunceli': 'Tunceli', 'Tunceli': 'Tunceli',
-    'uşak': 'Uşak', 'Uşak': 'Uşak',
-    'usak': 'Uşak', 'Usak': 'Uşak',
+    'uşak': 'Uşak', 'Uşak': 'Uşak', 'Usak': 'Uşak',
     'van': 'Van', 'Van': 'Van',
     'yalova': 'Yalova', 'Yalova': 'Yalova',
     'yozgat': 'Yozgat', 'Yozgat': 'Yozgat',
-    'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak'
+    'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak', 'Zinguldak': 'Zonguldak'
 }
+
+
 
 # Normalize manual overrides
 manual_overrides = {normalize_city_name(k): normalize_city_name(v) for k, v in manual_overrides.items()}
@@ -295,27 +276,73 @@ except Exception as e:
 
 # plt.show()
 
-# -------------------------------------------- Geomapping with Geopandas ------------------------------------------
+# # -------------------------------------------- Geomapping with Geopandas ------------------------------------------
 
 # try:
 #     # Load the shapefile
-#     shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"  
+#     shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
 #     turkey_map = gpd.read_file(shapefile_path)
 
-#     # Normalize city names in the shapefile for consistent matching
-#     turkey_map['NAME_1'] = turkey_map['NAME_1'].str.title()  # Ensure consistent title case
-#     result['Original City'] = result['Original City'].str.title()  # Ensure matching format
+#     # Update manual overrides to resolve unmatched cities
+#     manual_overrides.update({
+#         'Bingöl': 'Bingol',
+#         'Elazığ': 'Elazıg',
+#         'Düzce': 'Duzce',
+#         'Gümüshane': 'Gumushane',
+#         'Çorum': 'Corum',
+#         'Çankiri': 'Cankırı',
+#         'Karabük': 'Karabuk',
+#         'Kütahya': 'Kutahya',
+#         'Çanakkale': 'Canakkale',
+#         'Iğdır': 'Igdır',
+#         'Kirsehir': 'Kırsehir',
+#     })
 
-#     # Merge the shapefile data with your results
+#     # Apply manual overrides to the shapefile data
+#     turkey_map['NAME_1'] = turkey_map['NAME_1'].replace(manual_overrides)
+
+#     # Normalize city names in the result DataFrame
+#     result['Original City'] = result['Original City'].str.title()
+
+#     # Check for unmatched cities
+#     unmatched_shapefile = set(turkey_map['NAME_1']) - set(result['Original City'])
+#     unmatched_result = set(result['Original City']) - set(turkey_map['NAME_1'])
+
+#     print("Remaining unmatched cities in shapefile:", unmatched_shapefile)
+#     print("Remaining unmatched cities in result:", unmatched_result)
+
+#     # Merge the shapefile data with the results
 #     merged_data = turkey_map.merge(result, left_on='NAME_1', right_on='Original City', how='left')
 
-#     # Fill missing counts with zero (if any city is missing in the result)
+#     # Fill missing counts with zero
 #     merged_data['Count'] = merged_data['Count'].fillna(0).astype(int)
+
+#     # Reproject the geometries to a projected CRS for accurate centroid calculation
+#     merged_data = merged_data.to_crs(epsg=3857)
 
 #     # Plot the map
 #     plt.figure(figsize=(16, 10))
-#     ax = merged_data.plot(column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True, 
-#                       legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"})
+#     ax = merged_data.plot(
+#         column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
+#         legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"}, ax=None
+#     )
+
+#     # Add annotations (city counts) to the map
+#     for geom, count in zip(merged_data.geometry, merged_data['Count']):
+#         if geom.is_empty or geom.centroid.is_empty:
+#             continue
+
+#         # Calculate the centroid for text placement
+#         x, y = geom.centroid.x, geom.centroid.y
+
+#         # Choose text color dynamically based on count
+#         text_color = 'white' if count > 200 else 'black'
+
+#         # Add annotation
+#         ax.text(
+#             x, y, str(count),
+#             fontsize=8, ha='center', va='center', color=text_color, fontweight='bold'
+#         )
 
 #     # Customize the plot
 #     plt.title("Femicides per City in Turkey (2008-2024)", fontsize=16, weight='bold')
@@ -323,10 +350,11 @@ except Exception as e:
 #     plt.tight_layout()
 
 #     # Save the map as a PNG file
-#     plt.savefig("femicides_map_turkey.png", dpi=300)
+#     plt.savefig("femicides_map_with_counts_fixed.png", dpi=300)
 
 #     # Show the map
 #     plt.show()
+
 # except Exception as e:
 #     print(f"Error loading shapefile file: {e}")
 #     sys.exit(1)
@@ -338,24 +366,60 @@ try:
     shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
     turkey_map = gpd.read_file(shapefile_path)
 
-    # Ensure the shapefile has a valid CRS
-    if turkey_map.crs is None:
-        turkey_map.set_crs("EPSG:4326", inplace=True)
+    # Update manual overrides to resolve unmatched cities
+    manual_overrides.update({
+        'Bingöl': 'Bingol',
+        'Elazığ': 'Elazıg',
+        'Düzce': 'Duzce',
+        'Gümüshane': 'Gumushane',
+        'Çorum': 'Corum',
+        'Çankiri': 'Cankırı',
+        'Karabük': 'Karabuk',
+        'Kütahya': 'Kutahya',
+        'Çanakkale': 'Canakkale',
+        'Iğdır': 'Igdır',
+        'Kirsehir': 'Kırsehir',
+    })
 
-    # Normalize city names in the shapefile for consistent matching
-    turkey_map['NAME_1'] = turkey_map['NAME_1'].str.title()  # Ensure consistent title case
-    result['Original City'] = result['Original City'].str.title()  # Ensure matching format
+    # Apply manual overrides to the shapefile data
+    turkey_map['NAME_1'] = turkey_map['NAME_1'].replace(manual_overrides)
 
-    # Merge the shapefile data with your results
+    # Normalize city names in the result DataFrame
+    result['Original City'] = result['Original City'].str.title()
+
+    # Merge the shapefile data with the results
     merged_data = turkey_map.merge(result, left_on='NAME_1', right_on='Original City', how='left')
 
-    # Fill missing counts with zero (if any city is missing in the result)
+    # Fill missing counts with zero
     merged_data['Count'] = merged_data['Count'].fillna(0).astype(int)
 
-    # Plot the map (Figure 3)
+    # Reproject the geometries to a projected CRS for accurate centroid calculation
+    merged_data = merged_data.to_crs(epsg=3857)
+
+    # Plot the map
     plt.figure(figsize=(16, 10))
-    ax = merged_data.plot(column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True, 
-                          legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"})
+    ax = merged_data.plot(
+        column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
+        legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"}, ax=None
+    )
+
+    # Add annotations (city counts) to the map
+    for geom, count in zip(merged_data.geometry, merged_data['Count']):
+        if geom.is_empty or geom.centroid.is_empty:
+            continue
+
+        # Calculate the centroid for text placement
+        x, y = geom.centroid.x, geom.centroid.y
+
+        # Choose text color dynamically based on count
+        text_color = 'black' # if count > 200 else 'black'
+
+        # Add annotation with a background box for better visibility
+        ax.text(
+            x, y, str(count),
+            fontsize=10, ha='center', va='center', color=text_color, fontweight='bold',
+            bbox=dict(facecolor='white', edgecolor='black', alpha=0.7, boxstyle='round,pad=0.3')  # Background box
+        )
 
     # Customize the plot
     plt.title("Femicides per City in Turkey (2008-2024)", fontsize=16, weight='bold')
@@ -363,12 +427,12 @@ try:
     plt.tight_layout()
 
     # Save the map as a PNG file
-    plt.savefig("femicides_map_turkey.png", dpi=300)
+    plt.savefig("femicides_map_with_enhanced_text.png", dpi=300)
 
     # Show the map
-    #plt.show()
+    plt.show()
 
 except Exception as e:
-    print(f"Error loading shapefile or creating map: {e}")
+    print(f"Error loading shapefile file: {e}")
     sys.exit(1)
 
