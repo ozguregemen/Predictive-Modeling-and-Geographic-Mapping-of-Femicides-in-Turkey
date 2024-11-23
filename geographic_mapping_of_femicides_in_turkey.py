@@ -8,7 +8,7 @@ import sys
 import locale
 import unicodedata
 import seaborn as sns
-
+import numpy as np
 # Adjust console encoding for UTF-8
 try:
     sys.stdout.reconfigure(encoding='utf-8')  # Python 3.7+
@@ -284,10 +284,12 @@ plt.subplots_adjust(bottom=0.2, top=0.9)
 
 # Show the chart
 plt.tight_layout()
-plt.show()
+
 try:
-    plt.savefig('Femicides_per_City_in_Turkey_2008_2024.png')
+    plt.savefig('Femicides_per_City_in_Turkey_2008_2024.png', dpi =300, bbox_inches='tight')
     print("Successfully saved Femicides per City in Turkey (2008-2024) plot as png.")
 except Exception as e:
     print(f"Error saving Femicides per City in Turkey (2008-2024) plot as png. : {e}")
     sys.exit(1)
+
+plt.show()
