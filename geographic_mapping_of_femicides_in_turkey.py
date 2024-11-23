@@ -334,7 +334,7 @@ try:
         # Add annotation with a background box for better visibility
         ax.text(
             x, y, str(count),
-            fontsize=10, ha='center', va='center', color=text_color, fontweight='bold',
+            fontsize=5, ha='center', va='center', color=text_color, fontweight='bold',
             bbox=dict(facecolor='gray', edgecolor='black', alpha=0.7, boxstyle='circle,pad=0.3')  # Background box
         )
 
