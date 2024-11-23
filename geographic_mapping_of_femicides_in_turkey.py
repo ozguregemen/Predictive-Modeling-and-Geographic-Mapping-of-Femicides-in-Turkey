@@ -10,7 +10,7 @@ import locale
 import unicodedata
 import seaborn as sns
 
-# ----------------------------------------------- Encoding UTF-8 -----------------------------------------------
+# ----------------------------------------------- Encoding UTF-8 ---------------------------------------------
 
 try:
     sys.stdout.reconfigure(encoding='utf-8')  
