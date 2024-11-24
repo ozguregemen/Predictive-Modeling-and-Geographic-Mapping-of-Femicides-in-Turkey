@@ -314,7 +314,7 @@ except Exception as e:
     print(f"Error saving Femicides per City in Turkey (2008-2024) plot as png. : {e}")
     sys.exit(1)
 
-plt.show()
+# plt.show()
 
 # -------------------------------------------- Geomapping with Geopandas ------------------------------------------
 try:
@@ -385,7 +385,7 @@ try:
     plt.savefig("geographing_mapping_of_femicides_in_turkey_2008_2024.png", dpi=300)
 
     # Show the map
-    plt.show()
+    # plt.show()
 
 except Exception as e:
     print(f"Error loading shapefile file: {e}")
@@ -458,7 +458,17 @@ print(f"Results saved to {output_file}")
 
 # Plot the yearly distribution of femicides
 plt.figure(figsize=(12, 6))
-femicide_per_year.plot(kind='bar', color='darkred', edgecolor='black')
+ax = femicide_per_year.plot(kind='bar', color='darkred', edgecolor='black')
+
+# Add annotations for the number of cases above each bar
+for p in ax.patches:
+    ax.annotate(
+        str(p.get_height()),  # The text to display
+        (p.get_x() + p.get_width() / 2., p.get_height()),  # Positioning above the bar
+        ha='center', va='bottom', fontsize=10, color='black', weight='bold'
+    )
+
+# Customize the plot
 plt.title('Yearly Distribution of Femicide Cases (2008-2024)', fontsize=16, weight='bold')
 plt.xlabel('Year', fontsize=14)
 plt.ylabel('Number of Cases', fontsize=14)
@@ -467,7 +477,57 @@ plt.yticks(fontsize=12)
 plt.grid(axis='y', linestyle='--', alpha=0.7)
 
 # Save the plot
-plt.savefig('femicide_yearly_distribution.png', dpi=300, bbox_inches='tight')
+plt.savefig('femicide_yearly_distribution_with_annotations.png', dpi=300, bbox_inches='tight')
 
 # Show the plot
-plt.show()
+# plt.show()
+
+# --------------------------------- Load Population Data ---------------------------------
+# Load the population data from the Excel file
+population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\nufus_2008-2023.csv"
+try:
+    # Skip the first two rows to bypass metadata and mixed headers
+    population = pd.read_csv(population_file_path, encoding='utf-8')
+    print('Population data uploaded successfully.')
+except Exception as e:
+    print(f"Error loading or processing population data: {e}")
+
+print(population.head())
+# Preview the population data to understand its structure
+# print(population_data.head())
+
+# # Assuming the population data has columns like ['City', 'Year', 'Population']
+# # Normalize the city names in the population data to match the city names in the femicide data
+# population_data['City'] = population_data['City'].map(normalize_city_name)
+
+# # --------------------------------- Merge Population Data ---------------------------------
+
+# # Merge the femicide data with the population data
+# # Assuming femicide_data contains a 'Year' and 'City' column for the merging
+# merged_femicide_population = pd.merge(
+#     femicide_data,  # Existing femicide data
+#     population_data,  # Population data
+#     on=['City', 'Year'],  # Merge on City and Year
+#     how='left'  # Left join to preserve all femicide data
+# )
+
+# # Check for unmatched cities or years
+# if merged_femicide_population['Population'].isnull().any():
+#     print("Some cities or years do not have matching population data.")
+
+# # --------------------------------- Calculate Femicide Rate per Population ---------------------------------
+
+# # Add a column for femicide rate per 100,000 population
+# merged_femicide_population['Femicide Rate per 100k'] = (
+#     (merged_femicide_population['Femicide Rate'] / merged_femicide_population['Population']) * 100000
+# ).round(2)  # Round to 2 decimal places
+
+# # Display the merged data
+# print(merged_femicide_population.head())
+
+# # --------------------------------- Save Merged Data ---------------------------------
+
+# # Save the merged data to a new CSV file
+# merged_output_file = "femicide_with_population.csv"
+# merged_femicide_population.to_csv(merged_output_file, index=False)
+# print(f"Merged femicide and population data saved to {merged_output_file}.")
