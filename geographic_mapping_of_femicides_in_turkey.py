@@ -318,6 +318,9 @@ plt.show()
 
 # -------------------------------------------- Geomapping with Geopandas ------------------------------------------
 try:
+    # Close any existing figures to avoid duplicates
+    plt.close('all')
+
     # Load the shapefile
     shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
     turkey_map = gpd.read_file(shapefile_path)
@@ -346,11 +349,13 @@ try:
     # Reproject the geometries to a projected CRS for accurate centroid calculation
     merged_data = merged_data.to_crs(epsg=3857)
 
-    # Plot the map
-    plt.figure(figsize=(24, 15))
-    ax = merged_data.plot(
+    # Create a new figure for the map
+    fig, ax = plt.subplots(figsize=(24, 15))
+
+    # Plot the map on the specified axes
+    merged_data.plot(
         column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
-        legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"}, ax=None
+        legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"}, ax=ax
     )
 
     # Add annotations (city counts) to the map
@@ -372,7 +377,7 @@ try:
         )
 
     # Customize the plot
-    plt.title("Femicides per City in Turkey (2008-2024)", fontsize=16, weight='bold')
+    ax.set_title("Femicides per City in Turkey (2008-2024)", fontsize=16, weight='bold')
     ax.set_axis_off()  # Turn off axis
     plt.tight_layout()
 
