@@ -138,7 +138,7 @@ manual_overrides = {
     'çankırı': 'Çankırı', 'Çankırı': 'Çankırı', 'Çankiri': 'Çankırı', 'Cankırı': 'Çankırı',
     'çorum': 'Çorum', 'Çorum': 'Çorum', 'Corum': 'Çorum',
     'denizli': 'Denizli', 'Denizli': 'Denizli',
-    'diyarbakır': 'Diyarbakır', 'Diyarbakır': 'Diyarbakır', 'Diyarbakir': 'Diyarbakır',
+    'diyarbakır': 'Diyarbakır', 'Diyarbakır': 'Diyarbakır', 'Diyarbakir': 'Diyarbakır', 'Diyarbaır' : 'Diyarbakır',
     'düzce': 'Düzce', 'Düzce': 'Düzce', 'Duzce': 'Düzce',
     'edirne': 'Edirne', 'Edirne': 'Edirne',
     'elazığ': 'Elazığ', 'Elazığ': 'Elazığ', 'Elazig': 'Elazığ',
@@ -152,13 +152,13 @@ manual_overrides = {
     'hatay': 'Hatay', 'Hatay': 'Hatay',
     'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır',
     'ısparta': 'Isparta', 'Isparta': 'Isparta',
-    'istanbul': 'İstanbul', 'Istanbul': 'İstanbul',
+    'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul',
     'izmir': 'İzmir', 'Izmir': 'İzmir',
     'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 'K. Maras': 'Kahramanmaraş',
     'karabük': 'Karabük', 'Karabük': 'Karabük', 'Karabuk': 'Karabük',
     'karaman': 'Karaman', 'Karaman': 'Karaman',
     'kars': 'Kars', 'Kars': 'Kars',
-        'kastamonu': 'Kastamonu', 'Kastamonu': 'Kastamonu',
+    'kastamonu': 'Kastamonu', 'Kastamonu': 'Kastamonu',
     'kayseri': 'Kayseri', 'Kayseri': 'Kayseri',
     'kırıkkale': 'Kırıkkale', 'Kırıkkale': 'Kırıkkale', 'Kinkkale': 'Kırıkkale',
     'kırklareli': 'Kırklareli', 'Kırklareli': 'Kırklareli', 'Kirklareli': 'Kırklareli',
@@ -169,7 +169,7 @@ manual_overrides = {
     'manisa': 'Manisa', 'Manisa': 'Manisa',
     'mardin': 'Mardin', 'Mardin': 'Mardin',
     'mersin': 'Mersin', 'Mersin': 'Mersin',
-    'muğla': 'Muğla', 'Muğla': 'Muğla', 'Mugla': 'Muğla',
+    'muğla': 'Muğla', 'Muğla': 'Muğla', 'Mugla': 'Muğla', 'Marmaris' : 'Muğla',
     'muş': 'Muş', 'Muş': 'Muş',
     'nevşehir': 'Nevşehir', 'Nevşehir': 'Nevşehir', 'Nevsehir': 'Nevşehir',
     'niğde': 'Niğde', 'Niğde': 'Niğde',
@@ -351,9 +351,70 @@ manual_overrides = {
 #     sys.exit(1)
 
 #------------------------------------ Reading and Classification of Date Data --------------------------------------------
-femicide_data_date = femicide_data['Date']
-print(type(femicide_data_date))
-femicide_data_date.to_list()
-print(type(femicide_data_date))
-femicide_data_date.str.strip('{}')
-print(femicide_data_date)
+
+# Clean the 'Date' column
+femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
+
+# Convert the 'Date' column to datetime format and extract the year
+femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
+femicide_data['Year'] = femicide_data['Date'].dt.year
+
+# Remove rows with NaN values in the 'Year' column
+femicide_data = femicide_data.dropna(subset=['Year'])
+
+# Convert the 'Year' column to integer for cleaner representation
+femicide_data['Year'] = femicide_data['Year'].astype(int)
+
+# Check the cleaned data
+print(femicide_data[['Date', 'Year']].head())
+
+# Count the number of femicides per year
+femicide_per_year = femicide_data['Year'].value_counts().sort_index()
+
+# Display the counts
+print(femicide_per_year)
+# -----------------------------------------------Spesific Year -------------------------------------------
+
+
+# Apply manual_overrides to normalize city names
+femicide_data['City'] = femicide_data['City'].str.title().replace(manual_overrides)
+
+# Define the specific year you want to analyze
+specific_year = 2024
+
+# Filter the data for the specified year
+filtered_data = femicide_data[femicide_data['Year'] == specific_year]
+
+# Group by city and count the occurrences
+city_femicide_counts = filtered_data.groupby('City').size().reset_index(name='Femicide Rate')
+
+# Sort the results by femicide rate in descending order
+city_femicide_counts = city_femicide_counts.sort_values(by='Femicide Rate', ascending=False)
+
+# Print the result
+print(f"Femicide rates by city for the year {specific_year}:")
+print(city_femicide_counts)
+
+# Save the results to a CSV file (optional)
+output_file = f"femicide_rates_{specific_year}.csv"
+city_femicide_counts.to_csv(output_file, index=False)
+print(f"Results saved to {output_file}")
+
+
+#----------------------------------- Data Visualization of Femicide Rate of per City Year by Year ------------------------------ 
+
+# Plot the yearly distribution of femicides
+plt.figure(figsize=(12, 6))
+femicide_per_year.plot(kind='bar', color='darkred', edgecolor='black')
+plt.title('Yearly Distribution of Femicide Cases (2008-2024)', fontsize=16, weight='bold')
+plt.xlabel('Year', fontsize=14)
+plt.ylabel('Number of Cases', fontsize=14)
+plt.xticks(rotation=45, fontsize=12)
+plt.yticks(fontsize=12)
+plt.grid(axis='y', linestyle='--', alpha=0.7)
+
+# Save the plot
+plt.savefig('femicide_yearly_distribution.png', dpi=300, bbox_inches='tight')
+
+# Show the plot
+plt.show()
