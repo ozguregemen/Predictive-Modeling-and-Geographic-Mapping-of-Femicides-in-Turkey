@@ -82,9 +82,6 @@ except Exception as e:
     sys.exit(1)
 
 
-# Path to our shapefile path file. 
-#shapefile_path = r"C:\Users\ozgur\Desktop\kadın-cinayetlerine-yonelik-universite-tezi\turkey-shapefile"  # Update this
-
 # Load CSV data
 try:
     csv_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
@@ -199,157 +196,164 @@ manual_overrides = {
 
 
 
-# Normalize manual overrides
-manual_overrides = {normalize_city_name(k): normalize_city_name(v) for k, v in manual_overrides.items()}
+# # Normalize manual overrides
+# manual_overrides = {normalize_city_name(k): normalize_city_name(v) for k, v in manual_overrides.items()}
 
-# Apply manual overrides and remap counts
-result['Matched City'] = result['Matched City'].fillna(result['Original City'].map(manual_overrides))
-# Ensure unique index by grouping and summing duplicates
-femicide_data_city = femicide_data_city.groupby(femicide_data_city.index).sum()
+# # Apply manual overrides and remap counts
+# result['Matched City'] = result['Matched City'].fillna(result['Original City'].map(manual_overrides))
+# # Ensure unique index by grouping and summing duplicates
+# femicide_data_city = femicide_data_city.groupby(femicide_data_city.index).sum()
 
-# Map the counts from femicide_data_city to result
-result['Count'] = result['Matched City'].map(femicide_data_city).fillna(0).astype(int)
+# # Map the counts from femicide_data_city to result
+# result['Count'] = result['Matched City'].map(femicide_data_city).fillna(0).astype(int)
 
 
 # ---------------------------------------------- Output --------------------------------------------------------
 
-# Display unmatched cities
-unmatched = result[result['Matched City'].isnull()]
-print("Unmatched cities:", unmatched)
+# # Display unmatched cities
+# unmatched = result[result['Matched City'].isnull()]
+# print("Unmatched cities:", unmatched)
 
-# Display final result
-print(result)
+# # Display final result
+# print(result)
 
-# Save result to CSV
-result.to_csv("femicide_city_counts.csv", index=False, encoding='utf-8')
-print("Result saved to 'femicide_city_counts.csv'.")
+# # Save result to CSV
+# result.to_csv("femicide_city_counts.csv", index=False, encoding='utf-8')
+# print("Result saved to 'femicide_city_counts.csv'.")
 
 # -------------------------------------------- Data Visualization ---------------------------------------------------------
 
 
-# Sort the data by count for better visualization
-result_sorted = result.sort_values(by="Count", ascending=False)
+# # Sort the data by count for better visualization
+# result_sorted = result.sort_values(by="Count", ascending=False)
 
-# Set the figure size (adjust for better readability)
-plt.figure(figsize=(15, 8))
+# # Set the figure size (adjust for better readability)
+# plt.figure(figsize=(15, 8))
 
-# Create the vertical bar chart with reversed color gradient
-colors = sns.color_palette("Reds", len(result_sorted))[::-1]  # Reverse the color palette
-bars = plt.bar(result_sorted['Original City'], result_sorted['Count'], color=colors, edgecolor='black', width=0.6)
+# # Create the vertical bar chart with reversed color gradient
+# colors = sns.color_palette("Reds", len(result_sorted))[::-1]  # Reverse the color palette
+# bars = plt.bar(result_sorted['Original City'], result_sorted['Count'], color=colors, edgecolor='black', width=0.6)
 
-# Add annotations for counts with improved positioning and rotation
-for bar, count in zip(bars, result_sorted['Count']):
-    plt.text(
-        bar.get_x() + bar.get_width() / 2,  # Centered horizontally
-        bar.get_height() + 5,  # Slightly above the bar with a better margin
-        str(count),
-        ha='center',
-        va='bottom',
-        fontsize=8,  # Counts of the femicide by city
-        rotation=90  # Rotate the annotations for readability
-    )
+# # Add annotations for counts with improved positioning and rotation
+# for bar, count in zip(bars, result_sorted['Count']):
+#     plt.text(
+#         bar.get_x() + bar.get_width() / 2,  # Centered horizontally
+#         bar.get_height() + 5,  # Slightly above the bar with a better margin
+#         str(count),
+#         ha='center',
+#         va='bottom',
+#         fontsize=8,  # Counts of the femicide by city
+#         rotation=90  # Rotate the annotations for readability
+#     )
 
-# Customize the chart
-plt.ylabel("Number of Femicides", fontsize=20)
-plt.xlabel("Cities in Turkey", fontsize=20)
-plt.title("Femicides per City in Turkey (2008-2024)", fontsize=24, weight='bold', pad=24)
+# # Customize the chart
+# plt.ylabel("Number of Femicides", fontsize=20)
+# plt.xlabel("Cities in Turkey", fontsize=20)
+# plt.title("Femicides per City in Turkey (2008-2024)", fontsize=24, weight='bold', pad=24)
 
-# Adjust x-axis ticks and labels for better readability
-plt.xticks(rotation=90, fontsize=9, ha='center')  # Rotate and align city labels
-plt.yticks(fontsize=10)
+# # Adjust x-axis ticks and labels for better readability
+# plt.xticks(rotation=90, fontsize=9, ha='center')  # Rotate and align city labels
+# plt.yticks(fontsize=10)
 
-# Add grid lines for better comparison
-plt.grid(axis='y', linestyle='--', alpha=0.7)
+# # Add grid lines for better comparison
+# plt.grid(axis='y', linestyle='--', alpha=0.7)
 
-# Expand margins to prevent labels or annotations from being cut off
-plt.subplots_adjust(bottom=0.2, top=0.9)
+# # Expand margins to prevent labels or annotations from being cut off
+# plt.subplots_adjust(bottom=0.2, top=0.9)
 
-# Show the chart
-plt.tight_layout()
+# # Show the chart
+# plt.tight_layout()
 
-try:
-    plt.savefig('Femicides_per_City_in_Turkey_2008_2024.png', dpi =300, bbox_inches='tight')
-    print("Successfully saved Femicides per City in Turkey (2008-2024) plot as png.")
-except Exception as e:
-    print(f"Error saving Femicides per City in Turkey (2008-2024) plot as png. : {e}")
-    sys.exit(1)
+# try:
+#     plt.savefig('Femicides_per_City_in_Turkey_2008_2024.png', dpi =300, bbox_inches='tight')
+#     print("Successfully saved Femicides per City in Turkey (2008-2024) plot as png.")
+# except Exception as e:
+#     print(f"Error saving Femicides per City in Turkey (2008-2024) plot as png. : {e}")
+#     sys.exit(1)
 
 # plt.show()
 
 # -------------------------------------------- Geomapping with Geopandas ------------------------------------------
 
-try:
-    # Load the shapefile
-    shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
-    turkey_map = gpd.read_file(shapefile_path)
+# try:
+#     # Load the shapefile
+#     shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
+#     turkey_map = gpd.read_file(shapefile_path)
 
-    # Update manual overrides to resolve unmatched cities
-    manual_overrides.update({
-        'Bingöl': 'Bingol',
-        'Elazığ': 'Elazıg',
-        'Düzce': 'Duzce',
-        'Gümüshane': 'Gumushane',
-        'Çorum': 'Corum',
-        'Çankiri': 'Cankırı',
-        'Karabük': 'Karabuk',
-        'Kütahya': 'Kutahya',
-        'Çanakkale': 'Canakkale',
-        'Iğdır': 'Igdır',
-        'Kirsehir': 'Kırsehir',
-    })
+#     # Update manual overrides to resolve unmatched cities
+#     manual_overrides.update({
+#         'Bingöl': 'Bingol',
+#         'Elazığ': 'Elazıg',
+#         'Düzce': 'Duzce',
+#         'Gümüshane': 'Gumushane',
+#         'Çorum': 'Corum',
+#         'Çankiri': 'Cankırı',
+#         'Karabük': 'Karabuk',
+#         'Kütahya': 'Kutahya',
+#         'Çanakkale': 'Canakkale',
+#         'Iğdır': 'Igdır',
+#         'Kirsehir': 'Kırsehir',
+#     })
 
-    # Apply manual overrides to the shapefile data
-    turkey_map['NAME_1'] = turkey_map['NAME_1'].replace(manual_overrides)
+#     # Apply manual overrides to the shapefile data
+#     turkey_map['NAME_1'] = turkey_map['NAME_1'].replace(manual_overrides)
 
-    # Normalize city names in the result DataFrame
-    result['Original City'] = result['Original City'].str.title()
+#     # Normalize city names in the result DataFrame
+#     result['Original City'] = result['Original City'].str.title()
 
-    # Merge the shapefile data with the results
-    merged_data = turkey_map.merge(result, left_on='NAME_1', right_on='Original City', how='left')
+#     # Merge the shapefile data with the results
+#     merged_data = turkey_map.merge(result, left_on='NAME_1', right_on='Original City', how='left')
 
-    # Fill missing counts with zero
-    merged_data['Count'] = merged_data['Count'].fillna(0).astype(int)
+#     # Fill missing counts with zero
+#     merged_data['Count'] = merged_data['Count'].fillna(0).astype(int)
 
-    # Reproject the geometries to a projected CRS for accurate centroid calculation
-    merged_data = merged_data.to_crs(epsg=3857)
+#     # Reproject the geometries to a projected CRS for accurate centroid calculation
+#     merged_data = merged_data.to_crs(epsg=3857)
 
-    # Plot the map
-    plt.figure(figsize=(24, 15))
-    ax = merged_data.plot(
-        column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
-        legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"}, ax=None
-    )
+#     # Plot the map
+#     plt.figure(figsize=(24, 15))
+#     ax = merged_data.plot(
+#         column='Count', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
+#         legend_kwds={'label': "Number of Femicides", 'orientation': "vertical"}, ax=None
+#     )
 
-    # Add annotations (city counts) to the map
-    for geom, count in zip(merged_data.geometry, merged_data['Count']):
-        if geom.is_empty or geom.centroid.is_empty:
-            continue
+#     # Add annotations (city counts) to the map
+#     for geom, count in zip(merged_data.geometry, merged_data['Count']):
+#         if geom.is_empty or geom.centroid.is_empty:
+#             continue
 
-        # Calculate the centroid for text placement
-        x, y = geom.centroid.x, geom.centroid.y
+#         # Calculate the centroid for text placement
+#         x, y = geom.centroid.x, geom.centroid.y
 
-        # Choose text color dynamically based on count
-        text_color = 'black' # if count > 200 else 'black'
+#         # Choose text color dynamically based on count
+#         text_color = 'black' # if count > 200 else 'black'
 
-        # Add annotation with a background box for better visibility
-        ax.text(
-            x, y, str(count),
-            fontsize=5, ha='center', va='center', color=text_color, fontweight='bold',
-            bbox=dict(facecolor='gray', edgecolor='black', alpha=0.7, boxstyle='circle,pad=0.3')  # Background box
-        )
+#         # Add annotation with a background box for better visibility
+#         ax.text(
+#             x, y, str(count),
+#             fontsize=5, ha='center', va='center', color=text_color, fontweight='bold',
+#             bbox=dict(facecolor='gray', edgecolor='black', alpha=0.7, boxstyle='circle,pad=0.3')  # Background box
+#         )
 
-    # Customize the plot
-    plt.title("Femicides per City in Turkey (2008-2024)", fontsize=16, weight='bold')
-    ax.set_axis_off()  # Turn off axis
-    plt.tight_layout()
+#     # Customize the plot
+#     plt.title("Femicides per City in Turkey (2008-2024)", fontsize=16, weight='bold')
+#     ax.set_axis_off()  # Turn off axis
+#     plt.tight_layout()
 
-    # Save the map as a PNG file
-    plt.savefig("femicides_map.png", dpi=300)
+#     # Save the map as a PNG file
+#     plt.savefig("femicides_map.png", dpi=300)
 
-    # Show the map
-    plt.show()
+#     # Show the map
+#     plt.show()
 
-except Exception as e:
-    print(f"Error loading shapefile file: {e}")
-    sys.exit(1)
+# except Exception as e:
+#     print(f"Error loading shapefile file: {e}")
+#     sys.exit(1)
 
+#------------------------------------ Reading and Classification of Date Data --------------------------------------------
+femicide_data_date = femicide_data['Date']
+print(type(femicide_data_date))
+femicide_data_date.to_list()
+print(type(femicide_data_date))
+femicide_data_date.str.strip('{}')
+print(femicide_data_date)
