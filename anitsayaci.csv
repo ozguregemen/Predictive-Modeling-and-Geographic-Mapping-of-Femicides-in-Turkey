@@ -2701,7 +2701,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Eylül Yağlıkara'},{'Reşit Değil'},{'Ankara'},{'29/06/2018'},{'Tecavüz'},"{'Üvey abisi, annesi'}",{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Stefanie Marianne'},{'Reşit'},{'Antalya'},{'29/06/2018'},{'Tespit Edilemeyen'},{'Tespit Edilmeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilmeyem'}
 {'Refiye Atam'},{'Reşit'},{'Edirne'},{'28/06/2018'},{'Ayrılma Talebi'},{'Sevgilisi'},{'Yok'},{'Tespit Edilemeyen'},{'İntihar'}
-{'Melek S.'},{'Reşit'},{'Edirne'},{'27/06/2018'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Kesici Aelt'},{'Tutuklul'}
+{'Melek S.'},{'Reşit'},{'Edirne'},{'27/06/2018'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Kesici Aelt'},{'Tutuklu'}
 {'Tespit Edilemeyen'},{'Reşit'},{'İstanbul'},{'27/06/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Elif Kaya Yavuz'},{'Reşit'},{'Kocaeli'},{'27/06/2018'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Özgül Uçaçelik'},{'Reşit'},{'Kırıkkale'},{'26/06/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
@@ -5039,7 +5039,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Serpil Aydoğdu'},{None},{None},{'31/01/2008'},{'Boşanma'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
 {'Tuğçe Ayata'},{None},{None},{'27/01/2008'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
 {'Gülceren Karakaş'},{None},{None},{'10/01/2008'},{'Tespit Edilemeyen'},{'Tanımadığı Biri'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
-{'Hashatun Danışmaz'},{None},{None},{'09/01/2008'},{'Boşanma'},{'Kocası'},{'Var'},{'Ateşli Silah'},{None}
-{'Emel Çalış'},{None},{None},{'07/01/2008'},{'Reddetme'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Gönül Özcan'},{None},{None},{'06/01/2008'},{'Kriz ve İşsizlik'},{'Damadı'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Figen İskeçe'},{None},{'İstanbul'},{'01/01/2008'},{'Tespit Edilemeyen'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Hashatun Danışmaz'},{42},{'Trabzon'},{'09/01/2008'},{'Boşanma'},{'Kocası'},{'Var'},{'Ateşli Silah'},{Tutuklu}
+{'Emel Çalış'},{20},{'Ankara'},{'07/01/2008'},{'Reddetme'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{İntihar}
+{'Gönül Özcan'},{37},{'Adana'},{'06/01/2008'},{'Kriz ve İşsizlik'},{'Damadı'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{İntihar}
+{'Figen İskeçe'},{49},{'İstanbul'},{'01/01/2008'},{'Tespit Edilemeyen'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
