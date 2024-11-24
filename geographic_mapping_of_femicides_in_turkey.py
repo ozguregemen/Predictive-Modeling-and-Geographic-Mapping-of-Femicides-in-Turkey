@@ -592,8 +592,13 @@ try:
     # Plot the map on the specified axes using Femicide Rate
     merged_data.plot(
         column='Femicide Rate', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
-        legend_kwds={'label': "Femicide Rate (per 100,000)", 'orientation': "vertical"}, ax=ax
+        legend_kwds={'label': "Femicide Rate (per 100,000)", 'orientation': "vertical" }, ax=ax
     )
+    # Access the colorbar from the figure's axes
+
+    cbar = ax.get_figure().axes[-1]  # Get the colorbar axis
+    cbar.tick_params(labelsize=14)  # Adjust tick label font size
+    cbar.set_ylabel("Femicide Rate (per 100,000)", fontsize=14, weight='bold')  # Adjust label size and style
 
     # Add annotations (femicide rates) to the map
     for geom, rate in zip(merged_data.geometry, merged_data['Femicide Rate']):
@@ -606,12 +611,12 @@ try:
         # Add annotation with the femicide rate
         ax.text(
             x, y, f"{rate:.1f}",
-            fontsize=6, ha='center', va='center', color='black', fontweight='bold',
+            fontsize=7, ha='center', va='center', color='black', fontweight='bold',
             bbox=dict(facecolor='white', edgecolor='black', alpha=0.5, boxstyle='round,pad=0.3')  # Background box
         )
 
     # Customize the plot
-    ax.set_title("Femicide Rate per City in Turkey (2023)", fontsize=16, weight='bold')
+    ax.set_title("Femicide Rate per City in Turkey (2023)", fontsize=20, weight='bold')
     ax.set_axis_off()  # Turn off axis
     plt.tight_layout()
 
