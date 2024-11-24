@@ -387,82 +387,82 @@ except Exception as e:
     sys.exit(1)
 
 
-# #------------------------------------ Reading and Classification of Date Data --------------------------------------------
+#------------------------------------ Reading and Classification of Date Data --------------------------------------------
 
-# # Clean the 'Date' column
-# femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
+# Clean the 'Date' column
+femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
 
-# # Convert the 'Date' column to datetime format and extract the year
-# femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
-# femicide_data['Year'] = femicide_data['Date'].dt.year
+# Convert the 'Date' column to datetime format and extract the year
+femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
+femicide_data['Year'] = femicide_data['Date'].dt.year
 
-# # Remove rows with NaN values in the 'Year' column
-# femicide_data = femicide_data.dropna(subset=['Year'])
+# Remove rows with NaN values in the 'Year' column
+femicide_data = femicide_data.dropna(subset=['Year'])
 
-# # Convert the 'Year' column to integer for cleaner representation
-# femicide_data['Year'] = femicide_data['Year'].astype(int)
+# Convert the 'Year' column to integer for cleaner representation
+femicide_data['Year'] = femicide_data['Year'].astype(int)
 
-# # Check the cleaned data
-# print(femicide_data[['Date', 'Year']].head())
+# Check the cleaned data
+print(femicide_data[['Date', 'Year']].head())
 
-# # Count the number of femicides per year
-# femicide_per_year = femicide_data['Year'].value_counts().sort_index()
+# Count the number of femicides per year
+femicide_per_year = femicide_data['Year'].value_counts().sort_index()
 
-# # Display the counts
-# print(femicide_per_year)
+# Display the counts
+print(femicide_per_year)
 
-# # -----------------------------------------------Spesific Year -------------------------------------------
+# -----------------------------------------------Spesific Year -------------------------------------------
 
-# # Apply manual_overrides to normalize city names
-# femicide_data['City'] = femicide_data['City'].str.strip("{}").str.strip("'").str.title().replace(manual_overrides)
+# Apply manual_overrides to normalize city names
+femicide_data['City'] = femicide_data['City'].str.strip("{}").str.strip("'").str.title().replace(manual_overrides)
 
-# # Define the specific year you want to analyze
-# specific_year = 2024
+# Define the specific year you want to analyze
+specific_year = 2024
 
-# # Filter the data for the specified year
-# filtered_data = femicide_data[femicide_data['Year'] == specific_year]
+# Filter the data for the specified year
+filtered_data = femicide_data[femicide_data['Year'] == specific_year]
 
-# # Group by normalized city names and count occurrences
-# city_femicide_counts = (
-#     filtered_data.groupby('City')
-#     .size()
-#     .reset_index(name='Femicide Rate')
-# )
+# Group by normalized city names and count occurrences
+city_femicide_counts = (
+    filtered_data.groupby('City')
+    .size()
+    .reset_index(name='Femicide Rate')
+)
 
-# # Normalize city names again to handle any residual issues
-# city_femicide_counts['City'] = city_femicide_counts['City'].str.title().replace(manual_overrides)
+# Normalize city names again to handle any residual issues
+city_femicide_counts['City'] = city_femicide_counts['City'].str.title().replace(manual_overrides)
 
-# # Group again to merge duplicate entries after normalization
-# city_femicide_counts = (
-#     city_femicide_counts.groupby('City', as_index=False)['Femicide Rate']
-#     .sum()
-#     .sort_values(by='Femicide Rate', ascending=False)
-# )
+# Group again to merge duplicate entries after normalization
+city_femicide_counts = (
+    city_femicide_counts.groupby('City', as_index=False)['Femicide Rate']
+    .sum()
+    .sort_values(by='Femicide Rate', ascending=False)
+)
 
-# # Print the result
-# print(f"Femicide rates by city for the year {specific_year}:")
-# print(city_femicide_counts)
+# Print the result
+print(f"Femicide rates by city for the year {specific_year}:")
+print(city_femicide_counts)
 
-# # Save the results to a CSV file
-# output_file = f"femicide_rates_by_city.csv"
-# city_femicide_counts.to_csv(output_file, index=False)
-# print(f"Results saved to {output_file}")
+# Save the results to a CSV file
+output_file = f"femicide_rates_by_city.csv"
+city_femicide_counts.to_csv(output_file, index=False)
+print(f"Results saved to {output_file}")
 
 
-# # #----------------------------------- Data Visualization of Femicide Rate of per City Year by Year ------------------------------ 
+# #----------------------------------- Data Visualization of Femicide Rate of per City Year by Year ------------------------------ 
 
-# # Plot the yearly distribution of femicides
-# plt.figure(figsize=(12, 6))
-# femicide_per_year.plot(kind='bar', color='darkred', edgecolor='black')
-# plt.title('Yearly Distribution of Femicide Cases (2008-2024)', fontsize=16, weight='bold')
-# plt.xlabel('Year', fontsize=14)
-# plt.ylabel('Number of Cases', fontsize=14)
-# plt.xticks(rotation=45, fontsize=12)
-# plt.yticks(fontsize=12)
-# plt.grid(axis='y', linestyle='--', alpha=0.7)
+# Plot the yearly distribution of femicides
+plt.figure(figsize=(12, 6))
+femicide_per_year.plot(kind='bar', color='darkred', edgecolor='black')
+plt.title('Yearly Distribution of Femicide Cases (2008-2024)', fontsize=16, weight='bold')
+plt.xlabel('Year', fontsize=14)
+plt.ylabel('Number of Cases', fontsize=14)
+plt.xticks(rotation=45, fontsize=12)
+plt.yticks(fontsize=12)
+plt.grid(axis='y', linestyle='--', alpha=0.7)
 
-# # Save the plot
-# plt.savefig('femicide_yearly_distribution.png', dpi=300, bbox_inches='tight')
+# Save the plot
+plt.savefig('femicide_yearly_distribution.png', dpi=300, bbox_inches='tight')
 
-# # Show the plot
-# plt.show()
+# Show the plot
+plt.show()
