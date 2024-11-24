@@ -314,7 +314,7 @@ except Exception as e:
     print(f"Error saving Femicides per City in Turkey (2008-2024) plot as png. : {e}")
     sys.exit(1)
 
-# plt.show()
+plt.show()
 
 # -------------------------------------------- Geomapping with Geopandas ------------------------------------------
 try:
@@ -385,7 +385,7 @@ try:
     plt.savefig("geographing_mapping_of_femicides_in_turkey_2008_2024.png", dpi=300)
 
     # Show the map
-    # plt.show()
+    plt.show()
 
 except Exception as e:
     print(f"Error loading shapefile file: {e}")
@@ -422,7 +422,7 @@ print(femicide_per_year)
 femicide_data['City'] = femicide_data['City'].str.strip("{}").str.strip("'").str.title().replace(manual_overrides)
 
 # Define the specific year you want to analyze
-specific_year = 2024
+specific_year = 2023
 
 # Filter the data for the specified year
 filtered_data = femicide_data[femicide_data['Year'] == specific_year]
@@ -449,7 +449,7 @@ print(f"Femicide rates by city for the year {specific_year}:")
 print(city_femicide_counts)
 
 # Save the results to a CSV file
-output_file = f"femicide_rates_by_city.csv"
+output_file = f"femicide_rates_by_city_2023.csv"
 city_femicide_counts.to_csv(output_file, index=False)
 print(f"Results saved to {output_file}")
 
@@ -480,7 +480,7 @@ plt.grid(axis='y', linestyle='--', alpha=0.7)
 plt.savefig('femicide_yearly_distribution_with_annotations.png', dpi=300, bbox_inches='tight')
 
 # Show the plot
-# plt.show()
+plt.show()
 
 # --------------------------------- Load Population Data ---------------------------------
 
@@ -507,7 +507,7 @@ try:
     ]
 
     # Select only relevant columns
-    population_filtered = population_filtered[['Yıl Year', 'İl Provinces', 'Cinsiyet Sex', 'Toplam Total']]
+    population_filtered = population_filtered[['Yıl Year', 'İl Provinces', 'Toplam Total']]
 
     # Remove any trailing/leading whitespace in columns
     population_filtered.columns = population_filtered.columns.str.strip()
@@ -515,7 +515,7 @@ try:
 
     # Reset index for cleanliness
     population_filtered.reset_index(drop=True, inplace=True)
-
+    population_filtered.rename(columns={'Yıl Year': 'Year', 'İl Provinces': 'City', 'Toplam Total': 'Nufus'}, inplace=True)
     # Save the cleaned and filtered dataset to a CSV file
     output_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_2008_2023_cleaned.csv"
     population_filtered.to_csv(output_file, index=False, encoding='utf-8')
@@ -525,102 +525,210 @@ try:
 except Exception as e:
     print(f"Error loading or processing population data: {e}")
 
-# -------------------------------------------- Data Preparation --------------------------------------------
+# # -------------------------------------------- Data Preparation --------------------------------------------
+
+# # File paths
+# population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_2008_2023_cleaned.csv"
+
+# # Load the cleaned population data
+# try:
+#     population_data = pd.read_csv(population_file_path, encoding='utf-8')
+#     print("Population data loaded successfully.")
+# except Exception as e:
+#     print(f"Error loading population data: {e}")
+#     exit()
+
+# # Filter the population data for the year 2023
+# population_2023 = population_data[population_data['Yıl Year'] == 2023][['İl Provinces', 'Toplam Total']]
+
+# # Normalize city names
+# population_2023['İl Provinces'] = population_2023['İl Provinces'].str.strip().str.title()
+# result['Original City'] = result['Original City'].str.strip().str.title()
+
+# # Merge femicide counts with population data
+# result_with_population = pd.merge(
+#     result,
+#     population_2023,
+#     left_on='Original City',
+#     right_on='İl Provinces',
+#     how='left'
+# )
+
+# # Convert population to numeric and calculate the femicide rate
+# result_with_population['Toplam Total'] = result_with_population['Toplam Total'].str.replace(r'[^\d]', '', regex=True).astype(float)
+# result_with_population['Femicide Rate'] = (result_with_population['Count'] / result_with_population['Toplam Total']) * 100000
+
+# # Debugging: Check missing population data
+# missing_population = result_with_population[result_with_population['Toplam Total'].isnull()]
+# if not missing_population.empty:
+#     print("The following cities are missing population data:")
+#     print(missing_population[['Original City']])
+
+
+# # -------------------------------------------- Geomapping with Femicide Rates --------------------------------------------
+
+# try:
+#     # Close any existing figures to avoid duplicates
+#     plt.close('all')
+
+#     # Load the shapefile
+#     shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
+#     turkey_map = gpd.read_file(shapefile_path)
+
+#     # Normalize city names in shapefile data and apply manual overrides
+#     turkey_map['NAME_1'] = turkey_map['NAME_1'].map(normalize_city_name).replace(manual_overrides)
+
+#     # Merge the shapefile data with the results (using Femicide Rate instead of Count)
+#     merged_data = turkey_map.merge(result_with_population, left_on='NAME_1', right_on='Original City', how='left')
+
+#     # Fill missing rates with zero
+#     merged_data['Femicide Rate'] = merged_data['Femicide Rate'].fillna(0)
+
+#     # Reproject the geometries to a projected CRS for accurate centroid calculation
+#     merged_data = merged_data.to_crs(epsg=3857)
+
+#     # Create a new figure for the map
+#     fig, ax = plt.subplots(figsize=(24, 15))
+
+#     # Plot the map on the specified axes using Femicide Rate
+#     merged_data.plot(
+#         column='Femicide Rate', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
+#         legend_kwds={'label': "Femicide Rate (per 100,000)", 'orientation': "vertical" }, ax=ax
+#     )
+#     # Access the colorbar from the figure's axes
+
+#     cbar = ax.get_figure().axes[-1]  # Get the colorbar axis
+#     cbar.tick_params(labelsize=14)  # Adjust tick label font size
+#     cbar.set_ylabel("Femicide Rate (per 100,000)", fontsize=14, weight='bold')  # Adjust label size and style
+
+#     # Add annotations (femicide rates) to the map
+#     for geom, rate in zip(merged_data.geometry, merged_data['Femicide Rate']):
+#         if geom.is_empty or geom.centroid.is_empty:
+#             continue
+
+#         # Calculate the centroid for text placement
+#         x, y = geom.centroid.x, geom.centroid.y
+
+#         # Add annotation with the femicide rate
+#         ax.text(
+#             x, y, f"{rate:.1f}",
+#             fontsize=7, ha='center', va='center', color='black', fontweight='bold',
+#             bbox=dict(facecolor='white', edgecolor='black', alpha=0.5, boxstyle='round,pad=0.3')  # Background box
+#         )
+
+#     # Customize the plot
+#     ax.set_title("Femicide Rate per City in Turkey (2023)", fontsize=20, weight='bold')
+#     ax.set_axis_off()  # Turn off axis
+#     plt.tight_layout()
+
+#     # Save the map as a PNG file
+#     plt.savefig("femicide_rate_map_2023.png", dpi=300)
+#     print("Map saved as femicide_rate_map_2023.png")
+
+#     # Show the map
+#     plt.show()
+
+# except Exception as e:
+#     print(f"Error loading shapefile file: {e}")
+#     exit()
+
+# -------------------------------------------- Data Preparation -------------------------------------------- 
 
 # File paths
-population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_2008_2023_cleaned.csv"
+cleaned_population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_2008_2023_cleaned.csv"
+femicide_rates_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\femicide_rates_by_city_2023.csv"
 
-# Load the cleaned population data
-try:
-    population_data = pd.read_csv(population_file_path, encoding='utf-8')
-    print("Population data loaded successfully.")
-except Exception as e:
-    print(f"Error loading population data: {e}")
-    exit()
+# Load the population data
+population_data = pd.read_csv(cleaned_population_file_path, encoding='utf-8')
+print("Population data loaded successfully.")
 
-# Filter the population data for the year 2023
-population_2023 = population_data[population_data['Yıl Year'] == 2023][['İl Provinces', 'Toplam Total']]
+# Load the femicide data for 2023
+femicide_data = pd.read_csv(femicide_rates_file_path, encoding='utf-8')
+print("Femicide data loaded successfully.")
 
-# Normalize city names
-population_2023['İl Provinces'] = population_2023['İl Provinces'].str.strip().str.title()
-result['Original City'] = result['Original City'].str.strip().str.title()
+# Step 1: Normalize city names in both datasets
+population_data['City'] = population_data['City'].str.strip().str.title()
+femicide_data['City'] = femicide_data['City'].str.strip().str.title()
 
-# Merge femicide counts with population data
-result_with_population = pd.merge(
-    result,
+# Step 2: Filter population data for 2023
+population_2023 = population_data[population_data['Year'] == 2023][['City', 'Nufus']]
+
+# Debug: Check for missing cities
+missing_cities_population = set(femicide_data['City']) - set(population_2023['City'])
+if missing_cities_population:
+    print("The following cities are missing in the population data:")
+    print(missing_cities_population)
+
+# Step 3: Merge population and femicide data
+merged_data = pd.merge(
+    femicide_data,
     population_2023,
-    left_on='Original City',
-    right_on='İl Provinces',
+    left_on='City',
+    right_on='City',
     how='left'
 )
 
-# Convert population to numeric and calculate the femicide rate
-result_with_population['Toplam Total'] = result_with_population['Toplam Total'].str.replace(r'[^\d]', '', regex=True).astype(float)
-result_with_population['Femicide Rate'] = (result_with_population['Count'] / result_with_population['Toplam Total']) * 100000
+# Debug: Check for unmatched cities after merging
+if merged_data['Nufus'].isnull().any():
+    print("Some cities are missing population data after merging:")
+    print(merged_data[merged_data['Nufus'].isnull()])
 
-# Debugging: Check missing population data
-missing_population = result_with_population[result_with_population['Toplam Total'].isnull()]
-if not missing_population.empty:
-    print("The following cities are missing population data:")
-    print(missing_population[['Original City']])
+# Step 4: Convert population to numeric and calculate femicide rate
+merged_data['Nufus'] = merged_data['Nufus'].str.replace(r'[^\d]', '', regex=True).astype(float)
+merged_data['Femicide Rate'] = (merged_data['Femicide Rate'] / merged_data['Nufus']) * 100000
 
-# -------------------------------------------- Geomapping with Femicide Rates --------------------------------------------
+# Debug: Check femicide rate calculation
+print(merged_data[['City', 'Femicide Rate', 'Nufus']].head())
+
+# -------------------------------------------- Geomapping --------------------------------------------
 
 try:
-    # Close any existing figures to avoid duplicates
-    plt.close('all')
-
     # Load the shapefile
     shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
     turkey_map = gpd.read_file(shapefile_path)
 
-    # Normalize city names in shapefile data and apply manual overrides
-    turkey_map['NAME_1'] = turkey_map['NAME_1'].map(normalize_city_name).replace(manual_overrides)
+    # Normalize city names in shapefile data
+    turkey_map['NAME_1'] = turkey_map['NAME_1'].str.strip().str.title()
 
-    # Merge the shapefile data with the results (using Femicide Rate instead of Count)
-    merged_data = turkey_map.merge(result_with_population, left_on='NAME_1', right_on='Original City', how='left')
+    # Merge the shapefile data with the results (using Femicide Rate)
+    merged_map_data = turkey_map.merge(merged_data, left_on='NAME_1', right_on='City', how='left')
 
     # Fill missing rates with zero
-    merged_data['Femicide Rate'] = merged_data['Femicide Rate'].fillna(0)
-
-    # Reproject the geometries to a projected CRS for accurate centroid calculation
-    merged_data = merged_data.to_crs(epsg=3857)
+    merged_map_data['Femicide Rate'] = merged_map_data['Femicide Rate'].fillna(0)
 
     # Create a new figure for the map
     fig, ax = plt.subplots(figsize=(24, 15))
 
-    # Plot the map on the specified axes using Femicide Rate
-    merged_data.plot(
+    # Plot the map on the specified axes
+    merged_map_data.plot(
         column='Femicide Rate', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
-        legend_kwds={'label': "Femicide Rate (per 100,000)", 'orientation': "vertical" }, ax=ax
+        legend_kwds={'label': "Femicide Rate (per 100,000)", 'orientation': "vertical"}, ax=ax
     )
-    # Access the colorbar from the figure's axes
 
-    cbar = ax.get_figure().axes[-1]  # Get the colorbar axis
-    cbar.tick_params(labelsize=14)  # Adjust tick label font size
-    cbar.set_ylabel("Femicide Rate (per 100,000)", fontsize=14, weight='bold')  # Adjust label size and style
+    # Adjust colorbar
+    cbar = ax.get_figure().axes[-1]
+    cbar.tick_params(labelsize=14)
+    cbar.set_ylabel("Femicide Rate (per 100,000)", fontsize=14, weight='bold')
 
-    # Add annotations (femicide rates) to the map
-    for geom, rate in zip(merged_data.geometry, merged_data['Femicide Rate']):
+    # Add annotations to the map
+    for geom, rate in zip(merged_map_data.geometry, merged_map_data['Femicide Rate']):
         if geom.is_empty or geom.centroid.is_empty:
             continue
 
-        # Calculate the centroid for text placement
+        # Calculate centroid for text placement
         x, y = geom.centroid.x, geom.centroid.y
-
-        # Add annotation with the femicide rate
         ax.text(
             x, y, f"{rate:.1f}",
             fontsize=7, ha='center', va='center', color='black', fontweight='bold',
-            bbox=dict(facecolor='white', edgecolor='black', alpha=0.5, boxstyle='round,pad=0.3')  # Background box
+            bbox=dict(facecolor='white', edgecolor='black', alpha=0.5, boxstyle='round,pad=0.3')
         )
 
     # Customize the plot
     ax.set_title("Femicide Rate per City in Turkey (2023)", fontsize=20, weight='bold')
-    ax.set_axis_off()  # Turn off axis
+    ax.set_axis_off()
     plt.tight_layout()
 
-    # Save the map as a PNG file
+    # Save the map
     plt.savefig("femicide_rate_map_2023.png", dpi=300)
     print("Map saved as femicide_rate_map_2023.png")
 
@@ -628,5 +736,4 @@ try:
     plt.show()
 
 except Exception as e:
-    print(f"Error loading shapefile file: {e}")
-    exit()
+    print(f"Error generating the map: {e}")
