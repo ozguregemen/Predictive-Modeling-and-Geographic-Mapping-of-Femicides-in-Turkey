@@ -133,7 +133,7 @@ manual_overrides = {
     'bitlis': 'Bitlis', 'Bitlis': 'Bitlis',
     'bolu': 'Bolu', 'Bolu': 'Bolu',
     'burdur': 'Burdur', 'Burdur': 'Burdur',
-    'bursa': 'Bursa', 'Bursa': 'Bursa',
+    'bursa': 'Bursa', 'Bursa': 'Bursa', 'Gemlik' : 'Bursa',
     'çanakkale': 'Çanakkale', 'Çanakkale': 'Çanakkale', 'Canakkale': 'Çanakkale',
     'çankırı': 'Çankırı', 'Çankırı': 'Çankırı', 'Çankiri': 'Çankırı', 'Cankırı': 'Çankırı',
     'çorum': 'Çorum', 'Çorum': 'Çorum', 'Corum': 'Çorum',
@@ -178,7 +178,7 @@ manual_overrides = {
     'rize': 'Rize', 'Rize': 'Rize',
     'sakarya': 'Sakarya', 'Sakarya': 'Sakarya',
     'samsun': 'Samsun', 'Samsun': 'Samsun',
-    'şanlıurfa': 'Şanlıurfa', 'Şanlıurfa': 'Şanlıurfa', 'Sanliurfa': 'Şanlıurfa',
+    'şanlıurfa': 'Şanlıurfa', 'Şanlıurfa': 'Şanlıurfa', 'Sanliurfa': 'Şanlıurfa', 'urfa' : 'Şanlıurfa', 'Urfa':'Şanlıurfa',
     'siirt': 'Siirt', 'Siirt': 'Siirt',
     'sinop': 'Sinop', 'Sinop': 'Sinop',
     'sivas': 'Sivas', 'Sivas': 'Sivas',
@@ -375,9 +375,8 @@ femicide_per_year = femicide_data['Year'].value_counts().sort_index()
 print(femicide_per_year)
 # -----------------------------------------------Spesific Year -------------------------------------------
 
-
 # Apply manual_overrides to normalize city names
-femicide_data['City'] = femicide_data['City'].str.title().replace(manual_overrides)
+femicide_data['City'] = femicide_data['City'].str.strip("{}").str.strip("'").str.title().replace(manual_overrides)
 
 # Define the specific year you want to analyze
 specific_year = 2024
@@ -385,18 +384,29 @@ specific_year = 2024
 # Filter the data for the specified year
 filtered_data = femicide_data[femicide_data['Year'] == specific_year]
 
-# Group by city and count the occurrences
-city_femicide_counts = filtered_data.groupby('City').size().reset_index(name='Femicide Rate')
+# Group by normalized city names and count occurrences
+city_femicide_counts = (
+    filtered_data.groupby('City')
+    .size()
+    .reset_index(name='Femicide Rate')
+)
 
-# Sort the results by femicide rate in descending order
-city_femicide_counts = city_femicide_counts.sort_values(by='Femicide Rate', ascending=False)
+# Normalize city names again to handle any residual issues
+city_femicide_counts['City'] = city_femicide_counts['City'].str.title().replace(manual_overrides)
+
+# Group again to merge duplicate entries after normalization
+city_femicide_counts = (
+    city_femicide_counts.groupby('City', as_index=False)['Femicide Rate']
+    .sum()
+    .sort_values(by='Femicide Rate', ascending=False)
+)
 
 # Print the result
 print(f"Femicide rates by city for the year {specific_year}:")
 print(city_femicide_counts)
 
-# Save the results to a CSV file (optional)
-output_file = f"femicide_rates_{specific_year}.csv"
+# Save the results to a CSV file
+output_file = f"femicide_rates_{specific_year}_fixed.csv"
 city_femicide_counts.to_csv(output_file, index=False)
 print(f"Results saved to {output_file}")
 
