@@ -483,51 +483,145 @@ plt.savefig('femicide_yearly_distribution_with_annotations.png', dpi=300, bbox_i
 # plt.show()
 
 # --------------------------------- Load Population Data ---------------------------------
+
 # Load the population data from the Excel file
 population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\nufus_2008-2023.csv"
+
 try:
-    # Skip the first two rows to bypass metadata and mixed headers
-    population = pd.read_csv(population_file_path, encoding='utf-8')
-    print('Population data uploaded successfully.')
+    # Read the file with the correct delimiter and skip metadata rows
+    population = pd.read_csv(
+        population_file_path,
+        encoding='utf-8',
+        skiprows=2,  # Skip the first two metadata rows
+        sep=';',  # Use semicolon as the delimiter
+        on_bad_lines='skip'  # Skip problematic lines
+    )
+
+    # Rename columns to make them more accessible
+    population.columns = [col.strip() for col in population.columns]
+
+    # Filter for rows where 'Cinsiyet Sex' is 'Toplam-Total'
+    population_filtered = population[
+        (population['Cinsiyet Sex'] == 'Toplam-Total') &
+        (population['İl Provinces'].notnull())  # Keep valid province rows
+    ]
+
+    # Select only relevant columns
+    population_filtered = population_filtered[['Yıl Year', 'İl Provinces', 'Cinsiyet Sex', 'Toplam Total']]
+
+    # Remove any trailing/leading whitespace in columns
+    population_filtered.columns = population_filtered.columns.str.strip()
+    population_filtered['İl Provinces'] = population_filtered['İl Provinces'].str.strip()
+
+    # Reset index for cleanliness
+    population_filtered.reset_index(drop=True, inplace=True)
+
+    # Save the cleaned and filtered dataset to a CSV file
+    output_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_2008_2023_cleaned.csv"
+    population_filtered.to_csv(output_file, index=False, encoding='utf-8')
+
+    print(f"Population data for all cities between 2008-2023 saved to {output_file}")
+
 except Exception as e:
     print(f"Error loading or processing population data: {e}")
 
-print(population.head())
-# Preview the population data to understand its structure
-# print(population_data.head())
+# -------------------------------------------- Data Preparation --------------------------------------------
 
-# # Assuming the population data has columns like ['City', 'Year', 'Population']
-# # Normalize the city names in the population data to match the city names in the femicide data
-# population_data['City'] = population_data['City'].map(normalize_city_name)
+# File paths
+population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_2008_2023_cleaned.csv"
 
-# # --------------------------------- Merge Population Data ---------------------------------
+# Load the cleaned population data
+try:
+    population_data = pd.read_csv(population_file_path, encoding='utf-8')
+    print("Population data loaded successfully.")
+except Exception as e:
+    print(f"Error loading population data: {e}")
+    exit()
 
-# # Merge the femicide data with the population data
-# # Assuming femicide_data contains a 'Year' and 'City' column for the merging
-# merged_femicide_population = pd.merge(
-#     femicide_data,  # Existing femicide data
-#     population_data,  # Population data
-#     on=['City', 'Year'],  # Merge on City and Year
-#     how='left'  # Left join to preserve all femicide data
-# )
+# Filter the population data for the year 2023
+population_2023 = population_data[population_data['Yıl Year'] == 2023][['İl Provinces', 'Toplam Total']]
 
-# # Check for unmatched cities or years
-# if merged_femicide_population['Population'].isnull().any():
-#     print("Some cities or years do not have matching population data.")
+# Normalize city names
+population_2023['İl Provinces'] = population_2023['İl Provinces'].str.strip().str.title()
+result['Original City'] = result['Original City'].str.strip().str.title()
 
-# # --------------------------------- Calculate Femicide Rate per Population ---------------------------------
+# Merge femicide counts with population data
+result_with_population = pd.merge(
+    result,
+    population_2023,
+    left_on='Original City',
+    right_on='İl Provinces',
+    how='left'
+)
 
-# # Add a column for femicide rate per 100,000 population
-# merged_femicide_population['Femicide Rate per 100k'] = (
-#     (merged_femicide_population['Femicide Rate'] / merged_femicide_population['Population']) * 100000
-# ).round(2)  # Round to 2 decimal places
+# Convert population to numeric and calculate the femicide rate
+result_with_population['Toplam Total'] = result_with_population['Toplam Total'].str.replace(r'[^\d]', '', regex=True).astype(float)
+result_with_population['Femicide Rate'] = (result_with_population['Count'] / result_with_population['Toplam Total']) * 100000
 
-# # Display the merged data
-# print(merged_femicide_population.head())
+# Debugging: Check missing population data
+missing_population = result_with_population[result_with_population['Toplam Total'].isnull()]
+if not missing_population.empty:
+    print("The following cities are missing population data:")
+    print(missing_population[['Original City']])
 
-# # --------------------------------- Save Merged Data ---------------------------------
+# -------------------------------------------- Geomapping with Femicide Rates --------------------------------------------
 
-# # Save the merged data to a new CSV file
-# merged_output_file = "femicide_with_population.csv"
-# merged_femicide_population.to_csv(merged_output_file, index=False)
-# print(f"Merged femicide and population data saved to {merged_output_file}.")
+try:
+    # Close any existing figures to avoid duplicates
+    plt.close('all')
+
+    # Load the shapefile
+    shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
+    turkey_map = gpd.read_file(shapefile_path)
+
+    # Normalize city names in shapefile data and apply manual overrides
+    turkey_map['NAME_1'] = turkey_map['NAME_1'].map(normalize_city_name).replace(manual_overrides)
+
+    # Merge the shapefile data with the results (using Femicide Rate instead of Count)
+    merged_data = turkey_map.merge(result_with_population, left_on='NAME_1', right_on='Original City', how='left')
+
+    # Fill missing rates with zero
+    merged_data['Femicide Rate'] = merged_data['Femicide Rate'].fillna(0)
+
+    # Reproject the geometries to a projected CRS for accurate centroid calculation
+    merged_data = merged_data.to_crs(epsg=3857)
+
+    # Create a new figure for the map
+    fig, ax = plt.subplots(figsize=(24, 15))
+
+    # Plot the map on the specified axes using Femicide Rate
+    merged_data.plot(
+        column='Femicide Rate', cmap='Reds', linewidth=0.8, edgecolor='black', legend=True,
+        legend_kwds={'label': "Femicide Rate (per 100,000)", 'orientation': "vertical"}, ax=ax
+    )
+
+    # Add annotations (femicide rates) to the map
+    for geom, rate in zip(merged_data.geometry, merged_data['Femicide Rate']):
+        if geom.is_empty or geom.centroid.is_empty:
+            continue
+
+        # Calculate the centroid for text placement
+        x, y = geom.centroid.x, geom.centroid.y
+
+        # Add annotation with the femicide rate
+        ax.text(
+            x, y, f"{rate:.1f}",
+            fontsize=6, ha='center', va='center', color='black', fontweight='bold',
+            bbox=dict(facecolor='white', edgecolor='black', alpha=0.5, boxstyle='round,pad=0.3')  # Background box
+        )
+
+    # Customize the plot
+    ax.set_title("Femicide Rate per City in Turkey (2023)", fontsize=16, weight='bold')
+    ax.set_axis_off()  # Turn off axis
+    plt.tight_layout()
+
+    # Save the map as a PNG file
+    plt.savefig("femicide_rate_map_2023.png", dpi=300)
+    print("Map saved as femicide_rate_map_2023.png")
+
+    # Show the map
+    plt.show()
+
+except Exception as e:
+    print(f"Error loading shapefile file: {e}")
+    exit()
