@@ -118,15 +118,16 @@ manual_overrides = {
     'afyon': 'Afyonkarahisar', 'Afyon': 'Afyonkarahisar',
     'afyonkarahisar': 'Afyonkarahisar', 'Afyonkarahisar': 'Afyonkarahisar',
     'ağrı': 'Ağrı', 'Ağrı': 'Ağrı', 'Agri': 'Ağrı',
-    'agrı': 'Ağrı', 'Agrı': 'Ağrı',
+    'agrı': 'Ağrı', 'Agrı': 'Ağrı', 'Doğu Beyazıt' : 'Ağrı',
     'amasya': 'Amasya', 'Amasya': 'Amasya',
     'ankara': 'Ankara', 'Ankara': 'Ankara',
-    'ankarae': 'Ankara', 'Ankarae': 'Ankara',
-    'antalya': 'Antalya', 'Antalya': 'Antalya',
+    'ankarae': 'Ankara', 'Ankarae': 'Ankara', 'Polatlı' : 'Ankara', 'Sincan' : 'Ankara',
+    'antalya': 'Antalya', 'Antalya': 'Antalya', 'Kaş':'Antalya', 'Alanya':'Antalya', 'Aksu': 'Antalya',
     'artvin': 'Artvin', 'Artvin': 'Artvin',
-    'aydın': 'Aydın', 'Aydın': 'Aydın', 'Aydin': 'Aydın',
-    'ayden': 'Aydın', 'Ayden': 'Aydın',
-    'balıkesir': 'Balıkesir', 'Balıkesir': 'Balıkesir', 'Balikesir': 'Balıkesir',
+    'aydın': 'Aydın', 'Aydın': 'Aydın', 'Aydin': 'Aydın', 'Kuşadası': 'Aydın',
+    'Didim': 'Aydın', 'Ayden': 'Aydın', 'Çine' : 'Aydın',
+    'balıkesir': 'Balıkesir', 'Balıkesir': 'Balıkesir', 'Balikesir': 'Balıkesir', 
+    'Ayvalık': 'Balıkesir', 'Edremit' : 'Balıkesir',
     'bilecik': 'Bilecik', 'Bilecik': 'Bilecik',
     'bingöl': 'Bingöl', 'Bingöl': 'Bingöl', 'Bingol': 'Bingöl',
     'bingöl': 'Bingöl',
@@ -134,64 +135,71 @@ manual_overrides = {
     'bolu': 'Bolu', 'Bolu': 'Bolu',
     'burdur': 'Burdur', 'Burdur': 'Burdur',
     'bursa': 'Bursa', 'Bursa': 'Bursa', 'Gemlik' : 'Bursa',
-    'çanakkale': 'Çanakkale', 'Çanakkale': 'Çanakkale', 'Canakkale': 'Çanakkale',
+    'çanakkale': 'Çanakkale', 'Çanakkale': 'Çanakkale', 'Canakkale': 'Çanakkale', 'Lapseki' : 'Çanakkale',
     'çankırı': 'Çankırı', 'Çankırı': 'Çankırı', 'Çankiri': 'Çankırı', 'Cankırı': 'Çankırı',
-    'çorum': 'Çorum', 'Çorum': 'Çorum', 'Corum': 'Çorum',
+    'çorum': 'Çorum', 'Çorum': 'Çorum', 'Corum': 'Çorum', 'Osmancık': 'Çorum',
     'denizli': 'Denizli', 'Denizli': 'Denizli',
-    'diyarbakır': 'Diyarbakır', 'Diyarbakır': 'Diyarbakır', 'Diyarbakir': 'Diyarbakır', 'Diyarbaır' : 'Diyarbakır',
+    'diyarbakır': 'Diyarbakır', 'Diyarbakır': 'Diyarbakır', 'Diyarbakir': 'Diyarbakır', 
+    'Diyarbaır' : 'Diyarbakır', 'Ergani' : 'Diyarbakır',
     'düzce': 'Düzce', 'Düzce': 'Düzce', 'Duzce': 'Düzce',
-    'edirne': 'Edirne', 'Edirne': 'Edirne',
-    'elazığ': 'Elazığ', 'Elazığ': 'Elazığ', 'Elazig': 'Elazığ',
+    'edirne': 'Edirne', 'Edirne': 'Edirne', 'Keşan' : 'Edirne',
+    'elazığ': 'Elazığ', 'Elazığ': 'Elazığ', 'Elazig': 'Elazığ', 'Ekazığ' : 'Elazığ',
     'erzincan': 'Erzincan', 'Erzincan': 'Erzincan',
     'erzurum': 'Erzurum', 'Erzurum': 'Erzurum',
     'eskişehir': 'Eskişehir', 'Eskişehir': 'Eskişehir', 'Eskisehir': 'Eskişehir',
-    'gaziantep': 'Gaziantep', 'Gaziantep': 'Gaziantep',
+    'gaziantep': 'Gaziantep', 'Gaziantep': 'Gaziantep', 'Gazianteop': 'Gaziantep',
     'giresun': 'Giresun', 'Giresun': 'Giresun',
     'gümüşhane': 'Gümüşhane', 'Gümüşhane': 'Gümüşhane', 'Gumushane': 'Gümüşhane',
     'hakkari': 'Hakkari', 'Hakkari': 'Hakkari',
     'hatay': 'Hatay', 'Hatay': 'Hatay',
-    'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır',
-    'ısparta': 'Isparta', 'Isparta': 'Isparta',
-    'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul',
-    'izmir': 'İzmir', 'Izmir': 'İzmir',
-    'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 'K. Maras': 'Kahramanmaraş',
-    'karabük': 'Karabük', 'Karabük': 'Karabük', 'Karabuk': 'Karabük',
+    'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır', 'İğdır':'Iğdır', 'I\X07Ğdır' : 'Iğdır',
+    'ısparta': 'Isparta', 'Isparta': 'Isparta', 'İsparta' : 'Isparta', 'Eğirdir' : 'Isparta',
+    'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul', 'Tuzla': 'İstanbul',
+    'İsstanbul' : 'İstanbul', 'Küçükçekmece': 'İstanbul', 'Arnavutköy' : 'İstanbul', 'Silivri' : 'İstanbul',
+    'izmir': 'İzmir', 'Izmir': 'İzmir', 'Çiğli' : 'İzmir', 'Torbalı' : 'İzmir', 'Buca' : 'İzmir', 
+    'Ödemiş' : 'İzmir', 'İzmi̇R' : 'İzmir',
+    'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 
+    'K. Maras': 'Kahramanmaraş', 'Kahrmanmaraş' : 'Kahramanmaraş',
+    'karabük': 'Karabük', 'Karabük': 'Karabük', 'Karabuk': 'Karabük', 'Safranbolu' : 'Karabük',
     'karaman': 'Karaman', 'Karaman': 'Karaman',
     'kars': 'Kars', 'Kars': 'Kars',
-    'kastamonu': 'Kastamonu', 'Kastamonu': 'Kastamonu',
+    'kastamonu': 'Kastamonu', 'Kastamonu': 'Kastamonu', 'Kastomonu': 'Kastamonu',
     'kayseri': 'Kayseri', 'Kayseri': 'Kayseri',
-    'kırıkkale': 'Kırıkkale', 'Kırıkkale': 'Kırıkkale', 'Kinkkale': 'Kırıkkale',
+    'kırıkkale': 'Kırıkkale', 'Kırıkkale': 'Kırıkkale', 'Kırııkkale': 'Kırıkkale', 
     'kırklareli': 'Kırklareli', 'Kırklareli': 'Kırklareli', 'Kirklareli': 'Kırklareli',
     'kilis': 'Kilis', 'Kilis': 'Kilis',
-    'kocaeli': 'Kocaeli', 'Kocaeli': 'Kocaeli',
+    'kocaeli': 'Kocaeli', 'Kocaeli': 'Kocaeli', 'Karamürsel': 'Kocaeli', 'İzmit': 'Kocaeli', 'Gebze':'Kocaeli',
     'kütahya': 'Kütahya', 'Kütahya': 'Kütahya', 'Kutahya': 'Kütahya',
     'malatya': 'Malatya', 'Malatya': 'Malatya',
-    'manisa': 'Manisa', 'Manisa': 'Manisa',
-    'mardin': 'Mardin', 'Mardin': 'Mardin',
+    'manisa': 'Manisa', 'Manisa': 'Manisa', 'Saruhan':'Manisa', 'Akhisar' : 'Manisa',
+    'mardin': 'Mardin', 'Mardin': 'Mardin', 'Nusaybin' : 'Mardin', 'Mazıdağı':'Mardin', 'Mardın' : 'Mardin',
     'mersin': 'Mersin', 'Mersin': 'Mersin',
-    'muğla': 'Muğla', 'Muğla': 'Muğla', 'Mugla': 'Muğla', 'Marmaris' : 'Muğla',
+    'muğla': 'Muğla', 'Muğla': 'Muğla', 'Mugla': 'Muğla', 'Fetyhiye' : 'Muğla', 'Orhaniye' :'Muğla',
+    'Marmaris' : 'Muğla', 'Bodrum' : 'Muğla', 'Fethiye' : 'Muğla', 'Fetihiye' : 'Muğla', 'Datça' : 'Muğla',
     'muş': 'Muş', 'Muş': 'Muş',
     'nevşehir': 'Nevşehir', 'Nevşehir': 'Nevşehir', 'Nevsehir': 'Nevşehir',
     'niğde': 'Niğde', 'Niğde': 'Niğde',
-    'ordu': 'Ordu', 'Ordu': 'Ordu',
+    'ordu': 'Ordu', 'Ordu': 'Ordu', 'Fatsa' : 'Ordu',
     'osmaniye': 'Osmaniye', 'Osmaniye': 'Osmaniye',
     'rize': 'Rize', 'Rize': 'Rize',
-    'sakarya': 'Sakarya', 'Sakarya': 'Sakarya',
+    'sakarya': 'Sakarya', 'Sakarya': 'Sakarya', 'Adapazarı': 'Sakarya', 'Akyazı':'Sakarya',
     'samsun': 'Samsun', 'Samsun': 'Samsun',
-    'şanlıurfa': 'Şanlıurfa', 'Şanlıurfa': 'Şanlıurfa', 'Sanliurfa': 'Şanlıurfa', 'urfa' : 'Şanlıurfa', 'Urfa':'Şanlıurfa',
+    'şanlıurfa': 'Şanlıurfa', 'Şanlıurfa': 'Şanlıurfa', 'Sanliurfa': 'Şanlıurfa', 
+    'urfa' : 'Şanlıurfa', 'Urfa':'Şanlıurfa', 'Siverek':'Şanlıurfa',
     'siirt': 'Siirt', 'Siirt': 'Siirt',
     'sinop': 'Sinop', 'Sinop': 'Sinop',
     'sivas': 'Sivas', 'Sivas': 'Sivas',
     'şırnak': 'Şırnak', 'Şırnak': 'Şırnak', 'Sirnak': 'Şırnak',
-    'tekirdağ': 'Tekirdağ', 'Tekirdağ': 'Tekirdağ', 'Tekirdag': 'Tekirdağ',
+    'tekirdağ': 'Tekirdağ', 'Tekirdağ': 'Tekirdağ', 'Tekirdag': 'Tekirdağ', 'Çorlu' : 'Tekirdağ',
     'tokat': 'Tokat', 'Tokat': 'Tokat',
     'trabzon': 'Trabzon', 'Trabzon': 'Trabzon',
-    'tunceli': 'Tunceli', 'Tunceli': 'Tunceli',
+    'tunceli': 'Tunceli', 'Tunceli': 'Tunceli', 'Dersim':'Tunceli',
     'uşak': 'Uşak', 'Uşak': 'Uşak', 'Usak': 'Uşak',
     'van': 'Van', 'Van': 'Van',
-    'yalova': 'Yalova', 'Yalova': 'Yalova',
+    'yalova': 'Yalova', 'Yalova': 'Yalova', 'Gazipaşa': 'Yalova',
     'yozgat': 'Yozgat', 'Yozgat': 'Yozgat',
-    'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak', 'Zinguldak': 'Zonguldak'
+    'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak', 'Zinguldak': 'Zonguldak', 'Ereğli': 'Zonguldak',
+    'Devrek' : 'Zonguldak'
 }
 
 
@@ -406,25 +414,25 @@ print(f"Femicide rates by city for the year {specific_year}:")
 print(city_femicide_counts)
 
 # Save the results to a CSV file
-output_file = f"femicide_rates_{specific_year}_fixed.csv"
+output_file = f"femicide_rates_by_city.csv"
 city_femicide_counts.to_csv(output_file, index=False)
 print(f"Results saved to {output_file}")
 
 
 #----------------------------------- Data Visualization of Femicide Rate of per City Year by Year ------------------------------ 
 
-# Plot the yearly distribution of femicides
-plt.figure(figsize=(12, 6))
-femicide_per_year.plot(kind='bar', color='darkred', edgecolor='black')
-plt.title('Yearly Distribution of Femicide Cases (2008-2024)', fontsize=16, weight='bold')
-plt.xlabel('Year', fontsize=14)
-plt.ylabel('Number of Cases', fontsize=14)
-plt.xticks(rotation=45, fontsize=12)
-plt.yticks(fontsize=12)
-plt.grid(axis='y', linestyle='--', alpha=0.7)
+# # Plot the yearly distribution of femicides
+# plt.figure(figsize=(12, 6))
+# femicide_per_year.plot(kind='bar', color='darkred', edgecolor='black')
+# plt.title('Yearly Distribution of Femicide Cases (2008-2024)', fontsize=16, weight='bold')
+# plt.xlabel('Year', fontsize=14)
+# plt.ylabel('Number of Cases', fontsize=14)
+# plt.xticks(rotation=45, fontsize=12)
+# plt.yticks(fontsize=12)
+# plt.grid(axis='y', linestyle='--', alpha=0.7)
 
-# Save the plot
-plt.savefig('femicide_yearly_distribution.png', dpi=300, bbox_inches='tight')
+# # Save the plot
+# plt.savefig('femicide_yearly_distribution.png', dpi=300, bbox_inches='tight')
 
-# Show the plot
-plt.show()
+# # Show the plot
+# plt.show()
