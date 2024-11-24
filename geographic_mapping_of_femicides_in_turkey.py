@@ -18,16 +18,24 @@ except AttributeError:
     import codecs
     sys.stdout = codecs.getwriter('utf-8')(sys.stdout.buffer, 'strict')
 
+
+
 # ---------------------------------------------- Utility Functions -------------------------------------------
 
 def normalize_city_name(city):
-    """Normalize city names by removing unwanted characters and accents, preserving Turkish-specific characters."""
-    if not isinstance(city, str):  # Handle non-string inputs gracefully
+    """Normalize city names to prepare them for manual overrides."""
+    if not isinstance(city, str):
         return ""
+    
+    # Strip unnecessary characters and normalize Unicode (e.g., remove combining marks)
     city = city.strip("{}").strip("'").strip()
-    # Normalize accents and preserve Turkish-specific characters
-    city = ''.join(c for c in unicodedata.normalize('NFKD', city) if not unicodedata.combining(c))
-    return city.title()
+    city = unicodedata.normalize('NFKC', city)
+
+    # Standardize capitalization (e.g., "iSTANBUL" -> "Istanbul")
+    city = city.title()
+
+    # Return the city name as-is to be handled by manual_overrides
+    return city
 
 
 # Refine fuzzy matching function
@@ -44,6 +52,110 @@ def get_fuzzy_match(city, choices, scorer=fuzz.WRatio, cutoff=60):
 
 
 # ---------------------------------------------- Data Loading -----------------------------------------------
+
+manual_overrides = {
+    # Standard mappings (existing)
+    'adana': 'Adana', 'Adana': 'Adana',
+    'adıyaman': 'Adıyaman', 'Adıyaman': 'Adıyaman', 'Adiyaman': 'Adıyaman',
+    'afyon': 'Afyonkarahisar', 'Afyon': 'Afyonkarahisar',
+    'afyonkarahisar': 'Afyonkarahisar', 'Afyonkarahisar': 'Afyonkarahisar',
+    'ağrı': 'Ağrı', 'Ağrı': 'Ağrı', 'Agri': 'Ağrı',
+    'agrı': 'Ağrı', 'Agrı': 'Ağrı', 'Doğu Beyazıt' : 'Ağrı',
+    'Aksaray':'Aksaray',
+    'amasya': 'Amasya', 'Amasya': 'Amasya',
+    'ankara': 'Ankara', 'Ankara': 'Ankara',
+    'ankarae': 'Ankara', 'Ankarae': 'Ankara', 'Polatlı' : 'Ankara', 'Sincan' : 'Ankara',
+    'antalya': 'Antalya', 'Antalya': 'Antalya', 'Kaş':'Antalya', 'Alanya':'Antalya', 'Aksu': 'Antalya',
+    'Ardahan' : 'Ardahan',
+    'artvin': 'Artvin', 'Artvin': 'Artvin',
+    'aydın': 'Aydın', 'Aydın': 'Aydın', 'Aydin': 'Aydın', 'Kuşadası': 'Aydın',
+    'Didim': 'Aydın', 'Ayden': 'Aydın', 'Çine' : 'Aydın', 
+    'balıkesir': 'Balıkesir', 'Balıkesir': 'Balıkesir', 'Balikesir': 'Balıkesir', 
+    'Ayvalık': 'Balıkesir', 'Edremit' : 'Balıkesir',
+    'Bartın': 'Bartın', 'Bartin': 'Bartın',
+    'Batman': 'Batman',
+    'Bayburt': 'Bayburt',
+    'bilecik': 'Bilecik', 'Bilecik': 'Bilecik',
+    'bingöl': 'Bingöl', 'Bingöl': 'Bingöl', 'Bingol': 'Bingöl',
+    'bingöl': 'Bingöl',
+    'bitlis': 'Bitlis', 'Bitlis': 'Bitlis',
+    'bolu': 'Bolu', 'Bolu': 'Bolu',
+    'burdur': 'Burdur', 'Burdur': 'Burdur',
+    'bursa': 'Bursa', 'Bursa': 'Bursa', 'Gemlik' : 'Bursa',
+    'çanakkale': 'Çanakkale', 'Çanakkale': 'Çanakkale', 'Canakkale': 'Çanakkale', 'Lapseki' : 'Çanakkale',
+    'çankırı': 'Çankırı', 'Çankırı': 'Çankırı', 'Çankiri': 'Çankırı', 'Cankırı': 'Çankırı',
+    'çorum': 'Çorum', 'Çorum': 'Çorum', 'Corum': 'Çorum', 'Osmancık': 'Çorum',
+    'denizli': 'Denizli', 'Denizli': 'Denizli',
+    'diyarbakır': 'Diyarbakır', 'Diyarbakır': 'Diyarbakır', 'Diyarbakir': 'Diyarbakır', 
+    'Diyarbaır' : 'Diyarbakır', 'Ergani' : 'Diyarbakır',
+    'düzce': 'Düzce', 'Düzce': 'Düzce', 'Duzce': 'Düzce',
+    'edirne': 'Edirne', 'Edirne': 'Edirne', 'Keşan' : 'Edirne',
+    'elazığ': 'Elazığ', 'Elazığ': 'Elazığ', 'Elazig': 'Elazığ', 'Ekazığ' : 'Elazığ', 'Elazıg' : 'Elazığ',
+    'erzincan': 'Erzincan', 'Erzincan': 'Erzincan',
+    'erzurum': 'Erzurum', 'Erzurum': 'Erzurum',
+    'eskişehir': 'Eskişehir', 'Eskişehir': 'Eskişehir', 'Eskisehir': 'Eskişehir',
+    'gaziantep': 'Gaziantep', 'Gaziantep': 'Gaziantep', 'Gazianteop': 'Gaziantep',
+    'giresun': 'Giresun', 'Giresun': 'Giresun',
+    'gümüşhane': 'Gümüşhane', 'Gümüşhane': 'Gümüşhane', 'Gumushane': 'Gümüşhane', 'Gümüshane' : 'Gümüşhane',
+    'hakkari': 'Hakkari', 'Hakkari': 'Hakkari',
+    'hatay': 'Hatay', 'Hatay': 'Hatay',
+    'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır', 'İğdır':'Iğdır', 'I\X07Ğdır' : 'Iğdır',
+    'ısparta': 'Isparta', 'Isparta': 'Isparta', 'İsparta' : 'Isparta', 'Eğirdir' : 'Isparta',
+    'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul', 'Tuzla': 'İstanbul',
+    'İsstanbul' : 'İstanbul', 'Küçükçekmece': 'İstanbul', 'Arnavutköy' : 'İstanbul', 'Silivri' : 'İstanbul',
+    'İzmir':'İzmir','izmir': 'İzmir', 'Izmir': 'İzmir', 'Çiğli' : 'İzmir', 'Torbalı' : 'İzmir', 'Buca' : 'İzmir', 
+    'Ödemiş' : 'İzmir', 'İzmi̇R' : 'İzmir',
+    'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 
+    'K. Maras': 'Kahramanmaraş', 'Kahrmanmaraş' : 'Kahramanmaraş',
+    'karabük': 'Karabük', 'Karabük': 'Karabük', 'Karabuk': 'Karabük', 'Safranbolu' : 'Karabük',
+    'karaman': 'Karaman', 'Karaman': 'Karaman',
+    'kars': 'Kars', 'Kars': 'Kars',
+    'kastamonu': 'Kastamonu', 'Kastamonu': 'Kastamonu', 'Kastomonu': 'Kastamonu',
+    'kayseri': 'Kayseri', 'Kayseri': 'Kayseri',
+    'kırıkkale': 'Kırıkkale', 'Kırıkkale': 'Kırıkkale', 'Kırııkkale': 'Kırıkkale', 'Kinkkale' : 'Kırıkkale',
+    'kırklareli': 'Kırklareli', 'Kırklareli': 'Kırklareli', 'Kirklareli': 'Kırklareli', 'Kırlareli' : 'Kırklareli',
+    'Kırşehir' : 'Kırşehir', 'Kirsehir' : 'Kırşehir',
+    'kilis': 'Kilis', 'Kilis': 'Kilis',
+    'kocaeli': 'Kocaeli', 'Kocaeli': 'Kocaeli', 'Karamürsel': 'Kocaeli', 'İzmit': 'Kocaeli', 'Gebze':'Kocaeli',
+    'Konya':'Konya',
+    'kütahya': 'Kütahya', 'Kütahya': 'Kütahya', 'Kutahya': 'Kütahya',
+    'malatya': 'Malatya', 'Malatya': 'Malatya',
+    'manisa': 'Manisa', 'Manisa': 'Manisa', 'Saruhan':'Manisa', 'Akhisar' : 'Manisa',
+    'mardin': 'Mardin', 'Mardin': 'Mardin', 'Nusaybin' : 'Mardin', 'Mazıdağı':'Mardin', 'Mardın' : 'Mardin',
+    'mersin': 'Mersin', 'Mersin': 'Mersin',
+    'muğla': 'Muğla', 'Muğla': 'Muğla', 'Mugla': 'Muğla', 'Fetyhiye' : 'Muğla', 'Orhaniye' :'Muğla',
+    'Marmaris' : 'Muğla', 'Bodrum' : 'Muğla', 'Fethiye' : 'Muğla', 'Fetihiye' : 'Muğla', 'Datça' : 'Muğla',
+    'muş': 'Muş', 'Muş': 'Muş', 'Mus' : 'Muş',
+    'nevşehir': 'Nevşehir', 'Nevşehir': 'Nevşehir', 'Nevsehir': 'Nevşehir',
+    'niğde': 'Niğde', 'Niğde': 'Niğde', 'Nigde':'Niğde',
+    'ordu': 'Ordu', 'Ordu': 'Ordu', 'Fatsa' : 'Ordu',
+    'osmaniye': 'Osmaniye', 'Osmaniye': 'Osmaniye',
+    'rize': 'Rize', 'Rize': 'Rize',
+    'sakarya': 'Sakarya', 'Sakarya': 'Sakarya', 'Adapazarı': 'Sakarya', 'Akyazı':'Sakarya',
+    'samsun': 'Samsun', 'Samsun': 'Samsun',
+    'şanlıurfa': 'Şanlıurfa', 'Şanlıurfa': 'Şanlıurfa', 'Sanliurfa': 'Şanlıurfa', 
+    'urfa' : 'Şanlıurfa', 'Urfa':'Şanlıurfa', 'Siverek':'Şanlıurfa',
+    'siirt': 'Siirt', 'Siirt': 'Siirt',
+    'sinop': 'Sinop', 'Sinop': 'Sinop',
+    'sivas': 'Sivas', 'Sivas': 'Sivas',
+    'şırnak': 'Şırnak', 'Şırnak': 'Şırnak', 'Sirnak': 'Şırnak',
+    'tekirdağ': 'Tekirdağ', 'Tekirdağ': 'Tekirdağ', 'Tekirdag': 'Tekirdağ', 'Çorlu' : 'Tekirdağ',
+    'tokat': 'Tokat', 'Tokat': 'Tokat',
+    'trabzon': 'Trabzon', 'Trabzon': 'Trabzon',
+    'tunceli': 'Tunceli', 'Tunceli': 'Tunceli', 'Dersim':'Tunceli',
+    'uşak': 'Uşak', 'Uşak': 'Uşak', 'Usak': 'Uşak',
+    'van': 'Van', 'Van': 'Van',
+    'yalova': 'Yalova', 'Yalova': 'Yalova', 'Gazipaşa': 'Yalova',
+    'yozgat': 'Yozgat', 'Yozgat': 'Yozgat',
+    'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak', 'Zinguldak': 'Zonguldak', 'Ereğli': 'Zonguldak',
+    'Devrek' : 'Zonguldak'
+}
+
+# Normalize manual overrides
+manual_overrides = {
+    normalize_city_name(k): normalize_city_name(v) for k, v in manual_overrides.items()
+}
+
 
 # Turkish alphabet for fallback sorting
 TURKISH_ALPHABET = "AaBbCcÇçDdEeFfGgĞğHhIıİiJjKkLlMmNnOoÖöPpRrSsŞşTtUuÜüVvYyZz"
@@ -92,142 +204,65 @@ except Exception as e:
     print(f"Error loading femicide data from CSV: {e}")
     sys.exit(1)
 
+# ---------------------------------------------- Normalize City Names ---------------------------------------
+
+# Normalize city names in the data
+femicide_data['City'] = femicide_data['City'].apply(normalize_city_name)
+
+# Apply manual overrides to map cleaned city names
+femicide_data['City'] = femicide_data['City'].replace(manual_overrides)
+
+# Debug unmatched cities after applying overrides
+unmatched_cities = set(femicide_data['City']) - set(manual_overrides.values())
+if unmatched_cities:
+    print(f"Unmatched cities after applying overrides ({len(unmatched_cities)}): {unmatched_cities}")
+
+
+# Group and count cities after normalization
+femicide_data_city = femicide_data['City'].value_counts().reset_index()
+femicide_data_city.columns = ['City', 'Count']  # Rename columns for clarity
+print("Normalized and grouped city counts:")
+print(femicide_data_city.head())
+
 # ---------------------------------------------- Data Processing -------------------------------------------------
 
-
-
-# Normalize city names in femicide data
-femicide_data_city.index = femicide_data_city.index.map(normalize_city_name)
-femicide_df = pd.DataFrame({'City': femicide_data_city.index, 'Count': femicide_data_city.values})
-femicide_df = femicide_df.groupby('City', as_index=False).sum()
-
-# Normalize and prepare city list from JSON
+# Normalize the city list from JSON for matching
 capitalized_city_series = pd.Series(sorted_cities).map(normalize_city_name)
 
-# Create the result DataFrame
+# Match normalized city names with femicide_data_city
 result = pd.DataFrame({'Original City': capitalized_city_series})
-result['Matched City'] = result['Original City'].apply(lambda city: get_fuzzy_match(city, femicide_df['City'].tolist()))
-result = result.merge(femicide_df, how='left', left_on='Matched City', right_on='City').fillna({'Count': 0})
-result = result[['Original City', 'Count', 'Matched City']].astype({'Count': int})
-result.index += 1
+result['Matched City'] = result['Original City'].apply(
+    lambda city: get_fuzzy_match(city, femicide_data_city['City'].tolist())
+)
 
-manual_overrides = {
-    # Standard mappings (existing)
-    'adana': 'Adana', 'Adana': 'Adana',
-    'adıyaman': 'Adıyaman', 'Adıyaman': 'Adıyaman', 'Adiyaman': 'Adıyaman',
-    'afyon': 'Afyonkarahisar', 'Afyon': 'Afyonkarahisar',
-    'afyonkarahisar': 'Afyonkarahisar', 'Afyonkarahisar': 'Afyonkarahisar',
-    'ağrı': 'Ağrı', 'Ağrı': 'Ağrı', 'Agri': 'Ağrı',
-    'agrı': 'Ağrı', 'Agrı': 'Ağrı', 'Doğu Beyazıt' : 'Ağrı',
-    'amasya': 'Amasya', 'Amasya': 'Amasya',
-    'ankara': 'Ankara', 'Ankara': 'Ankara',
-    'ankarae': 'Ankara', 'Ankarae': 'Ankara', 'Polatlı' : 'Ankara', 'Sincan' : 'Ankara',
-    'antalya': 'Antalya', 'Antalya': 'Antalya', 'Kaş':'Antalya', 'Alanya':'Antalya', 'Aksu': 'Antalya',
-    'artvin': 'Artvin', 'Artvin': 'Artvin',
-    'aydın': 'Aydın', 'Aydın': 'Aydın', 'Aydin': 'Aydın', 'Kuşadası': 'Aydın',
-    'Didim': 'Aydın', 'Ayden': 'Aydın', 'Çine' : 'Aydın',
-    'balıkesir': 'Balıkesir', 'Balıkesir': 'Balıkesir', 'Balikesir': 'Balıkesir', 
-    'Ayvalık': 'Balıkesir', 'Edremit' : 'Balıkesir',
-    'bilecik': 'Bilecik', 'Bilecik': 'Bilecik',
-    'bingöl': 'Bingöl', 'Bingöl': 'Bingöl', 'Bingol': 'Bingöl',
-    'bingöl': 'Bingöl',
-    'bitlis': 'Bitlis', 'Bitlis': 'Bitlis',
-    'bolu': 'Bolu', 'Bolu': 'Bolu',
-    'burdur': 'Burdur', 'Burdur': 'Burdur',
-    'bursa': 'Bursa', 'Bursa': 'Bursa', 'Gemlik' : 'Bursa',
-    'çanakkale': 'Çanakkale', 'Çanakkale': 'Çanakkale', 'Canakkale': 'Çanakkale', 'Lapseki' : 'Çanakkale',
-    'çankırı': 'Çankırı', 'Çankırı': 'Çankırı', 'Çankiri': 'Çankırı', 'Cankırı': 'Çankırı',
-    'çorum': 'Çorum', 'Çorum': 'Çorum', 'Corum': 'Çorum', 'Osmancık': 'Çorum',
-    'denizli': 'Denizli', 'Denizli': 'Denizli',
-    'diyarbakır': 'Diyarbakır', 'Diyarbakır': 'Diyarbakır', 'Diyarbakir': 'Diyarbakır', 
-    'Diyarbaır' : 'Diyarbakır', 'Ergani' : 'Diyarbakır',
-    'düzce': 'Düzce', 'Düzce': 'Düzce', 'Duzce': 'Düzce',
-    'edirne': 'Edirne', 'Edirne': 'Edirne', 'Keşan' : 'Edirne',
-    'elazığ': 'Elazığ', 'Elazığ': 'Elazığ', 'Elazig': 'Elazığ', 'Ekazığ' : 'Elazığ',
-    'erzincan': 'Erzincan', 'Erzincan': 'Erzincan',
-    'erzurum': 'Erzurum', 'Erzurum': 'Erzurum',
-    'eskişehir': 'Eskişehir', 'Eskişehir': 'Eskişehir', 'Eskisehir': 'Eskişehir',
-    'gaziantep': 'Gaziantep', 'Gaziantep': 'Gaziantep', 'Gazianteop': 'Gaziantep',
-    'giresun': 'Giresun', 'Giresun': 'Giresun',
-    'gümüşhane': 'Gümüşhane', 'Gümüşhane': 'Gümüşhane', 'Gumushane': 'Gümüşhane',
-    'hakkari': 'Hakkari', 'Hakkari': 'Hakkari',
-    'hatay': 'Hatay', 'Hatay': 'Hatay',
-    'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır', 'İğdır':'Iğdır', 'I\X07Ğdır' : 'Iğdır',
-    'ısparta': 'Isparta', 'Isparta': 'Isparta', 'İsparta' : 'Isparta', 'Eğirdir' : 'Isparta',
-    'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul', 'Tuzla': 'İstanbul',
-    'İsstanbul' : 'İstanbul', 'Küçükçekmece': 'İstanbul', 'Arnavutköy' : 'İstanbul', 'Silivri' : 'İstanbul',
-    'izmir': 'İzmir', 'Izmir': 'İzmir', 'Çiğli' : 'İzmir', 'Torbalı' : 'İzmir', 'Buca' : 'İzmir', 
-    'Ödemiş' : 'İzmir', 'İzmi̇R' : 'İzmir',
-    'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 
-    'K. Maras': 'Kahramanmaraş', 'Kahrmanmaraş' : 'Kahramanmaraş',
-    'karabük': 'Karabük', 'Karabük': 'Karabük', 'Karabuk': 'Karabük', 'Safranbolu' : 'Karabük',
-    'karaman': 'Karaman', 'Karaman': 'Karaman',
-    'kars': 'Kars', 'Kars': 'Kars',
-    'kastamonu': 'Kastamonu', 'Kastamonu': 'Kastamonu', 'Kastomonu': 'Kastamonu',
-    'kayseri': 'Kayseri', 'Kayseri': 'Kayseri',
-    'kırıkkale': 'Kırıkkale', 'Kırıkkale': 'Kırıkkale', 'Kırııkkale': 'Kırıkkale', 
-    'kırklareli': 'Kırklareli', 'Kırklareli': 'Kırklareli', 'Kirklareli': 'Kırklareli',
-    'kilis': 'Kilis', 'Kilis': 'Kilis',
-    'kocaeli': 'Kocaeli', 'Kocaeli': 'Kocaeli', 'Karamürsel': 'Kocaeli', 'İzmit': 'Kocaeli', 'Gebze':'Kocaeli',
-    'kütahya': 'Kütahya', 'Kütahya': 'Kütahya', 'Kutahya': 'Kütahya',
-    'malatya': 'Malatya', 'Malatya': 'Malatya',
-    'manisa': 'Manisa', 'Manisa': 'Manisa', 'Saruhan':'Manisa', 'Akhisar' : 'Manisa',
-    'mardin': 'Mardin', 'Mardin': 'Mardin', 'Nusaybin' : 'Mardin', 'Mazıdağı':'Mardin', 'Mardın' : 'Mardin',
-    'mersin': 'Mersin', 'Mersin': 'Mersin',
-    'muğla': 'Muğla', 'Muğla': 'Muğla', 'Mugla': 'Muğla', 'Fetyhiye' : 'Muğla', 'Orhaniye' :'Muğla',
-    'Marmaris' : 'Muğla', 'Bodrum' : 'Muğla', 'Fethiye' : 'Muğla', 'Fetihiye' : 'Muğla', 'Datça' : 'Muğla',
-    'muş': 'Muş', 'Muş': 'Muş',
-    'nevşehir': 'Nevşehir', 'Nevşehir': 'Nevşehir', 'Nevsehir': 'Nevşehir',
-    'niğde': 'Niğde', 'Niğde': 'Niğde',
-    'ordu': 'Ordu', 'Ordu': 'Ordu', 'Fatsa' : 'Ordu',
-    'osmaniye': 'Osmaniye', 'Osmaniye': 'Osmaniye',
-    'rize': 'Rize', 'Rize': 'Rize',
-    'sakarya': 'Sakarya', 'Sakarya': 'Sakarya', 'Adapazarı': 'Sakarya', 'Akyazı':'Sakarya',
-    'samsun': 'Samsun', 'Samsun': 'Samsun',
-    'şanlıurfa': 'Şanlıurfa', 'Şanlıurfa': 'Şanlıurfa', 'Sanliurfa': 'Şanlıurfa', 
-    'urfa' : 'Şanlıurfa', 'Urfa':'Şanlıurfa', 'Siverek':'Şanlıurfa',
-    'siirt': 'Siirt', 'Siirt': 'Siirt',
-    'sinop': 'Sinop', 'Sinop': 'Sinop',
-    'sivas': 'Sivas', 'Sivas': 'Sivas',
-    'şırnak': 'Şırnak', 'Şırnak': 'Şırnak', 'Sirnak': 'Şırnak',
-    'tekirdağ': 'Tekirdağ', 'Tekirdağ': 'Tekirdağ', 'Tekirdag': 'Tekirdağ', 'Çorlu' : 'Tekirdağ',
-    'tokat': 'Tokat', 'Tokat': 'Tokat',
-    'trabzon': 'Trabzon', 'Trabzon': 'Trabzon',
-    'tunceli': 'Tunceli', 'Tunceli': 'Tunceli', 'Dersim':'Tunceli',
-    'uşak': 'Uşak', 'Uşak': 'Uşak', 'Usak': 'Uşak',
-    'van': 'Van', 'Van': 'Van',
-    'yalova': 'Yalova', 'Yalova': 'Yalova', 'Gazipaşa': 'Yalova',
-    'yozgat': 'Yozgat', 'Yozgat': 'Yozgat',
-    'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak', 'Zinguldak': 'Zonguldak', 'Ereğli': 'Zonguldak',
-    'Devrek' : 'Zonguldak'
-}
+# Debug: Check unmatched cities in the result
+unmatched_result_cities = result[result['Matched City'].isnull()]
+if not unmatched_result_cities.empty:
+    print("Unmatched cities in result after fuzzy matching:", unmatched_result_cities)
 
+# Merge counts into the result DataFrame
+result = result.merge(
+    femicide_data_city,
+    how='left',
+    left_on='Matched City',
+    right_on='City'
+).fillna({'Count': 0}).astype({'Count': int})
 
+# Final result
+result = result[['Original City', 'Count', 'Matched City']]
+print("Final result with normalized cities and counts:")
+print(result.head())
 
-# Normalize manual overrides
-manual_overrides = {normalize_city_name(k): normalize_city_name(v) for k, v in manual_overrides.items()}
+# ---------------------------------------------- Handle Unmatched Cities ------------------------------------------
 
-# Apply manual overrides and remap counts
+# Apply manual overrides again for unmatched cities
 result['Matched City'] = result['Matched City'].fillna(result['Original City'].map(manual_overrides))
-# Ensure unique index by grouping and summing duplicates
-femicide_data_city = femicide_data_city.groupby(femicide_data_city.index).sum()
 
-# Map the counts from femicide_data_city to result
-result['Count'] = result['Matched City'].map(femicide_data_city).fillna(0).astype(int)
+# Debug: Verify any remaining unmatched cities
+remaining_unmatched = result[result['Matched City'].isnull()]
+if not remaining_unmatched.empty:
+    print("Remaining unmatched cities after applying manual overrides:", remaining_unmatched)
 
-
-# ---------------------------------------------- Output --------------------------------------------------------
-
-# Display unmatched cities
-unmatched = result[result['Matched City'].isnull()]
-print("Unmatched cities:", unmatched)
-
-# Display final result
-print(result)
-
-# Save result to CSV
-result.to_csv("femicide_city_counts.csv", index=False, encoding='utf-8')
-print("Result saved to 'femicide_city_counts.csv'.")
 
 # -------------------------------------------- Data Visualization ---------------------------------------------------------
 
@@ -282,32 +317,25 @@ except Exception as e:
 plt.show()
 
 # -------------------------------------------- Geomapping with Geopandas ------------------------------------------
-
 try:
     # Load the shapefile
     shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
     turkey_map = gpd.read_file(shapefile_path)
 
-    # Update manual overrides to resolve unmatched cities
-    manual_overrides.update({
-        'Bingöl': 'Bingol',
-        'Elazığ': 'Elazıg',
-        'Düzce': 'Duzce',
-        'Gümüshane': 'Gumushane',
-        'Çorum': 'Corum',
-        'Çankiri': 'Cankırı',
-        'Karabük': 'Karabuk',
-        'Kütahya': 'Kutahya',
-        'Çanakkale': 'Canakkale',
-        'Iğdır': 'Igdır',
-        'Kirsehir': 'Kırsehir',
-    })
+    # Normalize city names in shapefile data and apply manual overrides
+    turkey_map['NAME_1'] = turkey_map['NAME_1'].map(normalize_city_name).replace(manual_overrides)
 
-    # Apply manual overrides to the shapefile data
-    turkey_map['NAME_1'] = turkey_map['NAME_1'].replace(manual_overrides)
+    # Normalize city names in the result DataFrame for consistent matching
+    result['Original City'] = result['Original City'].map(normalize_city_name)
 
-    # Normalize city names in the result DataFrame
-    result['Original City'] = result['Original City'].str.title()
+    # Debugging: Check unmatched cities between shapefile and result
+    unmatched_shapefile = set(turkey_map['NAME_1']) - set(result['Original City'])
+    unmatched_result = set(result['Original City']) - set(turkey_map['NAME_1'])
+
+    if unmatched_shapefile:
+        print("Cities in shapefile not matched in result:", unmatched_shapefile)
+    if unmatched_result:
+        print("Cities in result not matched in shapefile:", unmatched_result)
 
     # Merge the shapefile data with the results
     merged_data = turkey_map.merge(result, left_on='NAME_1', right_on='Original City', how='left')
@@ -334,12 +362,12 @@ try:
         x, y = geom.centroid.x, geom.centroid.y
 
         # Choose text color dynamically based on count
-        text_color = 'black' # if count > 200 else 'black'
+        text_color = 'black'
 
         # Add annotation with a background box for better visibility
         ax.text(
             x, y, str(count),
-            fontsize=5, ha='center', va='center', color=text_color, fontweight='bold',
+            fontsize=6, ha='center', va='center', color=text_color, fontweight='bold',
             bbox=dict(facecolor='gray', edgecolor='black', alpha=0.7, boxstyle='circle,pad=0.3')  # Background box
         )
 
@@ -349,7 +377,7 @@ try:
     plt.tight_layout()
 
     # Save the map as a PNG file
-    plt.savefig("femicides_map.png", dpi=300)
+    plt.savefig("geographing_mapping_of_femicides_in_turkey_2008_2024.png", dpi=300)
 
     # Show the map
     plt.show()
@@ -358,81 +386,83 @@ except Exception as e:
     print(f"Error loading shapefile file: {e}")
     sys.exit(1)
 
-#------------------------------------ Reading and Classification of Date Data --------------------------------------------
 
-# Clean the 'Date' column
-femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
+# #------------------------------------ Reading and Classification of Date Data --------------------------------------------
 
-# Convert the 'Date' column to datetime format and extract the year
-femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
-femicide_data['Year'] = femicide_data['Date'].dt.year
+# # Clean the 'Date' column
+# femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
 
-# Remove rows with NaN values in the 'Year' column
-femicide_data = femicide_data.dropna(subset=['Year'])
+# # Convert the 'Date' column to datetime format and extract the year
+# femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
+# femicide_data['Year'] = femicide_data['Date'].dt.year
 
-# Convert the 'Year' column to integer for cleaner representation
-femicide_data['Year'] = femicide_data['Year'].astype(int)
+# # Remove rows with NaN values in the 'Year' column
+# femicide_data = femicide_data.dropna(subset=['Year'])
 
-# Check the cleaned data
-print(femicide_data[['Date', 'Year']].head())
+# # Convert the 'Year' column to integer for cleaner representation
+# femicide_data['Year'] = femicide_data['Year'].astype(int)
 
-# Count the number of femicides per year
-femicide_per_year = femicide_data['Year'].value_counts().sort_index()
+# # Check the cleaned data
+# print(femicide_data[['Date', 'Year']].head())
 
-# Display the counts
-print(femicide_per_year)
-# -----------------------------------------------Spesific Year -------------------------------------------
+# # Count the number of femicides per year
+# femicide_per_year = femicide_data['Year'].value_counts().sort_index()
 
-# Apply manual_overrides to normalize city names
-femicide_data['City'] = femicide_data['City'].str.strip("{}").str.strip("'").str.title().replace(manual_overrides)
+# # Display the counts
+# print(femicide_per_year)
 
-# Define the specific year you want to analyze
-specific_year = 2024
+# # -----------------------------------------------Spesific Year -------------------------------------------
 
-# Filter the data for the specified year
-filtered_data = femicide_data[femicide_data['Year'] == specific_year]
+# # Apply manual_overrides to normalize city names
+# femicide_data['City'] = femicide_data['City'].str.strip("{}").str.strip("'").str.title().replace(manual_overrides)
 
-# Group by normalized city names and count occurrences
-city_femicide_counts = (
-    filtered_data.groupby('City')
-    .size()
-    .reset_index(name='Femicide Rate')
-)
+# # Define the specific year you want to analyze
+# specific_year = 2024
 
-# Normalize city names again to handle any residual issues
-city_femicide_counts['City'] = city_femicide_counts['City'].str.title().replace(manual_overrides)
+# # Filter the data for the specified year
+# filtered_data = femicide_data[femicide_data['Year'] == specific_year]
 
-# Group again to merge duplicate entries after normalization
-city_femicide_counts = (
-    city_femicide_counts.groupby('City', as_index=False)['Femicide Rate']
-    .sum()
-    .sort_values(by='Femicide Rate', ascending=False)
-)
+# # Group by normalized city names and count occurrences
+# city_femicide_counts = (
+#     filtered_data.groupby('City')
+#     .size()
+#     .reset_index(name='Femicide Rate')
+# )
 
-# Print the result
-print(f"Femicide rates by city for the year {specific_year}:")
-print(city_femicide_counts)
+# # Normalize city names again to handle any residual issues
+# city_femicide_counts['City'] = city_femicide_counts['City'].str.title().replace(manual_overrides)
 
-# Save the results to a CSV file
-output_file = f"femicide_rates_by_city.csv"
-city_femicide_counts.to_csv(output_file, index=False)
-print(f"Results saved to {output_file}")
+# # Group again to merge duplicate entries after normalization
+# city_femicide_counts = (
+#     city_femicide_counts.groupby('City', as_index=False)['Femicide Rate']
+#     .sum()
+#     .sort_values(by='Femicide Rate', ascending=False)
+# )
+
+# # Print the result
+# print(f"Femicide rates by city for the year {specific_year}:")
+# print(city_femicide_counts)
+
+# # Save the results to a CSV file
+# output_file = f"femicide_rates_by_city.csv"
+# city_femicide_counts.to_csv(output_file, index=False)
+# print(f"Results saved to {output_file}")
 
 
-#----------------------------------- Data Visualization of Femicide Rate of per City Year by Year ------------------------------ 
+# # #----------------------------------- Data Visualization of Femicide Rate of per City Year by Year ------------------------------ 
 
-# Plot the yearly distribution of femicides
-plt.figure(figsize=(12, 6))
-femicide_per_year.plot(kind='bar', color='darkred', edgecolor='black')
-plt.title('Yearly Distribution of Femicide Cases (2008-2024)', fontsize=16, weight='bold')
-plt.xlabel('Year', fontsize=14)
-plt.ylabel('Number of Cases', fontsize=14)
-plt.xticks(rotation=45, fontsize=12)
-plt.yticks(fontsize=12)
-plt.grid(axis='y', linestyle='--', alpha=0.7)
+# # Plot the yearly distribution of femicides
+# plt.figure(figsize=(12, 6))
+# femicide_per_year.plot(kind='bar', color='darkred', edgecolor='black')
+# plt.title('Yearly Distribution of Femicide Cases (2008-2024)', fontsize=16, weight='bold')
+# plt.xlabel('Year', fontsize=14)
+# plt.ylabel('Number of Cases', fontsize=14)
+# plt.xticks(rotation=45, fontsize=12)
+# plt.yticks(fontsize=12)
+# plt.grid(axis='y', linestyle='--', alpha=0.7)
 
-# Save the plot
-plt.savefig('femicide_yearly_distribution.png', dpi=300, bbox_inches='tight')
+# # Save the plot
+# plt.savefig('femicide_yearly_distribution.png', dpi=300, bbox_inches='tight')
 
-# Show the plot
-plt.show()
+# # Show the plot
+# plt.show()
