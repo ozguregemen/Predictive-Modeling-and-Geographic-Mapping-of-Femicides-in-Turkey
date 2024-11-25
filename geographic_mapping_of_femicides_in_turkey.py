@@ -219,8 +219,8 @@ if unmatched_cities:
 # Group and count cities after normalization
 femicide_data_city = femicide_data['City'].value_counts().reset_index()
 femicide_data_city.columns = ['City', 'Count']  # Rename columns for clarity
-print("Normalized and grouped city counts:")
-print(femicide_data_city.head())
+# print("Normalized and grouped city counts:")
+# print(femicide_data_city.head())
 
 # ---------------------------------------------- Data Processing -------------------------------------------------
 
@@ -248,8 +248,8 @@ result = result.merge(
 
 # Final result
 result = result[['Original City', 'Count', 'Matched City']]
-print("Final result with normalized cities and counts:")
-print(result.head())
+# print("Final result with normalized cities and counts:")
+# print(result.head())
 
 # ---------------------------------------------- Handle Unmatched Cities ------------------------------------------
 
@@ -407,13 +407,13 @@ try:
     femicide_data['Year'] = femicide_data['Year'].astype(int)
 
     # Debug: Print the first few rows to verify
-    print("Processed 'Year' column successfully:")
-    print(femicide_data[['Date', 'Year']].head())
+    # print("Processed 'Year' column successfully:")
+    # print(femicide_data[['Date', 'Year']].head())
 except Exception as e:
     print(f"Error processing 'Date' column to extract 'Year': {e}")
     exit()
 
-print(femicide_data[['Year']].drop_duplicates().sort_values(by='Year'))
+# print(femicide_data[['Year']].drop_duplicates().sort_values(by='Year'))
 
 # Count the number of femicides per year
 femicide_per_year = femicide_data['Year'].value_counts().sort_index()
@@ -424,7 +424,7 @@ femicide_per_year = femicide_data['Year'].value_counts().sort_index()
 # ----------------------------------------------- Femicide Rates by per City for All Years -------------------------------------------
 
 for year in range(2008, 2024):  # Iterate through the years 2008–2023
-    print(f"Processing femicide data for the year {year}...")
+    # print(f"Processing femicide data for the year {year}...")
     try:
         # Filter data for the current year
         filtered_data = femicide_data[femicide_data['Year'] == year]
@@ -450,7 +450,7 @@ for year in range(2008, 2024):  # Iterate through the years 2008–2023
 
 output_combined_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\femicide_rates_by_city_all_years.csv"
 all_years_data.to_csv(output_combined_file, index=False, encoding='utf-8')
-print(f"Combined data for all years saved to {output_combined_file}")
+# print(f"Combined data for all years saved to {output_combined_file}")
 
 # #----------------------------------- Data Visualization of Femicide Rate of per City Year by Year ------------------------------ 
 
@@ -518,7 +518,7 @@ try:
     output_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_2008_2023_cleaned.csv"
     population_filtered.to_csv(output_file, index=False, encoding='utf-8')
 
-    print(f"Population data for all cities between 2008-2023 saved to {output_file}")
+    # print(f"Population data for all cities between 2008-2023 saved to {output_file}")
 
 except Exception as e:
     print(f"Error loading or processing population data: {e}")
@@ -561,8 +561,17 @@ mean_femicide_rates = (
     .rename(columns={'Femicide Rate': 'Mean Femicide Rate'})
 )
 
+try:
+    mean_femicide_rates_path = pd.DataFrame(mean_femicide_rates)
+    mean_femicide_rates_path.to_csv('mean_femicide_rates_by_city_between_2008_2023.csv')
+    print('Successfully converted mean_femicide_rates_by_city_between_2008_2023 to .csv')
+except Exception as e:
+    print(f"Error converting mean_femicide_rates_by_city_between_2008_2023 to .csv: {e}")
+    sys.exit(1)
+
+
 # Display results
-print(mean_femicide_rates)
+# print(mean_femicide_rates)
 
 # Load the shapefile for Turkey map
 shapefile_path = "TUR_adm/TUR_adm1.shp"
