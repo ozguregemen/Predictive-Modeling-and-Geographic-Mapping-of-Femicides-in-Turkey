@@ -1,7 +1,6 @@
 import geopandas as gpd
 import pandas as pd
 import matplotlib.pyplot as plt
-import csv
 import json
 from rapidfuzz import process, fuzz
 import sys
