@@ -3623,36 +3623,32 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Ayşe Akyüz'},{19},{'Mardin'},{'24/09/2015'},{'Namus'},{'Ailesi'},{'Yok'},"{'Kesici Alet, Yanma'}",{'Bilinmiyor'}
 {'Betül Erkenci'},{24},{Manisa},{'23/09/2015'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
 {'Dilara Minel Demir'},{None},{İstanbul},{'22/09/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Nebahat Akbaş'},{None},{None},{'19/09/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
-{'Odıkhon Mamadalieva'},{None},{None},{'19/09/2015'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Teslime Güler'},{None},{None},{'19/09/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Yakılma'},{None}
-{'Şükran Kılıç'},{None},{None},{'17/09/2015'},{'Husumet'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Aleyna Erbil'},{None},{None},{'16/09/2015'},{'İntikam (yanlış kişiyi vurdu)'},{'Tanımadığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Derya E.'},{None},{None},{'14/09/2015'},{'Namus'},{'Abisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Ayşe Yazıcı'},{None},{None},{'14/09/2015'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Leyla Ad'},{None},{None},{'14/09/2015'},{'Arkadaşını Korurken'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Bedriye Taşkın'},{None},{None},{'14/09/2015'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Diya Hudra'},{None},{None},{'12/09/2015'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{None}
-{'Nezahet Teke'},{None},{None},{'11/09/2015'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Ayşe Teke'},{None},{None},{'11/09/2015'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Gülden Çobanoğlu'},{None},{None},{'09/09/2015'},{'Tartışma'},{'Eskİ Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Safiye D.'},{None},{None},{'08/09/2015'},{'Barışma Talebini Reddetme'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Birgül Taş'},{None},{None},{'07/09/2015'},{'Kıskançlık'},{'Sevgilisinin Oğlu'},{'Yok'},{'Ateşli Silah'},{None}
-{'B.K.'},{None},{None},{'07/09/2015'},{'Tartışma'},{'Sevilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Nezehat Teke'},{None},{None},{'07/09/2015'},{'Kız Kaçırma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Ayçe Teke'},{None},{None},{'07/09/2015'},{'Kız Kaçırma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Safiye Demir'},{None},{None},{'07/09/2015'},{'Reddedilme'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Bahar Bakırcı'},{None},{None},{'06/09/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Gülizar Borak'},{None},{None},{'06/09/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Nuriye Altıparmak'},{None},{None},{'06/09/2015'},{'Terketme'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Gülşen Akdağ'},{None},{None},{'04/09/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Gülşah A.'},{None},{None},{'03/09/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Leyla C.'},{None},{None},{'02/09/2015'},{'Ayrılma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
-{'Tutku Linda'},{None},{None},{'31/08/2015'},{'Nefret Cinayeti'},{'Tanımadığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
-{'Gülay Memiş'},{None},{None},{'29/08/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Nezahat Çetin'},{None},{None},{'28/08/2015'},"{'Reddetme, Taciz'}",{'Akrabası'},{'Yok'},{'Vurucu Silah'},{None}
-{'Songül Ateş'},{None},{None},{'27/08/2015'},{'Arkadaşını Korurken'},{'Arkadaşının Kocası'},{'Yok'},{'Kesici Alet'},{None}
-{'Nuray Çakmak'},{None},{None},{'27/08/2015'},{'Ayrılma'},{'Eski Sevgili'},{'Yok'},{'Ateşli Silah'},{None}
+{'Nebahat Akbaş'},{47},{Sakarya},{'19/09/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
+{'Odıkhon Mamadalieva'},{28},{İstanbul},{'19/09/2015'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Teslime Güler'},{53},{Manisa},{'19/09/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Yakılma'},{None}
+{'Şükran Kılıç'},{None},{Aydın},{'17/09/2015'},{'Husumet'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Aleyna Erbil'},{14},{Adana},{'16/09/2015'},{'İntikam (yanlış kişiyi vurdu)'},{'Tanımadığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Derya E.'},{25},{Adana},{'14/09/2015'},{'Namus'},{'Abisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Ayşe Yazıcı'},{38},{İstanbul},{'14/09/2015'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Leyla Ad'},{None},{İstanbul},{'14/09/2015'},{'Arkadaşını Korurken'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Bedriye Taşkın'},{44},{Çanakkale},{'14/09/2015'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Diya Hudra'},{32},{Bursa},{'12/09/2015'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{None}
+{'Nezahet Teke'},{52},{Düzce},{'11/09/2015'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Ayşe Teke'},{51},{Düzce},{'11/09/2015'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Gülden Çobanoğlu'},{31},{İzmir},{'09/09/2015'},{'Tartışma'},{'Eskİ Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Safiye Demir'},{33},{Antalya},{'08/09/2015'},{'Barışma Talebini Reddetme'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Birgül Taş'},{39},{Konya},{'07/09/2015'},{'Kıskançlık'},{'Sevgilisinin Oğlu'},{'Yok'},{'Ateşli Silah'},{None}
+{'B.K.'},{17},{Samsun},{'07/09/2015'},{'Tartışma'},{'Sevilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Bahar Bakırcı'},{17},{Samsun},{'06/09/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Gülizar Borak'},{24},{Mersin},{'06/09/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Nuriye Altıparmak'},{37},{Mersin},{'06/09/2015'},{'Terketme'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Gülşah Akdağ'},{32},{Diyarbakır},{'03/09/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{İntihar}
+{'Leyla C.'},{18},{Ankara},{'02/09/2015'},{'Ayrılma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
+{'Tutku Linda'},{None},{Trabzon},{'31/08/2015'},{'Nefret Cinayeti'},{'Tanımadığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
+{'Gülay Memiş'},{38},{Manisa},{'29/08/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Nezahat Çetin'},{32},{Aydın},{'28/08/2015'},"{'Reddetme, Taciz'}",{'Akrabası'},{'Yok'},{'Vurucu Silah'},{None}
+{'Songül Ateş'},{43},{Antalya},{'27/08/2015'},{'Arkadaşını Korurken'},{'Arkadaşının Kocası'},{'Yok'},{'Kesici Alet'},{None}
+{'Nuray Çakmak'},{None},{Giresun},{'27/08/2015'},{'Ayrılma'},{'Eski Sevgili'},{'Yok'},{'Ateşli Silah'},{None}
 {'Sedef Tuncay'},{None},{'Mersin'},{'26/08/2015'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},"{'Darp, Boğulma'}",{'Tutuklu'}
 {'Güneş K.'},{None},{None},{'25/08/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},"{'Kesici Alet, Darp'}",{None}
 {'Sezer Acar'},{None},{None},{'25/08/2015'},{'Tartışma'},{'Abisi'},{'Yok'},{'Darp'},{None}
