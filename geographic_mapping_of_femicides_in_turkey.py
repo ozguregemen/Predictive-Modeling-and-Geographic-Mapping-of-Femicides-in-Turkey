@@ -705,6 +705,5 @@ except Exception as e:
     print(f"Error loading femicide data: {e}")
     exit()
 
-print(population_data['City'].head())
-print('ABCDEFGHIJ')
-print(femicide_rates_by_city_data['City'].head())
+
+femicide_rates_by_city_data['City'] 
