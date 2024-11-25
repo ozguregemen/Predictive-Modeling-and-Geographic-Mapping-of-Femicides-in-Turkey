@@ -1,7 +1,6 @@
 import geopandas as gpd
 import pandas as pd
 import matplotlib.pyplot as plt
-from matplotlib import patheffects as PathEffects  # Import PathEffects for text outline
 import csv
 import json
 from rapidfuzz import process, fuzz
@@ -9,8 +8,6 @@ import sys
 import locale
 import unicodedata
 import seaborn as sns
-import matplotlib.colors as mcolors
-from matplotlib.colors import PowerNorm
 
 # ----------------------------------------------- Encoding UTF-8 ---------------------------------------------
 
@@ -396,65 +393,65 @@ except Exception as e:
 
 #------------------------------------ Reading and Classification of Date Data --------------------------------------------
 
-# Clean the 'Date' column
-femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
+try:
+    # Clean and standardize the 'Date' column
+    femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
+    
+    # Convert 'Date' to datetime format
+    femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
 
-# Convert the 'Date' column to datetime format and extract the year
-femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
-femicide_data['Year'] = femicide_data['Date'].dt.year
+    # Extract the 'Year' column from the 'Date' column
+    femicide_data['Year'] = femicide_data['Date'].dt.year
 
-# Remove rows with NaN values in the 'Year' column
-femicide_data = femicide_data.dropna(subset=['Year'])
+    # Remove rows with invalid or missing years
+    femicide_data = femicide_data.dropna(subset=['Year'])
+    femicide_data['Year'] = femicide_data['Year'].astype(int)
 
-# Convert the 'Year' column to integer for cleaner representation
-femicide_data['Year'] = femicide_data['Year'].astype(int)
+    # Debug: Print the first few rows to verify
+    print("Processed 'Year' column successfully:")
+    print(femicide_data[['Date', 'Year']].head())
+except Exception as e:
+    print(f"Error processing 'Date' column to extract 'Year': {e}")
+    exit()
 
-# Check the cleaned data
-print(femicide_data[['Date', 'Year']].head())
+print(femicide_data[['Year']].drop_duplicates().sort_values(by='Year'))
 
 # Count the number of femicides per year
 femicide_per_year = femicide_data['Year'].value_counts().sort_index()
 
-# Display the counts
-print(femicide_per_year)
+# # Display the counts
+# print(femicide_per_year)
 
-# -----------------------------------------------Spesific Year -------------------------------------------
+# ----------------------------------------------- Femicide Rates by per City for All Years -------------------------------------------
 
-# Apply manual_overrides to normalize city names
-femicide_data['City'] = femicide_data['City'].str.strip("{}").str.strip("'").str.title().replace(manual_overrides)
+for year in range(2008, 2024):  # Iterate through the years 2008–2023
+    print(f"Processing femicide data for the year {year}...")
+    try:
+        # Filter data for the current year
+        filtered_data = femicide_data[femicide_data['Year'] == year]
 
-# Define the specific year you want to analyze
-specific_year = 2023
+        # Group by city and count occurrences
+        city_femicide_counts = (
+            filtered_data.groupby('City')
+            .size()
+            .reset_index(name='Femicide Count')
+        )
 
-# Filter the data for the specified year
-filtered_data = femicide_data[femicide_data['Year'] == specific_year]
+        # Add the year column
+        city_femicide_counts['Year'] = year
 
-# Group by normalized city names and count occurrences
-city_femicide_counts = (
-    filtered_data.groupby('City')
-    .size()
-    .reset_index(name='Femicide Rate')
-)
+        # Append to the combined DataFrame
+        if 'all_years_data' not in locals():
+            all_years_data = city_femicide_counts
+        else:
+            all_years_data = pd.concat([all_years_data, city_femicide_counts], ignore_index=True)
 
-# Normalize city names again to handle any residual issues
-city_femicide_counts['City'] = city_femicide_counts['City'].str.title().replace(manual_overrides)
+    except Exception as e:
+        print(f"Error processing data for the year {year}: {e}")
 
-# Group again to merge duplicate entries after normalization
-city_femicide_counts = (
-    city_femicide_counts.groupby('City', as_index=False)['Femicide Rate']
-    .sum()
-    .sort_values(by='Femicide Rate', ascending=False)
-)
-
-# Print the result
-print(f"Femicide rates by city for the year {specific_year}:")
-print(city_femicide_counts)
-
-# Save the results to a CSV file
-output_file = f"femicide_rates_by_city_2023.csv"
-city_femicide_counts.to_csv(output_file, index=False)
-print(f"Results saved to {output_file}")
-
+output_combined_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\femicide_rates_by_city_all_years.csv"
+all_years_data.to_csv(output_combined_file, index=False, encoding='utf-8')
+print(f"Combined data for all years saved to {output_combined_file}")
 
 # #----------------------------------- Data Visualization of Femicide Rate of per City Year by Year ------------------------------ 
 
@@ -528,158 +525,83 @@ except Exception as e:
     print(f"Error loading or processing population data: {e}")
 
 
-# -------------------------------------------- Data Preparation -------------------------------------------- 
+# Load population and femicide data
+population_file_path = "population_2008_2023_cleaned.csv"
+femicide_file_path = "femicide_rates_by_city_all_years.csv"
 
-# File paths
-cleaned_population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_2008_2023_cleaned.csv"
-femicide_rates_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\femicide_rates_by_city_2023.csv"
+population_data = pd.read_csv(population_file_path, encoding='utf-8')
+femicide_data = pd.read_csv(femicide_file_path, encoding='utf-8')
 
-# Load the population data
-try:
-    population_data = pd.read_csv(cleaned_population_file_path, encoding='utf-8')
-    print("Population data loaded successfully.")
-except Exception as e:
-    print(f"Error loading population data: {e}")
-    exit()
+# Clean and normalize population data
+population_data['Nufus'] = (
+    population_data['Nufus']
+    .astype(str)
+    .str.replace(r'\D', '', regex=True)  # Remove non-numeric characters
+    .astype(float)  # Convert to numeric
+)
+population_data['City'] = population_data['City'].str.strip().str.title()
 
-# Load the femicide data for 2023
-try:
-    femicide_data = pd.read_csv(femicide_rates_file_path, encoding='utf-8')
-    print("Femicide data loaded successfully.")
-except Exception as e:
-    print(f"Error loading femicide data: {e}")
-    exit()
+# Normalize femicide data
+femicide_data['City'] = femicide_data['City'].str.strip().str.title()
 
-# Step 1: Normalize city names in both datasets
-try:
-    population_data['City'] = population_data['City'].str.strip().str.title()
-    femicide_data['City'] = femicide_data['City'].str.strip().str.title()
-except Exception as e:
-    print(f"Error normalizing city names: {e}")
-    exit()
+# Merge population and femicide data
+merged_data = pd.merge(
+    population_data, femicide_data,
+    on=['City', 'Year'],
+    how='inner'
+)
 
-# Debug: Print unique cities in both datasets
-print("Unique cities in population data:", population_data['City'].unique())
-print("Unique cities in femicide data:", femicide_data['City'].unique())
+# Calculate femicide rates per year for all cities
+merged_data['Femicide Rate'] = merged_data['Femicide Count'] / merged_data['Nufus']
 
-# Step 2: Filter population data for 2023
-try:
-    population_2023 = population_data[population_data['Year'] == 2023][['City', 'Nufus']]
-except Exception as e:
-    print(f"Error filtering population data for 2023: {e}")
-    exit()
+# Calculate mean femicide rate for each city across all years
+mean_femicide_rates = (
+    merged_data.groupby('City')['Femicide Rate']
+    .mean()
+    .reset_index()
+    .rename(columns={'Femicide Rate': 'Mean Femicide Rate'})
+)
 
-# Debug: Compare city names between datasets
-missing_cities_population = set(femicide_data['City']) - set(population_2023['City'])
-if missing_cities_population:
-    print("The following cities are missing in the population data:")
-    print(missing_cities_population)
+# Display results
+print(mean_femicide_rates)
 
-# Suggest matches for missing cities
-from rapidfuzz import process
-for city in missing_cities_population:
-    match = process.extractOne(city, population_2023['City'], score_cutoff=80)
-    if match:
-        print(f"Suggested match for '{city}': {match[0]}")
-    else:
-        print(f"No match found for '{city}'.")
+# Load the shapefile for Turkey map
+shapefile_path = "TUR_adm/TUR_adm1.shp"
+turkey_map = gpd.read_file(shapefile_path)
 
-# Step 3: Merge population and femicide data
-try:
-    merged_data = pd.merge(
-        femicide_data,
-        population_2023,
-        on='City',
-        how='left'
-    )
-except Exception as e:
-    print(f"Error merging population and femicide data: {e}")
-    exit()
+# Normalize city names in the shapefile for consistent merging
+turkey_map['NAME_1'] = turkey_map['NAME_1'].str.strip().str.title()
 
-# Debug: Check for unmatched cities after merging
-missing_population = merged_data[merged_data['Nufus'].isnull()]
-if not missing_population.empty:
-    print("Cities with missing population data after merging:")
-    print(missing_population)
+# Merge the map data with mean femicide rates
+map_data = turkey_map.merge(mean_femicide_rates, left_on='NAME_1', right_on='City', how='left')
 
-# Step 4: Convert population to numeric and calculate femicide rate
-try:
-    merged_data['Nufus'] = merged_data['Nufus'].str.replace(r'[^\d]', '', regex=True).astype(float)
-    merged_data['Femicide Rate'] = (merged_data['Femicide Rate'] / merged_data['Nufus']) * 100000
-except Exception as e:
-    print(f"Error calculating femicide rate: {e}")
-    exit()
+# Fill missing values for visualization
+map_data['Mean Femicide Rate'] = map_data['Mean Femicide Rate'].fillna(0)
 
-# Debug: Print femicide rates for verification
-print("Final merged data with femicide rates:")
-print(merged_data[['City', 'Femicide Rate', 'Nufus']].head())
+# Set up a color palette using seaborn
+cmap = sns.color_palette("Reds", as_cmap=True)
 
-# Save the merged data to a CSV file for inspection
-merged_data.to_csv("merged_femicide_population_data_2023.csv", index=False)
-print("Merged data saved to 'merged_femicide_population_data_2023.csv'.")
+# Plot the map
+fig, ax = plt.subplots(figsize=(15, 10))
+map_data.plot(
+    column='Mean Femicide Rate',
+    cmap=cmap,
+    linewidth=0.8,
+    edgecolor='black',
+    legend=True,
+    legend_kwds={
+        'label': "Mean Femicide Rate (2008-2023)",
+        'orientation': "vertical"
+    },
+    ax=ax
+)
 
-# -------------------------------------------- Geomapping --------------------------------------------
+# Customize the plot
+ax.set_title("Mean Femicide Rates in Turkey (2008-2023)", fontsize=16, weight='bold')
+ax.set_axis_off()
+plt.tight_layout()
 
-try:
-    # Load the shapefile
-    shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
-    turkey_map = gpd.read_file(shapefile_path)
-
-    # Normalize city names in shapefile data
-    turkey_map['NAME_1'] = turkey_map['NAME_1'].str.strip().str.title()
-
-    # Merge the shapefile data with the results (using Femicide Rate)
-    merged_map_data = turkey_map.merge(merged_data, left_on='NAME_1', right_on='City', how='left')
-
-    # Fill missing rates with zero
-    merged_map_data['Femicide Rate'] = merged_map_data['Femicide Rate'].fillna(0)
-
-    # Apply PowerNorm for color scaling to emphasize low values
-    from matplotlib.colors import PowerNorm
-
-    fig, ax = plt.subplots(figsize=(24, 15))
-
-    # Plot the map on the specified axes
-    merged_map_data.plot(
-        column='Femicide Rate', cmap='Reds', linewidth=0.8, edgecolor='black',
-        legend=True, legend_kwds={
-            'label': "Femicide Rate (per 100,000)",
-            'orientation': "vertical"
-        },
-        norm=PowerNorm(0.5),  # Apply a power norm for better color contrast
-        ax=ax
-    )
-
-    # Adjust colorbar
-    cbar = ax.get_figure().axes[-1]
-    cbar.tick_params(labelsize=14)
-    cbar.set_ylabel("Femicide Rate (per 100,000)", fontsize=14, weight='bold')
-
-    # Add annotations to the map
-    for geom, rate in zip(merged_map_data.geometry, merged_map_data['Femicide Rate']):
-        if geom.is_empty or geom.centroid.is_empty:
-            continue
-
-        # Calculate centroid for text placement
-        x, y = geom.centroid.x, geom.centroid.y
-        ax.text(
-            x, y, f"{rate:.1f}",
-            fontsize=7, ha='center', va='center', color='black', fontweight='bold',
-            bbox=dict(facecolor='white', edgecolor='black', alpha=0.5, boxstyle='round,pad=0.3')
-        )
-
-    # Customize the plot
-    ax.set_title("Femicide Rate per City in Turkey (2023)", fontsize=20, weight='bold')
-    ax.set_axis_off()
-    plt.tight_layout()
-
-    # Save the map
-    plt.savefig("femicide_rate_map_updated_2023.png", dpi=300)
-    print("Map saved as femicide_rate_map_updated_2023.png")
-
-    # Show the map
-    plt.show()
-
-except Exception as e:
-    print(f"Error generating the map: {e}")
-
+# Save the map as a PNG file
+output_map_path = "mean_femicide_rate_map_turkey.png"
+plt.savefig(output_map_path, dpi=300)
+plt.show()
