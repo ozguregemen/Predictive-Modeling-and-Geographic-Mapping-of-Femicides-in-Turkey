@@ -482,7 +482,8 @@ plt.savefig('femicide_yearly_distribution_with_annotations.png', dpi=300, bbox_i
 
 # --------------------------------- Load Population Data ---------------------------------
 
-# Load the population data from the Excel file
+# Population data source: TUİK
+# Load the population data from the Excel file. 
 population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\nufus_2008-2023.csv"
 
 try:
@@ -572,6 +573,8 @@ except Exception as e:
 
 # Display results
 # print(mean_femicide_rates)
+
+# ------------------------------- Geopmapping of Mean Femicide Rates in Turkey (2008-2023) --------------------
 
 # Load the shapefile for Turkey map
 shapefile_path = "TUR_adm/TUR_adm1.shp"
