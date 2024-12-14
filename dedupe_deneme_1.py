@@ -1,3 +1,5 @@
+import sys
+sys.path.append("C:\Users\ozgur\Desktop\dedupe\dedupe-3.0.3")  # Klasör yolunu doğru şekilde girin
 import dedupe
 import pandas as pd
 
