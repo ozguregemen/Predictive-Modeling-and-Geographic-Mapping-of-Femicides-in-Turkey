@@ -51,5 +51,5 @@ Skipped merge due to different first names: 6719 (Helin Şayan Sert) and 6718 (H
 Skipped merge due to different first names: 6884 (Kader Aksoy) and 6883 (Melike Aksoy)
 Skipped merge due to different first names: 6939 (Gülhan Kırmızı) and 6937 (Münevver Kırmızı)
 Skipped merge due to different first names: 6981 (Ayşe Kılıç) and 6980 (Sevgi Kılıç)
-Skipped merge due to different last names: 7115 (Derya Demiral) and 5628 (Derya Demirkan)
+Merged: 7115 (Derya Demiral) with 5628 (Derya Demirkan)
 Skipped merge due to different last names: 7167 (Derya Çakır) and 5263 (Derya Çolak)
