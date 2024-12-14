@@ -1,0 +1,91 @@
+Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method of killing,Murderer status
+{None},{None},{None},{None},{None},{None},{None},{None},{None}
+{'Nazmiye Koyuncu'},{'Reşit'},{'Ankara'},{'31/12/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Soruşturma Sürüyor'}
+{'Hatice Gülcemal'},{'Reşit'},{'Torbalı'},{'30/12/2019'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Deniz K.'},{'Reşit'},{'Diyarbakır'},{'27/12/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Tespit Edilemeyen'}
+{'Aysun Yıldırım'},{'Reşit'},{'İstanbul'},{'23/12/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Balkondan Düşme'},{'Tespit Edilemeyen'}
+{'İsmi Bilinmiyor'},{'Reşit'},{'İstanbul'},{'22/12/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Unutulma Hakkı'},{'Reşit Değil'},{'Diyarbakır'},{'21/12/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
+{'Emine D.'},{'Reşit'},{'Mersin'},{'18/12/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Filiz Tekin'},{'Reşit'},{'İzmir'},{'15/12/2019'},{'Bakımsız Olması'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Zehra Erdemir'},{'Reşit'},{'Bayburt'},{'13/12/2019'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Kesici Alet'},{'Aranıyor'}
+{'Aslı Şahin'},{'Reşit'},{'Kocaeli'},{'12/12/2019'},{'Kıskançlık'},{'Kocası'},{'Yok'},"{'Darp, Boğularak'}",{'Tutuklu'}
+{'Didem Mengü'},{'Reşit'},{'İstanbul'},{'12/12/2019'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Derya Tavşan'},{'Reşit'},{'Adana'},{'10/12/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
+{'Güllü Efe'},{'Reşit'},{'Burdur'},{'05/12/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Ceren Özdemir'},{'Reşit'},{'Ordu'},{'04/12/2019'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Lisha Yu'},{'Reşit'},{'İstanbul'},{'02/12/2019'},{'Tespit Edilemeyen'},{'Tanımadığı\xa0Birileri'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
+{'Durdu G.'},{'Reşit'},{'Adana'},{'01/12/2019'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Ceylan O.'},{'Reşit'},{'İzmir'},{'01/12/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Ceylan Ortayayla'},{'Reşit'},{'İzmir'},{'01/12/2019'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Fatma Demir'},{'Reşit'},{'Mersin'},{'01/12/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Sevgi Polat'},{'Reşit'},{'İzmir'},{'26/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Zeynep Kurt'},{'Reşit'},{'İstanbul'},{'25/11/2019'},{'Tehdit'},"{'Kocası, Tanıdığı Birisi'}",{'Yok'},{'Yüksekten Düşme'},{'Tutuklu'}
+{'Zeynep K.'},{'Reşit'},{'İstanbul'},{'25/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Atlama'},{'Soruşturma Sürüyor'}
+{'Nihal Akar'},{'Reşit'},{'İstanbul'},{'24/11/2019'},{'Hasta Olduğu İçin'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Firdus Aliyeva'},{'Reşit'},{'Alanya'},{'24/11/2019'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Ayşe Tuba Arslan'},{'Reşit'},{'Eskişehir'},{'24/11/2019'},{'Kıskançlık'},{'Eski Kocası'},{'Var'},{'Kesici Alet'},{'Tutuklu'}
+{'Nevin Nilitaş'},{'Reşit'},{'Akhisar'},{'20/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Sibel Kaya'},{'Reşit'},{'Hatay'},{'20/11/2019'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Ebru Öztürk'},{'Reşit'},{'Isparta'},{'19/11/2019'},{'Tartışma'},{'Kardeşi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
+{'Saliha Büyükkayaoğlu'},{'Reşit'},{'Kastamonu'},{'19/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
+{'Güleda Cankel'},{'Reşit'},{'Isparta'},{'19/11/2019'},{'Tartışma'},{'Sevgilisi'},{'Yok'},"{'Darp, Kesici Alet'}",{'Tutuklu'}
+{'Melisa Kalem'},{'Reşit'},{'İzmir'},{'18/11/2019'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Serpil Sarı'},{'Reşit'},{'Osmaniye'},{'18/11/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
+{'Ebrü Öztürk'},{'Reşit'},{'Isparta'},{'17/11/2019'},{'Tartışma'},{'Kardeşi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Zübeyde Delen'},{'Reşit'},{'İstanbul'},{'16/11/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Zehirlenme'},{'İntihar'}
+{'Rabia Yılmaz'},{'Reşit'},{'İstanbul'},{'16/11/2019'},{'Reddedilme'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Halidiye El Hamit'},{'Re\x01şit'},{'Konya'},{'15/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'N.Y.'},{'Reşit'},{'Manisa'},{'15/11/2019'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Sultan Kütük'},{'Reşit'},{'Tekirdağ'},{'13/11/2019'},{'Evden Kaçma'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Sosin Küçükgüven'},{'Reşit'},{'Bursa'},{'13/11/2019'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Döndü Akkeçe'},{'Reşit'},{'İzmir'},{'13/11/2019'},{'Husumet'},{'Akrabası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Fatma Laçin'},{'Reşit'},{'Hatay'},{'11/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Soruşturma Sürüyor'}
+{'D.E.'},{'Reşit'},{'Sivas'},{'10/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Soruşturma Sürüyor'}
+{'Najiha Arabzai'},{'Reşit'},{'İstanbul'},{'10/11/2019'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
+{'Seda Ç.'},{'Reşit'},{'İzmir'},{'10/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Sultan Şimşek'},{'Reşit'},{'Antalya'},{'09/11/2019'},{'Maddi Sıkıntı'},{'Kocası'},{'Yok'},{'Zehirlenme'},{'İntihar'}
+{'Ceren Şimşek'},{'Reşit Değil'},{'Antalya'},{'09/11/2019'},{'Maddi Sıkıntı'},{'Babası'},{'Yok'},{'Zehirlenme'},{'İntihar'}
+{'İrem Bahçe'},{'Reşit Değil'},{'Mersin'},{'07/11/2019'},{'Namus'},{'Abisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Melisa K.'},{'Reşit'},{'Bilecik'},{'06/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Tespit Edilemeyen'}
+{'Suriye Soydaş'},{'Reşit'},{'Lapseki'},{'06/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
+{'Şafak Bozkurt'},{'Reşit'},{'Ergani'},{'05/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'İlaç'},{'Tespit Edilemeyen'}
+{'Aysun Yeşil'},{'Reşit'},{'Konya'},{'05/11/2019'},{'Tartışma'},{'Arkadaşı'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Seda Kurt'},{'Reşit'},{'İstanbul'},{'04/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Mutebar A.'},{'Reşit'},{'Diyarbakır'},{'03/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Gülperi Onur'},{'Reşit'},{'Antalya'},{'31/10/2019'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Yüksekten Düşme'},{'Tutuklu'}
+{'Fatma Efe'},{'Reşit'},{'Adana'},{'30/10/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyem'},{'Yok'},{'Boğularak'},{'Tespit Edilemeyen'}
+{'Çiğdem Tokgöz'},{'Reşit'},{'Kayseri'},{'30/10/2019'},{'Ayrılma Talebi'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Asena Ercan'},{'Reşit'},{'Fethiye'},{'30/10/2019'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
+{'Güllü Yılmaz'},{'Reşit'},{'Diyarbakır'},{'28/10/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Yakılarak'},{'Tutuklu'}
+{'Belma Çınar'},{'Reşit'},{'Mardin'},{'28/10/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Ümmühan Güllü'},{'Reşit'},{'Mardin'},{'28/10/2019'},{'Tartışma'},{'Damadı'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Songül Önemli'},{'Reşit'},{'Adıyaman'},{'26/10/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Tespit Edilemeyen'}
+{'Cansu Güven'},{'Reşit'},{'Adıyaman'},{'26/10/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Tespit Edilemeyen'}
+{'S.N.A'},{'Reşit Değil'},{'Afyonkarahisar'},{'26/10/2019'},{'Tartışma'},{'Abisi'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Nuran Gökalp'},{'Reşit'},{'Çorlu'},{'24/10/2019'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Serap Turhan'},{'Reşit'},{'İzmir'},{'24/10/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Soruşturma Sürüyor'}
+{'Fatma Birgül Yalçınkaya'},{'Reşit'},{'Kayseri'},{'24/10/2019'},{'Alzheimar Hastası Olduğu İçin'},{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
+{'Fatima Karaközgil'},{'Reşit'},{'İstanbul'},{'23/10/2019'},{'Para'},{'Tanıdığı Birisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
+{'Özden Durak'},{'Reşit'},{'İstanbul'},{'21/10/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'G.K.'},{'Reşit'},{'Erzurum'},{'17/10/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Tespit Edilemeyen'}
+{'Ayşe Acar'},{'Reşit'},{'İzmit'},{'16/10/2019'},{'Boşanma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Alexandra Köppel'},{'Reşit'},{'İstanbul'},{'15/10/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Boğulma'},{'Tespit Edilmeyen'}
+{'Sebahat Türk'},{'Reşit'},{'Sinop'},{'15/10/2019'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Zümra İlkinci'},{'Reşit Değil'},{'Kocaeli'},{'15/10/2019'},{'Tespit Edilemeyen'},{'Babası'},{'Yok'},{'Ateşli Madde'},{'İntihar'}
+{'Işıl Aydın'},{'Reşit'},{'Balıkesir'},{'11/10/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Nazlı Dere'},{'Reşit'},{'İstanbul'},{'09/10/2019'},{'Para'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
+{'Gizem Vural Dik'},{'Reşit'},{'Kayseri'},{'09/10/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
+{'Huriye Helvacı'},{'Reşit'},{'Afyonkarahisar'},{'08/10/2019'},{'Para'},{'Tanımadığı Birisi'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Saime Solmaz'},{'Reşit'},{'Ağrı'},{'08/10/2019'},{'Kumayı Reddetme'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Keziban Kaya'},{'Reşit'},{'Ağrı'},{'08/10/2019'},{'Annesini Korurken'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Cevahir Çay'},{'Reşit'},{'kayseri'},{'07/10/2019'},{'Reddedilme'},{'Kocası'},{'Var'},{'Kesici Alet'},{'Tutuklu'}
+{'Fezile Solmaz'},{'Reşit'},{'Ağrı'},{'06/10/2019'},{'Eşinin kuma getirmesini reddettiği için'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Keziban Kaya'},{'Reşit'},{'Ağrı'},{'06/10/2019'},{'Annesini Korurken'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Emel Gaga'},{'Reşit'},{'Çanakkale'},{'05/10/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Özlem Sancar Er'},{'Reşit'},{'İstanbul'},{'04/10/2019'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Fadime B.'},{'Reşit'},{'Uşak'},{'03/10/2019'},{'Para'},{'Torunu'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Adile Güler'},{'Reşit'},{'Konya'},{'02/10/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{'Tespit Edilemeyen'}
+{'Kadriye Ecim'},{'Reşit'},{'İstanbul'},{'02/10/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'İsmi Bilinmiyor'},{'Tespit Edilemeyen'},{'Antalya'},{'02/10/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
+{'Sibel Köksal'},{'Reşit'},{'Ankara'},{'02/10/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},"{'Darp, Boğulma, Kesici Alet'}",{'Tutuklu'}
