@@ -646,8 +646,7 @@
 {'Hatice Tekin'},,{'Rize'},{'10/06/2023'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Nermin Yılmaz'},,{'İzmir'},{'09/06/2023'},{'Tespit Edilemeyen'},{'Kocası'}
 {'Mohri Ereshova'},,{'İstanbul'},{'08/06/2023'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Semiha Karaman'},,{'Isparta'},{'07/06/2023'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Semiha K.'},,{'Isparta'},{'07/06/2023'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
+{'Semiha K.'} / {'Semiha Karaman'},,{'Isparta'},{'07/06/2023'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'İpek Çiçek'},,{'Kocaeli'},{'06/06/2023'},{'Tartışma'},{'Akrabası'}
 {'Çilem Büşra Yılmaz'},,{'İstanbul'},{'06/06/2023'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Mürüvvet Çoban'},,{'Konya'},{'02/06/2023'},{'Tespit Edilemeyen'},{'Oğlu'}
@@ -976,8 +975,7 @@
 {'Esra Yamak'},,{'İstanbul'},{'06/07/2022'},{'Tespit Edilemeyen'},{'Kardeşi'}
 {'Nurgül Gürsoy Dilek'},,{'Mersin'},{'06/07/2022'},{'Tespit Edilemeyen'},{'Kocası'}
 {'Saliha Birincibubar'},,{'Edirne'},{'05/07/2022'},{'Tespit Edilemeyen'},{'Oğlu'}
-{'Nuray Orak'},,{'İstanbul'},{'05/07/2022'},{'Tartışma'},{'Oğlu'}
-{'Esra Orak'},,{'İstanbul'},{'05/07/2022'},{'Tartışma'},{'Kardeşi'}
+{'Esra Orak'} / {'Nuray Orak'},,{'İstanbul'},{'05/07/2022'},{'Tartışma'},{'Kardeşi'}
 {'Döne Türkmen'},,{'Muğla'},{'04/07/2022'},{'Tartışma'},{'Kocasının kardeşinin oğlu'}
 {'Esra Altınkaynak'},,{'Balıkesir'},{'03/07/2022'},{'Tespit Edilemeyen'},{'Eski Kocası'}
 {'Nigün Söken'},,{'İstanbul'},{'30/06/2022'},{'Tartışma'},{'Kocası'}
@@ -1474,8 +1472,7 @@
 {'Semanur Kaplan'},,{'Diyarbakır'},{'24/04/2021'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Filiz Gültekin'},,{'Afyonkarahisar'},{'22/04/2021'},{'Aldatma'},{'Kayınpederi'}
 {'Zeynep Yılmaz'},,{'İstanbul'},{'22/04/2021'},{'Karısını Cezalandırmak İçin'},{'Babası'}
-{'Aygün Yıldız'},,{'Bursa'},{'20/04/2021'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'}
-{'Akgül Yıldız'},,{'Bursa'},{'20/04/2021'},{'Boşanma Talebi'},{'Kocası'}
+{'Akgül Yıldız'} / {'Aygün Yıldız'},,{'Bursa'},{'20/04/2021'},{'Boşanma Talebi'},{'Kocası'}
 {'Yıldız Gül'},,{'İstanbul'},{'20/04/2021'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Mevlüde Parlak'},,{'Sivas'},{'19/04/2021'},{'Tartışma'},{'Kocası'}
 {'Selma Örenç'},,{'Samsun'},{'15/04/2021'},{'Tespit Edilemeyen'},{'Kocası'}
@@ -1621,9 +1618,8 @@
 {'Sadife Yüzer'},,{'Konya'},{'19/12/2020'},{'Tartışma'},{'Kocası'}
 {'Arzu Aygün'},,{'Samsun'},{'17/12/2020'},{'Kıskançlık'},{'Sevgilisi'}
 {'Sadife Y.'},,{'Konya'},{'16/12/2020'},{'Tartışma'},{'Kocası'}
-{'Seher Ç.'},,{'İstanbul'},{'15/12/2020'},{'Tartışma'},{'Kocası'}
 {'Karina Demchenko'},,{'Antalya'},{'15/12/2020'},{'Kıskançlık'},{'Sevgilisi'}
-{'Seher Çatalca'},,{'İstanbul'},{'15/12/2020'},{'Tartışma'},{'Kocası'}
+{'Seher Çatalca'} / {'Seher Ç.'},,{'İstanbul'},{'15/12/2020'},{'Tartışma'},{'Kocası'}
 {'Çiğdem Kırtay'},,{'Balıkesir'},{'15/12/2020'},{'Kıskançlık'},{'Kocası'}
 {'T.A.'},,{'Sivas'},{'14/12/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Rasime G.'},,{'Ankara'},{'12/12/2020'},{'Tartışma'},{'Sevgilisi'}
@@ -1882,15 +1878,13 @@
 {'Canan B.'},,{'Isparta'},{'21/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Sema Aslan'},,{'Kars'},{'20/05/2020'},"{'Husumet, Tartışma'}",{'Tanıdığı\xa0Birisi'}
 {'Pınar Sarı'},,{'Ordu'},{'19/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Gül Karadağ'},,{'İstanbul'},{'18/05/2020'},{'Tartışma'},{'Tanıdığı Birisi'}
 {'Fatma Kökoğlu'},,{'Çanakkale'},{'18/05/2020'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'}
-{'Gül K.'},,{'İstanbul'},{'18/05/2020'},{'Tartışma'},{'Tanıdığı Birisi'}
+{'Gül K.'} / {'Gül Karadağ'},,{'İstanbul'},{'18/05/2020'},{'Tartışma'},{'Tanıdığı Birisi'}
 {'G.K.'},,{'İstanbul'},{'18/05/2020'},{'Kocasını Korumaya Çalışırken'},{'Tanıdığı Birisi'}
 {'Fatma K.'},,{'Çanakkale'},{'17/05/2020'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'}
 {'Mehtap G.'},,{'İstanbul'},{'17/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Selda B.'},,{'İstanbul'},{'15/05/2020'},{'Tartışma'},{'Kocası'}
 {'Neslihan Çalar'},,{'Batman'},{'15/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Selda Başaran'},,{'İstanbul'},{'15/05/2020'},{'Tartışma'},{'Kocası'}
+{'Selda Başaran'} / {'Selda B.'},,{'İstanbul'},{'15/05/2020'},{'Tartışma'},{'Kocası'}
 {'Ceylan Akpolat'},,{'Kars'},{'14/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Fatemeh Alidadishamsabadi'},,{'İstanbul'},{'13/05/2020'},{'Tespit Edilemeyen'},{'Damadı'}
 {'Hülya Özmen'},,{'Erzurum'},{'10/05/2020'},{'Kıskançlık'},{'Akrabası'}
@@ -1970,8 +1964,7 @@
 {'Hatice Çetinbaş'},,{'Kocaeli'},{'06/02/2020'},{'Tespit Edilemeyen'},{'Tanıdığı Birileri'}
 {'Zehra Erdem'},,{'Kocaeli'},{'05/02/2020'},{'Tartışma'},{'Kocası'}
 {'Manar Alahmad'},,{'İzmir'},{'05/02/2020'},{'Reddedilme'},{'Tanıdığı BIrisi'}
-{'Pervin Yıldırım'},,{'Hatay'},{'04/02/2020'},{'Tartışma'},{'Kocası'}
-{'Emine Yıldırım'},,{'Hatay'},{'04/02/2020'},{'Tartışma'},{'Oğlu'}
+{'Emine Yıldırım'} / {'Pervin Yıldırım'},,{'Hatay'},{'04/02/2020'},{'Tartışma'},{'Oğlu'}
 {'Irmak Kravishvili'},,{'Kayseri'},{'02/02/2020'},{'Kıskançlık'},{'Tanıdığı Birisi'}
 {'Moreen Mikhael Yousuf'},,{'Samsun'},{'01/02/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Mehtap Ateş'},,{'Adana'},{'01/02/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
@@ -2016,8 +2009,7 @@
 {'Ceren Özdemir'},,{'Ordu'},{'04/12/2019'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'}
 {'Lisha Yu'},,{'İstanbul'},{'02/12/2019'},{'Tespit Edilemeyen'},{'Tanımadığı\xa0Birileri'}
 {'Durdu G.'},,{'Adana'},{'01/12/2019'},{'Tartışma'},{'Oğlu'}
-{'Ceylan O.'},,{'İzmir'},{'01/12/2019'},{'Tartışma'},{'Kocası'}
-{'Ceylan Ortayayla'},,{'İzmir'},{'01/12/2019'},{'Boşanma Talebi'},{'Kocası'}
+{'Ceylan Ortayayla'} / {'Ceylan O.'},,{'İzmir'},{'01/12/2019'},{'Boşanma Talebi'},{'Kocası'}
 {'Sevgi Polat'},,{'İzmir'},{'26/11/2019'},{'Tartışma'},{'Kocası'}
 {'Zeynep Kurt'},,{'İstanbul'},{'25/11/2019'},{'Tehdit'},"{'Kocası, Tanıdığı Birisi'}"
 {'Zeynep K.'},,{'İstanbul'},{'25/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
@@ -2669,8 +2661,7 @@
 {'Ömriye Karadeniz'},,{'Bursa'},{'08/04/2018'},{'Tespit Edilemeyen'},{'Tespite Edilemeyen'}
 {'Elif Eşim'},,{'Mersin'},{'07/04/2018'},{'İntihar'},{'Kenidisi'}
 {'Halime S.'},,{'Gaziantep'},{'06/04/2018'},{'Tartışma'},{'Oğlu'}
-{'Sibel Yıkılmaz'},,{'Niğde'},{'02/04/2018'},{'Reddedilme'},{'Kocası'}
-{'Sibel Y.'},,{'Niğde'},{'02/04/2018'},{'Boşanma Talebi'},{'Kocası'}
+{'Sibel Y.'} / {'Sibel Yıkılmaz'},,{'Niğde'},{'02/04/2018'},{'Boşanma Talebi'},{'Kocası'}
 {'Alara Karademir'},,{'Ankara'},{'29/03/2018'},{'Tartışma'},{'Tanıdığı Birisi'}
 {'Gül Gülizar'},,{'Kahramanmaraş'},{'28/03/2018'},{'Bilinmiyor'},{'Kocası'}
 {'Bahar Karabağ'},,{'Afyonkarahisar'},{'28/03/2018'},{'Husumet'},{'Tanıdıği Birisi'}
@@ -3084,8 +3075,7 @@
 {'Ronava Kolarx'},,{'Konya'},{'05/01/2017'},{'Kıskançlık'},{'Tanıdığı Birisi'}
 {'İlknur Hare'},,{'İstanbul'},{'05/01/2017'},{'Tartışma'},{'Kocası'}
 {'Naciye Arı'},,{'İzmir'},{'05/01/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Elmas Ragıpoğlu'},,{'Trabzon'},{'04/01/2017'},{'Tespit Edilemeyen'},{'Kardeşi'}
-{'Asuman Ragıpoğlu'},,{'Trabzon'},{'04/01/2017'},{'Tespit Edilemeyen'},{'Kardeşi'}
+{'Asuman Ragıpoğlu'} / {'Elmas Ragıpoğlu'},,{'Trabzon'},{'04/01/2017'},{'Tespit Edilemeyen'},{'Kardeşi'}
 {'Zehra Ragıpoğlu'},,{'Trabzon'},{'04/01/2017'},{'Tespit Edilemeyen'},{'Kardeşi'}
 {'Neriman Yıldız'},,{'Balıkesir'},{'03/01/2017'},{'Tespit Edilemeyen'},{'Kocası'}
 {'Ülfet Şenkaya'},,{'Eskişehir'},{'02/01/2017'},{'Gasp'},{'Tanımadığı Birileri'}
@@ -5772,9 +5762,8 @@ Elif Zelal Yeni,16.0,Aksaray,11/02/2016,Kadının ayrılma/ boşanma isteği,Erk
 Selma Kiraz,33.0,Şanlıurfa,09/02/2016,Bilinmiyor,Kocası
 Tuba Taş,21.0,Gaziantep,05/02/2016,Kadının ayrılma/ boşanma isteği,Kocası
 Şenel Çakmak,36.0,Gaziantep,05/02/2016,Dolaylı,Akrabası
-Gülay Taş,48.0,Gaziantep,05/02/2016,Dolaylı,Akrabası
 Türkan Demir,22.0,Gaziantep,05/02/2016,Dolaylı,Akrabası
-Gül Taş,13.0,Gaziantep,05/02/2016,Dolaylı,Akrabası
+Gül Taş / Gülay Taş,13.0,Gaziantep,05/02/2016,Dolaylı,Akrabası
 A.k.,35.0,Istanbul,05/02/2016,Diğer,Kocası
 Nesrin Aksoy,20.0,Ankara,05/02/2016,Maddi kaynaklı,Akrabası
 Nurhayat Aksoy,40.0,Ankara,05/02/2016,Maddi kaynaklı,Akrabası
@@ -6844,8 +6833,8 @@ Yeşim Erdoğan,38.0,Istanbul,11/05/2011,Bilinmiyor,Kocası
 Pelda Ekenek,22.0,Mardin,09/05/2011,Bilinmiyor,Kocası
 Nebahat Karakaya,15.0,Elazığ,07/05/2011,Erkeğin reddedilmesi,Akrabası
 Gül Aksoy,34.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
-Melisa Aksoy,14.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
-Kader Aksoy / Melike Aksoy,8.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
+Melike Aksoy / Melisa Aksoy,8.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
+Kader Aksoy,8.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
 Vesile Tekin,39.0,Aydın,04/05/2011,Erkeğin reddedilmesi,Tanıdığı bir erkek
 Zeynep Yılmaz,31.0,Istanbul,27/04/2011,Diğer,Eski erkek arkadaşı
 Ayfer Yeni,39.0,Antalya,25/04/2011,Erkeğin barışma isteğinin reddedilmesi,Eski kocası
