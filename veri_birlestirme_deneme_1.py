@@ -84,7 +84,13 @@ def is_name_similar(name1, name2, threshold=0.85):
     return similarity >= threshold
 
 def are_last_names_similar(last_name1, last_name2, threshold=0.7):
-    """Soyadların benzer olup olmadığını kontrol et."""
+    """
+    Soyadların benzer olup olmadığını kontrol eder.
+    - Tam eşleşme
+    - Biri diğerinin bir alt kümesi olması (örn. "Yağmur" ve "Y.")
+    - Levenshtein oranına göre benzerlik
+    """
+
     # Her iki soyadın da boş olmadığından emin olun
     if not last_name1 or not last_name2:
         return False
@@ -97,20 +103,20 @@ def are_last_names_similar(last_name1, last_name2, threshold=0.7):
     if last_name1 in last_name2 or last_name2 in last_name1:
         return True
 
+    # Harf harf kontrol: İlk harf eşleşmesi + kısaltılmış soyadlar için
+    short_name = last_name1 if len(last_name1) < len(last_name2) else last_name2
+    long_name = last_name2 if len(last_name1) < len(last_name2) else last_name1
+
+    if len(short_name) <= 2 and short_name[0] == long_name[0]:
+        return True
+
     # Levenshtein oranına göre benzerlik kontrolü
     similarity = Levenshtein.ratio(last_name1, last_name2)
     if similarity >= threshold:
         return True
 
-    # Harf harf kontrol: Kısaltılmış soyadlar için (örn. "Yağmur" ve "Y.")
-    short_name = last_name1 if len(last_name1) < len(last_name2) else last_name2
-    long_name = last_name2 if len(last_name1) < len(last_name2) else last_name1
-
-    # Kısaltılmış soyadın ilk harfi, uzun soyadın ilk harfiyle eşleşiyorsa kabul et
-    if len(short_name) == 2 and short_name[0] == long_name[0]:
-        return True
-
     return False
+
 
 def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"):
     merged_indices = set()  # Birleştirilen indeksleri izlemek için
