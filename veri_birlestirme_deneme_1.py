@@ -24,13 +24,14 @@ except Exception as e:
     print(f"Error loading femicide data from CSV: {e}")
     sys.exit(1)
 
-print(anitsayaci_data_deneme.tail(5))
-print(kadin_c_d_data_deneme.tail(5))
+# print(anitsayaci_data_deneme.tail(5))
+# print(kadin_c_d_data_deneme.tail(5))
 
 df = pd.read_csv('listedeneme_2.csv')
-print(df.columns)
+# print(df.columns)
 df = df.rename(columns={df.columns[1]: 'Name', df.columns[2]: 'Age',df.columns[3]: 'Date',df.columns[4]: 'District',df.columns[5]: 'City',df.columns[6]: 'Relation with murderer',df.columns[7]: 'Reason'})
 df
-print(df.columns)
-
-#print(pd.concat([anitsayaci_data_deneme['Name'],kadin_c_d_data_deneme['Name']]))
+# print(df.columns)
+print(anitsayaci_data_deneme['Name'])
+df_deneme_1 = pd.concat([anitsayaci_data_deneme['Name'],kadin_c_d_data_deneme['Ad Soyad']])
+df.to_csv('df_deneme_1.csv', index=False)  
