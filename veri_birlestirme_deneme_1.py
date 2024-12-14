@@ -316,7 +316,7 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
 
 # Birleştirilmiş veriyi kaydet
 merged_df = merge_records(df, matches)
-output_path = "merged_df_deneme_1.csv"
+output_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_df_deneme_1.csv"
 merged_df.to_csv(output_path, index=False, encoding='utf-8-sig')
 
 print(f"Eşleşen ve birleştirilen veri, '{output_path}' dosyasına kaydedildi.")
