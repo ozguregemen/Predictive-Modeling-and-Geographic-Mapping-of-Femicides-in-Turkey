@@ -76,51 +76,11 @@ compare.numeric('Age', 'Age', method='gauss', offset=2.0, label='Age')  # Yaş t
 features = compare.compute(pairs, df)
 matches = features[features.sum(axis=1) >= 3].index
 
-import Levenshtein  # Benzerlik ölçümü için Levenshtein kütüphanesi
-
-def is_name_similar(name1, name2, threshold=0.85):
-    """İsimlerin benzer olup olmadığını kontrol et (Levenshtein benzerliği ile)."""
-    similarity = Levenshtein.ratio(name1, name2)
-    return similarity >= threshold
-
-def are_last_names_similar(last_name1, last_name2, threshold=0.7):
-    """
-    Soyadların benzer olup olmadığını kontrol eder.
-    - Tam eşleşme
-    - Biri diğerinin bir alt kümesi olması (örn. "Yağmur" ve "Y.")
-    - Levenshtein oranına göre benzerlik
-    """
-
-    # Her iki soyadın da boş olmadığından emin olun
-    if not last_name1 or not last_name2:
-        return False
-
-    # Tam eşleşme durumu
-    if last_name1 == last_name2:
-        return True
-
-    # Biri diğerinin bir parçasıysa kabul et
-    if last_name1 in last_name2 or last_name2 in last_name1:
-        return True
-
-    # Harf harf kontrol: İlk harf eşleşmesi + kısaltılmış soyadlar için
-    short_name = last_name1 if len(last_name1) < len(last_name2) else last_name2
-    long_name = last_name2 if len(last_name1) < len(last_name2) else last_name1
-
-    if len(short_name) <= 2 and short_name[0] == long_name[0]:
-        return True
-
-    # Levenshtein oranına göre benzerlik kontrolü
-    similarity = Levenshtein.ratio(last_name1, last_name2)
-    if similarity >= threshold:
-        return True
-
-    return False
-
-
-def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"):
+def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"
+):
     merged_indices = set()  # Birleştirilen indeksleri izlemek için
     logs = []  # Log bilgilerini tutmak için liste
+    debug_logs = []  # Debug logları için ayrı bir liste
 
     def extract_last_name(name):
         """İsimden soyadı çıkar."""
@@ -132,13 +92,48 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         parts = name.split()
         return parts[0] if len(parts) > 1 else name
 
+    def is_other_columns_matching(row1, row2):
+        """
+        Diğer sütunlar arasında uyumu kontrol eder (City, Date, Reason, Relation with murderer).
+        """
+        score = 0
+        total_checks = 0
+
+        # City kontrolü
+        if row1["City"] == row2["City"]:
+            score += 1
+        total_checks += 1
+
+        # Date kontrolü
+        if row1["Date"] == row2["Date"]:
+            score += 1
+        total_checks += 1
+
+        # Reason kontrolü
+        if row1["Reason"] == row2["Reason"]:
+            score += 1
+        total_checks += 1
+
+        # Relation with murderer kontrolü
+        if row1["Relation with murderer"] == row2["Relation with murderer"]:
+            score += 1
+        total_checks += 1
+
+        # Uyum oranını hesapla
+        match_ratio = score / total_checks
+        return match_ratio >= 0.75  # %75 eşleşme oranı gerekiyorsa
+
     for record1, record2 in matches:
+        debug_logs.append(f"Processing pair: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+
         # İndekslerin mevcut olup olmadığını kontrol et
         if record1 not in df.index or record2 not in df.index:
+            debug_logs.append(f"Skipped: One of the records ({record1}, {record2}) does not exist.")
             continue
 
         # Daha önce birleştirilen kayıtları tekrar birleştirme
         if record1 in merged_indices or record2 in merged_indices:
+            debug_logs.append(f"Skipped: One of the records ({record1}, {record2}) already merged.")
             continue
 
         # İsim ve soyad kontrolü
@@ -147,23 +142,11 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         first_name1 = extract_first_name(df.loc[record1, 'Name'])
         first_name2 = extract_first_name(df.loc[record2, 'Name'])
 
-        # İsim benzerliği kontrolü
-        if not is_name_similar(first_name1, first_name2):
-            logs.append(f"Skipped merge due to different first names: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+        # Diğer sütunlarda uyumu kontrol et
+        if not is_other_columns_matching(df.loc[record1], df.loc[record2]):
+            logs.append(f"Skipped merge due to mismatch in other columns: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+            debug_logs.append(f"Mismatch in other columns: {record1}, {record2}")
             continue
-
-        # Soyad benzerliği kontrolü (daha esnek)
-        if last_name1 and last_name2:  # Her iki kayıtta da soyadı mevcutsa kontrol et
-            if not are_last_names_similar(last_name1, last_name2):
-                logs.append(f"Skipped merge due to different last names: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
-                continue
-
-        # Yaş farkı kontrolü: Sadece her iki kaydın da yaş bilgisi varsa
-        if pd.notna(df.loc[record1, 'Age']) and pd.notna(df.loc[record2, 'Age']):
-            age_diff = abs(df.loc[record1, 'Age'] - df.loc[record2, 'Age'])
-            if age_diff > 5:
-                logs.append(f"Skipped merge due to large age difference: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
-                continue
 
         # Tüm sütunlarda "Bilinmiyor" veya eksik veriyi güncelleme
         for column in df.columns:
@@ -177,6 +160,7 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
 
         # Log kaydı ekle
         logs.append(f"Merged: {record1} ({original_name1}) with {record2} ({original_name2})")
+        debug_logs.append(f"Records merged: {record1}, {record2}")
 
         # Record 2'yi sil
         df.drop(record2, inplace=True)
@@ -184,11 +168,14 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         # Birleştirilen kayıtları takip et
         merged_indices.update([record1, record2])
 
-    # Log dosyasına yaz
+    # Log dosyalarına yaz
     with open(log_path, "w", encoding="utf-8") as log_file:
         log_file.write("\n".join(logs))
+    with open("debug_log.txt", "w", encoding="utf-8") as debug_file:
+        debug_file.write("\n".join(debug_logs))
 
     return df
+
 
 # Birleştirilmiş veriyi kaydet
 merged_df = merge_records(df, matches)
