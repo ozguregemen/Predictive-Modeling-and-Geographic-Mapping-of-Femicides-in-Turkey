@@ -3,7 +3,7 @@ import sys
 import pandas as pd
 import codecs
 import recordlinkage
-
+import Levenshtein  # Benzerlik ölçümü için Levenshtein kütüphanesi
 # UTF-8 standardını ayarladık.
 try:
     sys.stdout.reconfigure(encoding='utf-8')  
@@ -67,7 +67,7 @@ pairs = indexer.index(df)
 
 # Eşleşme ölçütlerini tanımlama
 compare = recordlinkage.Compare()
-compare.string('Name', 'Name', method='jarowinkler', threshold=0.95, label='Name')
+compare.string('Name', 'Name', method='jarowinkler', threshold=0.92, label='Name')
 compare.exact('City', 'City', label='City')
 compare.exact('Date', 'Date', label='Date')
 compare.numeric('Age', 'Age', method='gauss', offset=2.0, label='Age')  # Yaş toleransı
@@ -75,6 +75,12 @@ compare.numeric('Age', 'Age', method='gauss', offset=2.0, label='Age')  # Yaş t
 # Benzerlik hesaplama ve eşleşme seçimi
 features = compare.compute(pairs, df)
 matches = features[features.sum(axis=1) >= 3].index
+
+
+def is_name_similar(name1, name2, threshold=0.9):
+    """İsimlerin benzer olup olmadığını kontrol et (Levenshtein benzerliği ile)."""
+    similarity = Levenshtein.ratio(name1, name2)
+    return similarity >= threshold
 
 def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"):
     merged_indices = set()  # Birleştirilen indeksleri izlemek için
@@ -84,6 +90,11 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         """İsimden soyadı çıkar."""
         parts = name.split()
         return parts[-1] if len(parts) > 1 else name
+
+    def extract_first_name(name):
+        """İsimden ilk ismi çıkar."""
+        parts = name.split()
+        return parts[0] if len(parts) > 1 else name
 
     for record1, record2 in matches:
         # İndekslerin mevcut olup olmadığını kontrol et
@@ -97,14 +108,21 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         # İsim ve soyad kontrolü
         last_name1 = extract_last_name(df.loc[record1, 'Name'])
         last_name2 = extract_last_name(df.loc[record2, 'Name'])
-        if last_name1 != last_name2 and record1 != record2:
+        first_name1 = extract_first_name(df.loc[record1, 'Name'])
+        first_name2 = extract_first_name(df.loc[record2, 'Name'])
+
+        if not is_name_similar(first_name1, first_name2):
+            logs.append(f"Skipped merge due to different first names: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+            continue
+
+        if last_name1 != last_name2:
             logs.append(f"Skipped merge due to different last names: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
             continue
 
         # Yaş farkı kontrolü: Sadece her iki kaydın da yaş bilgisi varsa
         if pd.notna(df.loc[record1, 'Age']) and pd.notna(df.loc[record2, 'Age']):
             age_diff = abs(df.loc[record1, 'Age'] - df.loc[record2, 'Age'])
-            if age_diff > 3:
+            if age_diff > 5:
                 logs.append(f"Skipped merge due to large age difference: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
                 continue
 
