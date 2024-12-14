@@ -83,6 +83,35 @@ def is_name_similar(name1, name2, threshold=0.85):
     similarity = Levenshtein.ratio(name1, name2)
     return similarity >= threshold
 
+def are_last_names_similar(last_name1, last_name2, threshold=0.7):
+    """Soyadların benzer olup olmadığını kontrol et."""
+    # Her iki soyadın da boş olmadığından emin olun
+    if not last_name1 or not last_name2:
+        return False
+
+    # Tam eşleşme durumu
+    if last_name1 == last_name2:
+        return True
+
+    # Biri diğerinin bir parçasıysa kabul et
+    if last_name1 in last_name2 or last_name2 in last_name1:
+        return True
+
+    # Levenshtein oranına göre benzerlik kontrolü
+    similarity = Levenshtein.ratio(last_name1, last_name2)
+    if similarity >= threshold:
+        return True
+
+    # Harf harf kontrol: Kısaltılmış soyadlar için (örn. "Yağmur" ve "Y.")
+    short_name = last_name1 if len(last_name1) < len(last_name2) else last_name2
+    long_name = last_name2 if len(last_name1) < len(last_name2) else last_name1
+
+    # Kısaltılmış soyadın ilk harfi, uzun soyadın ilk harfiyle eşleşiyorsa kabul et
+    if len(short_name) == 2 and short_name[0] == long_name[0]:
+        return True
+
+    return False
+
 def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"):
     merged_indices = set()  # Birleştirilen indeksleri izlemek için
     logs = []  # Log bilgilerini tutmak için liste
@@ -119,7 +148,7 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
 
         # Soyad benzerliği kontrolü (daha esnek)
         if last_name1 and last_name2:  # Her iki kayıtta da soyadı mevcutsa kontrol et
-            if not is_name_similar(last_name1, last_name2):
+            if not are_last_names_similar(last_name1, last_name2):
                 logs.append(f"Skipped merge due to different last names: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
                 continue
 
@@ -154,7 +183,6 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         log_file.write("\n".join(logs))
 
     return df
-
 
 # Birleştirilmiş veriyi kaydet
 merged_df = merge_records(df, matches)
