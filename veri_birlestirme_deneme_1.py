@@ -61,6 +61,8 @@ df_deneme = df_deneme.drop_duplicates(subset=['Name'])
 df_deneme.to_csv('df_deneme_1.csv', index=False)
 # df_deneme_1.csv dosyasını oku
 df_deneme = pd.read_csv('df_deneme_1.csv')
+# Tüm sütunları boş olan satırları sil
+df_deneme = df_deneme.dropna(how='all')
 # İstenilen sütun sırasını belirle
 desired_column_order = ['Name', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer']
 # Sütun sırasını değiştir
