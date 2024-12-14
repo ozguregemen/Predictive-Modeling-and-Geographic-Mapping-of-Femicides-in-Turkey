@@ -1,47 +1,73 @@
-import sys
-sys.path.append("C:\Users\ozgur\Desktop\dedupe\dedupe-3.0.3")  # Klasör yolunu doğru şekilde girin
-import dedupe
 import pandas as pd
+import recordlinkage
+import sys
+import codecs
 
-# Örnek veri
-data = [
-    {'Name': 'Zeynep K.', 'City': 'İstanbul', 'Date': '25/11/2019'},
-    {'Name': 'Zeynep Kurt', 'City': 'İstanbul', 'Date': '25/11/2019'},
-    {'Name': 'Ali Yılmaz', 'City': 'Ankara', 'Date': '20/11/2019'},
-    {'Name': 'A. Yılmaz', 'City': 'Ankara', 'Date': '20/11/2019'},
-    {'Name': 'Fatma Ç.', 'City': 'İzmir', 'Date': '18/11/2019'},
-    {'Name': 'Fatma Çelik', 'City': 'İzmir', 'Date': '18/11/2019'},
-]
+# UTF-8 standardını ayarladık.
+try:
+    sys.stdout.reconfigure(encoding='utf-8')  
+except AttributeError:
+    sys.stdout = codecs.getwriter('utf-8')(sys.stdout.buffer, 'strict')
 
-df = pd.DataFrame(data)
+# CSV dosyasını oku
+file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_deneme_1.csv"
+df = pd.read_csv(file_path)
 
-# Deduplication için uygun formata dönüştürme
-data_dict = {i: row for i, row in enumerate(data)}
+# Record Linkage için veri indeksleme
+indexer = recordlinkage.Index()
+indexer.block('City')  # Şehir bilgisine göre eşleşme yap
 
-# Deduper'ı tanımlama
-fields = [
-    {'field': 'Name', 'type': 'String'},
-    {'field': 'City', 'type': 'String'},
-    {'field': 'Date', 'type': 'String'},
-]
+pairs = indexer.index(df)
 
-deduper = dedupe.Dedupe(fields)
+# Eşleşme ölçütlerini tanımla
+compare = recordlinkage.Compare()
 
-# Eğitim
-print("Lütfen eğitim verilerini sağlayın...")
-deduper.sample(data_dict, 10)
-dedupe.consoleLabel(deduper)
+# İsimler arasında Jaro-Winkler benzerliği
+compare.string('Name', 'Name', method='jarowinkler', threshold=0.85, label='Name')
 
-# Modeli eğit
-deduper.train()
+# Şehir ve tarih birebir eşleşmeli
+compare.exact('City', 'City', label='City')
+compare.exact('Date', 'Date', label='Date')
 
-# Threshold belirleyerek benzer kayıtları grupla
-threshold = deduper.threshold(data_dict, recall_weight=1)
-clusters = deduper.match(data_dict, threshold)
+# Benzerlikleri hesapla
+features = compare.compute(pairs, df)
 
-# Sonuçları gör
-print("\nBenzer Kayıtlar:")
-for cluster_id, (record_ids, scores) in enumerate(clusters):
-    print(f"Grup {cluster_id + 1}:")
-    for record_id, score in zip(record_ids, scores):
-        print(f"  {data_dict[record_id]} (Benzerlik Skoru: {score:.2f})")
+# Yüksek eşleşme skorlarını al
+matches = features[features.sum(axis=1) > 1].index
+
+# Eşleşen kayıtları birleştir
+def merge_records(df, matches):
+    merged_indices = set()  # Birleştirilen indeksleri izlemek için
+
+    for record1, record2 in matches:
+        # İndekslerin veri çerçevesinde mevcut olup olmadığını kontrol et
+        if record1 not in df.index or record2 not in df.index:
+            print(f"Atlanıyor: {record1}, {record2} (İndekslerden biri mevcut değil)")
+            continue
+
+        # Daha önce birleştirilen kayıtları tekrar birleştirme
+        if record1 in merged_indices or record2 in merged_indices:
+            print(f"Atlanıyor: {record1}, {record2} (Daha önce birleştirilmiş)")
+            continue
+
+        # Record 1 ve Record 2'yi birleştir
+        df.loc[record1, 'Name'] = df.loc[record1, 'Name'] + " / " + df.loc[record2, 'Name']
+        df.loc[record1, 'Reason'] = df.loc[record1, 'Reason']  # İlk kaydın nedeni korunur
+        df.loc[record1, 'Relation with murderer'] = df.loc[record1, 'Relation with murderer']
+
+        # Record 2'yi sil
+        df.drop(record2, inplace=True)
+
+        # Birleştirilen kayıtları takip et
+        merged_indices.update([record1, record2])
+    
+    return df
+
+# Eşleşmeleri işle
+merged_df = merge_records(df, matches)
+
+# Birleştirilmiş veriyi kaydet
+output_path = "merged_df_deneme_1.csv"
+merged_df.to_csv(output_path, index=False, encoding='utf-8-sig')  # Türkçe karakter desteği için encoding eklendi
+
+print(f"Eşleşen ve birleştirilen veri, '{output_path}' dosyasına kaydedildi.")
