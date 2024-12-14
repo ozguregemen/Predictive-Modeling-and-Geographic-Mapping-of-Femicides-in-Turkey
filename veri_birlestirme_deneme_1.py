@@ -76,8 +76,9 @@ compare.numeric('Age', 'Age', method='gauss', offset=2.0, label='Age')  # Yaş t
 features = compare.compute(pairs, df)
 matches = features[features.sum(axis=1) >= 3].index
 
+import Levenshtein  # Benzerlik ölçümü için Levenshtein kütüphanesi
 
-def is_name_similar(name1, name2, threshold=0.9):
+def is_name_similar(name1, name2, threshold=0.85):
     """İsimlerin benzer olup olmadığını kontrol et (Levenshtein benzerliği ile)."""
     similarity = Levenshtein.ratio(name1, name2)
     return similarity >= threshold
@@ -89,7 +90,7 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
     def extract_last_name(name):
         """İsimden soyadı çıkar."""
         parts = name.split()
-        return parts[-1] if len(parts) > 1 else name
+        return parts[-1] if len(parts) > 1 else ""
 
     def extract_first_name(name):
         """İsimden ilk ismi çıkar."""
@@ -111,13 +112,16 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         first_name1 = extract_first_name(df.loc[record1, 'Name'])
         first_name2 = extract_first_name(df.loc[record2, 'Name'])
 
+        # İsim benzerliği kontrolü
         if not is_name_similar(first_name1, first_name2):
             logs.append(f"Skipped merge due to different first names: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
             continue
 
-        if last_name1 != last_name2:
-            logs.append(f"Skipped merge due to different last names: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
-            continue
+        # Soyad benzerliği kontrolü (daha esnek)
+        if last_name1 and last_name2:  # Her iki kayıtta da soyadı mevcutsa kontrol et
+            if not is_name_similar(last_name1, last_name2):
+                logs.append(f"Skipped merge due to different last names: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+                continue
 
         # Yaş farkı kontrolü: Sadece her iki kaydın da yaş bilgisi varsa
         if pd.notna(df.loc[record1, 'Age']) and pd.notna(df.loc[record2, 'Age']):
@@ -158,3 +162,5 @@ output_path = "merged_df_deneme_1.csv"
 merged_df.to_csv(output_path, index=False, encoding='utf-8-sig')
 print(f"Eşleşen ve birleştirilen veri, '{output_path}' dosyasına kaydedildi.")
 print(f"Birleştirilen kayıt sayısı: {len(matches)}")
+
+# r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"
