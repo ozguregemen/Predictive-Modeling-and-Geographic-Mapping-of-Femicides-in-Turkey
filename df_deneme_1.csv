@@ -1,111 +1,112 @@
-Name
-Nazmiye Koyuncu
-Hatice Gülcemal
-Deniz K.
-Aysun Yıldırım
-İsmi Bilinmiyor
-Unutulma Hakkı
-Emine D.
-Filiz Tekin
-Zehra Erdemir
-Aslı Şahin
-Didem Mengü
-Derya Tavşan
-Güllü Efe
-Ceren Özdemir
-Lisha Yu
-Durdu G.
-Ceylan O.
-Ceylan Ortayayla
-Fatma Demir
-Sevgi Polat
-Zeynep Kurt
-Zeynep K.
-Nihal Akar
-Firdus Aliyeva
-Ayşe Tuba Arslan
-Nevin Nilitaş
-Sibel Kaya
-Ebru Öztürk
-Saliha Büyükkayaoğlu
-Güleda Cankel
-Melisa Kalem
-Serpil Sarı
-Ebrü Öztürk
-Zübeyde Delen
-Rabia Yılmaz
-Halidiye El Hamit
-N.Y.
-Sultan Kütük
-Sosin Küçükgüven
-Döndü Akkeçe
-Fatma Laçin
-D.E.
-Najiha Arabzai
-Seda Ç.
-Sultan Şimşek
-Ceren Şimşek
-İrem Bahçe
-Melisa K.
-Suriye Soydaş
-Şafak Bozkurt
-Aysun Yeşil
-Seda Kurt
-Mutebar A.
-Gülperi Onur
-Fatma Efe
-Çiğdem Tokgöz
-Asena Ercan
-Güllü Yılmaz
-Belma Çınar
-Ümmühan Güllü
-Songül Önemli
-Cansu Güven
-S.N.A
-Nuran Gökalp
-Serap Turhan
-Fatma Birgül Yalçınkaya
-Fatima Karaközgil
-Özden Durak
-G.K.
-Ayşe Acar
-Alexandra Köppel
-Sebahat Türk
-Zümra İlkinci
-Işıl Aydın
-Nazlı Dere
-Gizem Vural Dik
-Huriye Helvacı
-Saime Solmaz
-Keziban Kaya
-Cevahir Çay
-Fezile Solmaz
-Emel Gaga
-Özlem Sancar Er
-Fadime B.
-Adile Güler
-Kadriye Ecim
-Sibel Köksal
-Selin Kartal
-Deniz Öngür
-Fatma Çatalbaş
-Tuğba Kaya
-Nesibe Aslan
-Mazouzi Fatiha
-Vusule Yaşar
-Gülderen Yıldırım
-Nazan Can
-Gül Efe
-Leyla B.
-Sevgi P.
-Nihal A.
-Nevin N.
-Nurgül Yılmaz
-Halidiye El Hamid
-Döndü A.
-Sultan K.
-Seda Çelik
-Muteber Akbulut
-Sude Naz Atalay
-Birgül Bilal
-Gülören Ay
+Name,Age,City,Date,Reason,Relation with murderer
+,,,,,
+Nazmiye Koyuncu,Reşit,Ankara,31/12/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Hatice Gülcemal,Reşit,Torbalı,30/12/2019,Tespit Edilemeyen,Tanımadığı Birisi
+Deniz K.,Reşit,Diyarbakır,27/12/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Aysun Yıldırım,Reşit,İstanbul,23/12/2019,Tespit Edilemeyen,Tespit Edilemeyen
+İsmi Bilinmiyor,Reşit,İstanbul,22/12/2019,Tartışma,Kocası
+Unutulma Hakkı,Reşit Değil,Diyarbakır,21/12/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Emine D.,Reşit,Mersin,18/12/2019,Tespit Edilemeyen,Kocası
+Filiz Tekin,Reşit,İzmir,15/12/2019,Bakımsız Olması,Kocası
+Zehra Erdemir,Reşit,Bayburt,13/12/2019,Tespit Edilemeyen,Tanımadığı Birisi
+Aslı Şahin,Reşit,Kocaeli,12/12/2019,Kıskançlık,Kocası
+Didem Mengü,Reşit,İstanbul,12/12/2019,Tespit Edilemeyen,Sevgilisi
+Derya Tavşan,Reşit,Adana,10/12/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Güllü Efe,Reşit,Burdur,05/12/2019,Tespit Edilemeyen,Kocası
+Ceren Özdemir,Reşit,Ordu,04/12/2019,Tespit Edilemeyen,Tanımadığı Birisi
+Lisha Yu,Reşit,İstanbul,02/12/2019,Tespit Edilemeyen,Tanımadığı\xa0Birileri
+Durdu G.,Reşit,Adana,01/12/2019,Tartışma,Oğlu
+Ceylan O.,Reşit,İzmir,01/12/2019,Tartışma,Kocası
+Ceylan Ortayayla,Reşit,İzmir,01/12/2019,Boşanma Talebi,Kocası
+Fatma Demir,Reşit,Mersin,01/12/2019,Tartışma,Kocası
+Sevgi Polat,Reşit,İzmir,26/11/2019,Tartışma,Kocası
+Zeynep Kurt,Reşit,İstanbul,25/11/2019,Tehdit,"Kocası, Tanıdığı Birisi"
+Zeynep K.,Reşit,İstanbul,25/11/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Nihal Akar,Reşit,İstanbul,24/11/2019,Hasta Olduğu İçin,Babası
+Firdus Aliyeva,Reşit,Alanya,24/11/2019,Tartışma,Tanıdığı Birisi
+Ayşe Tuba Arslan,Reşit,Eskişehir,24/11/2019,Kıskançlık,Eski Kocası
+Nevin Nilitaş,Reşit,Akhisar,20/11/2019,Tartışma,Kocası
+Sibel Kaya,Reşit,Hatay,20/11/2019,Boşanma Talebi,Kocası
+Ebru Öztürk,Reşit,Isparta,19/11/2019,Tartışma,Kardeşi
+Saliha Büyükkayaoğlu,Reşit,Kastamonu,19/11/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Güleda Cankel,Reşit,Isparta,19/11/2019,Tartışma,Sevgilisi
+Melisa Kalem,Reşit,İzmir,18/11/2019,Tartışma,Sevgilisi
+Serpil Sarı,Reşit,Osmaniye,18/11/2019,Tespit Edilemeyen,Kocası
+Ebrü Öztürk,Reşit,Isparta,17/11/2019,Tartışma,Kardeşi
+Zübeyde Delen,Reşit,İstanbul,16/11/2019,Tespit Edilemeyen,Kocası
+Rabia Yılmaz,Reşit,İstanbul,16/11/2019,Reddedilme,Tanıdığı\xa0Birisi
+Halidiye El Hamit,Re\x01şit,Konya,15/11/2019,Tartışma,Kocası
+N.Y.,Reşit,Manisa,15/11/2019,Kıskançlık,Kocası
+Sultan Kütük,Reşit,Tekirdağ,13/11/2019,Evden Kaçma,Babası
+Sosin Küçükgüven,Reşit,Bursa,13/11/2019,Tartışma,Sevgilisi
+Döndü Akkeçe,Reşit,İzmir,13/11/2019,Husumet,Akrabası
+Fatma Laçin,Reşit,Hatay,11/11/2019,Tespit Edilemeyen,Tespit Edilemeyen
+D.E.,Reşit,Sivas,10/11/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Najiha Arabzai,Reşit,İstanbul,10/11/2019,Kıskançlık,Sevgilisi
+Seda Ç.,Reşit,İzmir,10/11/2019,Tartışma,Kocası
+Sultan Şimşek,Reşit,Antalya,09/11/2019,Maddi Sıkıntı,Kocası
+Ceren Şimşek,Reşit Değil,Antalya,09/11/2019,Maddi Sıkıntı,Babası
+İrem Bahçe,Reşit Değil,Mersin,07/11/2019,Namus,Abisi
+Melisa K.,Reşit,Bilecik,06/11/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Suriye Soydaş,Reşit,Lapseki,06/11/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Şafak Bozkurt,Reşit,Ergani,05/11/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Aysun Yeşil,Reşit,Konya,05/11/2019,Tartışma,Arkadaşı
+Seda Kurt,Reşit,İstanbul,04/11/2019,Tartışma,Kocası
+Mutebar A.,Reşit,Diyarbakır,03/11/2019,Tartışma,Kocası
+Gülperi Onur,Reşit,Antalya,31/10/2019,Tespit Edilemeyen,Sevgilisi
+Fatma Efe,Reşit,Adana,30/10/2019,Tespit Edilemeyen,Tespit Edilemeyem
+Çiğdem Tokgöz,Reşit,Kayseri,30/10/2019,Ayrılma Talebi,Sevgilisi
+Asena Ercan,Reşit,Fethiye,30/10/2019,Tartışma,Sevgilisi
+Güllü Yılmaz,Reşit,Diyarbakır,28/10/2019,Tartışma,Kocası
+Belma Çınar,Reşit,Mardin,28/10/2019,Tartışma,Kocası
+Ümmühan Güllü,Reşit,Mardin,28/10/2019,Tartışma,Damadı
+Songül Önemli,Reşit,Adıyaman,26/10/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Cansu Güven,Reşit,Adıyaman,26/10/2019,Tespit Edilemeyen,Tespit Edilemeyen
+S.N.A,Reşit Değil,Afyonkarahisar,26/10/2019,Tartışma,Abisi
+Nuran Gökalp,Reşit,Çorlu,24/10/2019,Tartışma,Sevgilisi
+Serap Turhan,Reşit,İzmir,24/10/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Fatma Birgül Yalçınkaya,Reşit,Kayseri,24/10/2019,Alzheimar Hastası Olduğu İçin,Kocası
+Fatima Karaközgil,Reşit,İstanbul,23/10/2019,Para,Tanıdığı Birisi
+Özden Durak,Reşit,İstanbul,21/10/2019,Tespit Edilemeyen,Kocası
+G.K.,Reşit,Erzurum,17/10/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Ayşe Acar,Reşit,İzmit,16/10/2019,Boşanma,Eski Kocası
+Alexandra Köppel,Reşit,İstanbul,15/10/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Sebahat Türk,Reşit,Sinop,15/10/2019,Tartışma,Tanıdığı Birisi
+Zümra İlkinci,Reşit Değil,Kocaeli,15/10/2019,Tespit Edilemeyen,Babası
+Işıl Aydın,Reşit,Balıkesir,11/10/2019,Tartışma,Kocası
+Nazlı Dere,Reşit,İstanbul,09/10/2019,Para,Tespit Edilemeyen
+Gizem Vural Dik,Reşit,Kayseri,09/10/2019,Tartışma,Kocası
+Huriye Helvacı,Reşit,Afyonkarahisar,08/10/2019,Para,Tanımadığı Birisi
+Saime Solmaz,Reşit,Ağrı,08/10/2019,Kumayı Reddetme,Kocası
+Keziban Kaya,Reşit,Ağrı,08/10/2019,Annesini Korurken,Babası
+Cevahir Çay,Reşit,kayseri,07/10/2019,Reddedilme,Kocası
+Fezile Solmaz,Reşit,Ağrı,06/10/2019,Eşinin kuma getirmesini reddettiği için,Kocası
+Emel Gaga,Reşit,Çanakkale,05/10/2019,Tespit Edilemeyen,Kocası
+Özlem Sancar Er,Reşit,İstanbul,04/10/2019,Tespit Edilemeyen,Eski Kocası
+Fadime B.,Reşit,Uşak,03/10/2019,Para,Torunu
+Adile Güler,Reşit,Konya,02/10/2019,Tespit Edilemeyen,Tespit Edilemeyen
+Kadriye Ecim,Reşit,İstanbul,02/10/2019,Tartışma,Kocası
+Sibel Köksal,Reşit,Ankara,02/10/2019,Tespit Edilemeyen,Kocası
+Selin Kartal,20,Balıkesir,31/12/2019,Kaza iddiası,Tanıdığı bir erkek
+Deniz Öngür,37,Ankara,30/12/2019,Bilinmiyor,Kocası
+Fatma Çatalbaş,53,Osmaniye,30/12/2019,Bilinmiyor,Oğlu
+Tuğba Kaya,23,Osmaniye,28/12/2019,Bilinmiyor,Babası
+Nesibe Aslan,65,Kastamonu,26/12/2019,Bilinmiyor,Kocası
+Mazouzi Fatiha,52,Istanbul,22/12/2019,Namus/ töre,Dini nikahlı kocası
+Vusule Yaşar,45,Balıkesir,21/12/2019,Namus/ töre,Oğlu
+Gülderen Yıldırım,48,Istanbul,19/12/2019,Bilinmiyor,Kocası
+Nazan Can,35,Balıkesir,18/12/2019,Bilinmiyor,Erkek arkadaşı
+Gül Efe,38,Burdur,11/12/2019,Bilinmiyor,Kocası
+Leyla B.,30,Adana,02/12/2019,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı
+Sevgi P.,48,İzmir,26/11/2019,Bilinmiyor,Kocası
+Nihal A.,40,Istanbul,24/11/2019,Diğer,Babası
+Nevin N.,31,Manisa,20/11/2019,Bilinmiyor,Kocası
+Nurgül Yılmaz,45,Manisa,15/11/2019,Aldatılma şüphesi,Kocası
+Halidiye El Hamid,20,Konya,15/11/2019,Aldatılma şüphesi,Dini nikahlı kocası
+Döndü A.,40,İzmir,13/11/2019,Namus/ töre,Kocası
+Sultan K.,18,Tekirdağ,12/11/2019,Bilinmiyor,Babası
+Seda Çelik,33,İzmir,09/11/2019,Bilinmiyor,Kocası
+Muteber Akbulut,49,Diyarbakır,04/11/2019,Bilinmiyor,Kocası
+Sude Naz Atalay,12,Afyonkarahisar,26/10/2019,Bilinmiyor,Erkek kardeşi
+Birgül Bilal,32,İzmir,17/10/2019,Bilinmiyor,Eski erkek arkadaşı
+Gülören Ay,83,Samsun,08/10/2019,Maddi kaynaklı,Akrabası
