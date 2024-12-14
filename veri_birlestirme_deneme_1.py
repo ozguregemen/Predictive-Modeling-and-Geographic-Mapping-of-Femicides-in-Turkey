@@ -4,60 +4,66 @@ import pandas as pd
 import codecs
 
 # UTF-8 standardını ayarladık.
-
 try:
     sys.stdout.reconfigure(encoding='utf-8')  
 except AttributeError:
     sys.stdout = codecs.getwriter('utf-8')(sys.stdout.buffer, 'strict')
 
-# CSV dosyalarımızı import ettik.
+# listedeneme_1.csv dosyasını yükle
 try:
     csv_path_1 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\listedeneme_1.csv"
     anitsayaci_data_deneme = pd.read_csv(csv_path_1, encoding='utf-8')
-    print("Successfully loaded femicide data from CSV.")
+    print("Successfully loaded femicide data from listedeneme_1.csv.")
 except Exception as e:
-    print(f"Error loading femicide data from CSV: {e}")
+    print(f"Error loading femicide data from listedeneme_1.csv: {e}")
     sys.exit(1)
 
+# listedeneme_2.csv dosyasını yükle
 try:
     csv_path_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\listedeneme_2.csv"
     kadin_c_d_data_deneme = pd.read_csv(csv_path_2, encoding='utf-8')
-    print("Successfully loaded femicide data from CSV.")
+    print("Successfully loaded femicide data from listedeneme_2.csv.")
 except Exception as e:
-    print(f"Error loading femicide data from CSV: {e}")
+    print(f"Error loading femicide data from listedeneme_2.csv: {e}")
     sys.exit(1)
 
-# print(anitsayaci_data_deneme.tail(5))
-# print(kadin_c_d_data_deneme.tail(5))
-
-# listedeneme_1.csv dosyalarındaki süslü parantez ve kesme işaretlerini kaldıran for döngüsünü yazdık.
-
+# listedeneme_1.csv içerisindeki tüm sütunlarda temizleme yap
 for col in anitsayaci_data_deneme.columns:
-    # Sütun tipini string olarak ele al (eğer değilse)
     anitsayaci_data_deneme[col] = anitsayaci_data_deneme[col].astype(str)
-    # {None} değerlerini kaldır
     anitsayaci_data_deneme[col] = anitsayaci_data_deneme[col].str.replace('{None}', '', regex=False)
-    # Tüm satırlarda '{' ve '}' karakterlerini kaldır
     anitsayaci_data_deneme[col] = anitsayaci_data_deneme[col].str.replace("{'", "", regex=False)
     anitsayaci_data_deneme[col] = anitsayaci_data_deneme[col].str.replace("'}", "", regex=False)
-    # İsterseniz ayrıca trim uygulayabilirsiniz:
     anitsayaci_data_deneme[col] = anitsayaci_data_deneme[col].str.strip()
 
-# Boş (None temizlendikten sonra boş kalan) satırları düşür
-anitsayaci_data_deneme = anitsayaci_data_deneme[anitsayaci_data_deneme['Name'] != '']
+# listedeneme_2.csv dosyasının sütun isimlerini düzenle
+kadin_c_d_data_deneme = kadin_c_d_data_deneme.rename(columns={
+    kadin_c_d_data_deneme.columns[1]: 'Name', 
+    kadin_c_d_data_deneme.columns[2]: 'Age',
+    kadin_c_d_data_deneme.columns[3]: 'Date',
+    kadin_c_d_data_deneme.columns[4]: 'District',
+    kadin_c_d_data_deneme.columns[5]: 'City',
+    kadin_c_d_data_deneme.columns[6]: 'Relation with murderer',
+    kadin_c_d_data_deneme.columns[7]: 'Reason'
+})
 
-# listedeneme_2.csv dosyasındaki sütunların ismini güncelledik.
-df = pd.read_csv('listedeneme_2.csv')
-# print(df.columns)
-df = df.rename(columns={df.columns[1]: 'Name', df.columns[2]: 'Age',df.columns[3]: 'Date',df.columns[4]: 'District',df.columns[5]: 'City',df.columns[6]: 'Relation with murderer',df.columns[7]: 'Reason'})
-df
-# print(df.columns)
+# Ortak sütunları belirle
+common_columns = list(set(anitsayaci_data_deneme.columns).intersection(set(kadin_c_d_data_deneme.columns)))
 
-# İki dataframe'i birleştirdik.
-df_deneme_1 = pd.concat([anitsayaci_data_deneme['Name'],kadin_c_d_data_deneme['Ad Soyad']])
-# 'Name' sütununu eklemek için bir DataFrame olarak kaydediyoruz.
-df_deneme_1 = pd.DataFrame(df_deneme_1, columns=['Name'])
-#Listedeki kesişen ifadeleri kaldırdık.
-df_deneme_1 = df_deneme_1.drop_duplicates(subset=['Name'])
-# Birleştirdiğimiz dataframeleri df_deneme_1.csv dosyasına kaydettik.
-df_deneme_1.to_csv('df_deneme_1.csv', index=False) 
+# Sadece ortak sütunları kullanarak birleştirme yap
+df_deneme = pd.concat([
+    anitsayaci_data_deneme[common_columns], 
+    kadin_c_d_data_deneme[common_columns]
+], ignore_index=True)
+
+# Duplicate isimleri kaldır
+df_deneme = df_deneme.drop_duplicates(subset=['Name'])
+# Birleştirilmiş DataFrame'i kaydet
+df_deneme.to_csv('df_deneme_1.csv', index=False)
+# df_deneme_1.csv dosyasını oku
+df_deneme = pd.read_csv('df_deneme_1.csv')
+# İstenilen sütun sırasını belirle
+desired_column_order = ['Name', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer']
+# Sütun sırasını değiştir
+df_deneme = df_deneme[desired_column_order]
+# Güncellenmiş DataFrame'i tekrar kaydet
+df_deneme.to_csv('df_deneme_1.csv', index=False)
