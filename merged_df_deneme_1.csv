@@ -685,8 +685,7 @@
 {'Türkiye A.'},,{'Adana'},{'14/05/2023'},{'Tespit Edilemeyen'},{'Oğlu'}
 {'Zeynep Başaran'},,{'Muğla'},{'12/05/2023'},{'Tespit Edilemeyen'},{'Sevgilisi'}
 {'Emine Ercandoğdu'},,{'Sakarya'},{'10/05/2023'},{'Tespit Edilemeyen'},{'Sevgilisi'}
-{'Saibe Akdağ'},,{'Antalya'},{'10/05/2023'},{'Tartışma'},{'Kocası'}
-{'Saiba Akdağ'},,{'Antalya'},{'10/05/2023'},{'Tartışma'},{'Kocası'}
+{'Saiba Akdağ'} / {'Saibe Akdağ'},,{'Antalya'},{'10/05/2023'},{'Tartışma'},{'Kocası'}
 {'Saiba Akbağ'},,{'Antalya'},{'10/05/2023'},{'Tartışma'},{'Kocası'}
 {'Fincan Kaya'},,{'İstanbul'},{'10/05/2023'},{'Tespit Edilemeyen'},{'Oğlu'}
 {'Hanife Burma'},,{'İstanbul'},{'09/05/2023'},"{'Reddedilme, Tartışma'}",{'Sevgilisi'}
@@ -877,8 +876,7 @@
 {'Gazele Aktaş'},,{'Antalya'},{'12/10/2022'},"{'Boşanma, Husumet'}",{'Damadı'}
 {'Dilara Köç'},,{'Erzurum'},{'11/10/2022'},{'Tespit Edilemeyen'},{'Tespit Edliemeyen'}
 {'Duygu Bozkurtlar'},,{'Antalya'},{'10/10/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Zuhal Uğur'},,{'Ankara'},{'09/10/2022'},{'Boşanma Talebi'},{'Kocası'}
-{'Zulal Uğur'},,{'Ankara'},{'09/10/2022'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'}
+{'Zulal Uğur'} / {'Zuhal Uğur'},,{'Ankara'},{'09/10/2022'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'}
 {'Tuğçe Uğur'},,{'Ankara'},{'09/10/2022'},{'Tespit Edilemeyen'},{'Babası'}
 {'Büşra Kabataş'},,{'Kocaeli'},{'09/10/2022'},{'Kızın annesinden öç almak için'},{'Tanıdığı Birisi'}
 {'Bahtınur Karabacak'},,{'Ankara'},{'08/10/2022'},{'Boşanma Talebi'},{'Kocası'}
@@ -1508,8 +1506,7 @@
 {'Rümeysa Sena Kara'},,{'Gaziantep'},{'30/03/2021'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Rabia Ş.'},,{'Samsun'},{'29/03/2021'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Yeter Yılmaz'},,{'Tekirdağ'},{'28/03/2021'},{'Tartışma'},{'Sevgilisi'}
-{'Necla Demirbaş'},,{'Aydın'},{'28/03/2021'},{'Tespit Edilemeyen'},{'Eski Sevgilisi'}
-{'Necla Demirtaş'},,{'Aydın'},{'28/03/2021'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
+{'Necla Demirtaş'} / {'Necla Demirbaş'},,{'Aydın'},{'28/03/2021'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Sezen Ünlü'},,{'İzmir'},{'27/03/2021'},{'Ayrılma Talebi'},{'Dini Nikahlı Eşi'}
 {'Özlem Salkım'},,{'Yozgat'},{'26/03/2021'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Engin Dağlı'},,{'Gazipaşa'},{'26/03/2021'},{'Boğularak'},{'Tespit Edilemeyen'}
@@ -1748,11 +1745,10 @@
 {'Özge Sevinç'},,{'Balıkesir'},{'03/09/2020'},{'Tespit Edilemeyen'},{'Tanıdıği Birileri'}
 {'Handan Doğru'},,{'İzmir'},{'03/09/2020'},{'Boşanma Talebi'},{'Kocası'}
 {'Ceren Duman'},,{'İzmir'},{'31/08/2020'},{'Tespit Edilemeyen'},{'Tanıdığı\xa0Birileri'}
-{'Sevim Sökmensuer'},,{'İstanbul'},{'31/08/2020'},{'Tartışma'},{'Sevgilisi'}
 {'Sibel Şirin'},,{'Kütahya'},{'31/08/2020'},{'Alacak Meselesi'},{'Tanıdığı Birisi'}
 {'Meliha Kaya'},,{'Mardin'},{'31/08/2020'},{'Tespit Edilemeyen'},{'Gelininin Babası'}
 {'Dilan Toptaş'},,{'Van'},{'31/08/2020'},{'Tartışma'},{'Tanıdığı Birisi'}
-{'Sevim Sökmensürer'},,{'İstanbul'},{'31/08/2020'},{'Ayrılma Talebi'},{'Sevgilisi'}
+{'Sevim Sökmensürer'} / {'Sevim Sökmensuer'},,{'İstanbul'},{'31/08/2020'},{'Ayrılma Talebi'},{'Sevgilisi'}
 {'Kanite Akarslan'},,{'Mardin'},{'31/08/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Remziye Yoldaş'},,{'Diyarbakır'},{'29/08/2020'},{'Ayrılma Talebi'},{'Kocası'}
 {'Naime Caylan'},,{'Denizli'},{'29/08/2020'},{'Tespit Edilemeyen'},{'Eski Kocası'}
