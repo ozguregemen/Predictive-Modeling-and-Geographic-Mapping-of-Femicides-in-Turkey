@@ -877,7 +877,8 @@
 {'Gazele Aktaş'},,{'Antalya'},{'12/10/2022'},"{'Boşanma, Husumet'}",{'Damadı'}
 {'Dilara Köç'},,{'Erzurum'},{'11/10/2022'},{'Tespit Edilemeyen'},{'Tespit Edliemeyen'}
 {'Duygu Bozkurtlar'},,{'Antalya'},{'10/10/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Zulal Uğur'} / {'Zuhal Uğur'},,{'Ankara'},{'09/10/2022'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'}
+{'Zuhal Uğur'},,{'Ankara'},{'09/10/2022'},{'Boşanma Talebi'},{'Kocası'}
+{'Zulal Uğur'},,{'Ankara'},{'09/10/2022'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'}
 {'Tuğçe Uğur'},,{'Ankara'},{'09/10/2022'},{'Tespit Edilemeyen'},{'Babası'}
 {'Büşra Kabataş'},,{'Kocaeli'},{'09/10/2022'},{'Kızın annesinden öç almak için'},{'Tanıdığı Birisi'}
 {'Bahtınur Karabacak'},,{'Ankara'},{'08/10/2022'},{'Boşanma Talebi'},{'Kocası'}
@@ -1042,7 +1043,8 @@
 {'Nevriye Şeker'},,{'Düzce'},{'27/05/2022'},{'Tartışma'},{'Kocası'}
 {'T.N.'},,{'Alanya'},{'25/05/2022'},{'Tespit Edilemeyen'},{'Babası'}
 {'Gol Bibi Sultanı'},,{'İstanbul'},{'25/05/2022'},{'Tartışma'},{'Kocası'}
-{'Merveh Sultanı'} / {'Meryem Sultanı'},,{'İstanbul'},{'25/05/2022'},{'Tespit Edilemeyen'},{'Babası'}
+{'Meryem Sultanı'},,{'İstanbul'},{'25/05/2022'},{'Tespit Edilemeyen'},{'Babası'}
+{'Merveh Sultanı'},,{'İstanbul'},{'25/05/2022'},{'Tespit Edilemeyen'},{'Babası'}
 {'Rabia Yaman'},,{'İstanbul'},{'24/05/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Cemre Bilmez'},,{'İstanbul'},{'24/05/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Pınar Kızıl'},,{'Iğdır'},{'23/05/2022'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'}
@@ -2346,8 +2348,7 @@
 {'Kübra Aşkın'},,{'Mersin'},{'15/02/2019'},{'Tartışma'},{'Eski Kocası'}
 {'Alev Yıldırım'},,{'Tokat'},{'13/02/2019'},{'Reddedilme'},{'Eski Kocası'}
 {'İ.E.K'},,{'Adana'},{'12/02/2019'},{'Tespit Edilemeyen'},{'Abisi'}
-{'Fatma Sezgin'},,{'Çorum'},{'12/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Fatma Dibes Sezgin'},,{'Çorum'},{'12/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
+{'Fatma Dibes Sezgin'} / {'Fatma Sezgin'},,{'Çorum'},{'12/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Sibel Gökbulut'},,{'Kırıkkale'},{'12/02/2019'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'}
 {'Rabia K.'},,{'İstanbul'},{'11/02/2019'},{'Kıskançlık'},{'Sevgilisi'}
 {'Feride Ercan'},,{'Ankara'},{'11/02/2019'},{'Hayatına Dair Karar Alma'},{'Sevgilsi'}
@@ -5167,7 +5168,8 @@ Pakize Kurt,62.0,Mersin,03/09/2018,Bilinmiyor,Tanıdığı bir erkek
 Gülşen Eken Bulut,58.0,Antalya,27/08/2018,Bilinmiyor,Oğlu
 Sevim Taşdemir,30.0,Muş,27/08/2018,Bilinmiyor,Kocası
 Hasret Soylu,86.0,Kahramanmaraş,26/08/2018,Bilinmiyor,Oğlu
-Işıl Kaya / Vesile Kaya,18.0,Adıyaman,25/08/2018,Bilinmiyor,Babası
+Vesile Kaya,20.0,Adıyaman,25/08/2018,Bilinmiyor,Babası
+Işıl Kaya,18.0,Adıyaman,25/08/2018,Bilinmiyor,Babası
 Elif Eker,58.0,Çorum,25/08/2018,Bilinmiyor,Kocası
 Nazıra Babajonava,52.0,Istanbul,24/08/2018,Gündelik hayata dair,Erkek arkadaşı
 Mine İ.,19.0,Gaziantep,24/08/2018,Kaza iddiası,Kocası
@@ -5312,7 +5314,8 @@ Halime Sadat,38.0,Sivas,21/01/2018,Bilinmiyor,Kocası
 Fatma Beygözlü,60.0,Kahramanmaraş,10/01/2018,Bilinmiyor,Oğlu
 Zeynep Fedekar,79.0,Bilecik,07/01/2018,Bilinmiyor,Kocası
 Mediha Akdağ,50.0,Aksaray,06/01/2018,Namus/ töre,Kocası
-Miray Hira Yardım / Elif Mina Yardım,2.0,Istanbul,03/01/2018,Bilinmiyor,Babası
+Elif Mina Yardım,4.0,Istanbul,03/01/2018,Bilinmiyor,Babası
+Miray Hira Yardım,2.0,Istanbul,03/01/2018,Bilinmiyor,Babası
 Ceyda Aycan,18.0,Karaman,02/01/2018,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı
 Ayten Keklik,17.0,Burdur,31/12/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı
 Buket Şişek,18.0,Istanbul,31/12/2017,Bilinmiyor,Erkek arkadaşı
@@ -5580,7 +5583,8 @@ Aysun Bozcan,32.0,Kocaeli,16/01/2017,Dolaylı,Akrabası
 Bediha Uysal,35.0,Antalya,13/01/2017,Bilinmiyor,Tanıdığı bir erkek
 Aygün Yönyül,38.0,Balıkesir,12/01/2017,Kadının ayrılma/ boşanma isteği,Kocası
 Zehra Ragıpoğlu,75.0,Trabzon,05/01/2017,Maddi kaynaklı,Oğlu
-Asuman Ragıpoğlu / Elmas Ragıpoğlu,48.0,Trabzon,05/01/2017,Maddi kaynaklı,Erkek kardeşi
+Elmas Ragıpoğlu,50.0,Trabzon,05/01/2017,Maddi kaynaklı,Erkek kardeşi
+Asuman Ragıpoğlu,48.0,Trabzon,05/01/2017,Maddi kaynaklı,Erkek kardeşi
 Ronava Kalorx,23.0,Konya,05/01/2017,Bilinmiyor,Tanıdığı bir erkek
 İlknur Hare,22.0,Istanbul,05/01/2017,Bilinmiyor,Kocası
 Neriman Yıldız,47.0,Balıkesir,03/01/2017,Aldatılma şüphesi,Kocası
@@ -5768,7 +5772,8 @@ Tansu Tenay Çakı,18.0,Trabzon,15/03/2016,Bilinmiyor,Babası
 Sebahat Özdemir,21.0,Uşak,12/03/2016,Bilinmiyor,Kocası
 Ayşe Şöhmelioğlu,31.0,Gaziantep,09/03/2016,Bilinmiyor,Erkek kardeşi
 Nermin Akçay,47.0,İzmir,08/03/2016,Maddi kaynaklı,Erkek arkadaşı
-Hediye Durmaz / Şükran Durmaz,16.0,Hakkâri,08/03/2016,Dolaylı,Akrabası
+Şükran Durmaz,18.0,Hakkâri,08/03/2016,Dolaylı,Akrabası
+Hediye Durmaz,16.0,Hakkâri,08/03/2016,Dolaylı,Akrabası
 Arjin Kızıltaş,5.0,Hakkâri,08/03/2016,Dolaylı,Babası
 Fatma Karaciğa,31.0,Şanlıurfa,08/03/2016,Bilinmiyor,Üvey oğlu
 Müzeyyen Neşeli,55.0,İzmir,07/03/2016,Kadının ayrılma/ boşanma isteği,Kocası
@@ -5911,7 +5916,8 @@ Derya Erdoğan,25.0,Adana,14/09/2015,Namus/ töre,Erkek kardeşi
 Ayşe Yazıcı,37.0,Istanbul,14/09/2015,Erkeğin reddedilmesi,Eski kocası
 Leyla Ad,40.0,Istanbul,14/09/2015,Dolaylı,Tanıdığı bir erkek
 Diya Hudra,32.0,Bursa,11/09/2015,Kıskançlık,Dini nikahlı kocası
-Ayşe Teke / Nezahat Teke,52.0,Düzce,08/09/2015,Diğer,Tanıdığı bir erkek
+Nezahat Teke,51.0,Düzce,08/09/2015,Diğer,Tanıdığı bir erkek
+Ayşe Teke,52.0,Düzce,08/09/2015,Diğer,Tanıdığı bir erkek
 Gülden Çobanoğlu,31.0,İzmir,08/09/2015,Erkeğin reddedilmesi,Eski kocası
 Birgül Taş,39.0,Konya,07/09/2015,Diğer,Üvey oğlu
 Safiye Demir,33.0,Antalya,07/09/2015,Erkeğin barışma isteğinin reddedilmesi,Eski kocası
@@ -6250,7 +6256,8 @@ Ferinaz Polat,30.0,Erzurum,28/05/2014,Diğer,Kocası
 Burcu Akyol Çapar,22.0,Manisa,27/05/2014,Bilinmiyor,Kocası
 Dilber Kılıç,37.0,Istanbul,24/05/2014,Kadının ayrılma/ boşanma isteği,Kocası
 Melek Çapan,45.0,Istanbul,22/05/2014,Bilinmiyor,Dini nikahlı kocası
-Seda Çapan / Eda Çapan,17.0,Istanbul,22/05/2014,Bilinmiyor,Üvey babası
+Eda Çapan,17.0,Istanbul,22/05/2014,Bilinmiyor,Üvey babası
+Seda Çapan,17.0,Istanbul,22/05/2014,Bilinmiyor,Üvey babası
 Cennet Günana,24.0,Çorum,20/05/2014,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı
 Sumru Müftüoğlu,63.0,Osmaniye,17/05/2014,Bilinmiyor,Kocası
 Dilek Aypar,23.0,Istanbul,13/05/2014,Bilinmiyor,Erkek arkadaşı
@@ -6387,7 +6394,8 @@ Fatma Demir,28.0,Elazığ,14/11/2013,Erkeğin barışma isteğinin reddedilmesi,
 Metanet Bağoğlu,45.0,Kırıkkale,12/11/2013,Maddi kaynaklı,Kocası
 Zeynep Taş,25.0,Diyarbakır,06/11/2013,Gündelik hayata dair,Akrabası
 Gülizar Özbir,54.0,Istanbul,06/11/2013,Diğer,Dini nikahlı kocası
-Rojda Özbir / Dilen Özbir,18.0,Istanbul,06/11/2013,Diğer,Babası
+Dilen Özbir,20.0,Istanbul,06/11/2013,Diğer,Babası
+Rojda Özbir,18.0,Istanbul,06/11/2013,Diğer,Babası
 Leyla Berk,39.0,Kayseri,05/11/2013,Bilinmiyor,Eski kocası
 Dürdane Ergül,46.0,Ankara,04/11/2013,Kadının ayrılma/ boşanma isteği,Kocası
 Emine Biçer,39.0,Ankara,31/10/2013,Kaza iddiası,Erkek arkadaşı
@@ -6570,7 +6578,8 @@ Aslı Yıldırım,34.0,Mersin,10/11/2012,Bilinmiyor,Eski kocası
 Aslıhan Sekendiz,31.0,Istanbul,06/11/2012,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı
 Sacide Sargık,38.0,Istanbul,04/11/2012,Aldatılma şüphesi,Kocası
 Suzan Sargık,18.0,Istanbul,04/11/2012,Bilinmiyor,Babası
-Gülcan Sargık / Sevda Sargık,14.0,Istanbul,04/11/2012,Bilinmiyor,Babası
+Sevda Sargık,15.0,Istanbul,04/11/2012,Bilinmiyor,Babası
+Gülcan Sargık,14.0,Istanbul,04/11/2012,Bilinmiyor,Babası
 Nuran K.,43.0,Yozgat,03/11/2012,Diğer,Babası
 Leyla Kalkan,32.0,Malatya,28/10/2012,Maddi kaynaklı,Tanıdığı bir erkek
 Beyza Ziyan,17.0,Osmaniye,27/10/2012,Kıskançlık,Erkek arkadaşı
@@ -6706,7 +6715,8 @@ Vezne Yalçınkaya,46.0,Manisa,10/02/2012,Kaza iddiası,Kocası
 Hatice Karaca,25.0,Uşak,05/02/2012,Bilinmiyor,Kocası
 Özge Tingir,18.0,Aydın,05/02/2012,Aldatılma şüphesi,Kocası
 Songül Sert,33.0,Diyarbakır,03/02/2012,Bilinmiyor,Kocası
-Helin Şayan Sert / Havin Besta Sert,2.0,Diyarbakır,03/02/2012,Bilinmiyor,Babası
+Havin Besta Sert,2.0,Diyarbakır,03/02/2012,Bilinmiyor,Babası
+Helin Şayan Sert,2.0,Diyarbakır,03/02/2012,Bilinmiyor,Babası
 Neslihan Polatbilek,29.0,Gaziantep,03/02/2012,Bilinmiyor,Tanıdığı bir erkek
 Öznur Delibaş,23.0,Istanbul,28/01/2012,Bilinmiyor,Kocası
 Türkan Sevinç,33.0,Çanakkale,21/01/2012,Bilinmiyor,Kocası
@@ -6870,7 +6880,8 @@ Pelda Ekenek,22.0,Mardin,09/05/2011,Bilinmiyor,Kocası
 Nebahat Karakaya,15.0,Elazığ,07/05/2011,Erkeğin reddedilmesi,Akrabası
 Gül Aksoy,34.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
 Melisa Aksoy,14.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
-Kader Aksoy / Melike Aksoy,8.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
+Melike Aksoy,8.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
+Kader Aksoy,8.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek
 Vesile Tekin,39.0,Aydın,04/05/2011,Erkeğin reddedilmesi,Tanıdığı bir erkek
 Zeynep Yılmaz,31.0,Istanbul,27/04/2011,Diğer,Eski erkek arkadaşı
 Ayfer Yeni,39.0,Antalya,25/04/2011,Erkeğin barışma isteğinin reddedilmesi,Eski kocası
@@ -6923,8 +6934,9 @@ Ayla Yıldırım,21.0,Kayseri,12/02/2011,Kıskançlık,Kocası
 Arzu Yıldırım,33.0,Istanbul,10/02/2011,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası
 Sakine Akkuş,25.0,Istanbul,08/02/2011,Kadının ayrılma/ boşanma isteği,Kocası
 Sebahat Uçak,50.0,Bartın,08/02/2011,Bilinmiyor,Tanıdığı bir erkek
+Münevver Kırmızı,45.0,Zonguldak,07/02/2011,Bilinmiyor,Tanıdığı bir erkek
 Songül Elçi,50.0,Tekirdağ,07/02/2011,Kıskançlık,Eski kocası
-Gülhan Kırmızı / Münevver Kırmızı,43.0,Zonguldak,07/02/2011,Bilinmiyor,Tanıdığı bir erkek
+Gülhan Kırmızı,43.0,Zonguldak,07/02/2011,Bilinmiyor,Tanıdığı bir erkek
 Remziye Çakmak,42.0,Şanlıurfa,05/02/2011,Kadının ayrılma/ boşanma isteği,Kocası
 Telli Divanoğlu,34.0,Nevşehir,04/02/2011,Diğer,Eski erkek arkadaşı
 Gülnaz Karaca,66.0,Nevşehir,04/02/2011,Bilinmiyor,Akrabası
@@ -6965,7 +6977,8 @@ Emine Ö.,9.0,İzmir,02/12/2010,Gündelik hayata dair,Babası
 Julia C.,35.0,Aydın,29/11/2010,Bilinmiyor,Kocası
 Betül Zınk,32.0,Mersin,24/11/2010,Erkeğin barışma isteğinin reddedilmesi,Eski kocası
 Nergis Karataş,18.0,İzmir,22/11/2010,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı
-Ayşe Kılıç / Sevgi Kılıç,21.0,Gaziantep,18/11/2010,Namus/ töre,Babası
+Sevgi Kılıç,20.0,Gaziantep,18/11/2010,Namus/ töre,Babası
+Ayşe Kılıç,21.0,Gaziantep,18/11/2010,Namus/ töre,Babası
 Emine Antep,39.0,Sakarya,15/11/2010,Kıskançlık,Kocası
 Leyla Algan,28.0,Bursa,15/11/2010,Diğer,Erkek arkadaşı
 Saniye Tekdemir,73.0,Kayseri,13/11/2010,Hırsızlık,Akrabası
