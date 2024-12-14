@@ -104,7 +104,7 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         # Yaş farkı kontrolü: Sadece her iki kaydın da yaş bilgisi varsa
         if pd.notna(df.loc[record1, 'Age']) and pd.notna(df.loc[record2, 'Age']):
             age_diff = abs(df.loc[record1, 'Age'] - df.loc[record2, 'Age'])
-            if age_diff > 5:
+            if age_diff > 3:
                 logs.append(f"Skipped merge due to large age difference: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
                 continue
 
