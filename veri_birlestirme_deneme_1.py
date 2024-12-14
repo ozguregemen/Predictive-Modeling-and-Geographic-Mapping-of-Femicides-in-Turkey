@@ -67,7 +67,7 @@ pairs = indexer.index(df)
 
 # Eşleşme ölçütlerini tanımlama
 compare = recordlinkage.Compare()
-compare.string('Name', 'Name', method='jarowinkler', threshold=0.9, label='Name')
+compare.string('Name', 'Name', method='jarowinkler', threshold=0.95, label='Name')
 compare.exact('City', 'City', label='City')
 compare.exact('Date', 'Date', label='Date')
 compare.numeric('Age', 'Age', method='gauss', offset=2.0, label='Age')  # Yaş toleransı
