@@ -1,50 +1,72 @@
 Processing pair: 37 ({'Güldane Gerçek'}) and 36 ({'Şenay Gerçek'})
+Columns mismatch details for 37 and 36: Name=0.71, City=1.00, Date=1.00, Reason=0.56
 Processing pair: 38 ({'Gaye Gerçek'}) and 36 ({'Şenay Gerçek'})
+Columns mismatch details for 38 and 36: Name=0.84, City=1.00, Date=1.00, Reason=0.56
 Processing pair: 38 ({'Gaye Gerçek'}) and 37 ({'Güldane Gerçek'})
 Processing pair: 58 ({'N.Ç.'}) and 28 ({'A.C.'})
+Columns mismatch details for 58 and 28: Name=0.75, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 61 ({'Güler Muslu'}) and 60 ({'Gülcan Usal'})
 Processing pair: 63 ({'Edanur Demir'}) and 62 ({'Emine Demir'})
+Columns mismatch details for 63 and 62: Name=0.77, City=1.00, Date=1.00, Reason=0.42
 Processing pair: 64 ({'Medine Demir'}) and 62 ({'Emine Demir'})
+Columns mismatch details for 64 and 62: Name=0.84, City=1.00, Date=1.00, Reason=0.42
 Processing pair: 65 ({'Azra Demir'}) and 63 ({'Edanur Demir'})
-Processing pair: 66 ({'Gülcan U.'}) and 60 ({'Gülcan Usal'})
+Columns mismatch details for 65 and 63: Name=0.73, City=1.00, Date=1.00, Reason=1.00
+Skipped: One of the records (66, 60) already merged.
 Processing pair: 72 ({'Ayşenur Halil'}) and 19 ({'Ayşe Koçak'})
+Columns mismatch details for 72 and 19: Name=0.65, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 111 ({'Maıa A.'}) and 110 ({'Maia A'})
 Processing pair: 130 ({'Ceylin Şimşek'}) and 128 ({'Cemre Şİmşek'})
 Skipped: One of the records (130, 129) already merged.
 Processing pair: 132 ({'Derya Demir'}) and 87 ({'Devrim Emir'})
+Columns mismatch details for 132 and 87: Name=0.73, City=1.00, Date=0.86, Reason=0.36
 Processing pair: 208 ({'Serap Doğan'}) and 198 ({'Semiha Koca'})
+Columns mismatch details for 208 and 198: Name=0.67, City=1.00, Date=0.93, Reason=0.33
 Processing pair: 231 ({'Sevim Duman'}) and 211 ({'Sevilay Yılmaz'})
 Processing pair: 235 ({'Zemzem Özdemir'}) and 233 ({'Zeynep Özdemir'})
+Columns mismatch details for 235 and 233: Name=0.83, City=1.00, Date=1.00, Reason=0.45
 Processing pair: 277 ({'Asya C.'}) and 275 ({'Asya Can'})
 Processing pair: 298 ({'Serap Yıldız'}) and 271 ({'Selin Yalın'})
-Processing pair: 331 ({'Sevilay Karlı'}) and 271 ({'Selin Yalın'})
+Skipped: One of the records (331, 271) already merged.
 Processing pair: 332 ({'Emine Ülkü Araz'}) and 297 ({'Emine Öztürk'})
 Processing pair: 347 ({'Sebahat G.'}) and 164 ({'Saliha K.'})
 Processing pair: 374 ({'Fahriye Kaya'}) and 318 ({'Feray Balkan'})
+Columns mismatch details for 374 and 318: Name=0.62, City=1.00, Date=0.86, Reason=0.39
 Processing pair: 388 ({'Serap Biçer'}) and 291 ({'Selma Çiftçi'})
+Columns mismatch details for 388 and 291: Name=0.65, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 390 ({'Meleknur Özgener'}) and 383 ({'Melek Nur Özgener'})
 Processing pair: 404 ({'Gözde Karamus'}) and 403 ({'Gözde Karamuş'})
 Processing pair: 409 ({'Burcu Ayda'}) and 405 ({'Burcu Erdanlı'})
 Processing pair: 468 ({'Beyza Nur Kaya'}) and 464 ({'Beyzanur Kaya'})
 Processing pair: 497 ({'Sehliye Ö.'}) and 495 ({'Sehliye Özel'})
 Processing pair: 511 ({'Damla Dakım'}) and 505 ({'Damla Dakın'})
+Columns mismatch details for 511 and 505: Name=0.93, City=1.00, Date=0.93, Reason=0.52
 Processing pair: 516 ({'Emine Yüsel'}) and 514 ({'Emine Başbuğ'})
 Processing pair: 596 ({'Fatma Aktaş'}) and 494 ({'Fatma Özer'})
-Processing pair: 596 ({'Fatma Aktaş'}) and 558 ({'Fatma Duygu Özkan'})
+Skipped: One of the records (596, 558) already merged.
 Processing pair: 600 ({'Nazlı Şahin'}) and 571 ({'Nazlı Duman'})
+Columns mismatch details for 600 and 571: Name=0.80, City=1.00, Date=0.86, Reason=0.37
 Processing pair: 601 ({'Salime Şahin'}) and 172 ({'Safiye Bıçak'})
+Columns mismatch details for 601 and 172: Name=0.62, City=1.00, Date=0.86, Reason=0.38
 Processing pair: 609 ({'Döndü Satılmış Ünal'}) and 608 ({'Döndü Ünal'})
 Processing pair: 617 ({'Sevinç Akdoğan'}) and 488 ({'Sezen Alkan'})
+Columns mismatch details for 617 and 488: Name=0.73, City=1.00, Date=0.93, Reason=0.42
 Processing pair: 621 ({'Zeliha Yağmur'}) and 618 ({'Zeliha Y.'})
 Processing pair: 632 ({'Laçin Geldiyazova'}) and 631 ({'Leyla Geldiyazova'})
 Processing pair: 639 ({'Zakine Doğan'}) and 617 ({'Sevinç Akdoğan'})
+Columns mismatch details for 639 and 617: Name=0.65, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 641 ({'Bilge Köse'}) and 634 ({'Bilge Kaya'})
 Processing pair: 652 ({'Semiha K.'}) and 651 ({'Semiha Karaman'})
 Processing pair: 661 ({'Nazlı A.'}) and 264 ({'N.A.'})
+Columns mismatch details for 661 and 264: Name=0.70, City=1.00, Date=0.86, Reason=0.43
 Processing pair: 661 ({'Nazlı A.'}) and 600 ({'Nazlı Şahin'})
+Columns mismatch details for 661 and 600: Name=0.74, City=1.00, Date=0.86, Reason=0.60
 Processing pair: 663 ({'Semiha Bağ'}) and 331 ({'Sevilay Karlı'})
+Columns mismatch details for 663 and 331: Name=0.65, City=1.00, Date=0.86, Reason=0.35
 Processing pair: 663 ({'Semiha Bağ'}) and 601 ({'Salime Şahin'})
+Columns mismatch details for 663 and 601: Name=0.53, City=1.00, Date=0.86, Reason=0.57
 Processing pair: 673 ({'Ceylan Sümer'}) and 213 ({'Ceylan Demir'})
+Columns mismatch details for 673 and 213: Name=0.81, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 677 ({'Nisanur Ö.'}) and 672 ({'Nisa Nur Ö.'})
 Processing pair: 687 ({'Saiba Akdağ'}) and 686 ({'Saibe Akdağ'})
 Skipped: One of the records (688, 686) already merged.
@@ -55,67 +77,89 @@ Processing pair: 700 ({'İnayet Hellah'}) and 237 ({'İnaye Hellak'})
 Processing pair: 701 ({'Fatma S.'}) and 692 ({'Fatma Sevinç'})
 Processing pair: 727 ({'Remziye Fırat'}) and 726 ({'Zeynep Fırat'})
 Processing pair: 732 ({'Sultan Sarıboğa'}) and 626 ({'Sultan Erdoğan'})
+Columns mismatch details for 732 and 626: Name=0.81, City=1.00, Date=0.86, Reason=0.59
 Processing pair: 786 ({'Mine A.'}) and 683 ({'Türkiye A.'})
 Processing pair: 788 ({'Aynur Ahnas'}) and 783 ({'Ayşenur Akkurt'})
+Columns mismatch details for 788 and 783: Name=0.67, City=1.00, Date=0.93, Reason=0.42
 Processing pair: 791 ({'Dilara Gültay'}) and 697 ({'Dilek Kayacan'})
 Processing pair: 792 ({'Cansu Demirel'}) and 764 ({'Canan Semiz'})
+Columns mismatch details for 792 and 764: Name=0.69, City=1.00, Date=0.93, Reason=0.32
 Processing pair: 807 ({'Merve El Ahmed'}) and 806 ({'Kevser El Ahmed'})
 Processing pair: 837 ({'Özlem Cangöz'}) and 829 ({'Özlem Eryakşi'})
 Processing pair: 863 ({'Müzeyyen Tekayak'}) and 833 ({'Müzeyyen T.'})
 Processing pair: 868 ({'Nursel Bircan'}) and 838 ({'Nurten Karabulut'})
 Processing pair: 879 ({'Zulal Uğur'}) and 878 ({'Zuhal Uğur'})
 Processing pair: 895 ({'Hava Sayan'}) and 300 ({'Hüsna Falay'})
+Columns mismatch details for 895 and 300: Name=0.62, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 899 ({'Havva Sayan'}) and 895 ({'Hava Sayan'})
 Processing pair: 907 ({'Buse İlgin'}) and 278 ({'Buse Ateş Suna'})
 Processing pair: 919 ({'Arzu Elen'}) and 917 ({'Arzı Elen'})
 Processing pair: 922 ({'Şermin Sarı'}) and 707 ({'Şerife Yıldız'})
+Columns mismatch details for 922 and 707: Name=0.62, City=1.00, Date=0.86, Reason=0.33
 Processing pair: 926 ({'Derya Karaaslan'}) and 925 ({'Leyla Karaaslan'})
 Processing pair: 928 ({'Şerife Karaaslan'}) and 927 ({'Melek Karaaslan'})
 Processing pair: 944 ({'Ezgi Özarslan Zerkin'}) and 943 ({'Ezgi Zerkin'})
 Processing pair: 960 ({'Yasemin Demir'}) and 335 ({'Yasemin Ünlü'})
+Columns mismatch details for 960 and 335: Name=0.73, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 984 ({'Nuray Orak'}) and 980 ({'Nurten Orak'})
 Processing pair: 985 ({'Esra Orak'}) and 981 ({'Esra Yamak'})
-Processing pair: 985 ({'Esra Orak'}) and 984 ({'Nuray Orak'})
+Skipped: One of the records (985, 984) already merged.
 Processing pair: 986 ({'Döne Türkmen'}) and 961 ({'Derya Tekin'})
+Columns mismatch details for 986 and 961: Name=0.65, City=1.00, Date=0.86, Reason=0.38
 Processing pair: 991 ({'Şengül Kaya'}) and 622 ({'Şengül Keleş'})
+Columns mismatch details for 991 and 622: Name=0.77, City=1.00, Date=0.86, Reason=0.38
 Processing pair: 1000 ({'Nazlı Evra Öztürk'}) and 998 ({'Nazlı Erva Öztürk'})
 Processing pair: 1001 ({'Rabia Aydınlı'}) and 999 ({'Rabia Yılmaz'})
+Columns mismatch details for 1001 and 999: Name=0.73, City=1.00, Date=0.93, Reason=0.38
 Processing pair: 1010 ({'Duru Sıla Alpay'}) and 638 ({'Dudu Yılmaz'})
+Columns mismatch details for 1010 and 638: Name=0.65, City=1.00, Date=0.93, Reason=0.54
 Processing pair: 1033 ({'Ezgi Taşkıran'}) and 1032 ({'Ezgi Taşıran'})
 Processing pair: 1045 ({'Merveh Sultanı'}) and 1044 ({'Meryem Sultanı'})
 Processing pair: 1061 ({'Sinem Sökmen'}) and 1059 ({'Sinem Sönmez'})
 Processing pair: 1068 ({'Sema Kılıç'}) and 663 ({'Semiha Bağ'})
+Columns mismatch details for 1068 and 663: Name=0.64, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 1069 ({'Selma Kılıç'}) and 1068 ({'Sema Kılıç'})
 Processing pair: 1073 ({'Nayime Dağ'}) and 1072 ({'Garibe Dağ'})
 Processing pair: 1084 ({'Sema Tokat'}) and 924 ({'Sevtap Akbacı'})
 Processing pair: 1087 ({'Mihriban Altürk'}) and 1082 ({'Berivan Altürk'})
-Processing pair: 1095 ({'Ceylan Kılıç'}) and 1068 ({'Sema Kılıç'})
-Processing pair: 1095 ({'Ceylan Kılıç'}) and 1069 ({'Selma Kılıç'})
+Skipped: One of the records (1095, 1068) already merged.
+Skipped: One of the records (1095, 1069) already merged.
 Processing pair: 1131 ({'Kader Gökçe'}) and 1125 ({'Kader Aktaş'})
+Columns mismatch details for 1131 and 1125: Name=0.73, City=1.00, Date=0.93, Reason=0.42
 Processing pair: 1161 ({'Naime Gün'}) and 1160 ({'Hüda Gün'})
+Columns mismatch details for 1161 and 1160: Name=0.72, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 1223 ({'Ümmügülsüm Bilgiç'}) and 1220 ({'Gülsüm Bilgiç'})
 Processing pair: 1287 ({'Huriye Şentürk'}) and 452 ({'Nuriye Öztürk'})
+Columns mismatch details for 1287 and 452: Name=0.80, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 1288 ({'Sevda Şentürk'}) and 1287 ({'Huriye Şentürk'})
+Columns mismatch details for 1288 and 1287: Name=0.74, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 1304 ({'Esra Yıldız'}) and 1295 ({'Esra Malgır'})
 Processing pair: 1309 ({'Hülya Şimşek'}) and 1219 ({'Hülya Alaca'})
+Columns mismatch details for 1309 and 1219: Name=0.65, City=1.00, Date=0.86, Reason=0.28
 Processing pair: 1316 ({'Ayşe Aksu'}) and 1306 ({'Ayat Adsız'})
+Columns mismatch details for 1316 and 1306: Name=0.67, City=1.00, Date=0.86, Reason=0.61
 Processing pair: 1319 ({'Aleyna Mert'}) and 1318 ({'Aynur Mert'})
+Columns mismatch details for 1319 and 1318: Name=0.83, City=1.00, Date=1.00, Reason=0.42
 Processing pair: 1326 ({'Tuğba Dursun'}) and 1325 ({'Tuğba D.'})
 Processing pair: 1335 ({'Fatıma Ayderi'}) and 499 ({'Fatoş Çetin'})
+Columns mismatch details for 1335 and 499: Name=0.62, City=1.00, Date=0.86, Reason=0.57
 Processing pair: 1335 ({'Fatıma Ayderi'}) and 906 ({'Fatma Zehra Koyun'})
+Columns mismatch details for 1335 and 906: Name=0.63, City=1.00, Date=0.86, Reason=0.38
 Processing pair: 1355 ({'Hiranur Göktaş'}) and 1354 ({'Yaren Göktaş'})
 Processing pair: 1367 ({'Zekkiye Hossini'}) and 1366 ({'Zekiye Hossini'})
 Processing pair: 1370 ({'Fatma İnan'}) and 95 ({'Fadimana Ok'})
-Processing pair: 1370 ({'Fatma İnan'}) and 558 ({'Fatma Duygu Özkan'})
-Processing pair: 1370 ({'Fatma İnan'}) and 1335 ({'Fatıma Ayderi'})
+Skipped: One of the records (1370, 558) already merged.
+Skipped: One of the records (1370, 1335) already merged.
 Processing pair: 1373 ({'İkranur Türksoy'}) and 1371 ({'İkra Nur Gürsoy'})
+Columns mismatch details for 1373 and 1371: Name=0.84, City=1.00, Date=0.93, Reason=0.42
 Processing pair: 1385 ({'Gülizar Kılınç'}) and 1384 ({'Gülcan Kılınç'})
+Columns mismatch details for 1385 and 1384: Name=0.86, City=1.00, Date=1.00, Reason=0.35
 Processing pair: 1386 ({'Baran Hasan Rasho'}) and 1381 ({'Baran Hesen Rasho'})
 Processing pair: 1410 ({'Hatun Aksoy'}) and 1409 ({'Hatun Güneş'})
-Processing pair: 1411 ({'Fatma Akdeniz'}) and 596 ({'Fatma Aktaş'})
+Skipped: One of the records (1411, 596) already merged.
 Processing pair: 1411 ({'Fatma Akdeniz'}) and 1335 ({'Fatıma Ayderi'})
-Processing pair: 1411 ({'Fatma Akdeniz'}) and 1370 ({'Fatma İnan'})
-Processing pair: 1411 ({'Fatma Akdeniz'}) and 1398 ({'Fatma Keke'})
+Skipped: One of the records (1411, 1370) already merged.
+Skipped: One of the records (1411, 1398) already merged.
 Skipped: One of the records (1454, 1325) already merged.
 Skipped: One of the records (1454, 1326) already merged.
 Processing pair: 1471 ({'Emel D.'}) and 1470 ({'Emel Demirtaş'})
@@ -127,13 +171,15 @@ Processing pair: 1511 ({'Necla Demirtaş'}) and 1510 ({'Necla Demirbaş'})
 Processing pair: 1516 ({'Ayşe Ekici'}) and 1480 ({'Ayşe Cenikli'})
 Processing pair: 1529 ({'Serpil Palalı'}) and 1528 ({'Serap T.'})
 Processing pair: 1545 ({'Mira Güneş'}) and 1543 ({'Miraş Güneş'})
+Columns mismatch details for 1545 and 1543: Name=0.97, City=1.00, Date=0.93, Reason=0.42
 Processing pair: 1547 ({'Fatma Kovan'}) and 1132 ({'Fatma Çetin'})
 Processing pair: 1557 ({'Güler Kaya'}) and 1556 ({'Gülsüm Berk'})
 Processing pair: 1565 ({'Meral Şen'}) and 1545 ({'Mira Güneş'})
-Processing pair: 1566 ({'Aygül Çakan'}) and 275 ({'Asya Can'})
+Columns mismatch details for 1565 and 1545: Name=0.67, City=1.00, Date=0.86, Reason=0.42
+Skipped: One of the records (1566, 275) already merged.
 Processing pair: 1574 ({'Hacer Çetin'}) and 1324 ({'Hatice Senem'})
 Processing pair: 1581 ({'Saime Ü.'}) and 412 ({'Fazile Ç.'})
-Processing pair: 1581 ({'Saime Ü.'}) and 1528 ({'Serap T.'})
+Skipped: One of the records (1581, 1528) already merged.
 Processing pair: 1602 ({'Hatice Bodur'}) and 1525 ({'Hatice Yıldız'})
 Processing pair: 1603 ({'Melek Güngörmüş'}) and 1320 ({'Melike Can'})
 Processing pair: 1609 ({'Hatice Soysal'}) and 1588 ({'Hatice Helvacı'})
@@ -142,104 +188,144 @@ Processing pair: 1633 ({'Sadife Y.'}) and 1631 ({'Sadife Yüzer'})
 Processing pair: 1636 ({'Seher Çatalca'}) and 1634 ({'Seher Ç.'})
 Processing pair: 1661 ({'Yurdagül Ö'}) and 1660 ({'Yurdagül Özkan'})
 Processing pair: 1677 ({'Çilem Kılıç'}) and 436 ({'Çiğdem Dıvrak'})
-Processing pair: 1680 ({'Çisem Kılıç'}) and 436 ({'Çiğdem Dıvrak'})
-Processing pair: 1680 ({'Çisem Kılıç'}) and 1677 ({'Çilem Kılıç'})
+Skipped: One of the records (1680, 436) already merged.
+Skipped: One of the records (1680, 1677) already merged.
 Processing pair: 1689 ({'Nefik Öztürk'}) and 1687 ({'Nefik Ö.'})
 Processing pair: 1694 ({'Nuray Altunay'}) and 1691 ({'Nuray Altınay'})
-Processing pair: 1708 ({'Gül Gülsüm'}) and 60 ({'Gülcan Usal'})
-Processing pair: 1708 ({'Gül Gülsüm'}) and 61 ({'Güler Muslu'})
+Skipped: One of the records (1708, 60) already merged.
+Skipped: One of the records (1708, 61) already merged.
 Processing pair: 1714 ({'Sinem Kaya'}) and 76 ({'Sibel Aygan'})
+Columns mismatch details for 1714 and 76: Name=0.69, City=1.00, Date=0.86, Reason=0.38
 Processing pair: 1754 ({'Sevim Sökmensürer'}) and 1750 ({'Sevim Sökmensuer'})
 Processing pair: 1758 ({'Aynur Gül Komekova'}) and 1722 ({'Arzu Gül Komekova'})
 Processing pair: 1789 ({'Durdu Çetinkaya'}) and 1775 ({'Dudu\xa0Çağın'})
+Columns mismatch details for 1789 and 1775: Name=0.56, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 1804 ({'Sümeyya A.'}) and 1802 ({'Sümeyye Ateş'})
 Processing pair: 1820 ({'Esila Turan'}) and 1819 ({'Hatice Turan'})
+Columns mismatch details for 1820 and 1819: Name=0.71, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 1865 ({'Gülnur A.'}) and 1863 ({'Güler A.'})
 Processing pair: 1870 ({'Ayşegül Aktürk'}) and 1030 ({'Aysel Bozkurt'})
 Processing pair: 1901 ({'Gül K.'}) and 679 ({'Gülay Taşçı'})
+Columns mismatch details for 1901 and 679: Name=0.64, City=1.00, Date=0.86, Reason=0.47
 Processing pair: 1901 ({'Gül K.'}) and 1899 ({'Gül Karadağ'})
 Skipped: One of the records (1902, 1901) already merged.
 Processing pair: 1903 ({'Fatma K.'}) and 1900 ({'Fatma Kökoğlu'})
 Processing pair: 1905 ({'Selda B.'}) and 228 ({'Selen Bilgin'})
+Columns mismatch details for 1905 and 228: Name=0.64, City=1.00, Date=0.86, Reason=0.42
 Skipped: One of the records (1905, 1634) already merged.
 Processing pair: 1905 ({'Selda B.'}) and 1742 ({'Sevilay Kaya'})
+Columns mismatch details for 1905 and 1742: Name=0.64, City=1.00, Date=0.86, Reason=0.55
 Processing pair: 1907 ({'Selda Başaran'}) and 1742 ({'Sevilay Kaya'})
+Columns mismatch details for 1907 and 1742: Name=0.67, City=1.00, Date=0.86, Reason=0.55
 Processing pair: 1907 ({'Selda Başaran'}) and 1905 ({'Selda B.'})
 Processing pair: 1918 ({'Şerife Dalyanoğlu'}) and 1917 ({'Bahriye Dalyanoğlu'})
 Processing pair: 1965 ({'Pınar Umay Baykan'}) and 1961 ({'Pınar Aykıran'})
+Columns mismatch details for 1965 and 1961: Name=0.74, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 1978 ({'Nurhan Erkan'}) and 1854 ({'Nuray Ercan'})
 Processing pair: 1988 ({'Emine Yıldırım'}) and 1987 ({'Pervin Yıldırım'})
 Processing pair: 2009 ({'Melike D.'}) and 2008 ({'Melike Demirok'})
 Processing pair: 2017 ({'Nergüzel Kocabıyık'}) and 1678 ({'Melike Kocabıyık'})
+Columns mismatch details for 2017 and 1678: Name=0.76, City=1.00, Date=0.93, Reason=1.00
 Processing pair: 2034 ({'Ceylan Ortayayla'}) and 2033 ({'Ceylan O.'})
 Processing pair: 2037 ({'Zeynep K.'}) and 2036 ({'Zeynep Kurt'})
+Columns mismatch details for 2037 and 2036: Name=0.86, City=1.00, Date=1.00, Reason=0.52
 Processing pair: 2048 ({'Ebrü Öztürk'}) and 2043 ({'Ebru Öztürk'})
 Processing pair: 2059 ({'Ceren Şimşek'}) and 2058 ({'Sultan Şimşek'})
+Columns mismatch details for 2059 and 2058: Name=0.73, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 2120 ({'Kader A.'}) and 96 ({'K.A.'})
-Processing pair: 2120 ({'Kader A.'}) and 2114 ({'Kader Aydın'})
+Skipped: One of the records (2120, 2114) already merged.
 Processing pair: 2121 ({'Nazlıcan A.'}) and 2115 ({'Nazlıcan Aydın'})
 Processing pair: 2144 ({'Sibel Ç.'}) and 2141 ({'Sibel Çetinel'})
 Processing pair: 2170 ({'Emine Şahin'}) and 2155 ({'Emine Beykoz'})
+Columns mismatch details for 2170 and 2155: Name=0.65, City=1.00, Date=0.86, Reason=0.46
 Processing pair: 2183 ({'Ülviye İnce'}) and 2180 ({'Ulviye İnce'})
 Processing pair: 2212 ({'Gökcen Şişman'}) and 2211 ({'Gökçen Ş.'})
 Processing pair: 2214 ({'Tuğba Sarı'}) and 2157 ({'Tuba Erkol'})
+Columns mismatch details for 2214 and 2157: Name=0.71, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 2229 ({'Derya Yörükoğlu'}) and 2215 ({'Derya Oğan'})
 Processing pair: 2248 ({'Merve Ünal'}) and 2159 ({'Münevver Narin'})
 Processing pair: 2260 ({'Feride Genç'}) and 2253 ({'Fehime Küçük'})
+Columns mismatch details for 2260 and 2253: Name=0.65, City=1.00, Date=0.93, Reason=0.42
 Processing pair: 2279 ({'Hatice Ü.'}) and 2222 ({'Habibe Çevik'})
 Processing pair: 2281 ({'Serra Bozbay'}) and 2280 ({'Aycan Bozbay'})
+Columns mismatch details for 2281 and 2280: Name=0.75, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 2294 ({'Fatma Bayram'}) and 2233 ({'Fatma Akkaya'})
+Columns mismatch details for 2294 and 2233: Name=0.81, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 2294 ({'Fatma Bayram'}) and 2293 ({'Rabia Bayram'})
+Columns mismatch details for 2294 and 2293: Name=0.81, City=1.00, Date=1.00, Reason=0.45
 Processing pair: 2301 ({'Sabah Meşaıl'}) and 2300 ({'Hayat Meşail'})
 Processing pair: 2307 ({'Eda K.'}) and 2303 ({'Eda Kaymaklı'})
-Processing pair: 2308 ({'Hayat Hattab'}) and 2300 ({'Hayat Meşail'})
+Skipped: One of the records (2308, 2300) already merged.
 Processing pair: 2316 ({'Seher Polat'}) and 2315 ({'Seher P.'})
 Processing pair: 2323 ({'Fatma Yıldız'}) and 2267 ({'Fatma Kalkan'})
 Processing pair: 2327 ({'Fatma Erdoğan'}) and 2312 ({'Fatma Şengül'})
+Columns mismatch details for 2327 and 2312: Name=0.67, City=1.00, Date=0.86, Reason=0.44
 Processing pair: 2335 ({'Ayşe Solmaz'}) and 2250 ({'Ayşe Özlem Bağdemir'})
 Processing pair: 2351 ({'Fatma Dibes Sezgin'}) and 2350 ({'Fatma Sezgin'})
 Processing pair: 2356 ({'Masoudeh Hashemi'}) and 2355 ({'Mesude Haşimi'})
+Columns mismatch details for 2356 and 2355: Name=0.76, City=1.00, Date=0.93, Reason=0.57
 Processing pair: 2361 ({'Meryem Baskındağlı'}) and 2358 ({'Meryem Bal'})
 Processing pair: 2367 ({'Gülseren Ayhan'}) and 2196 ({'Gülen Pamukçu'})
+Columns mismatch details for 2367 and 2196: Name=0.63, City=1.00, Date=0.86, Reason=0.36
 Processing pair: 2376 ({'Esma Kurt'}) and 2287 ({'Esra K.'})
+Columns mismatch details for 2376 and 2287: Name=0.75, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 2380 ({'Tuba Çakıl'}) and 2150 ({'Tuğba Anlak'})
+Columns mismatch details for 2380 and 2150: Name=0.76, City=1.00, Date=0.86, Reason=0.35
 Processing pair: 2388 ({'R.K.'}) and 2353 ({'Rabia K.'})
+Columns mismatch details for 2388 and 2353: Name=0.70, City=1.00, Date=0.86, Reason=0.34
 Processing pair: 2405 ({'Mevşude Karataş'}) and 2401 ({'Meşkude Karataş'})
 Processing pair: 2413 ({'Emrah Koral'}) and 2166 ({'Emrah Konal'})
 Processing pair: 2422 ({'Sevda Çopur'}) and 2421 ({'Sevda Ç.'})
 Processing pair: 2477 ({'Fatma Güraslan'}) and 2080 ({'Fatima Karaközgil'})
+Columns mismatch details for 2477 and 2080: Name=0.67, City=1.00, Date=0.86, Reason=0.45
 Processing pair: 2583 ({'Güneş Karabuçan'}) and 2196 ({'Gülen Pamukçu'})
+Columns mismatch details for 2583 and 2196: Name=0.61, City=1.00, Date=0.86, Reason=0.44
 Processing pair: 2625 ({'Yüksel Nur Şen'}) and 2609 ({'Yüksel Meydan'})
+Columns mismatch details for 2625 and 2609: Name=0.74, City=1.00, Date=0.93, Reason=0.42
 Processing pair: 2680 ({'Serpil Ertekin'}) and 2650 ({'Serpil Acerce'})
-Processing pair: 2689 ({'Sibel Yıkılmaz'}) and 2144 ({'Sibel Ç.'})
-Processing pair: 2690 ({'Sibel Y.'}) and 2144 ({'Sibel Ç.'})
+Columns mismatch details for 2680 and 2650: Name=0.74, City=1.00, Date=0.86, Reason=0.42
+Skipped: One of the records (2689, 2144) already merged.
+Skipped: One of the records (2690, 2144) already merged.
 Processing pair: 2690 ({'Sibel Y.'}) and 2689 ({'Sibel Yıkılmaz'})
 Processing pair: 2699 ({'Mühibe E.'}) and 2653 ({'M.E.'})
 Processing pair: 2702 ({'Müzeyyen Yalçın'}) and 2701 ({'Müzeyyen Laçin'})
+Columns mismatch details for 2702 and 2701: Name=0.86, City=1.00, Date=0.93, Reason=0.46
 Processing pair: 2715 ({'Gülgülizar Ayalp'}) and 2692 ({'Gül Gülizar'})
 Processing pair: 2718 ({'Hatice Ö.'}) and 2595 ({'Hatice Uzun'})
+Columns mismatch details for 2718 and 2595: Name=0.79, City=1.00, Date=0.86, Reason=0.52
 Processing pair: 2719 ({'Hatice Öztürk'}) and 2595 ({'Hatice Uzun'})
+Columns mismatch details for 2719 and 2595: Name=0.75, City=1.00, Date=0.86, Reason=0.52
 Processing pair: 2719 ({'Hatice Öztürk'}) and 2718 ({'Hatice Ö.'})
 Processing pair: 2722 ({'Serpil Halat'}) and 2675 ({'Sevil Bektaş'})
+Columns mismatch details for 2722 and 2675: Name=0.62, City=1.00, Date=0.93, Reason=0.38
 Processing pair: 2801 ({'Selenay Adıyaman'}) and 2800 ({'Safiye Adıyaman'})
+Columns mismatch details for 2801 and 2800: Name=0.82, City=1.00, Date=1.00, Reason=0.42
 Processing pair: 2820 ({'Gülay G.'}) and 2817 ({'Gülay Gökdemir'})
 Processing pair: 2821 ({'Betül K.'}) and 2818 ({'Betül Kaçar'})
 Processing pair: 2831 ({'Selda Karaçelik'}) and 2065 ({'Seda Kurt'})
-Processing pair: 2832 ({'Selda Çelik'}) and 2065 ({'Seda Kurt'})
-Processing pair: 2832 ({'Selda Çelik'}) and 2831 ({'Selda Karaçelik'})
+Skipped: One of the records (2832, 2065) already merged.
+Skipped: One of the records (2832, 2831) already merged.
 Processing pair: 2849 ({'Selma Aslan'}) and 2832 ({'Selda Çelik'})
 Processing pair: 2875 ({'Ayşe Cömetoğlu'}) and 1336 ({'Ayşe B.'})
 Processing pair: 2886 ({'Vahide Aykan'}) and 2885 ({'Besra Aykan'})
+Columns mismatch details for 2886 and 2885: Name=0.71, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 2900 ({'Ayşe Cuma'}) and 2151 ({'Ayşe Gür'})
+Columns mismatch details for 2900 and 2151: Name=0.72, City=1.00, Date=0.86, Reason=0.36
 Processing pair: 2923 ({'Sevda Ertan'}) and 2922 ({'Hanife Ertan'})
+Columns mismatch details for 2923 and 2922: Name=0.71, City=1.00, Date=1.00, Reason=0.36
 Processing pair: 2968 ({'Bilen İçoğlu'}) and 2966 ({'Dilem İçoğlu Öz'})
+Columns mismatch details for 2968 and 2966: Name=0.80, City=1.00, Date=0.93, Reason=0.37
 Processing pair: 2980 ({'Sinem Çelik'}) and 2977 ({'Sinem Ç.'})
+Columns mismatch details for 2980 and 2977: Name=0.81, City=1.00, Date=0.93, Reason=0.30
 Processing pair: 2990 ({'Rabiya San'}) and 2932 ({'Sayal Say'})
+Columns mismatch details for 2990 and 2932: Name=0.74, City=1.00, Date=0.93, Reason=0.28
 Processing pair: 3015 ({'Nuran Soydinç'}) and 2992 ({'Nurcan Demiröz'})
 Processing pair: 3039 ({'Hatice Kemal'}) and 3036 ({'Hatice K.'})
 Processing pair: 3044 ({'Funda Gülmez'}) and 3042 ({'Fulya Gülmez'})
+Columns mismatch details for 3044 and 3042: Name=0.88, City=1.00, Date=1.00, Reason=0.38
 Processing pair: 3053 ({'Deniz Adıyaman'}) and 2878 ({'Deniz Güneş Adıyaman'})
 Processing pair: 3081 ({'Emine Özkan'}) and 2904 ({'Emine Ayaz'})
+Columns mismatch details for 3081 and 2904: Name=0.76, City=1.00, Date=0.86, Reason=0.44
 Processing pair: 3088 ({'Sultan Eren'}) and 3085 ({'Sultan E.'})
 Processing pair: 3107 ({'Asuman Ragıpoğlu'}) and 3106 ({'Elmas Ragıpoğlu'})
 Skipped: One of the records (3108, 3106) already merged.
@@ -248,1089 +334,1557 @@ Processing pair: 3110 ({'Ülfet Şenkaya'}) and 3066 ({'Nilüfer Şenkaya'})
 Processing pair: 3127 ({'Nisa Ece İnçke'}) and 3126 ({'Nisa Özlem İnçke'})
 Processing pair: 3225 ({'Merve Ece'}) and 3224 ({'Meltem Ece'})
 Processing pair: 3226 ({'Sevim Çakır'}) and 2906 ({'Sevim Görmez'})
+Columns mismatch details for 3226 and 2906: Name=0.71, City=1.00, Date=0.86, Reason=0.28
 Processing pair: 3292 ({'Simge A.'}) and 2285 ({'Sibel Akçalı'})
 Processing pair: 3317 ({'Aynur Kambur'}) and 3315 ({'Aynur Kanbur'})
 Processing pair: 3334 ({'Neriman Akçay'}) and 3329 ({'Nermin Akçay'})
 Processing pair: 3352 ({'Tansu Tenay  Çakı'}) and 3324 ({'Tansu Çakı/Tenay'})
 Processing pair: 3366 ({'Tuğba Taş'}) and 3357 ({'Tuğba T.'})
+Columns mismatch details for 3366 and 3357: Name=0.88, City=1.00, Date=0.86, Reason=0.36
 Processing pair: 3367 ({'Şenal Çakmak'}) and 2365 ({'Dilek Çakmak'})
+Columns mismatch details for 3367 and 2365: Name=0.75, City=1.00, Date=0.86, Reason=0.45
 Processing pair: 3368 ({'Türkan Taş'}) and 3366 ({'Tuğba Taş'})
+Columns mismatch details for 3368 and 3366: Name=0.74, City=1.00, Date=1.00, Reason=0.36
 Processing pair: 3373 ({'Nurcan Arslan'}) and 3291 ({'Nuborakhon Usmanova'})
+Columns mismatch details for 3373 and 3291: Name=0.65, City=1.00, Date=0.93, Reason=0.47
 Processing pair: 3381 ({'Duygu Şen'}) and 3230 ({'Duru Öglem'})
+Columns mismatch details for 3381 and 3230: Name=0.67, City=1.00, Date=0.86, Reason=0.28
 Processing pair: 3409 ({'Damla İbru'}) and 3403 ({'Damla İ.'})
 Processing pair: 4300 ({'Filiz Aktaş'}) and 3981 ({'Filiz Biçer'})
+Columns mismatch details for 4300 and 3981: Name=0.67, City=1.00, Date=0.86, Reason=0.35
 Processing pair: 4310 ({'Güldane Biçer'}) and 3089 ({'Gülizar D.'})
+Columns mismatch details for 4310 and 3089: Name=0.58, City=1.00, Date=0.86, Reason=0.42
 Processing pair: 4315 ({'Zeynep Gökçe'}) and 2124 ({'Zeynep Güngör'})
+Columns mismatch details for 4315 and 2124: Name=0.79, City=1.00, Date=0.86, Reason=0.39
 Processing pair: 4319 ({'Gülay Yaşar'}) and 1329 ({'Gülseren Mamuş'})
+Columns mismatch details for 4319 and 1329: Name=0.61, City=1.00, Date=0.86, Reason=0.64
 Processing pair: 4319 ({'Gülay Yaşar'}) and 3319 ({'Gülay Bursalı'})
-Processing pair: 4327 ({'Hatice Bülbül'}) and 3036 ({'Hatice K.'})
+Columns mismatch details for 4319 and 3319: Name=0.69, City=1.00, Date=0.86, Reason=0.36
+Skipped: One of the records (4327, 3036) already merged.
 Processing pair: 4340 ({'Fatma Koç'}) and 1398 ({'Fatma Keke'})
 Processing pair: 4349 ({'Fatime Kundakçıoğlu'}) and 4348 ({'Habibe Kundakçıoğlu'})
 Processing pair: 4355 ({'Gül Aksoy'}) and 3369 ({'Gülay Taş'})
-Processing pair: 4357 ({'Melike Aksoy'}) and 4355 ({'Gül Aksoy'})
+Skipped: One of the records (4357, 4355) already merged.
 Processing pair: 4357 ({'Melike Aksoy'}) and 4356 ({'Melisa Aksoy'})
-Processing pair: 4363 ({'Fatma Etişgen'}) and 1411 ({'Fatma Akdeniz'})
+Skipped: One of the records (4363, 1411) already merged.
 Processing pair: 4375 ({'Serpil Kamay'}) and 1544 ({'Seher Elitaş'})
 Processing pair: 4389 ({'Saliha Erdem'}) and 1571 ({'Samira Lkhadır'})
 Processing pair: 4729 ({'Meryem Tanhal'}) and 4728 ({'Melike Tanhal'})
 Processing pair: 4823 (Zübeyde Delen) and 4822 (Nihal A.)
+Columns mismatch details for 4823 and 4822: Name=0.10, City=1.00, Date=0.90, Reason=0.11
 Processing pair: 4831 (Döndü A.) and 4809 (Filiz Tekin)
 Processing pair: 4838 (Seda Kurt) and 4822 (Nihal A.)
+Columns mismatch details for 4838 and 4822: Name=0.24, City=1.00, Date=0.90, Reason=0.27
 Processing pair: 4838 (Seda Kurt) and 4823 (Zübeyde Delen)
+Columns mismatch details for 4838 and 4823: Name=0.27, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 4844 (Özden Durak) and 4822 (Nihal A.)
+Columns mismatch details for 4844 and 4822: Name=0.11, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 4844 (Özden Durak) and 4823 (Zübeyde Delen)
 Processing pair: 4851 (Gizem Vural Dik) and 4839 (Çiğdem Tokgöz)
-Processing pair: 4855 (Cevahir Çay) and 4839 (Çiğdem Tokgöz)
+Skipped: One of the records (4855, 4839) already merged.
 Processing pair: 4902 (Sultan Ünlükıraner) and 4878 (Sultan Bilen)
+Columns mismatch details for 4902 and 4878: Name=0.60, City=1.00, Date=0.80, Reason=0.38
 Processing pair: 4909 (Emine Şahin) and 4897 (Emine B.)
+Columns mismatch details for 4909 and 4897: Name=0.63, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 4930 (Halime Şenal) and 4859 (Gülseren Yılmaz)
+Columns mismatch details for 4930 and 4859: Name=0.37, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 4937 (Nimet Yurday) and 4904 (Burcu B.)
 Processing pair: 4939 (Chen Haiyun) and 4936 (Seher O.)
+Columns mismatch details for 4939 and 4936: Name=0.32, City=1.00, Date=0.90, Reason=0.20
 Processing pair: 4948 (Derya Oğan) and 4933 (Özlem Ergül)
 Processing pair: 4960 (Şener Akyurt) and 4807 (Gülderen Yıldırım)
 Processing pair: 4961 (Filiz Sarı) and 4952 (Filiz Kaplan)
 Processing pair: 4962 (Firdevs Sarıoğlu) and 4893 (Tuğba Anlak)
+Columns mismatch details for 4962 and 4893: Name=0.15, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 4967 (Elif Özde Uzun) and 4931 (Gülen Pamukçu)
+Columns mismatch details for 4967 and 4931: Name=0.30, City=1.00, Date=0.80, Reason=0.42
 Processing pair: 4967 (Elif Özde Uzun) and 4962 (Firdevs Sarıoğlu)
+Columns mismatch details for 4967 and 4962: Name=0.33, City=1.00, Date=0.90, Reason=0.22
 Processing pair: 4970 (Perihan Durmuşoğlu) and 4962 (Firdevs Sarıoğlu)
-Processing pair: 4970 (Perihan Durmuşoğlu) and 4967 (Elif Özde Uzun)
-Processing pair: 4972 (Sarantuya Tsendsuren) and 4948 (Derya Oğan)
-Processing pair: 4985 (Feride Genç) and 4933 (Özlem Ergül)
+Skipped: One of the records (4970, 4967) already merged.
+Skipped: One of the records (4972, 4948) already merged.
+Skipped: One of the records (4985, 4933) already merged.
 Processing pair: 4986 (Gizem Tabak) and 4858 (Tuğçe Baran)
-Processing pair: 4994 (Fatma Kalkan) and 4809 (Filiz Tekin)
+Skipped: One of the records (4994, 4809) already merged.
 Processing pair: 4994 (Fatma Kalkan) and 4958 (Fatma Akta)
+Columns mismatch details for 4994 and 4958: Name=0.73, City=1.00, Date=0.70, Reason=0.24
 Processing pair: 5000 (Gülhanım Doğu) and 4924 (Asiye Güzel)
-Processing pair: 5004 (Hatice Ü.) and 4986 (Gizem Tabak)
-Processing pair: 5010 (Dilan Tutucu) and 4986 (Gizem Tabak)
+Skipped: One of the records (5004, 4986) already merged.
+Skipped: One of the records (5010, 4986) already merged.
 Processing pair: 5010 (Dilan Tutucu) and 5004 (Hatice Ü.)
+Columns mismatch details for 5010 and 5004: Name=0.29, City=1.00, Date=0.90, Reason=0.27
 Processing pair: 5013 (Arzu Sabancaoğlu) and 4931 (Gülen Pamukçu)
+Columns mismatch details for 5013 and 4931: Name=0.21, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5013 (Arzu Sabancaoğlu) and 4949 (Firuza Akhmedova)
+Columns mismatch details for 5013 and 4949: Name=0.25, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 5017 (Reyhan İrketi) and 4902 (Sultan Ünlükıraner)
 Processing pair: 5021 (Mehtap Çoban) and 4936 (Seher O.)
+Columns mismatch details for 5021 and 4936: Name=0.30, City=1.00, Date=0.80, Reason=0.42
 Processing pair: 5021 (Mehtap Çoban) and 4939 (Chen Haiyun)
+Columns mismatch details for 5021 and 4939: Name=0.35, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5026 (Najia Arabzai) and 5013 (Arzu Sabancaoğlu)
+Columns mismatch details for 5026 and 5013: Name=0.34, City=1.00, Date=0.90, Reason=0.22
 Processing pair: 5037 (Nihal Işıldar) and 4995 (Gökçe Saygı)
 Processing pair: 5039 (Fatma Yıldız) and 4994 (Fatma Kalkan)
 Processing pair: 5056 (Aynur Canıtez) and 5049 (Sibel Dudaklı)
-Processing pair: 5065 (Songül G.) and 4823 (Zübeyde Delen)
+Columns mismatch details for 5056 and 5049: Name=0.23, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (5065, 4823) already merged.
 Processing pair: 5073 (Rabia Ezer) and 4870 (Bilem Doğru)
+Columns mismatch details for 5073 and 4870: Name=0.29, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 5074 (Rava Kallajo) and 5026 (Najia Arabzai)
+Columns mismatch details for 5074 and 5026: Name=0.40, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5084 (Ganıra Cabbarova) and 5055 (Mesude Haşimi)
+Columns mismatch details for 5084 and 5055: Name=0.14, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5093 (Nefise Dolapçı) and 4805 (Mazouzi Fatiha)
+Columns mismatch details for 5093 and 4805: Name=0.21, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 5105 (Mehtap Er) and 5102 (Gülseren Kartalci)
-Processing pair: 5135 (Fatma Güraslan) and 4844 (Özden Durak)
+Columns mismatch details for 5105 and 5102: Name=0.23, City=1.00, Date=0.80, Reason=0.10
+Skipped: One of the records (5135, 4844) already merged.
 Processing pair: 5152 (Zekiye Keleş) and 4868 (Kader Aydın)
+Columns mismatch details for 5152 and 4868: Name=0.17, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 5165 (Makbule Kocaman) and 4882 (Hafize Kurban)
 Processing pair: 5172 (Işıl Kaya) and 5171 (Vesile Kaya)
+Columns mismatch details for 5172 and 5171: Name=0.60, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 5188 (Kader Key) and 4936 (Seher O.)
-Processing pair: 5188 (Kader Key) and 5149 (Birsen Ş.)
-Processing pair: 5189 (Ayşegül Çelik) and 4936 (Seher O.)
+Skipped: One of the records (5188, 5149) already merged.
+Skipped: One of the records (5189, 4936) already merged.
 Processing pair: 5189 (Ayşegül Çelik) and 5149 (Birsen Ş.)
-Processing pair: 5189 (Ayşegül Çelik) and 5188 (Kader Key)
+Skipped: One of the records (5189, 5188) already merged.
 Processing pair: 5202 (Hatice Uzun) and 4972 (Sarantuya Tsendsuren)
+Columns mismatch details for 5202 and 4972: Name=0.32, City=1.00, Date=0.80, Reason=0.10
 Processing pair: 5205 (Oya Öztürk) and 4893 (Tuğba Anlak)
-Processing pair: 5205 (Oya Öztürk) and 4948 (Derya Oğan)
+Columns mismatch details for 5205 and 4893: Name=0.29, City=1.00, Date=0.80, Reason=0.11
+Skipped: One of the records (5205, 4948) already merged.
 Processing pair: 5205 (Oya Öztürk) and 5194 (Güneş Karaçuban)
+Columns mismatch details for 5205 and 5194: Name=0.16, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5221 (Meryem Aydoğdu) and 5159 (İmane Marras)
+Columns mismatch details for 5221 and 5159: Name=0.15, City=1.00, Date=0.80, Reason=0.42
 Processing pair: 5221 (Meryem Aydoğdu) and 5215 (Nurşen Elgün)
-Processing pair: 5222 (Müge Çoban) and 5165 (Makbule Kocaman)
+Columns mismatch details for 5221 and 5215: Name=0.23, City=1.00, Date=0.90, Reason=0.11
+Skipped: One of the records (5222, 5165) already merged.
 Processing pair: 5224 (Fadime Yün) and 5044 (Ayyuş Çetin)
+Columns mismatch details for 5224 and 5044: Name=0.19, City=1.00, Date=0.80, Reason=0.38
 Processing pair: 5233 (Seher Çetintaş) and 5205 (Oya Öztürk)
+Columns mismatch details for 5233 and 5205: Name=0.17, City=1.00, Date=0.90, Reason=0.20
 Processing pair: 5237 (Nezihe Temel) and 5229 (Hanife Akdişli)
+Columns mismatch details for 5237 and 5229: Name=0.31, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 5240 (Pınar Çelik) and 4992 (Zehra Ç.)
+Columns mismatch details for 5240 and 4992: Name=0.32, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 5246 (Gonca Aksakal) and 5227 (İpek Yılmazcan)
+Columns mismatch details for 5246 and 5227: Name=0.22, City=1.00, Date=0.80, Reason=0.12
 Processing pair: 5250 (Çiğdem Alparslan) and 5246 (Gonca Aksakal)
 Processing pair: 5251 (Öznur Durgun) and 5214 (Gülsüm Köse)
+Columns mismatch details for 5251 and 5214: Name=0.09, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 5254 (Zübeyde Kamay) and 5194 (Güneş Karaçuban)
+Columns mismatch details for 5254 and 5194: Name=0.43, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5254 (Zübeyde Kamay) and 5205 (Oya Öztürk)
 Processing pair: 5256 (İmran Kandemir) and 5013 (Arzu Sabancaoğlu)
 Processing pair: 5258 (Deniz Ariç) and 5211 (Döne Aksu)
+Columns mismatch details for 5258 and 5211: Name=0.42, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 5261 (Serpil Ertekin) and 5162 (Elif Parlakyıldız)
-Processing pair: 5263 (Derya Çolak) and 5256 (İmran Kandemir)
+Skipped: One of the records (5263, 5256) already merged.
 Processing pair: 5270 (Filiz Bolkan) and 5204 (Refiye Atam)
-Processing pair: 5274 (Zehra Yılmaz) and 5037 (Nihal Işıldar)
+Columns mismatch details for 5270 and 5204: Name=0.26, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (5274, 5037) already merged.
 Processing pair: 5276 (Muradiye Bektaş) and 4999 (Billur Cucur)
+Columns mismatch details for 5276 and 4999: Name=0.22, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5277 (S.d.) and 5276 (Muradiye Bektaş)
+Columns mismatch details for 5277 and 5276: Name=0.11, City=1.00, Date=0.90, Reason=0.20
 Processing pair: 5282 (Serpil Halat) and 5255 (Sevil Bektaş)
 Processing pair: 5284 (Hatice Yolcu) and 5136 (Turnagül Çuntar)
 Processing pair: 5288 (Cansu Özbağ) and 5231 (Şule Çet)
+Columns mismatch details for 5288 and 5231: Name=0.21, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5292 (Ayşe Şahin) and 5245 (Ayşe Karahan)
-Processing pair: 5292 (Ayşe Şahin) and 5262 (Türkay İsayova)
+Skipped: One of the records (5292, 5262) already merged.
 Processing pair: 5293 (Nurdan Şahin) and 5179 (Esma Arslan)
-Processing pair: 5302 (Leyla Karal) and 5149 (Birsen Ş.)
+Skipped: One of the records (5302, 5149) already merged.
 Processing pair: 5302 (Leyla Karal) and 5277 (S.d.)
 Processing pair: 5306 (Serpil K.) and 5199 (Gülşen Narşap)
-Processing pair: 5309 (Elham Atıfı) and 5256 (İmran Kandemir)
+Skipped: One of the records (5309, 5256) already merged.
 Processing pair: 5311 (Fatma Khillo) and 5150 (Şengül Vatansever)
+Columns mismatch details for 5311 and 5150: Name=0.21, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5318 (Miray Hira Yardım) and 5317 (Elif Mina Yardım)
-Processing pair: 5330 (Funda Turan) and 4809 (Filiz Tekin)
+Columns mismatch details for 5318 and 5317: Name=0.67, City=1.00, Date=1.00, Reason=1.00
+Skipped: One of the records (5330, 4809) already merged.
 Processing pair: 5332 (Neslihan Apa) and 5331 (Sibel Kılıçlı)
+Columns mismatch details for 5332 and 5331: Name=0.24, City=1.00, Date=1.00, Reason=0.24
 Processing pair: 5335 (Selenay Adıyaman) and 5334 (Safiye Adıyaman)
+Columns mismatch details for 5335 and 5334: Name=0.77, City=1.00, Date=1.00, Reason=0.24
 Processing pair: 5345 (Aleyna Can) and 5321 (Buket Şişek)
 Processing pair: 5351 (Asiye Aykan) and 4822 (Nihal A.)
-Processing pair: 5351 (Asiye Aykan) and 4823 (Zübeyde Delen)
+Columns mismatch details for 5351 and 4822: Name=0.32, City=1.00, Date=0.80, Reason=0.09
+Skipped: One of the records (5351, 4823) already merged.
 Processing pair: 5356 (Tuba Çelik) and 5331 (Sibel Kılıçlı)
+Columns mismatch details for 5356 and 5331: Name=0.26, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 5356 (Tuba Çelik) and 5332 (Neslihan Apa)
 Processing pair: 5372 (Pınar Saygılı) and 5368 (Elif Arslan)
-Processing pair: 5377 (Selma Aslan) and 4844 (Özden Durak)
+Columns mismatch details for 5372 and 5368: Name=0.17, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (5377, 4844) already merged.
 Processing pair: 5377 (Selma Aslan) and 5363 (Şenay Akdoğan)
 Processing pair: 5399 (İsmanperi Atasever) and 5150 (Şengül Vatansever)
+Columns mismatch details for 5399 and 5150: Name=0.51, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5409 (Zerrin Demir Güvener) and 5159 (İmane Marras)
+Columns mismatch details for 5409 and 5159: Name=0.25, City=1.00, Date=0.80, Reason=0.42
 Processing pair: 5409 (Zerrin Demir Güvener) and 5374 (Öznur Belli)
+Columns mismatch details for 5409 and 5374: Name=0.26, City=1.00, Date=0.90, Reason=0.29
 Processing pair: 5409 (Zerrin Demir Güvener) and 5398 (Halla Barakat)
+Columns mismatch details for 5409 and 5398: Name=0.12, City=1.00, Date=0.80, Reason=0.16
 Processing pair: 5410 (Betül Demir) and 5358 (Selda Çelik)
+Columns mismatch details for 5410 and 5358: Name=0.45, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 5414 (Nil Kayar) and 5396 (Bahriye Üngeç)
+Columns mismatch details for 5414 and 5396: Name=0.18, City=1.00, Date=0.80, Reason=0.38
 Processing pair: 5419 (Alime Demirdağ) and 5410 (Betül Demir)
+Columns mismatch details for 5419 and 5410: Name=0.56, City=1.00, Date=0.80, Reason=0.16
 Processing pair: 5420 (Nihal Subakan) and 5045 (Dilek Atalay)
-Processing pair: 5443 (Saniye Demir) and 4937 (Nimet Yurday)
+Columns mismatch details for 5420 and 5045: Name=0.40, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (5443, 4937) already merged.
 Processing pair: 5449 (Hatice Özkara) and 5442 (Arzu Zorba)
+Columns mismatch details for 5449 and 5442: Name=0.26, City=1.00, Date=0.80, Reason=0.10
 Processing pair: 5458 (Dilek Mamalı) and 5224 (Fadime Yün)
+Columns mismatch details for 5458 and 5224: Name=0.27, City=1.00, Date=0.80, Reason=0.35
 Processing pair: 5459 (Dilek Bozal) and 5244 (Hülya Büyükkaplan)
 Processing pair: 5460 (Menekşe Sevgen) and 5407 (Sanaa Mımı Abdelrahman Mkboul)
+Columns mismatch details for 5460 and 5407: Name=0.19, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5461 (Hatice Taşkın) and 5019 (Hatice Şahin)
+Columns mismatch details for 5461 and 5019: Name=0.72, City=1.00, Date=0.60, Reason=0.27
 Processing pair: 5463 (Bilem İçoğlu) and 5462 (Dilem İçoğlu Öz)
+Columns mismatch details for 5463 and 5462: Name=0.81, City=1.00, Date=1.00, Reason=0.16
 Processing pair: 5468 (Birgül Çeçen) and 4972 (Sarantuya Tsendsuren)
 Processing pair: 5470 (Sena Ergu) and 5469 (Serap Ergu)
+Columns mismatch details for 5470 and 5469: Name=0.84, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 5475 (Sinem Çelik) and 5350 (Dilek İnce)
+Columns mismatch details for 5475 and 5350: Name=0.38, City=1.00, Date=0.80, Reason=0.12
 Processing pair: 5479 (Emine K.) and 5399 (İsmanperi Atasever)
 Processing pair: 5484 (Pınar Ç.) and 5050 (Ayten B.)
 Processing pair: 5485 (Işık İkizoğlu) and 5469 (Serap Ergu)
 Processing pair: 5488 (Safiye Karakoç) and 5429 (Yonca Duman)
+Columns mismatch details for 5488 and 5429: Name=0.24, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5489 (Türkan Zonturlu) and 5416 (Emine Günay)
+Columns mismatch details for 5489 and 5416: Name=0.23, City=1.00, Date=0.80, Reason=0.16
 Processing pair: 5492 (Figen Çakar) and 5249 (Nurhan Doğan)
+Columns mismatch details for 5492 and 5249: Name=0.26, City=1.00, Date=0.80, Reason=0.43
 Processing pair: 5492 (Figen Çakar) and 5475 (Sinem Çelik)
+Columns mismatch details for 5492 and 5475: Name=0.45, City=1.00, Date=0.80, Reason=0.29
 Processing pair: 5494 (Müzeyyen Karagülle) and 5419 (Alime Demirdağ)
+Columns mismatch details for 5494 and 5419: Name=0.25, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5497 (Gönül Cengiz) and 5495 (Nursen Metin)
-Processing pair: 5503 (İlknur Memik) and 5188 (Kader Key)
-Processing pair: 5503 (İlknur Memik) and 5189 (Ayşegül Çelik)
+Skipped: One of the records (5503, 5188) already merged.
+Skipped: One of the records (5503, 5189) already merged.
 Processing pair: 5503 (İlknur Memik) and 5351 (Asiye Aykan)
+Columns mismatch details for 5503 and 5351: Name=0.17, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5505 (Saadet Sezgin) and 5496 (Senem Metin)
+Columns mismatch details for 5505 and 5496: Name=0.50, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 5506 (Hatice Acar) and 5480 (Hatice Eren)
+Columns mismatch details for 5506 and 5480: Name=0.73, City=1.00, Date=0.80, Reason=1.00
 Processing pair: 5507 (Nuran Soydinç) and 5482 (Nurcan Demiröz)
 Processing pair: 5509 (Duygu Kadakal) and 5263 (Derya Çolak)
+Columns mismatch details for 5509 and 5263: Name=0.42, City=1.00, Date=0.90, Reason=0.22
 Processing pair: 5509 (Duygu Kadakal) and 5405 (Zarifa Shokirova)
-Processing pair: 5511 (Özlem Aykutluğ) and 5484 (Pınar Ç.)
+Skipped: One of the records (5511, 5484) already merged.
 Processing pair: 5513 (Senem Barık) and 5499 (Gülsüm Albayrak)
 Processing pair: 5517 (Yaşariye Gerçik) and 5264 (Esen Dülger)
-Processing pair: 5518 (Ruşen Güngör) and 5399 (İsmanperi Atasever)
+Skipped: One of the records (5518, 5399) already merged.
 Processing pair: 5526 (Musttrarly K.) and 4868 (Kader Aydın)
+Columns mismatch details for 5526 and 4868: Name=0.25, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 5529 (Emine Keleş) and 5525 (Emine Genç)
+Columns mismatch details for 5529 and 5525: Name=0.67, City=1.00, Date=0.90, Reason=0.19
 Processing pair: 5531 (Mavizer Sandık) and 5526 (Musttrarly K.)
 Processing pair: 5545 (Kadriye Güçlü) and 5478 (Şemsihan Kavut)
+Columns mismatch details for 5545 and 5478: Name=0.15, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 5548 (Suriye Kupal) and 5519 (Gamze Kızılateş)
 Processing pair: 5551 (Fatma El Muhammed) and 5487 (Yüksel Yavuz)
+Columns mismatch details for 5551 and 5487: Name=0.21, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5554 (Anna Gün) and 5427 (Zeynep Yörük)
-Processing pair: 5558 (Fatoş Mutlugüneş) and 5405 (Zarifa Shokirova)
+Skipped: One of the records (5558, 5405) already merged.
 Processing pair: 5558 (Fatoş Mutlugüneş) and 5543 (Ceylan Timuroğlu)
-Processing pair: 5562 (Fatma Açıkgöz) and 5479 (Emine K.)
-Processing pair: 5563 (Sinem Metin Şahin) and 5543 (Ceylan Timuroğlu)
-Processing pair: 5563 (Sinem Metin Şahin) and 5558 (Fatoş Mutlugüneş)
+Skipped: One of the records (5562, 5479) already merged.
+Skipped: One of the records (5563, 5543) already merged.
+Skipped: One of the records (5563, 5558) already merged.
 Processing pair: 5565 (Emine Çatal) and 4897 (Emine B.)
+Columns mismatch details for 5565 and 4897: Name=0.63, City=1.00, Date=0.70, Reason=0.21
 Processing pair: 5567 (Hanım Hamidiye) and 5352 (Belkıs Varlık)
+Columns mismatch details for 5567 and 5352: Name=0.22, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5571 (Sultan Eren) and 5398 (Halla Barakat)
-Processing pair: 5571 (Sultan Eren) and 5543 (Ceylan Timuroğlu)
+Columns mismatch details for 5571 and 5398: Name=0.33, City=1.00, Date=0.80, Reason=0.24
+Skipped: One of the records (5571, 5543) already merged.
 Processing pair: 5574 (Fadime Tiryaki) and 5072 (Melisa Kalem)
+Columns mismatch details for 5574 and 5072: Name=0.23, City=1.00, Date=0.90, Reason=0.24
 Processing pair: 5574 (Fadime Tiryaki) and 5569 (Şeyma Soyuipek)
-Processing pair: 5577 (Gülizar D.) and 5531 (Mavizer Sandık)
+Columns mismatch details for 5574 and 5569: Name=0.29, City=1.00, Date=0.80, Reason=0.24
+Skipped: One of the records (5577, 5531) already merged.
 Processing pair: 5578 (Miray Şirin) and 5556 (Sakine Aykan)
+Columns mismatch details for 5578 and 5556: Name=0.26, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5581 (Nurhan Yaktı) and 5432 (Gülsime Öziş)
-Processing pair: 5583 (Bediha Uysal) and 5427 (Zeynep Yörük)
-Processing pair: 5583 (Bediha Uysal) and 5554 (Anna Gün)
+Columns mismatch details for 5581 and 5432: Name=0.08, City=1.00, Date=0.80, Reason=0.16
+Skipped: One of the records (5583, 5427) already merged.
+Skipped: One of the records (5583, 5554) already merged.
 Processing pair: 5584 (Aygün Yönyül) and 5532 (Hayriye Özbek)
 Processing pair: 5587 (Asuman Ragıpoğlu) and 5586 (Elmas Ragıpoğlu)
-Processing pair: 5589 (İlknur Hare) and 5543 (Ceylan Timuroğlu)
+Columns mismatch details for 5587 and 5586: Name=0.77, City=1.00, Date=1.00, Reason=1.00
+Skipped: One of the records (5589, 5543) already merged.
 Processing pair: 5589 (İlknur Hare) and 5571 (Sultan Eren)
 Processing pair: 5591 (Sevgi T.) and 4820 (Sevgi P.)
-Processing pair: 5595 (Meltem Karaaslan) and 5284 (Hatice Yolcu)
+Columns mismatch details for 5591 and 4820: Name=0.88, City=1.00, Date=0.70, Reason=0.22
+Skipped: One of the records (5595, 5284) already merged.
 Processing pair: 5597 (Kader Korkmaz) and 5329 (Zülal Tütüncü)
+Columns mismatch details for 5597 and 5329: Name=0.15, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 5605 (Nisa Ece İnçke) and 5602 (Nisa Özlem İnçke)
 Processing pair: 5611 (Sibel Keklik) and 5331 (Sibel Kılıçlı)
-Processing pair: 5612 (Müjgan Abacı) and 5602 (Nisa Özlem İnçke)
+Columns mismatch details for 5611 and 5331: Name=0.64, City=1.00, Date=0.60, Reason=0.24
+Skipped: One of the records (5612, 5602) already merged.
 Processing pair: 5616 (Fatma Elif Uysal) and 5578 (Miray Şirin)
+Columns mismatch details for 5616 and 5578: Name=0.22, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5619 (Kübra Karğın) and 5358 (Selda Çelik)
+Columns mismatch details for 5619 and 5358: Name=0.17, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5622 (Amina Almouna) and 5130 (Emine Akgül)
 Processing pair: 5623 (Merve Coşkun) and 5125 (Sebiha Sepil)
-Processing pair: 5637 (Çiğdem Koç) and 5363 (Şenay Akdoğan)
-Processing pair: 5637 (Çiğdem Koç) and 5377 (Selma Aslan)
-Processing pair: 5652 (Asma Bobdione) and 5149 (Birsen Ş.)
+Skipped: One of the records (5637, 5363) already merged.
+Skipped: One of the records (5637, 5377) already merged.
+Skipped: One of the records (5652, 5149) already merged.
 Processing pair: 5657 (Semra Ezel) and 5406 (Feray Şahin)
+Columns mismatch details for 5657 and 5406: Name=0.38, City=1.00, Date=0.90, Reason=0.18
 Processing pair: 5658 (Türkan Mavi) and 5036 (Saadet K.)
+Columns mismatch details for 5658 and 5036: Name=0.20, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5660 (Ebru K.) and 4871 (Meral Güral)
-Processing pair: 5660 (Ebru K.) and 5656 (Yeliz Y.)
-Processing pair: 5661 (Fatma Alp) and 5554 (Anna Gün)
+Skipped: One of the records (5660, 5656) already merged.
+Skipped: One of the records (5661, 5554) already merged.
 Processing pair: 5663 (Esen Yaman) and 5414 (Nil Kayar)
+Columns mismatch details for 5663 and 5414: Name=0.32, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 5673 (Türkan Köse) and 5658 (Türkan Mavi)
+Columns mismatch details for 5673 and 5658: Name=0.64, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5675 (Gülizar Turan) and 4912 (Kader Kübra Çiko)
+Columns mismatch details for 5675 and 4912: Name=0.34, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5675 (Gülizar Turan) and 5668 (Gizem Şolpal)
 Processing pair: 5679 (Hande Kader) and 5221 (Meryem Aydoğdu)
+Columns mismatch details for 5679 and 5221: Name=0.24, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 5681 (Gizem Günay) and 5538 (Gizem Olgun)
+Columns mismatch details for 5681 and 5538: Name=0.64, City=1.00, Date=0.70, Reason=1.00
 Processing pair: 5696 (Arzu Navruz) and 5441 (Meral Polat)
 Processing pair: 5710 (Fettaha Alahmad) and 5693 (Güleser Şimşek)
 Processing pair: 5712 (Özlem Gülyaprak) and 5708 (Selma Güngör)
-Processing pair: 5714 (Zeynep Nalbant) and 4962 (Firdevs Sarıoğlu)
+Columns mismatch details for 5712 and 5708: Name=0.44, City=1.00, Date=0.80, Reason=0.11
+Skipped: One of the records (5714, 4962) already merged.
 Processing pair: 5714 (Zeynep Nalbant) and 4967 (Elif Özde Uzun)
-Processing pair: 5714 (Zeynep Nalbant) and 4970 (Perihan Durmuşoğlu)
+Columns mismatch details for 5714 and 4967: Name=0.21, City=1.00, Date=0.80, Reason=0.22
+Skipped: One of the records (5714, 4970) already merged.
 Processing pair: 5714 (Zeynep Nalbant) and 5263 (Derya Çolak)
-Processing pair: 5714 (Zeynep Nalbant) and 5509 (Duygu Kadakal)
+Skipped: One of the records (5714, 5509) already merged.
 Processing pair: 5716 (Esra Adıgüzel) and 5221 (Meryem Aydoğdu)
-Processing pair: 5716 (Esra Adıgüzel) and 5679 (Hande Kader)
+Skipped: One of the records (5716, 5679) already merged.
 Processing pair: 5721 (Damla Kozak) and 5220 (Nur Ş.)
-Processing pair: 5721 (Damla Kozak) and 5707 (Nezahat Durmaz)
-Processing pair: 5722 (Sultan Bayram) and 4961 (Filiz Sarı)
+Skipped: One of the records (5721, 5707) already merged.
+Skipped: One of the records (5722, 4961) already merged.
 Processing pair: 5731 (Ayşegül Aslan) and 5707 (Nezahat Durmaz)
+Columns mismatch details for 5731 and 5707: Name=0.22, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5737 (Rukiye Sezer) and 5720 (Ayla Coşkunlar)
+Columns mismatch details for 5737 and 5720: Name=0.23, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 5739 (Asmar Guliyeva) and 5494 (Müzeyyen Karagülle)
+Columns mismatch details for 5739 and 5494: Name=0.25, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5739 (Asmar Guliyeva) and 5652 (Asma Bobdione)
-Processing pair: 5742 (Nuborakhon Usmonova) and 4948 (Derya Oğan)
+Columns mismatch details for 5739 and 5652: Name=0.52, City=1.00, Date=0.80, Reason=0.22
+Skipped: One of the records (5742, 4948) already merged.
 Processing pair: 5742 (Nuborakhon Usmonova) and 5652 (Asma Bobdione)
 Processing pair: 5744 (Simge Alay) and 5004 (Hatice Ü.)
-Processing pair: 5744 (Simge Alay) and 5010 (Dilan Tutucu)
+Skipped: One of the records (5744, 5010) already merged.
 Processing pair: 5746 (İlknur Keskinsoy) and 5656 (Yeliz Y.)
+Columns mismatch details for 5746 and 5656: Name=0.17, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5747 (Fatma Kızılçelik) and 5629 (Fulya Özdemir)
+Columns mismatch details for 5747 and 5629: Name=0.41, City=1.00, Date=0.90, Reason=0.31
 Processing pair: 5758 (Serap Demir) and 5664 (Suphiye Avşar)
-Processing pair: 5764 (Elena Carnelia) and 5526 (Musttrarly K.)
+Skipped: One of the records (5764, 5526) already merged.
 Processing pair: 5764 (Elena Carnelia) and 5730 (Fatma Kayıkçı)
 Processing pair: 5773 (Ayşe Şöhmelioğlu) and 5712 (Özlem Gülyaprak)
+Columns mismatch details for 5773 and 5712: Name=0.19, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5776 (Hediye Durmaz) and 5775 (Şükran Durmaz)
+Columns mismatch details for 5776 and 5775: Name=0.54, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 5779 (Müzeyyen Neşeli) and 5044 (Ayyuş Çetin)
-Processing pair: 5780 (Demet Karakaş) and 5605 (Nisa Ece İnçke)
-Processing pair: 5781 (Şeker Buse) and 5714 (Zeynep Nalbant)
+Columns mismatch details for 5779 and 5044: Name=0.38, City=1.00, Date=0.80, Reason=0.31
+Skipped: One of the records (5780, 5605) already merged.
+Skipped: One of the records (5781, 5714) already merged.
 Processing pair: 5781 (Şeker Buse) and 5739 (Asmar Guliyeva)
-Processing pair: 5782 (Yasemin Altun) and 5714 (Zeynep Nalbant)
+Columns mismatch details for 5781 and 5739: Name=0.33, City=1.00, Date=0.90, Reason=0.22
+Skipped: One of the records (5782, 5714) already merged.
 Processing pair: 5782 (Yasemin Altun) and 5780 (Demet Karakaş)
 Processing pair: 5787 (Fatma Karakoyun) and 5702 (Yıldız Çakır)
+Columns mismatch details for 5787 and 5702: Name=0.22, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 5789 (Zeliha Köse) and 5591 (Sevgi T.)
+Columns mismatch details for 5789 and 5591: Name=0.32, City=1.00, Date=0.80, Reason=0.32
 Processing pair: 5793 (Zeynep Çelebi) and 5398 (Halla Barakat)
+Columns mismatch details for 5793 and 5398: Name=0.08, City=1.00, Date=0.80, Reason=0.16
 Processing pair: 5793 (Zeynep Çelebi) and 5679 (Hande Kader)
+Columns mismatch details for 5793 and 5679: Name=0.33, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 5797 (Hamiyet Uğur) and 5679 (Hande Kader)
+Columns mismatch details for 5797 and 5679: Name=0.43, City=1.00, Date=0.80, Reason=0.12
 Processing pair: 5797 (Hamiyet Uğur) and 5793 (Zeynep Çelebi)
 Processing pair: 5800 (Selma Kiraz) and 5778 (Fatma Karaciğa)
 Processing pair: 5802 (Şenel Çakmak) and 5060 (Dilek Çakmak)
+Columns mismatch details for 5802 and 5060: Name=0.67, City=1.00, Date=0.90, Reason=0.38
 Processing pair: 5804 (Türkan Demir) and 5801 (Tuba Taş)
+Columns mismatch details for 5804 and 5801: Name=0.30, City=1.00, Date=1.00, Reason=0.16
 Processing pair: 5805 (Gül Taş) and 5803 (Gülay Taş)
+Columns mismatch details for 5805 and 5803: Name=0.88, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 5806 (A.k.) and 5739 (Asmar Guliyeva)
 Processing pair: 5808 (Nurhayat Aksoy) and 5052 (Döndü Şengül)
-Processing pair: 5809 (Şerife Butgül) and 5000 (Gülhanım Doğu)
+Columns mismatch details for 5808 and 5052: Name=0.08, City=1.00, Date=0.80, Reason=0.17
+Skipped: One of the records (5809, 5000) already merged.
 Processing pair: 5810 (Tülin Türe) and 4944 (Filiz Kurtuluş)
 Processing pair: 5811 (Yıldız Tongul) and 5700 (Menel İsmail)
+Columns mismatch details for 5811 and 5700: Name=0.24, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5814 (Nurcan Arslan) and 5065 (Songül G.)
+Columns mismatch details for 5814 and 5065: Name=0.18, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 5820 (Serap Çınar) and 5711 (Seda Erol)
 Processing pair: 5823 (Hasret Kımna) and 5286 (Ebru Çetinkaya)
+Columns mismatch details for 5823 and 5286: Name=0.38, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 5830 (Hülya Okatan) and 5075 (Suzan Keleş)
+Columns mismatch details for 5830 and 5075: Name=0.17, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5830 (Hülya Okatan) and 5582 (Aysun Bozcan)
+Columns mismatch details for 5830 and 5582: Name=0.33, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 5831 (Nafiye Kirişçiler) and 5756 (Hülya Rüya Polat)
 Processing pair: 5833 (Rabia Kızılkaya) and 5085 (Tuğçe Tatar)
-Processing pair: 5833 (Rabia Kızılkaya) and 5785 (Hilal Özcan)
+Skipped: One of the records (5833, 5785) already merged.
 Processing pair: 5834 (Zeliha Kara) and 5184 (Belma Yavuz)
+Columns mismatch details for 5834 and 5184: Name=0.45, City=1.00, Date=0.80, Reason=0.10
 Processing pair: 5849 (Semra Azgın) and 5848 (Elif Kınacı)
 Processing pair: 5860 (Fadime Aytekin Demirkıran) and 5348 (Güllü Yurtoğlu)
+Columns mismatch details for 5860 and 5348: Name=0.10, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 5863 (Nilay Özden) and 5358 (Selda Çelik)
+Columns mismatch details for 5863 and 5358: Name=0.36, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 5866 (Sultan Kar) and 4822 (Nihal A.)
-Processing pair: 5866 (Sultan Kar) and 4823 (Zübeyde Delen)
+Columns mismatch details for 5866 and 4822: Name=0.22, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (5866, 4823) already merged.
 Processing pair: 5866 (Sultan Kar) and 5351 (Asiye Aykan)
+Columns mismatch details for 5866 and 5351: Name=0.19, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 5868 (Arzu Çelik) and 5126 (Zahide Oğuz)
-Processing pair: 5868 (Arzu Çelik) and 5866 (Sultan Kar)
+Skipped: One of the records (5868, 5866) already merged.
 Processing pair: 5876 (Nazike Kara) and 5865 (Ayşe Geze)
+Columns mismatch details for 5876 and 5865: Name=0.20, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 5879 (Figen Arıkan) and 5863 (Nilay Özden)
-Processing pair: 5883 (Fatma Ç.) and 5623 (Merve Coşkun)
-Processing pair: 5884 (Zübeyde Yüksel) and 5363 (Şenay Akdoğan)
+Columns mismatch details for 5879 and 5863: Name=0.26, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (5883, 5623) already merged.
+Skipped: One of the records (5884, 5363) already merged.
 Processing pair: 5887 (Ayşe Bilgehan Üney) and 5135 (Fatma Güraslan)
-Processing pair: 5887 (Ayşe Bilgehan Üney) and 5863 (Nilay Özden)
-Processing pair: 5887 (Ayşe Bilgehan Üney) and 5884 (Zübeyde Yüksel)
+Skipped: One of the records (5887, 5863) already merged.
+Skipped: One of the records (5887, 5884) already merged.
 Processing pair: 5900 (Yasemin Gölgesiz Özdemir) and 5639 (Saniye Özdemir)
+Columns mismatch details for 5900 and 5639: Name=0.58, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 5904 (Emine Tektaş) and 4859 (Gülseren Yılmaz)
 Processing pair: 5907 (Dilara Minel Demir) and 5398 (Halla Barakat)
+Columns mismatch details for 5907 and 5398: Name=0.26, City=1.00, Date=0.80, Reason=0.21
 Processing pair: 5907 (Dilara Minel Demir) and 5409 (Zerrin Demir Güvener)
+Columns mismatch details for 5907 and 5409: Name=0.47, City=1.00, Date=0.80, Reason=0.28
 Processing pair: 5908 (Betül Erkenci) and 4874 (Türkan K.)
-Processing pair: 5909 (Odıkhon Mamadalieva) and 5405 (Zarifa Shokirova)
+Columns mismatch details for 5908 and 4874: Name=0.36, City=1.00, Date=0.80, Reason=0.46
+Skipped: One of the records (5909, 5405) already merged.
 Processing pair: 5909 (Odıkhon Mamadalieva) and 5410 (Betül Demir)
+Columns mismatch details for 5909 and 5410: Name=0.20, City=1.00, Date=0.80, Reason=0.35
 Processing pair: 5912 (Özlem Açıkbaş) and 4870 (Bilem Doğru)
+Columns mismatch details for 5912 and 4870: Name=0.33, City=1.00, Date=0.90, Reason=0.27
 Processing pair: 5917 (Leyla Ad) and 4939 (Chen Haiyun)
-Processing pair: 5917 (Leyla Ad) and 5302 (Leyla Karal)
+Skipped: One of the records (5917, 5302) already merged.
 Processing pair: 5918 (Diya Hudra) and 5872 (Sonay Demir)
 Processing pair: 5920 (Ayşe Teke) and 5919 (Nezahat Teke)
+Columns mismatch details for 5920 and 5919: Name=0.57, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 5921 (Gülden Çobanoğlu) and 5414 (Nil Kayar)
+Columns mismatch details for 5921 and 5414: Name=0.24, City=1.00, Date=0.90, Reason=0.07
 Processing pair: 5921 (Gülden Çobanoğlu) and 5663 (Esen Yaman)
-Processing pair: 5923 (Safiye Demir) and 4859 (Gülseren Yılmaz)
-Processing pair: 5923 (Safiye Demir) and 5904 (Emine Tektaş)
+Columns mismatch details for 5921 and 5663: Name=0.38, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (5923, 4859) already merged.
+Skipped: One of the records (5923, 5904) already merged.
 Processing pair: 5942 (Remziye Tüdeş) and 4876 (Lütfiye Yüksel)
+Columns mismatch details for 5942 and 4876: Name=0.44, City=1.00, Date=0.80, Reason=0.35
 Processing pair: 5944 (Güneş Kanak) and 4888 (Zeynep Yavuz)
+Columns mismatch details for 5944 and 4888: Name=0.35, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 5944 (Güneş Kanak) and 5916 (Ayşe Yazıcı)
+Columns mismatch details for 5944 and 5916: Name=0.27, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 5946 (Zeliha Güvendik) and 5927 (Gülşah Akdağ)
+Columns mismatch details for 5946 and 5927: Name=0.30, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 5952 (Şükran Aylar) and 5650 (Özlem Yıldırmaz)
+Columns mismatch details for 5952 and 5650: Name=0.22, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 5957 (Yeşim Korkmaz) and 5694 (Sibel Çelik)
 Processing pair: 5959 (Filiz Yazgı) and 5958 (Gonca Özbulduk)
-Processing pair: 5971 (Ayşe Atasayar) and 5710 (Fettaha Alahmad)
-Processing pair: 5983 (Serpil Eroğlu) and 5261 (Serpil Ertekin)
+Columns mismatch details for 5959 and 5958: Name=0.16, City=1.00, Date=1.00, Reason=0.16
+Skipped: One of the records (5971, 5710) already merged.
+Skipped: One of the records (5983, 5261) already merged.
 Processing pair: 5998 (Hacer Aladağ) and 4975 (Merve Ünal)
+Columns mismatch details for 5998 and 4975: Name=0.36, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 5998 (Hacer Aladağ) and 5478 (Şemsihan Kavut)
 Processing pair: 6000 (Behiye Güçlü) and 5049 (Sibel Dudaklı)
+Columns mismatch details for 6000 and 5049: Name=0.32, City=1.00, Date=0.80, Reason=0.10
 Processing pair: 6000 (Behiye Güçlü) and 5906 (Neziha Sağlam)
-Processing pair: 6006 (Ömür Alarçin) and 4939 (Chen Haiyun)
+Columns mismatch details for 6000 and 5906: Name=0.32, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (6006, 4939) already merged.
 Processing pair: 6006 (Ömür Alarçin) and 5740 (Neşe Adıgüzel)
-Processing pair: 6006 (Ömür Alarçin) and 5917 (Leyla Ad)
+Columns mismatch details for 6006 and 5740: Name=0.24, City=1.00, Date=0.80, Reason=0.29
+Skipped: One of the records (6006, 5917) already merged.
 Processing pair: 6009 (Değer Deniz) and 4999 (Billur Cucur)
+Columns mismatch details for 6009 and 4999: Name=0.17, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 6009 (Değer Deniz) and 6006 (Ömür Alarçin)
-Processing pair: 6016 (Meral Duran) and 4871 (Meral Güral)
+Columns mismatch details for 6009 and 6006: Name=0.26, City=1.00, Date=0.80, Reason=0.22
+Skipped: One of the records (6016, 4871) already merged.
 Processing pair: 6016 (Meral Duran) and 5746 (İlknur Keskinsoy)
+Columns mismatch details for 6016 and 5746: Name=0.30, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6017 (Ayça Tekin) and 5745 (Özgecan Arslan)
-Processing pair: 6023 (Yaşare K.) and 4936 (Seher O.)
+Columns mismatch details for 6017 and 5745: Name=0.25, City=1.00, Date=0.80, Reason=0.19
+Skipped: One of the records (6023, 4936) already merged.
 Processing pair: 6023 (Yaşare K.) and 5021 (Mehtap Çoban)
-Processing pair: 6023 (Yaşare K.) and 5577 (Gülizar D.)
-Processing pair: 6023 (Yaşare K.) and 5917 (Leyla Ad)
-Processing pair: 6023 (Yaşare K.) and 6006 (Ömür Alarçin)
+Skipped: One of the records (6023, 5577) already merged.
+Skipped: One of the records (6023, 5917) already merged.
+Skipped: One of the records (6023, 6006) already merged.
 Processing pair: 6027 (Yurdagül Altınel) and 5975 (Songül Albayrak)
 Processing pair: 6028 (İlkay Altmışkara) and 5028 (Hamide Gezer)
 Processing pair: 6039 (Bağdat Böğür) and 5907 (Dilara Minel Demir)
-Processing pair: 6039 (Bağdat Böğür) and 6026 (Sinem Şahin)
+Skipped: One of the records (6039, 6026) already merged.
 Processing pair: 6040 (Özden K.) and 5994 (Demet Demirel)
 Processing pair: 6041 (Fatma Coşkun) and 5210 (Fatma Gülistan)
-Processing pair: 6043 (Susen Terzi) and 5571 (Sultan Eren)
-Processing pair: 6043 (Susen Terzi) and 5907 (Dilara Minel Demir)
-Processing pair: 6043 (Susen Terzi) and 6039 (Bağdat Böğür)
+Columns mismatch details for 6041 and 5210: Name=0.54, City=1.00, Date=0.80, Reason=0.29
+Skipped: One of the records (6043, 5571) already merged.
+Skipped: One of the records (6043, 5907) already merged.
+Skipped: One of the records (6043, 6039) already merged.
 Processing pair: 6045 (Hanım Çakmak) and 5765 (Neslihan Kızılkaya)
-Processing pair: 6046 (Eylem Mecit) and 5037 (Nihal Işıldar)
+Columns mismatch details for 6045 and 5765: Name=0.33, City=1.00, Date=0.80, Reason=0.24
+Skipped: One of the records (6046, 5037) already merged.
 Processing pair: 6049 (Semire Balık) and 5942 (Remziye Tüdeş)
 Processing pair: 6050 (Ayşe Işık) and 5915 (Derya Erdoğan)
 Processing pair: 6052 (Aynur Özilban) and 5272 (Müzeyyen Laçin)
 Processing pair: 6053 (Yasemin Çakar) and 5773 (Ayşe Şöhmelioğlu)
-Processing pair: 6053 (Yasemin Çakar) and 6032 (Güllü Hassan)
+Skipped: One of the records (6053, 6032) already merged.
 Processing pair: 6055 (Zehra Aydın) and 5781 (Şeker Buse)
+Columns mismatch details for 6055 and 5781: Name=0.29, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6057 (Deniz Aktaş) and 5985 (Ole Mahmut)
+Columns mismatch details for 6057 and 5985: Name=0.29, City=1.00, Date=0.80, Reason=0.10
 Processing pair: 6066 (Leyla Şahin) and 5928 (Leyla Cengiz)
-Processing pair: 6066 (Leyla Şahin) and 6027 (Yurdagül Altınel)
-Processing pair: 6068 (Kübra Kart) and 5917 (Leyla Ad)
+Columns mismatch details for 6066 and 5928: Name=0.61, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6066, 6027) already merged.
+Skipped: One of the records (6068, 5917) already merged.
 Processing pair: 6068 (Kübra Kart) and 6006 (Ömür Alarçin)
-Processing pair: 6068 (Kübra Kart) and 6023 (Yaşare K.)
+Columns mismatch details for 6068 and 6006: Name=0.45, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6068, 6023) already merged.
 Processing pair: 6069 (Gülşen Süzen) and 6038 (Yıldız Nazlı)
+Columns mismatch details for 6069 and 6038: Name=0.25, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6072 (Mekkiye Özdemir) and 6047 (Gülistan Çelik)
 Processing pair: 6073 (Nesrin Özdemir) and 5556 (Sakine Aykan)
 Processing pair: 6079 (Öznur Ocaklı) and 6055 (Zehra Aydın)
+Columns mismatch details for 6079 and 6055: Name=0.26, City=1.00, Date=0.90, Reason=0.19
 Processing pair: 6081 (Azime Erdoğmuş) and 5063 (Özlem Göçer)
-Processing pair: 6083 (Özlem Çingil) and 6073 (Nesrin Özdemir)
-Processing pair: 6084 (Songül A.) and 5571 (Sultan Eren)
+Skipped: One of the records (6083, 6073) already merged.
+Skipped: One of the records (6084, 5571) already merged.
 Processing pair: 6084 (Songül A.) and 5864 (Hilal Gülçek)
-Processing pair: 6084 (Songül A.) and 5907 (Dilara Minel Demir)
-Processing pair: 6084 (Songül A.) and 6039 (Bağdat Böğür)
+Columns mismatch details for 6084 and 5864: Name=0.19, City=1.00, Date=0.80, Reason=0.10
+Skipped: One of the records (6084, 5907) already merged.
+Skipped: One of the records (6084, 6039) already merged.
 Processing pair: 6084 (Songül A.) and 6043 (Susen Terzi)
+Columns mismatch details for 6084 and 6043: Name=0.30, City=1.00, Date=0.80, Reason=0.21
 Processing pair: 6085 (Senem Yücel) and 5567 (Hanım Hamidiye)
+Columns mismatch details for 6085 and 5567: Name=0.32, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6086 (Kezban Hacıoğlu) and 5569 (Şeyma Soyuipek)
-Processing pair: 6086 (Kezban Hacıoğlu) and 5954 (Elif K.)
+Skipped: One of the records (6086, 5954) already merged.
 Processing pair: 6087 (Nuran Dutlu) and 5815 (Hümeyra Korkmaz)
+Columns mismatch details for 6087 and 5815: Name=0.23, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6087 (Nuran Dutlu) and 5991 (Neslihan Gönültaş)
-Processing pair: 6092 (Zübeyde O.) and 4823 (Zübeyde Delen)
-Processing pair: 6092 (Zübeyde O.) and 5868 (Arzu Çelik)
+Columns mismatch details for 6087 and 5991: Name=0.36, City=1.00, Date=0.80, Reason=0.31
+Skipped: One of the records (6092, 4823) already merged.
+Skipped: One of the records (6092, 5868) already merged.
 Processing pair: 6092 (Zübeyde O.) and 5916 (Ayşe Yazıcı)
-Processing pair: 6092 (Zübeyde O.) and 5917 (Leyla Ad)
+Columns mismatch details for 6092 and 5916: Name=0.29, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (6092, 5917) already merged.
 Processing pair: 6092 (Zübeyde O.) and 6006 (Ömür Alarçin)
 Processing pair: 6094 (Hatice Topçu) and 5309 (Elham Atıfı)
-Processing pair: 6094 (Hatice Topçu) and 5410 (Betül Demir)
-Processing pair: 6094 (Hatice Topçu) and 5909 (Odıkhon Mamadalieva)
+Skipped: One of the records (6094, 5410) already merged.
+Skipped: One of the records (6094, 5909) already merged.
 Processing pair: 6096 (Nurcan Bıyıklı) and 5935 (Ümmühan Kara)
-Processing pair: 6101 (Öznur Bozan) and 5589 (İlknur Hare)
+Columns mismatch details for 6096 and 5935: Name=0.23, City=1.00, Date=0.80, Reason=0.17
+Skipped: One of the records (6101, 5589) already merged.
 Processing pair: 6101 (Öznur Bozan) and 6084 (Songül A.)
 Processing pair: 6102 (Neriman Aktarmacı) and 5858 (Nevriye Altun)
+Columns mismatch details for 6102 and 5858: Name=0.47, City=1.00, Date=0.90, Reason=0.11
 Processing pair: 6107 (Sinem Ögelge) and 5327 (Gamze İlhan)
+Columns mismatch details for 6107 and 5327: Name=0.26, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6109 (Simge Ögelge) and 6107 (Sinem Ögelge)
+Columns mismatch details for 6109 and 6107: Name=0.83, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 6110 (Yüksel Ela D.) and 6105 (Meltem K.)
+Columns mismatch details for 6110 and 6105: Name=0.36, City=1.00, Date=0.90, Reason=0.22
 Processing pair: 6114 (Canan Göktaş) and 5099 (Simge Yıldız)
-Processing pair: 6114 (Canan Göktaş) and 5600 (Gamze Tuncel)
+Skipped: One of the records (6114, 5600) already merged.
 Processing pair: 6116 (Ayfer Şahin) and 5102 (Gülseren Kartalci)
+Columns mismatch details for 6116 and 5102: Name=0.36, City=1.00, Date=0.90, Reason=0.20
 Processing pair: 6120 (Pınar Duru) and 4813 (Gül Efe)
 Processing pair: 6125 (Aysun Açıkgöz) and 5106 (Muazzez Kınay)
+Columns mismatch details for 6125 and 5106: Name=0.23, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 6127 (Zehra Demir) and 6115 (Alev Güven)
+Columns mismatch details for 6127 and 6115: Name=0.29, City=1.00, Date=0.80, Reason=0.29
 Processing pair: 6131 (Kadriye Karaca) and 4821 (Firdus Aliyeva)
+Columns mismatch details for 6131 and 4821: Name=0.36, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6139 (Duygu Karadağ) and 5115 (Emine Dikbaş)
 Processing pair: 6159 (Bahar Topal) and 5177 (Bahar Saluğu)
+Columns mismatch details for 6159 and 5177: Name=0.70, City=1.00, Date=0.70, Reason=1.00
 Processing pair: 6159 (Bahar Topal) and 6153 (Hülya Çadırcı)
+Columns mismatch details for 6159 and 6153: Name=0.25, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 6165 (Kader Bingöl) and 5903 (Fatma Dikmen)
-Processing pair: 6168 (Yazgülü Sarı) and 4871 (Meral Güral)
+Columns mismatch details for 6165 and 5903: Name=0.33, City=1.00, Date=0.80, Reason=0.19
+Skipped: One of the records (6168, 4871) already merged.
 Processing pair: 6168 (Yazgülü Sarı) and 5656 (Yeliz Y.)
 Processing pair: 6171 (Nermin Tabak) and 4868 (Kader Aydın)
+Columns mismatch details for 6171 and 4868: Name=0.26, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6171 (Nermin Tabak) and 5152 (Zekiye Keleş)
-Processing pair: 6176 (Jesica Nankabirwa) and 4936 (Seher O.)
+Skipped: One of the records (6176, 4936) already merged.
 Processing pair: 6176 (Jesica Nankabirwa) and 5916 (Ayşe Yazıcı)
-Processing pair: 6176 (Jesica Nankabirwa) and 5917 (Leyla Ad)
-Processing pair: 6178 (Fatma Şerban) and 5135 (Fatma Güraslan)
+Columns mismatch details for 6176 and 5916: Name=0.21, City=1.00, Date=0.80, Reason=0.29
+Skipped: One of the records (6176, 5917) already merged.
+Skipped: One of the records (6178, 5135) already merged.
 Processing pair: 6179 (Burcu Çiftçi) and 5514 (Zeliha Sevgilibaş)
-Processing pair: 6180 (Sultan Kaymaz) and 6171 (Nermin Tabak)
+Columns mismatch details for 6179 and 5514: Name=0.21, City=1.00, Date=0.80, Reason=0.29
+Skipped: One of the records (6180, 6171) already merged.
 Processing pair: 6181 (Nazmiye Çam) and 5910 (Teslime Güler)
 Processing pair: 6188 (Sevim Anarat) and 6083 (Özlem Çingil)
-Processing pair: 6196 (Sultan Karaoğlan) and 5716 (Esra Adıgüzel)
+Columns mismatch details for 6188 and 6083: Name=0.33, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (6196, 5716) already merged.
 Processing pair: 6197 (Nihal Karadağ) and 5074 (Rava Kallajo)
+Columns mismatch details for 6197 and 5074: Name=0.40, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 6197 (Nihal Karadağ) and 5679 (Hande Kader)
-Processing pair: 6197 (Nihal Karadağ) and 5716 (Esra Adıgüzel)
+Columns mismatch details for 6197 and 5679: Name=0.42, City=1.00, Date=0.80, Reason=0.17
+Skipped: One of the records (6197, 5716) already merged.
 Processing pair: 6204 (Sultan Efe) and 5687 (Amine Demirtaş)
+Columns mismatch details for 6204 and 5687: Name=0.25, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 6207 (Leyla Güneş) and 5687 (Amine Demirtaş)
+Columns mismatch details for 6207 and 5687: Name=0.32, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 6208 (Luma Ahmed) and 4918 (Rukiye E.)
+Columns mismatch details for 6208 and 4918: Name=0.21, City=1.00, Date=0.90, Reason=0.19
 Processing pair: 6208 (Luma Ahmed) and 6175 (Zahide Akgül)
 Processing pair: 6209 (Selime G.) and 6180 (Sultan Kaymaz)
 Processing pair: 6211 (Hediye Öztürk) and 4931 (Gülen Pamukçu)
+Columns mismatch details for 6211 and 4931: Name=0.23, City=1.00, Date=0.80, Reason=0.42
 Processing pair: 6211 (Hediye Öztürk) and 4949 (Firuza Akhmedova)
+Columns mismatch details for 6211 and 4949: Name=0.21, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6213 (Nadia Aljendi) and 5440 (Fatma Özkale)
-Processing pair: 6214 (Mediha Aksu) and 4933 (Özlem Ergül)
-Processing pair: 6214 (Mediha Aksu) and 5188 (Kader Key)
-Processing pair: 6214 (Mediha Aksu) and 5189 (Ayşegül Çelik)
+Columns mismatch details for 6213 and 5440: Name=0.40, City=1.00, Date=0.80, Reason=0.17
+Skipped: One of the records (6214, 4933) already merged.
+Skipped: One of the records (6214, 5188) already merged.
+Skipped: One of the records (6214, 5189) already merged.
 Processing pair: 6215 (Füsun Tosunoğlu) and 4932 (Ebru Tenk)
+Columns mismatch details for 6215 and 4932: Name=0.33, City=1.00, Date=0.80, Reason=0.18
 Processing pair: 6216 (Fatma Ünal) and 5440 (Fatma Özkale)
-Processing pair: 6218 (Çiğdem Ç.) and 4936 (Seher O.)
-Processing pair: 6218 (Çiğdem Ç.) and 4939 (Chen Haiyun)
+Columns mismatch details for 6216 and 5440: Name=0.73, City=1.00, Date=0.80, Reason=0.31
+Skipped: One of the records (6218, 4936) already merged.
+Skipped: One of the records (6218, 4939) already merged.
 Processing pair: 6218 (Çiğdem Ç.) and 6068 (Kübra Kart)
-Processing pair: 6218 (Çiğdem Ç.) and 6176 (Jesica Nankabirwa)
+Skipped: One of the records (6218, 6176) already merged.
 Processing pair: 6220 (Mehtap Ay) and 5409 (Zerrin Demir Güvener)
-Processing pair: 6220 (Mehtap Ay) and 5797 (Hamiyet Uğur)
-Processing pair: 6220 (Mehtap Ay) and 6197 (Nihal Karadağ)
-Processing pair: 6220 (Mehtap Ay) and 6203 (Ebru Berçin)
-Processing pair: 6220 (Mehtap Ay) and 6211 (Hediye Öztürk)
-Processing pair: 6221 (Svetlana Sherwaz) and 4995 (Gökçe Saygı)
+Skipped: One of the records (6220, 5797) already merged.
+Skipped: One of the records (6220, 6197) already merged.
+Skipped: One of the records (6220, 6203) already merged.
+Skipped: One of the records (6220, 6211) already merged.
+Skipped: One of the records (6221, 4995) already merged.
 Processing pair: 6222 (Ayfer S.) and 6196 (Sultan Karaoğlan)
 Processing pair: 6223 (Nuriye Tabanca) and 5447 (Mefta Emani Al Rahmun)
+Columns mismatch details for 6223 and 5447: Name=0.29, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 6224 (Derya Çetin) and 6210 (Gülşah Gülcan)
-Processing pair: 6228 (Hatice D.) and 6208 (Luma Ahmed)
-Processing pair: 6229 (Sibel Kazankaya) and 4972 (Sarantuya Tsendsuren)
+Skipped: One of the records (6228, 6208) already merged.
+Skipped: One of the records (6229, 4972) already merged.
 Processing pair: 6229 (Sibel Kazankaya) and 5202 (Hatice Uzun)
+Columns mismatch details for 6229 and 5202: Name=0.38, City=1.00, Date=0.90, Reason=0.29
 Processing pair: 6229 (Sibel Kazankaya) and 6178 (Fatma Şerban)
+Columns mismatch details for 6229 and 6178: Name=0.22, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6229 (Sibel Kazankaya) and 6214 (Mediha Aksu)
 Processing pair: 6230 (Dilek Balsak) and 5444 (Fadime Tavan)
-Processing pair: 6231 (Şadiye Aslan) and 6210 (Gülşah Gülcan)
-Processing pair: 6231 (Şadiye Aslan) and 6224 (Derya Çetin)
-Processing pair: 6233 (Hülya İbrendi) and 6222 (Ayfer S.)
-Processing pair: 6240 (Fatma Balaban) and 4994 (Fatma Kalkan)
-Processing pair: 6241 (Tayyibe Genç) and 4960 (Şener Akyurt)
-Processing pair: 6243 (Sevil Özden) and 4962 (Firdevs Sarıoğlu)
+Columns mismatch details for 6230 and 5444: Name=0.42, City=1.00, Date=0.80, Reason=0.17
+Skipped: One of the records (6231, 6210) already merged.
+Skipped: One of the records (6231, 6224) already merged.
+Skipped: One of the records (6233, 6222) already merged.
+Skipped: One of the records (6240, 4994) already merged.
+Skipped: One of the records (6241, 4960) already merged.
+Skipped: One of the records (6243, 4962) already merged.
 Processing pair: 6243 (Sevil Özden) and 4967 (Elif Özde Uzun)
-Processing pair: 6243 (Sevil Özden) and 4970 (Perihan Durmuşoğlu)
-Processing pair: 6243 (Sevil Özden) and 5263 (Derya Çolak)
-Processing pair: 6243 (Sevil Özden) and 5509 (Duygu Kadakal)
-Processing pair: 6243 (Sevil Özden) and 5714 (Zeynep Nalbant)
-Processing pair: 6244 (Zeynep Eraslan) and 5714 (Zeynep Nalbant)
+Columns mismatch details for 6243 and 4967: Name=0.56, City=1.00, Date=0.80, Reason=0.22
+Skipped: One of the records (6243, 4970) already merged.
+Skipped: One of the records (6243, 5263) already merged.
+Skipped: One of the records (6243, 5509) already merged.
+Skipped: One of the records (6243, 5714) already merged.
+Skipped: One of the records (6244, 5714) already merged.
 Processing pair: 6244 (Zeynep Eraslan) and 6176 (Jesica Nankabirwa)
-Processing pair: 6244 (Zeynep Eraslan) and 6229 (Sibel Kazankaya)
+Columns mismatch details for 6244 and 6176: Name=0.26, City=1.00, Date=0.80, Reason=0.25
+Skipped: One of the records (6244, 6229) already merged.
 Processing pair: 6247 (Musaybe Almousa) and 5183 (Hulud Hemdos)
 Processing pair: 6253 (Meryem Döş) and 6252 (Banu Yaprak)
 Processing pair: 6255 (Ferinaz Polat) and 5765 (Neslihan Kızılkaya)
+Columns mismatch details for 6255 and 5765: Name=0.39, City=1.00, Date=0.80, Reason=0.14
 Processing pair: 6257 (Dilber Kılıç) and 4985 (Feride Genç)
-Processing pair: 6257 (Dilber Kılıç) and 6214 (Mediha Aksu)
+Columns mismatch details for 6257 and 4985: Name=0.35, City=1.00, Date=0.80, Reason=0.31
+Skipped: One of the records (6257, 6214) already merged.
 Processing pair: 6258 (Melek Çapan) and 4977 (Ayşe Özlem Bağdemir)
-Processing pair: 6258 (Melek Çapan) and 6171 (Nermin Tabak)
-Processing pair: 6258 (Melek Çapan) and 6209 (Selime G.)
+Columns mismatch details for 6258 and 4977: Name=0.33, City=1.00, Date=0.80, Reason=0.22
+Skipped: One of the records (6258, 6171) already merged.
+Skipped: One of the records (6258, 6209) already merged.
 Processing pair: 6259 (Eda Çapan) and 5475 (Sinem Çelik)
+Columns mismatch details for 6259 and 5475: Name=0.20, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6259 (Eda Çapan) and 6233 (Hülya İbrendi)
 Processing pair: 6260 (Seda Çapan) and 5475 (Sinem Çelik)
-Processing pair: 6260 (Seda Çapan) and 6233 (Hülya İbrendi)
-Processing pair: 6260 (Seda Çapan) and 6259 (Eda Çapan)
+Columns mismatch details for 6260 and 5475: Name=0.38, City=1.00, Date=0.80, Reason=0.19
+Skipped: One of the records (6260, 6233) already merged.
+Skipped: One of the records (6260, 6259) already merged.
 Processing pair: 6263 (Dilek Aypar) and 6197 (Nihal Karadağ)
-Processing pair: 6263 (Dilek Aypar) and 6220 (Mehtap Ay)
+Columns mismatch details for 6263 and 6197: Name=0.42, City=1.00, Date=0.80, Reason=0.24
+Skipped: One of the records (6263, 6220) already merged.
 Processing pair: 6268 (Hanife Filiz) and 6267 (Rukiye Özkaraalp)
+Columns mismatch details for 6268 and 6267: Name=0.29, City=1.00, Date=1.00, Reason=0.24
 Processing pair: 6272 (Remziye Eripek) and 6009 (Değer Deniz)
-Processing pair: 6272 (Remziye Eripek) and 6229 (Sibel Kazankaya)
+Columns mismatch details for 6272 and 6009: Name=0.32, City=1.00, Date=0.80, Reason=0.36
+Skipped: One of the records (6272, 6229) already merged.
 Processing pair: 6272 (Remziye Eripek) and 6244 (Zeynep Eraslan)
-Processing pair: 6272 (Remziye Eripek) and 6257 (Dilber Kılıç)
-Processing pair: 6274 (Fulya Bahçıvanoğlu Güney) and 4948 (Derya Oğan)
-Processing pair: 6274 (Fulya Bahçıvanoğlu Güney) and 5254 (Zübeyde Kamay)
-Processing pair: 6281 (Çağla Joker) and 5013 (Arzu Sabancaoğlu)
-Processing pair: 6281 (Çağla Joker) and 5256 (İmran Kandemir)
+Skipped: One of the records (6272, 6257) already merged.
+Skipped: One of the records (6274, 4948) already merged.
+Skipped: One of the records (6274, 5254) already merged.
+Skipped: One of the records (6281, 5013) already merged.
+Skipped: One of the records (6281, 5256) already merged.
 Processing pair: 6281 (Çağla Joker) and 6211 (Hediye Öztürk)
+Columns mismatch details for 6281 and 6211: Name=0.17, City=1.00, Date=0.80, Reason=0.09
 Processing pair: 6282 (Nahiye Kirmit) and 6265 (Fevziye Saklar)
+Columns mismatch details for 6282 and 6265: Name=0.37, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 6283 (Sevgi Zağlı) and 5002 (Dilek Ö.)
+Columns mismatch details for 6283 and 5002: Name=0.21, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6284 (Duygu Karaca) and 4906 (Zümrüt Er)
 Processing pair: 6286 (Betül Yıldız) and 6178 (Fatma Şerban)
-Processing pair: 6286 (Betül Yıldız) and 6244 (Zeynep Eraslan)
+Columns mismatch details for 6286 and 6178: Name=0.17, City=1.00, Date=0.80, Reason=0.17
+Skipped: One of the records (6286, 6244) already merged.
 Processing pair: 6286 (Betül Yıldız) and 6274 (Fulya Bahçıvanoğlu Güney)
+Columns mismatch details for 6286 and 6274: Name=0.22, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6295 (Sevgi Dinçer) and 6183 (Halime Yelmez)
-Processing pair: 6295 (Sevgi Dinçer) and 6277 (Nazan Şimşek)
+Skipped: One of the records (6295, 6277) already merged.
 Processing pair: 6297 (Sabiha İvenç) and 5060 (Dilek Çakmak)
+Columns mismatch details for 6297 and 5060: Name=0.17, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6297 (Sabiha İvenç) and 5802 (Şenel Çakmak)
-Processing pair: 6311 (Emine C.) and 5904 (Emine Tektaş)
-Processing pair: 6312 (Hanime Arslan) and 5531 (Mavizer Sandık)
+Columns mismatch details for 6297 and 5802: Name=0.17, City=1.00, Date=0.80, Reason=0.16
+Skipped: One of the records (6311, 5904) already merged.
+Skipped: One of the records (6312, 5531) already merged.
 Processing pair: 6312 (Hanime Arslan) and 6258 (Melek Çapan)
+Columns mismatch details for 6312 and 6258: Name=0.33, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6316 (Özge Gündoğan) and 5040 (Fatma Erdoğan)
+Columns mismatch details for 6316 and 5040: Name=0.46, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6319 (Olga Vornikova) and 5276 (Muradiye Bektaş)
-Processing pair: 6319 (Olga Vornikova) and 5277 (S.d.)
+Columns mismatch details for 6319 and 5276: Name=0.28, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6319, 5277) already merged.
 Processing pair: 6319 (Olga Vornikova) and 6312 (Hanime Arslan)
 Processing pair: 6320 (Zarsangh Faizi) and 5492 (Figen Çakar)
-Processing pair: 6320 (Zarsangh Faizi) and 5589 (İlknur Hare)
-Processing pair: 6320 (Zarsangh Faizi) and 6196 (Sultan Karaoğlan)
-Processing pair: 6320 (Zarsangh Faizi) and 6197 (Nihal Karadağ)
-Processing pair: 6320 (Zarsangh Faizi) and 6316 (Özge Gündoğan)
+Skipped: One of the records (6320, 5589) already merged.
+Skipped: One of the records (6320, 6196) already merged.
+Skipped: One of the records (6320, 6197) already merged.
+Skipped: One of the records (6320, 6316) already merged.
 Processing pair: 6323 (Firdevs Yılmaz) and 5539 (Zekiye Toğluk)
+Columns mismatch details for 6323 and 5539: Name=0.30, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6323 (Firdevs Yılmaz) and 6227 (Şükriye Yılmaz)
-Processing pair: 6325 (Yankı Özkan Yıldırır) and 6171 (Nermin Tabak)
-Processing pair: 6325 (Yankı Özkan Yıldırır) and 6319 (Olga Vornikova)
+Columns mismatch details for 6323 and 6227: Name=0.64, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (6325, 6171) already merged.
+Skipped: One of the records (6325, 6319) already merged.
 Processing pair: 6327 (Züleyha Kurt) and 5280 (Katherine Çetin)
+Columns mismatch details for 6327 and 5280: Name=0.22, City=1.00, Date=0.80, Reason=0.29
 Processing pair: 6327 (Züleyha Kurt) and 6173 (Leyla Kavak)
+Columns mismatch details for 6327 and 6173: Name=0.43, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6327 (Züleyha Kurt) and 6311 (Emine C.)
-Processing pair: 6335 (Çiçek Mayalı) and 6068 (Kübra Kart)
+Columns mismatch details for 6327 and 6311: Name=0.20, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6335, 6068) already merged.
 Processing pair: 6335 (Çiçek Mayalı) and 6176 (Jesica Nankabirwa)
-Processing pair: 6335 (Çiçek Mayalı) and 6218 (Çiğdem Ç.)
+Columns mismatch details for 6335 and 6176: Name=0.28, City=1.00, Date=0.80, Reason=0.25
+Skipped: One of the records (6335, 6218) already merged.
 Processing pair: 6335 (Çiçek Mayalı) and 6325 (Yankı Özkan Yıldırır)
+Columns mismatch details for 6335 and 6325: Name=0.31, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6337 (Rahşan Çetin) and 5060 (Dilek Çakmak)
+Columns mismatch details for 6337 and 5060: Name=0.17, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6337 (Rahşan Çetin) and 5802 (Şenel Çakmak)
+Columns mismatch details for 6337 and 5802: Name=0.25, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 6337 (Rahşan Çetin) and 6297 (Sabiha İvenç)
+Columns mismatch details for 6337 and 6297: Name=0.50, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6338 (Güle Algan) and 5305 (Melek Ketmen)
 Processing pair: 6339 (Hatice Göv) and 6228 (Hatice D.)
+Columns mismatch details for 6339 and 6228: Name=0.74, City=1.00, Date=0.70, Reason=1.00
 Processing pair: 6341 (Levin Çekirge) and 6328 (Gönül Seferbay)
+Columns mismatch details for 6341 and 6328: Name=0.30, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 6343 (Şenay Gedik) and 5477 (Fatma Eroğlu)
-Processing pair: 6346 (K.t.) and 6233 (Hülya İbrendi)
+Columns mismatch details for 6343 and 5477: Name=0.17, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (6346, 6233) already merged.
 Skipped: One of the records (6346, 6259) already merged.
-Skipped: One of the records (6346, 6260) already merged.
+Processing pair: 6346 (K.t.) and 6260 (Seda Çapan)
+Columns mismatch details for 6346 and 6260: Name=0.00, City=1.00, Date=0.90, Reason=0.19
 Processing pair: 6349 (Şengül Ünlüyayla) and 5577 (Gülizar D.)
-Processing pair: 6349 (Şengül Ünlüyayla) and 5868 (Arzu Çelik)
-Processing pair: 6349 (Şengül Ünlüyayla) and 6218 (Çiğdem Ç.)
-Processing pair: 6349 (Şengül Ünlüyayla) and 6312 (Hanime Arslan)
-Processing pair: 6349 (Şengül Ünlüyayla) and 6319 (Olga Vornikova)
+Columns mismatch details for 6349 and 5577: Name=0.23, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6349, 5868) already merged.
+Skipped: One of the records (6349, 6218) already merged.
+Skipped: One of the records (6349, 6312) already merged.
+Skipped: One of the records (6349, 6319) already merged.
 Processing pair: 6349 (Şengül Ünlüyayla) and 6325 (Yankı Özkan Yıldırır)
+Columns mismatch details for 6349 and 6325: Name=0.22, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6349 (Şengül Ünlüyayla) and 6335 (Çiçek Mayalı)
+Columns mismatch details for 6349 and 6335: Name=0.36, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6351 (Keziban Aydoğdu) and 5829 (Yeliz Tokçak)
 Processing pair: 6353 (Hatice Dost) and 6090 (Müslüme Ertek)
-Processing pair: 6353 (Hatice Dost) and 6147 (Hatice Uysal)
+Skipped: One of the records (6353, 6147) already merged.
 Processing pair: 6357 (Ebru Erenler) and 5419 (Alime Demirdağ)
+Columns mismatch details for 6357 and 5419: Name=0.23, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6357 (Ebru Erenler) and 6203 (Ebru Berçin)
-Processing pair: 6373 (Serpil Erfındık) and 4809 (Filiz Tekin)
+Skipped: One of the records (6373, 4809) already merged.
 Processing pair: 6373 (Serpil Erfındık) and 5330 (Funda Turan)
 Processing pair: 6380 (Nimet Çağan) and 5644 (Müberra Balkuş)
 Processing pair: 6381 (Ebru Torun Bilik) and 5563 (Sinem Metin Şahin)
-Processing pair: 6381 (Ebru Torun Bilik) and 5605 (Nisa Ece İnçke)
+Columns mismatch details for 6381 and 5563: Name=0.24, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6381, 5605) already merged.
 Processing pair: 6381 (Ebru Torun Bilik) and 6105 (Meltem K.)
+Columns mismatch details for 6381 and 6105: Name=0.08, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 6382 (Semra Ok) and 5611 (Sibel Keklik)
 Processing pair: 6383 (Zeynep Dikal) and 5608 (Fatma Karabulut)
 Processing pair: 6389 (Ayfer Adıyeke) and 5864 (Hilal Gülçek)
+Columns mismatch details for 6389 and 5864: Name=0.24, City=1.00, Date=0.80, Reason=0.10
 Processing pair: 6390 (Hayriye Tan) and 6136 (Fadime Ser)
 Processing pair: 6397 (Dilen Özbir) and 6389 (Ayfer Adıyeke)
+Columns mismatch details for 6397 and 6389: Name=0.17, City=1.00, Date=0.90, Reason=0.12
 Processing pair: 6398 (Rojda Özbir) and 6389 (Ayfer Adıyeke)
+Columns mismatch details for 6398 and 6389: Name=0.08, City=1.00, Date=0.90, Reason=0.12
 Processing pair: 6398 (Rojda Özbir) and 6397 (Dilen Özbir)
+Columns mismatch details for 6398 and 6397: Name=0.55, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 6399 (Leyla Berk) and 6144 (Firdevs Vanlı)
+Columns mismatch details for 6399 and 6144: Name=0.17, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6401 (Emine Biçer) and 5112 (Emine Çakır)
+Columns mismatch details for 6401 and 5112: Name=0.64, City=1.00, Date=0.60, Reason=0.27
 Processing pair: 6403 (Gülbeyaz Şentürk) and 5369 (Arzu Gültekin)
+Columns mismatch details for 6403 and 5369: Name=0.34, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6403 (Gülbeyaz Şentürk) and 5893 (Hatice Gürsoy)
+Columns mismatch details for 6403 and 5893: Name=0.28, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 6407 (Nimet Gözübüyük) and 5146 (Meryem Karaca)
-Processing pair: 6407 (Nimet Gözübüyük) and 6401 (Emine Biçer)
+Skipped: One of the records (6407, 6401) already merged.
 Processing pair: 6423 (Zeynep Ertürk) and 4868 (Kader Aydın)
+Columns mismatch details for 6423 and 4868: Name=0.25, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6425 (Ayten Sönmez) and 6313 (Ayten Demir)
-Processing pair: 6435 (Elena Radchikova) and 4871 (Meral Güral)
-Processing pair: 6435 (Elena Radchikova) and 5660 (Ebru K.)
+Columns mismatch details for 6425 and 6313: Name=0.61, City=1.00, Date=0.60, Reason=0.27
+Skipped: One of the records (6435, 4871) already merged.
+Skipped: One of the records (6435, 5660) already merged.
 Processing pair: 6435 (Elena Radchikova) and 6002 (Rukiye Akbulut)
+Columns mismatch details for 6435 and 6002: Name=0.20, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6439 (Gamze Kaya) and 5403 (Seda Kuzucu)
-Processing pair: 6447 (Karin Sucu) and 5543 (Ceylan Timuroğlu)
+Skipped: One of the records (6447, 5543) already merged.
 Processing pair: 6447 (Karin Sucu) and 5563 (Sinem Metin Şahin)
-Processing pair: 6447 (Karin Sucu) and 6381 (Ebru Torun Bilik)
+Skipped: One of the records (6447, 6381) already merged.
 Processing pair: 6457 (Özlem Akdağ) and 6452 (Nilüfer Türkoğlu)
+Columns mismatch details for 6457 and 6452: Name=0.37, City=1.00, Date=0.90, Reason=0.11
 Processing pair: 6458 (Özlem Görükmez) and 4900 (Halise Narin)
 Processing pair: 6459 (Songül Polat) and 4888 (Zeynep Yavuz)
+Columns mismatch details for 6459 and 4888: Name=0.25, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6459 (Songül Polat) and 5065 (Songül G.)
+Columns mismatch details for 6459 and 5065: Name=0.67, City=1.00, Date=0.70, Reason=0.19
 Processing pair: 6459 (Songül Polat) and 5944 (Güneş Kanak)
-Processing pair: 6461 (Zeliha Çıkmaz) and 6373 (Serpil Erfındık)
-Processing pair: 6464 (Yasemin Yüksel) and 4906 (Zümrüt Er)
-Processing pair: 6464 (Yasemin Yüksel) and 5957 (Yeşim Korkmaz)
-Processing pair: 6465 (Kübra Kalaycı) and 6196 (Sultan Karaoğlan)
-Processing pair: 6466 (Yasemin Demir) and 4939 (Chen Haiyun)
-Processing pair: 6466 (Yasemin Demir) and 5917 (Leyla Ad)
-Processing pair: 6466 (Yasemin Demir) and 6006 (Ömür Alarçin)
+Columns mismatch details for 6459 and 5944: Name=0.26, City=1.00, Date=0.80, Reason=0.16
+Skipped: One of the records (6461, 6373) already merged.
+Skipped: One of the records (6464, 4906) already merged.
+Skipped: One of the records (6464, 5957) already merged.
+Skipped: One of the records (6465, 6196) already merged.
+Skipped: One of the records (6466, 4939) already merged.
+Skipped: One of the records (6466, 5917) already merged.
+Skipped: One of the records (6466, 6006) already merged.
 Processing pair: 6468 (Hediye Atay) and 6462 (Nevin Aksoy)
+Columns mismatch details for 6468 and 6462: Name=0.45, City=1.00, Date=0.90, Reason=0.11
 Processing pair: 6470 (Beyaz Bal) and 5944 (Güneş Kanak)
+Columns mismatch details for 6470 and 5944: Name=0.30, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6470 (Beyaz Bal) and 6459 (Songül Polat)
+Columns mismatch details for 6470 and 6459: Name=0.19, City=1.00, Date=0.90, Reason=0.19
 Processing pair: 6471 (Aslı Demir) and 6246 (Gönül Aras)
-Processing pair: 6475 (Tülin Şenyıldızoğlu) and 5306 (Serpil K.)
+Columns mismatch details for 6471 and 6246: Name=0.30, City=1.00, Date=0.80, Reason=0.19
+Skipped: One of the records (6475, 5306) already merged.
 Processing pair: 6477 (Songül Yılmaz) and 5604 (Songül Erçil)
+Columns mismatch details for 6477 and 5604: Name=0.64, City=1.00, Date=0.60, Reason=0.27
 Processing pair: 6483 (Ayşe Ç.) and 5024 (Mukadder Nogay)
-Processing pair: 6485 (Muhterem Göçmen) and 5205 (Oya Öztürk)
-Processing pair: 6485 (Muhterem Göçmen) and 5254 (Zübeyde Kamay)
+Skipped: One of the records (6485, 5205) already merged.
+Skipped: One of the records (6485, 5254) already merged.
 Processing pair: 6488 (Tuğba Aydın) and 4951 (Tuğba Sarı)
+Columns mismatch details for 6488 and 4951: Name=0.67, City=1.00, Date=0.80, Reason=0.38
 Processing pair: 6489 (Dudu Bayar) and 5191 (Saibe Yükselir)
+Columns mismatch details for 6489 and 5191: Name=0.17, City=1.00, Date=0.80, Reason=0.09
 Processing pair: 6491 (Şükran Karakuş) and 5712 (Özlem Gülyaprak)
+Columns mismatch details for 6491 and 5712: Name=0.34, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6500 (Mevzüne Can) and 6402 (Raziye Buruk)
 Processing pair: 6505 (Sibel Özkişi) and 6429 (Elif Muhammet)
+Columns mismatch details for 6505 and 6429: Name=0.16, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6506 (Esra Karaman) and 5074 (Rava Kallajo)
+Columns mismatch details for 6506 and 5074: Name=0.42, City=1.00, Date=0.80, Reason=0.21
 Processing pair: 6506 (Esra Karaman) and 6197 (Nihal Karadağ)
+Columns mismatch details for 6506 and 6197: Name=0.56, City=1.00, Date=0.80, Reason=0.09
 Processing pair: 6506 (Esra Karaman) and 6263 (Dilek Aypar)
 Processing pair: 6507 (Sevtap Elmas) and 6261 (Cennet Günana)
-Processing pair: 6507 (Sevtap Elmas) and 6378 (Hanife Aktaş)
+Skipped: One of the records (6507, 6378) already merged.
 Processing pair: 6511 (Hatice Çıvkınoğlu) and 5814 (Nurcan Arslan)
-Processing pair: 6514 (Pınar Yolver) and 6284 (Duygu Karaca)
+Skipped: One of the records (6514, 6284) already merged.
 Processing pair: 6515 (Kıymet Demir) and 5196 (Süreyya Can)
 Processing pair: 6521 (Şule Seçil Tengir) and 6484 (Zübeyde Ediz)
+Columns mismatch details for 6521 and 6484: Name=0.28, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6522 (Hürrem Babaoğlu) and 6484 (Zübeyde Ediz)
-Processing pair: 6525 (Gülşen Yavuz) and 6040 (Özden K.)
-Processing pair: 6526 (Sunay Özcan) and 4962 (Firdevs Sarıoğlu)
+Columns mismatch details for 6522 and 6484: Name=0.22, City=1.00, Date=0.80, Reason=0.35
+Skipped: One of the records (6525, 6040) already merged.
+Skipped: One of the records (6526, 4962) already merged.
 Processing pair: 6526 (Sunay Özcan) and 6055 (Zehra Aydın)
-Processing pair: 6528 (Elena Suruç) and 5037 (Nihal Işıldar)
+Columns mismatch details for 6526 and 6055: Name=0.27, City=1.00, Date=0.80, Reason=0.19
+Skipped: One of the records (6528, 5037) already merged.
 Processing pair: 6528 (Elena Suruç) and 5274 (Zehra Yılmaz)
+Columns mismatch details for 6528 and 5274: Name=0.26, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6528 (Elena Suruç) and 6428 (Emine Yazar)
 Processing pair: 6533 (Perihan İsaoğlu) and 5525 (Emine Genç)
+Columns mismatch details for 6533 and 5525: Name=0.24, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 6533 (Perihan İsaoğlu) and 6508 (Perihan Deler)
+Columns mismatch details for 6533 and 6508: Name=0.64, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6534 (Fatma Mercan) and 5451 (Songül Yanil)
+Columns mismatch details for 6534 and 5451: Name=0.25, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6536 (Fatma Top) and 5190 (Fehime Küçük)
 Processing pair: 6538 (Fatma Aykanlı) and 5837 (Duygu Şen)
+Columns mismatch details for 6538 and 5837: Name=0.18, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6539 (İrem Kahya) and 5740 (Neşe Adıgüzel)
+Columns mismatch details for 6539 and 5740: Name=0.17, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6541 (Selvinaz Şahin) and 6441 (Ayşe Dal)
+Columns mismatch details for 6541 and 6441: Name=0.27, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6547 (Sarai Sierra) and 5194 (Güneş Karaçuban)
+Columns mismatch details for 6547 and 5194: Name=0.30, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6547 (Sarai Sierra) and 6485 (Muhterem Göçmen)
-Processing pair: 6550 (Şerife Uysal) and 5831 (Nafiye Kirişçiler)
+Columns mismatch details for 6547 and 6485: Name=0.22, City=1.00, Date=0.80, Reason=0.22
+Skipped: One of the records (6550, 5831) already merged.
 Processing pair: 6551 (Aysel Geniş) and 6545 (Mehtap Civelek)
 Processing pair: 6555 (Havva Dönertaş) and 5617 (Havva Er)
-Processing pair: 6557 (Gülşan Sarcan) and 6447 (Karin Sucu)
-Processing pair: 6558 (Sema Danyıldız) and 5363 (Şenay Akdoğan)
+Columns mismatch details for 6555 and 5617: Name=0.64, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (6557, 6447) already merged.
+Skipped: One of the records (6558, 5363) already merged.
 Processing pair: 6572 (Emine Çağlar) and 5357 (Gülseven Diken)
+Columns mismatch details for 6572 and 5357: Name=0.15, City=1.00, Date=0.80, Reason=0.38
 Processing pair: 6576 (Emine Yayla) and 5354 (Ümmügül Melek)
+Columns mismatch details for 6576 and 5354: Name=0.25, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6578 (Aslıhan Sekendiz) and 5879 (Figen Arıkan)
+Columns mismatch details for 6578 and 5879: Name=0.29, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6579 (Sacide Sargık) and 4822 (Nihal A.)
+Columns mismatch details for 6579 and 4822: Name=0.19, City=1.00, Date=0.80, Reason=0.09
 Processing pair: 6579 (Sacide Sargık) and 4838 (Seda Kurt)
+Columns mismatch details for 6579 and 4838: Name=0.36, City=1.00, Date=0.90, Reason=0.22
 Processing pair: 6580 (Suzan Sargık) and 6397 (Dilen Özbir)
-Processing pair: 6580 (Suzan Sargık) and 6398 (Rojda Özbir)
+Skipped: One of the records (6580, 6398) already merged.
 Processing pair: 6581 (Sevda Sargık) and 6579 (Sacide Sargık)
-Processing pair: 6581 (Sevda Sargık) and 6580 (Suzan Sargık)
+Columns mismatch details for 6581 and 6579: Name=0.72, City=1.00, Date=1.00, Reason=0.22
+Skipped: One of the records (6581, 6580) already merged.
 Processing pair: 6582 (Gülcan Sargık) and 6581 (Sevda Sargık)
+Columns mismatch details for 6582 and 6581: Name=0.64, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 6586 (Serap) and 5629 (Fulya Özdemir)
+Columns mismatch details for 6586 and 5629: Name=0.22, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6589 (Fatma Nur Çelik) and 5379 (Lina Hamit)
+Columns mismatch details for 6589 and 5379: Name=0.24, City=1.00, Date=0.80, Reason=0.41
 Processing pair: 6589 (Fatma Nur Çelik) and 6563 (Günce Hatun)
 Processing pair: 6594 (Zülfiye Öztürk) and 6066 (Leyla Şahin)
+Columns mismatch details for 6594 and 6066: Name=0.16, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 6595 (Iraz Ekinci) and 4873 (İrem Ayrancı)
+Columns mismatch details for 6595 and 4873: Name=0.35, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 6597 (Asuman Uz) and 5161 (Nuray Çil)
-Processing pair: 6599 (Sevilay Tuzluca) and 5405 (Zarifa Shokirova)
-Processing pair: 6599 (Sevilay Tuzluca) and 5797 (Hamiyet Uğur)
+Skipped: One of the records (6599, 5405) already merged.
+Skipped: One of the records (6599, 5797) already merged.
 Processing pair: 6599 (Sevilay Tuzluca) and 5909 (Odıkhon Mamadalieva)
-Processing pair: 6599 (Sevilay Tuzluca) and 6094 (Hatice Topçu)
-Processing pair: 6599 (Sevilay Tuzluca) and 6220 (Mehtap Ay)
-Processing pair: 6600 (Esra Adile Seyfi) and 5409 (Zerrin Demir Güvener)
-Processing pair: 6600 (Esra Adile Seyfi) and 6263 (Dilek Aypar)
+Columns mismatch details for 6599 and 5909: Name=0.18, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6599, 6094) already merged.
+Skipped: One of the records (6599, 6220) already merged.
+Skipped: One of the records (6600, 5409) already merged.
+Skipped: One of the records (6600, 6263) already merged.
 Processing pair: 6606 (Hatice Çetin) and 5650 (Özlem Yıldırmaz)
+Columns mismatch details for 6606 and 5650: Name=0.15, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6609 (Emrah Dil) and 5505 (Saadet Sezgin)
+Columns mismatch details for 6609 and 5505: Name=0.27, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6615 (Hediye Gülfidan Kara) and 5578 (Miray Şirin)
-Processing pair: 6615 (Hediye Gülfidan Kara) and 6461 (Zeliha Çıkmaz)
+Skipped: One of the records (6615, 6461) already merged.
 Processing pair: 6616 (Feride Aydın) and 6607 (Nebahat Özyağan)
+Columns mismatch details for 6616 and 6607: Name=0.30, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6621 (Ayten Taşdelen) and 4945 (Şükran Cantaş)
 Processing pair: 6622 (Şerife Yarar) and 6083 (Özlem Çingil)
+Columns mismatch details for 6622 and 6083: Name=0.17, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 6622 (Şerife Yarar) and 6188 (Sevim Anarat)
+Columns mismatch details for 6622 and 6188: Name=0.50, City=1.00, Date=0.80, Reason=0.32
 Processing pair: 6625 (Derya Akar) and 4893 (Tuğba Anlak)
+Columns mismatch details for 6625 and 4893: Name=0.38, City=1.00, Date=0.80, Reason=0.15
 Processing pair: 6625 (Derya Akar) and 5194 (Güneş Karaçuban)
-Processing pair: 6625 (Derya Akar) and 5205 (Oya Öztürk)
+Skipped: One of the records (6625, 5205) already merged.
 Processing pair: 6627 (Melek Karaaslan) and 5546 (F.ç.)
-Processing pair: 6630 (Melike Demirel) and 4986 (Gizem Tabak)
+Skipped: One of the records (6630, 4986) already merged.
 Processing pair: 6631 (Zahide Feyzioğlu) and 5177 (Bahar Saluğu)
-Processing pair: 6632 (Mahmure Karakule) and 6222 (Ayfer S.)
-Processing pair: 6636 (Neriman Acır) and 6625 (Derya Akar)
-Processing pair: 6638 (Neşe Sidar) and 5543 (Ceylan Timuroğlu)
-Processing pair: 6638 (Neşe Sidar) and 5563 (Sinem Metin Şahin)
-Processing pair: 6638 (Neşe Sidar) and 6447 (Karin Sucu)
+Skipped: One of the records (6632, 6222) already merged.
+Skipped: One of the records (6636, 6625) already merged.
+Skipped: One of the records (6638, 5543) already merged.
+Skipped: One of the records (6638, 5563) already merged.
+Skipped: One of the records (6638, 6447) already merged.
 Processing pair: 6639 (Zeynep Ece Sevim) and 6623 (Mine Sezer)
+Columns mismatch details for 6639 and 6623: Name=0.38, City=1.00, Date=0.90, Reason=0.21
 Processing pair: 6641 (Nilgün Çay) and 5280 (Katherine Çetin)
-Processing pair: 6641 (Nilgün Çay) and 5711 (Seda Erol)
+Columns mismatch details for 6641 and 5280: Name=0.32, City=1.00, Date=0.80, Reason=0.29
+Skipped: One of the records (6641, 5711) already merged.
 Processing pair: 6642 (Hülya Ç.) and 5207 (Sevilay Aka)
-Processing pair: 6642 (Hülya Ç.) and 5545 (Kadriye Güçlü)
+Skipped: One of the records (6642, 5545) already merged.
 Processing pair: 6644 (Nazmiye Cece) and 5453 (Güner Şahlan)
+Columns mismatch details for 6644 and 5453: Name=0.17, City=1.00, Date=0.80, Reason=0.16
 Processing pair: 6646 (Esin Tavaslı) and 5707 (Nezahat Durmaz)
+Columns mismatch details for 6646 and 5707: Name=0.15, City=1.00, Date=0.90, Reason=0.27
 Processing pair: 6647 (İpek Çınar) and 5219 (Emine Selim)
 Processing pair: 6652 (Sibel Akgül) and 4883 (Sibel Köksal)
+Columns mismatch details for 6652 and 4883: Name=0.70, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 6652 (Sibel Akgül) and 6634 (Gülşah Karakafa)
-Processing pair: 6654 (Damla Şenler) and 4986 (Gizem Tabak)
+Columns mismatch details for 6652 and 6634: Name=0.23, City=1.00, Date=0.80, Reason=0.16
+Skipped: One of the records (6654, 4986) already merged.
 Processing pair: 6654 (Damla Şenler) and 5856 (Damla İbru)
+Columns mismatch details for 6654 and 5856: Name=0.64, City=1.00, Date=0.50, Reason=0.31
 Processing pair: 6654 (Damla Şenler) and 6630 (Melike Demirel)
-Processing pair: 6657 (Melek Gedik) and 5479 (Emine K.)
+Columns mismatch details for 6654 and 6630: Name=0.31, City=1.00, Date=0.80, Reason=0.31
+Skipped: One of the records (6657, 5479) already merged.
 Processing pair: 6658 (Ayşegül Biçer) and 5729 (Esra Gövem)
 Processing pair: 6664 (Şakire Maviş) and 6633 (Gülay Çatuk)
-Processing pair: 6665 (Fatma Tanrıkulu) and 4994 (Fatma Kalkan)
+Skipped: One of the records (6665, 4994) already merged.
 Processing pair: 6666 (Elif Güleç) and 6656 (Esra Bilen)
 Processing pair: 6667 (Zeynep Köksal) and 5491 (Üsküdar Sam)
-Processing pair: 6672 (Ayşe İnce) and 5742 (Nuborakhon Usmonova)
+Columns mismatch details for 6667 and 5491: Name=0.17, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6672, 5742) already merged.
 Processing pair: 6672 (Ayşe İnce) and 6274 (Fulya Bahçıvanoğlu Güney)
 Processing pair: 6676 (Özlem Üstün) and 6598 (Fatma Bilgin)
 Processing pair: 6678 (Özlem Dağlıoğlu) and 6604 (Hayriye Çal)
 Processing pair: 6680 (Hülya Gümüş) and 6520 (Atiye Özkan)
-Processing pair: 6681 (Tuğçe Şahingün) and 4858 (Tuğçe Baran)
+Skipped: One of the records (6681, 4858) already merged.
 Processing pair: 6681 (Tuğçe Şahingün) and 6630 (Melike Demirel)
-Processing pair: 6682 (Şükran Bacak) and 5519 (Gamze Kızılateş)
-Processing pair: 6683 (Demet Filcan) and 5254 (Zübeyde Kamay)
+Columns mismatch details for 6681 and 6630: Name=0.21, City=1.00, Date=0.80, Reason=0.21
+Skipped: One of the records (6682, 5519) already merged.
+Skipped: One of the records (6683, 5254) already merged.
 Processing pair: 6683 (Demet Filcan) and 6485 (Muhterem Göçmen)
-Processing pair: 6683 (Demet Filcan) and 6625 (Derya Akar)
+Skipped: One of the records (6683, 6625) already merged.
 Processing pair: 6684 (Fatma Gezen) and 5769 (Sueda Üçoğlu)
+Columns mismatch details for 6684 and 5769: Name=0.17, City=1.00, Date=0.80, Reason=0.15
 Processing pair: 6684 (Fatma Gezen) and 6606 (Hatice Çetin)
+Columns mismatch details for 6684 and 6606: Name=0.43, City=1.00, Date=0.80, Reason=0.09
 Processing pair: 6690 (Diyar Japarzade Bengitay) and 5276 (Muradiye Bektaş)
-Processing pair: 6690 (Diyar Japarzade Bengitay) and 5277 (S.d.)
-Processing pair: 6690 (Diyar Japarzade Bengitay) and 5764 (Elena Carnelia)
+Columns mismatch details for 6690 and 5276: Name=0.46, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6690, 5277) already merged.
+Skipped: One of the records (6690, 5764) already merged.
 Processing pair: 6690 (Diyar Japarzade Bengitay) and 6009 (Değer Deniz)
-Processing pair: 6690 (Diyar Japarzade Bengitay) and 6319 (Olga Vornikova)
+Columns mismatch details for 6690 and 6009: Name=0.34, City=1.00, Date=0.80, Reason=0.25
+Skipped: One of the records (6690, 6319) already merged.
 Processing pair: 6691 (Tülin Kaplan) and 6623 (Mine Sezer)
+Columns mismatch details for 6691 and 6623: Name=0.27, City=1.00, Date=0.90, Reason=0.43
 Processing pair: 6691 (Tülin Kaplan) and 6639 (Zeynep Ece Sevim)
+Columns mismatch details for 6691 and 6639: Name=0.14, City=1.00, Date=0.90, Reason=0.20
 Processing pair: 6692 (Sebahat Gezer) and 5086 (Pınar Çoban)
+Columns mismatch details for 6692 and 5086: Name=0.17, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 6692 (Sebahat Gezer) and 6612 (Menice Kutlucan)
-Processing pair: 6693 (Feride Canıbol) and 5254 (Zübeyde Kamay)
-Processing pair: 6693 (Feride Canıbol) and 6485 (Muhterem Göçmen)
-Processing pair: 6693 (Feride Canıbol) and 6625 (Derya Akar)
-Processing pair: 6693 (Feride Canıbol) and 6683 (Demet Filcan)
-Processing pair: 6695 (Yıldız Yardım) and 5793 (Zeynep Çelebi)
+Columns mismatch details for 6692 and 6612: Name=0.14, City=1.00, Date=0.80, Reason=0.25
+Skipped: One of the records (6693, 5254) already merged.
+Skipped: One of the records (6693, 6485) already merged.
+Skipped: One of the records (6693, 6625) already merged.
+Skipped: One of the records (6693, 6683) already merged.
+Skipped: One of the records (6695, 5793) already merged.
 Processing pair: 6695 (Yıldız Yardım) and 6687 (Yasemin Bayram)
-Processing pair: 6697 (Beyza Yılmaz) and 5907 (Dilara Minel Demir)
+Columns mismatch details for 6695 and 6687: Name=0.37, City=1.00, Date=0.80, Reason=0.10
+Skipped: One of the records (6697, 5907) already merged.
 Processing pair: 6700 (Fatmagül Yalçın) and 6699 (Fatmanur Gedik)
-Processing pair: 6703 (Nilüfer Aygüler) and 5563 (Sinem Metin Şahin)
-Processing pair: 6703 (Nilüfer Aygüler) and 5793 (Zeynep Çelebi)
+Columns mismatch details for 6700 and 6699: Name=0.41, City=1.00, Date=1.00, Reason=0.07
+Skipped: One of the records (6703, 5563) already merged.
+Skipped: One of the records (6703, 5793) already merged.
 Processing pair: 6703 (Nilüfer Aygüler) and 6281 (Çağla Joker)
+Columns mismatch details for 6703 and 6281: Name=0.31, City=1.00, Date=0.80, Reason=0.16
 Processing pair: 6703 (Nilüfer Aygüler) and 6638 (Neşe Sidar)
+Columns mismatch details for 6703 and 6638: Name=0.32, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6703 (Nilüfer Aygüler) and 6687 (Yasemin Bayram)
+Columns mismatch details for 6703 and 6687: Name=0.28, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6703 (Nilüfer Aygüler) and 6695 (Yıldız Yardım)
+Columns mismatch details for 6703 and 6695: Name=0.21, City=1.00, Date=0.90, Reason=0.19
 Processing pair: 6704 (Nadiyne Yıldız) and 5551 (Fatma El Muhammed)
 Processing pair: 6705 (Yağmur Çırpan) and 6436 (Sedef Berberoğlu)
 Processing pair: 6706 (Ayşe Hanay) and 6677 (Gülcan Sütçü)
 Processing pair: 6707 (Melda Yüksel) and 5075 (Suzan Keleş)
-Processing pair: 6708 (Ayşegül Bal) and 6658 (Ayşegül Biçer)
-Processing pair: 6710 (Serap Gördebil) and 6244 (Zeynep Eraslan)
+Columns mismatch details for 6707 and 5075: Name=0.35, City=1.00, Date=0.80, Reason=0.17
+Skipped: One of the records (6708, 6658) already merged.
+Skipped: One of the records (6710, 6244) already merged.
 Processing pair: 6710 (Serap Gördebil) and 6335 (Çiçek Mayalı)
-Processing pair: 6710 (Serap Gördebil) and 6633 (Gülay Çatuk)
-Processing pair: 6710 (Serap Gördebil) and 6664 (Şakire Maviş)
+Columns mismatch details for 6710 and 6335: Name=0.23, City=1.00, Date=0.80, Reason=0.17
+Skipped: One of the records (6710, 6633) already merged.
+Skipped: One of the records (6710, 6664) already merged.
 Processing pair: 6711 (Ayşe Demir) and 6689 (Funda Yıldırım)
+Columns mismatch details for 6711 and 6689: Name=0.17, City=1.00, Date=0.90, Reason=0.27
 Processing pair: 6711 (Ayşe Demir) and 6691 (Tülin Kaplan)
-Processing pair: 6712 (Sevda Sonay) and 5050 (Ayten B.)
+Columns mismatch details for 6711 and 6691: Name=0.09, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6712, 5050) already merged.
 Processing pair: 6712 (Sevda Sonay) and 6594 (Zülfiye Öztürk)
 Processing pair: 6715 (Hatice Karaca) and 6479 (Hatice Palta)
+Columns mismatch details for 6715 and 6479: Name=0.72, City=1.00, Date=0.60, Reason=0.21
 Processing pair: 6717 (Songül Sert) and 5047 (Fidan Güngör)
-Processing pair: 6717 (Songül Sert) and 5927 (Gülşah Akdağ)
+Skipped: One of the records (6717, 5927) already merged.
 Processing pair: 6719 (Helin Şayan Sert) and 6718 (Havin Besta Sert)
 Processing pair: 6720 (Neslihan Polatbilek) and 5061 (Sultan Daşdelen)
+Columns mismatch details for 6720 and 5061: Name=0.41, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6720 (Neslihan Polatbilek) and 5062 (Semra Yaprak)
+Columns mismatch details for 6720 and 5062: Name=0.32, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6721 (Öznur Delibaş) and 4949 (Firuza Akhmedova)
+Columns mismatch details for 6721 and 4949: Name=0.28, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 6721 (Öznur Delibaş) and 5374 (Öznur Belli)
-Processing pair: 6721 (Öznur Delibaş) and 5571 (Sultan Eren)
+Columns mismatch details for 6721 and 5374: Name=0.75, City=1.00, Date=0.60, Reason=0.19
+Skipped: One of the records (6721, 5571) already merged.
 Processing pair: 6721 (Öznur Delibaş) and 6703 (Nilüfer Aygüler)
+Columns mismatch details for 6721 and 6703: Name=0.21, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 6724 (İraz Göğebakan) and 5036 (Saadet K.)
 Processing pair: 6726 (Ayşegül Demirkan) and 5583 (Bediha Uysal)
-Processing pair: 6731 (Emine Yergelen) and 5219 (Emine Selim)
+Skipped: One of the records (6731, 5219) already merged.
 Processing pair: 6748 (Sündüs Keleş) and 6564 (Emel Sayın)
+Columns mismatch details for 6748 and 6564: Name=0.18, City=1.00, Date=0.90, Reason=0.25
 Processing pair: 6751 (Gülay Armağan) and 5340 (Mercan Karaer)
+Columns mismatch details for 6751 and 5340: Name=0.31, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 6755 (Tülay Erdivan Çaylak) and 5358 (Selda Çelik)
-Processing pair: 6755 (Tülay Erdivan Çaylak) and 5619 (Kübra Karğın)
+Skipped: One of the records (6755, 5619) already merged.
 Processing pair: 6760 (Atiye Yazıcıoğlu) and 5617 (Havva Er)
+Columns mismatch details for 6760 and 5617: Name=0.08, City=1.00, Date=0.90, Reason=0.20
 Processing pair: 6765 (Songül Solak) and 4816 (Leyla B.)
+Columns mismatch details for 6765 and 4816: Name=0.20, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 6765 (Songül Solak) and 5604 (Songül Erçil)
+Columns mismatch details for 6765 and 5604: Name=0.67, City=1.00, Date=0.70, Reason=0.19
 Processing pair: 6765 (Songül Solak) and 6358 (Yeşim Yalçıntaş)
+Columns mismatch details for 6765 and 6358: Name=0.22, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 6765 (Songül Solak) and 6477 (Songül Yılmaz)
+Columns mismatch details for 6765 and 6477: Name=0.72, City=1.00, Date=0.60, Reason=0.12
 Processing pair: 6765 (Songül Solak) and 6756 (Halime Ceviz)
-Processing pair: 6766 (Sevim Toktaş) and 5623 (Merve Coşkun)
+Columns mismatch details for 6765 and 6756: Name=0.17, City=1.00, Date=0.80, Reason=0.29
+Skipped: One of the records (6766, 5623) already merged.
 Processing pair: 6766 (Sevim Toktaş) and 5883 (Fatma Ç.)
+Columns mismatch details for 6766 and 5883: Name=0.20, City=1.00, Date=0.90, Reason=0.27
 Processing pair: 6769 (Dilek Tuncer) and 6405 (Sinem Çalışkan)
 Processing pair: 6770 (Faize İlban) and 5893 (Hatice Gürsoy)
+Columns mismatch details for 6770 and 5893: Name=0.33, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6770 (Faize İlban) and 6403 (Gülbeyaz Şentürk)
 Processing pair: 6772 (Songül Karakoç) and 6159 (Bahar Topal)
-Processing pair: 6772 (Songül Karakoç) and 6755 (Tülay Erdivan Çaylak)
+Columns mismatch details for 6772 and 6159: Name=0.24, City=1.00, Date=0.80, Reason=0.22
+Skipped: One of the records (6772, 6755) already merged.
 Processing pair: 6773 (Fatma Erek) and 5883 (Fatma Ç.)
+Columns mismatch details for 6773 and 5883: Name=0.67, City=1.00, Date=0.70, Reason=0.27
 Processing pair: 6773 (Fatma Erek) and 6421 (Ayfer Güleçoğlu)
+Columns mismatch details for 6773 and 6421: Name=0.16, City=1.00, Date=0.80, Reason=0.12
 Processing pair: 6783 (Sevda K.) and 5633 (Arife Çolak)
+Columns mismatch details for 6783 and 5633: Name=0.21, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6789 (Hülya Güler) and 5970 (Saadet Dündar)
+Columns mismatch details for 6789 and 5970: Name=0.33, City=1.00, Date=0.80, Reason=0.09
 Processing pair: 6789 (Hülya Güler) and 6592 (Hülya Işık)
+Columns mismatch details for 6789 and 6592: Name=0.57, City=1.00, Date=0.80, Reason=0.42
 Processing pair: 6800 (Şerife Cantürk) and 5700 (Menel İsmail)
-Processing pair: 6803 (Züleyha Bildiş) and 5664 (Suphiye Avşar)
+Columns mismatch details for 6800 and 5700: Name=0.31, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6803, 5664) already merged.
 Processing pair: 6803 (Züleyha Bildiş) and 5722 (Sultan Bayram)
-Processing pair: 6805 (Zeynep Gökçe) and 4972 (Sarantuya Tsendsuren)
+Skipped: One of the records (6805, 4972) already merged.
 Processing pair: 6805 (Zeynep Gökçe) and 5202 (Hatice Uzun)
+Columns mismatch details for 6805 and 5202: Name=0.17, City=1.00, Date=0.80, Reason=0.29
 Processing pair: 6805 (Zeynep Gökçe) and 6178 (Fatma Şerban)
-Processing pair: 6805 (Zeynep Gökçe) and 6229 (Sibel Kazankaya)
+Columns mismatch details for 6805 and 6178: Name=0.17, City=1.00, Date=0.80, Reason=0.19
+Skipped: One of the records (6805, 6229) already merged.
 Processing pair: 6805 (Zeynep Gökçe) and 6751 (Gülay Armağan)
 Processing pair: 6806 (Zahide Goncagül) and 6182 (Yankı Duygu Bayrak)
 Processing pair: 6814 (Ezgi Köseoğlu) and 6216 (Fatma Ünal)
 Processing pair: 6816 (Cathy Dinsmore) and 6616 (Feride Aydın)
+Columns mismatch details for 6816 and 6616: Name=0.15, City=1.00, Date=0.80, Reason=0.35
 Processing pair: 6820 (Büşra Koç) and 6464 (Yasemin Yüksel)
-Processing pair: 6823 (Didem Soral) and 5183 (Hulud Hemdos)
-Processing pair: 6823 (Didem Soral) and 5543 (Ceylan Timuroğlu)
-Processing pair: 6823 (Didem Soral) and 5563 (Sinem Metin Şahin)
-Processing pair: 6823 (Didem Soral) and 6447 (Karin Sucu)
+Skipped: One of the records (6823, 5183) already merged.
+Skipped: One of the records (6823, 5543) already merged.
+Skipped: One of the records (6823, 5563) already merged.
+Skipped: One of the records (6823, 6447) already merged.
 Processing pair: 6823 (Didem Soral) and 6638 (Neşe Sidar)
+Columns mismatch details for 6823 and 6638: Name=0.38, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 6824 (Elem Ünal) and 4922 (Meryem D.)
-Processing pair: 6824 (Elem Ünal) and 6800 (Şerife Cantürk)
-Processing pair: 6827 (Müzeyyen Yanıkbaş) and 5189 (Ayşegül Çelik)
-Processing pair: 6827 (Müzeyyen Yanıkbaş) and 5764 (Elena Carnelia)
-Processing pair: 6827 (Müzeyyen Yanıkbaş) and 6218 (Çiğdem Ç.)
+Skipped: One of the records (6824, 6800) already merged.
+Skipped: One of the records (6827, 5189) already merged.
+Skipped: One of the records (6827, 5764) already merged.
+Skipped: One of the records (6827, 6218) already merged.
 Processing pair: 6829 (Meliha Karaduman) and 4926 (Hatice Kavak)
+Columns mismatch details for 6829 and 4926: Name=0.36, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6830 (Naile Ekinci) and 6623 (Mine Sezer)
-Processing pair: 6833 (Neslihan Adıgüzel) and 5694 (Sibel Çelik)
-Processing pair: 6833 (Neslihan Adıgüzel) and 5957 (Yeşim Korkmaz)
-Processing pair: 6835 (Ayten Demirörs) and 5199 (Gülşen Narşap)
+Columns mismatch details for 6830 and 6623: Name=0.27, City=1.00, Date=0.80, Reason=0.43
+Skipped: One of the records (6833, 5694) already merged.
+Skipped: One of the records (6833, 5957) already merged.
+Skipped: One of the records (6835, 5199) already merged.
 Processing pair: 6836 (Gamze Dikgöz) and 6465 (Kübra Kalaycı)
+Columns mismatch details for 6836 and 6465: Name=0.16, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 6837 (Ebru Acay) and 5703 (Banu Demirok)
 Processing pair: 6839 (Tuğba Özbek) and 6009 (Değer Deniz)
-Processing pair: 6839 (Tuğba Özbek) and 6218 (Çiğdem Ç.)
-Processing pair: 6839 (Tuğba Özbek) and 6229 (Sibel Kazankaya)
+Columns mismatch details for 6839 and 6009: Name=0.27, City=1.00, Date=0.80, Reason=0.25
+Skipped: One of the records (6839, 6218) already merged.
+Skipped: One of the records (6839, 6229) already merged.
 Processing pair: 6839 (Tuğba Özbek) and 6690 (Diyar Japarzade Bengitay)
 Processing pair: 6842 (Feride Şen) and 6234 (Hülya Tosun)
 Processing pair: 6843 (Birsen Kandemir) and 6830 (Naile Ekinci)
-Processing pair: 6850 (Özlem İlpars) and 5569 (Şeyma Soyuipek)
+Skipped: One of the records (6850, 5569) already merged.
 Processing pair: 6857 (Emine Sibel Özbabacan) and 5717 (Abide Demirli)
+Columns mismatch details for 6857 and 5717: Name=0.29, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6858 (Halime Taşkıran) and 6798 (Mürvet Acar)
-Processing pair: 6859 (Fatma Yüksel) and 5135 (Fatma Güraslan)
-Processing pair: 6859 (Fatma Yüksel) and 6244 (Zeynep Eraslan)
+Columns mismatch details for 6858 and 6798: Name=0.31, City=1.00, Date=0.80, Reason=0.18
+Skipped: One of the records (6859, 5135) already merged.
+Skipped: One of the records (6859, 6244) already merged.
 Processing pair: 6859 (Fatma Yüksel) and 6335 (Çiçek Mayalı)
 Processing pair: 6860 (Elif Yüksel) and 6242 (Büşra Genç)
 Processing pair: 6864 (Nurten Eren) and 5224 (Fadime Yün)
-Processing pair: 6867 (Gönül Kargılı) and 4948 (Derya Oğan)
+Skipped: One of the records (6867, 4948) already merged.
 Processing pair: 6867 (Gönül Kargılı) and 4985 (Feride Genç)
-Processing pair: 6867 (Gönül Kargılı) and 5233 (Seher Çetintaş)
-Processing pair: 6867 (Gönül Kargılı) and 5742 (Nuborakhon Usmonova)
-Processing pair: 6867 (Gönül Kargılı) and 6257 (Dilber Kılıç)
-Processing pair: 6867 (Gönül Kargılı) and 6274 (Fulya Bahçıvanoğlu Güney)
+Skipped: One of the records (6867, 5233) already merged.
+Skipped: One of the records (6867, 5742) already merged.
+Skipped: One of the records (6867, 6257) already merged.
+Skipped: One of the records (6867, 6274) already merged.
 Processing pair: 6869 (Hülya Kalkan) and 6655 (Demet Üçer)
 Processing pair: 6870 (Saliha Karakaya) and 6212 (Aylin Yayla)
 Processing pair: 6872 (Hülya Tazegül) and 4868 (Kader Aydın)
-Processing pair: 6872 (Hülya Tazegül) and 5526 (Musttrarly K.)
-Processing pair: 6872 (Hülya Tazegül) and 5730 (Fatma Kayıkçı)
+Columns mismatch details for 6872 and 4868: Name=0.17, City=1.00, Date=0.80, Reason=0.31
+Skipped: One of the records (6872, 5526) already merged.
+Skipped: One of the records (6872, 5730) already merged.
 Processing pair: 6872 (Hülya Tazegül) and 6827 (Müzeyyen Yanıkbaş)
+Columns mismatch details for 6872 and 6827: Name=0.27, City=1.00, Date=0.80, Reason=0.42
 Processing pair: 6876 (Aliye Heyeva) and 5916 (Ayşe Yazıcı)
+Columns mismatch details for 6876 and 5916: Name=0.43, City=1.00, Date=0.80, Reason=0.14
 Processing pair: 6876 (Aliye Heyeva) and 6257 (Dilber Kılıç)
-Processing pair: 6876 (Aliye Heyeva) and 6664 (Şakire Maviş)
-Processing pair: 6876 (Aliye Heyeva) and 6859 (Fatma Yüksel)
-Processing pair: 6876 (Aliye Heyeva) and 6867 (Gönül Kargılı)
-Processing pair: 6878 (Yeşim Erdoğan) and 6335 (Çiçek Mayalı)
-Processing pair: 6878 (Yeşim Erdoğan) and 6664 (Şakire Maviş)
-Processing pair: 6878 (Yeşim Erdoğan) and 6859 (Fatma Yüksel)
+Columns mismatch details for 6876 and 6257: Name=0.25, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6876, 6664) already merged.
+Skipped: One of the records (6876, 6859) already merged.
+Skipped: One of the records (6876, 6867) already merged.
+Skipped: One of the records (6878, 6335) already merged.
+Skipped: One of the records (6878, 6664) already merged.
+Skipped: One of the records (6878, 6859) already merged.
 Processing pair: 6878 (Yeşim Erdoğan) and 6876 (Aliye Heyeva)
+Columns mismatch details for 6878 and 6876: Name=0.24, City=1.00, Date=0.90, Reason=0.11
 Processing pair: 6881 (Gül Aksoy) and 5060 (Dilek Çakmak)
+Columns mismatch details for 6881 and 5060: Name=0.29, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 6881 (Gül Aksoy) and 5802 (Şenel Çakmak)
+Columns mismatch details for 6881 and 5802: Name=0.29, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6881 (Gül Aksoy) and 6297 (Sabiha İvenç)
+Columns mismatch details for 6881 and 6297: Name=0.10, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 6882 (Melisa Aksoy) and 5805 (Gül Taş)
+Columns mismatch details for 6882 and 5805: Name=0.21, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6883 (Melike Aksoy) and 6882 (Melisa Aksoy)
 Skipped: One of the records (6884, 6883) already merged.
 Processing pair: 6886 (Zeynep Yılmaz) and 4893 (Tuğba Anlak)
-Processing pair: 6886 (Zeynep Yılmaz) and 5205 (Oya Öztürk)
-Processing pair: 6886 (Zeynep Yılmaz) and 5254 (Zübeyde Kamay)
-Processing pair: 6886 (Zeynep Yılmaz) and 6274 (Fulya Bahçıvanoğlu Güney)
-Processing pair: 6886 (Zeynep Yılmaz) and 6625 (Derya Akar)
-Processing pair: 6887 (Ayfer Yeni) and 6428 (Emine Yazar)
+Columns mismatch details for 6886 and 4893: Name=0.25, City=1.00, Date=0.80, Reason=0.14
+Skipped: One of the records (6886, 5205) already merged.
+Skipped: One of the records (6886, 5254) already merged.
+Skipped: One of the records (6886, 6274) already merged.
+Skipped: One of the records (6886, 6625) already merged.
+Skipped: One of the records (6887, 6428) already merged.
 Processing pair: 6888 (Şahnur Akay) and 6813 (Yeşim Baytar)
-Processing pair: 6891 (Aysel Taş) and 5758 (Serap Demir)
+Skipped: One of the records (6891, 5758) already merged.
 Processing pair: 6893 (Filiz Akar) and 5016 (Ayla Öneker)
-Processing pair: 6893 (Filiz Akar) and 6789 (Hülya Güler)
+Skipped: One of the records (6893, 6789) already merged.
 Processing pair: 6894 (Gamze Tanırkut) and 5512 (Pınar Çiçek)
+Columns mismatch details for 6894 and 5512: Name=0.24, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6895 (Fatma Etişgen) and 4967 (Elif Özde Uzun)
-Processing pair: 6895 (Fatma Etişgen) and 6178 (Fatma Şerban)
-Processing pair: 6895 (Fatma Etişgen) and 6886 (Zeynep Yılmaz)
-Processing pair: 6896 (Naciye Kalyoncu) and 5756 (Hülya Rüya Polat)
+Skipped: One of the records (6895, 6178) already merged.
+Skipped: One of the records (6895, 6886) already merged.
+Skipped: One of the records (6896, 5756) already merged.
 Processing pair: 6898 (Gülnara Unayık) and 5837 (Duygu Şen)
+Columns mismatch details for 6898 and 5837: Name=0.17, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6900 (Özlem Padak) and 6886 (Zeynep Yılmaz)
-Processing pair: 6900 (Özlem Padak) and 6895 (Fatma Etişgen)
+Columns mismatch details for 6900 and 6886: Name=0.25, City=1.00, Date=0.80, Reason=0.12
+Skipped: One of the records (6900, 6895) already merged.
 Processing pair: 6906 (Fatma Kabataş) and 4977 (Ayşe Özlem Bağdemir)
-Processing pair: 6906 (Fatma Kabataş) and 5526 (Musttrarly K.)
-Processing pair: 6906 (Fatma Kabataş) and 5764 (Elena Carnelia)
-Processing pair: 6906 (Fatma Kabataş) and 6319 (Olga Vornikova)
+Columns mismatch details for 6906 and 4977: Name=0.19, City=1.00, Date=0.80, Reason=0.19
+Skipped: One of the records (6906, 5526) already merged.
+Skipped: One of the records (6906, 5764) already merged.
+Skipped: One of the records (6906, 6319) already merged.
 Processing pair: 6906 (Fatma Kabataş) and 6325 (Yankı Özkan Yıldırır)
+Columns mismatch details for 6906 and 6325: Name=0.18, City=1.00, Date=0.80, Reason=0.35
 Processing pair: 6906 (Fatma Kabataş) and 6827 (Müzeyyen Yanıkbaş)
+Columns mismatch details for 6906 and 6827: Name=0.33, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6906 (Fatma Kabataş) and 6872 (Hülya Tazegül)
+Columns mismatch details for 6906 and 6872: Name=0.23, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6908 (Ayşe Gökçe) and 5311 (Fatma Khillo)
+Columns mismatch details for 6908 and 5311: Name=0.09, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6909 (Fatma Tohumcu) and 6868 (Birsen Pehlivan)
 Processing pair: 6910 (Serpil Kamay) and 6055 (Zehra Aydın)
-Processing pair: 6910 (Serpil Kamay) and 6755 (Tülay Erdivan Çaylak)
-Processing pair: 6910 (Serpil Kamay) and 6886 (Zeynep Yılmaz)
-Processing pair: 6910 (Serpil Kamay) and 6895 (Fatma Etişgen)
+Skipped: One of the records (6910, 6755) already merged.
+Skipped: One of the records (6910, 6886) already merged.
+Skipped: One of the records (6910, 6895) already merged.
 Processing pair: 6911 (Hülya Kılıç) and 5913 (Aleyna Erbil)
+Columns mismatch details for 6911 and 5913: Name=0.43, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 6912 (Fatma Taşkıran) and 5579 (Fatma Taş)
-Processing pair: 6912 (Fatma Taşkıran) and 6050 (Ayşe Işık)
-Processing pair: 6913 (Behiye Kesik) and 6049 (Semire Balık)
-Processing pair: 6919 (Hatice Fırat) and 6806 (Zahide Goncagül)
+Columns mismatch details for 6912 and 5579: Name=0.78, City=1.00, Date=0.80, Reason=0.29
+Skipped: One of the records (6912, 6050) already merged.
+Skipped: One of the records (6913, 6049) already merged.
+Skipped: One of the records (6919, 6806) already merged.
 Processing pair: 6920 (Tuğba Dilek) and 5280 (Katherine Çetin)
+Columns mismatch details for 6920 and 5280: Name=0.23, City=1.00, Date=0.90, Reason=0.29
 Processing pair: 6920 (Tuğba Dilek) and 6327 (Züleyha Kurt)
-Processing pair: 6920 (Tuğba Dilek) and 6641 (Nilgün Çay)
-Processing pair: 6920 (Tuğba Dilek) and 6736 (Viktoria Sarı)
+Skipped: One of the records (6920, 6641) already merged.
+Skipped: One of the records (6920, 6736) already merged.
 Processing pair: 6921 (Şehri Filiz) and 6693 (Feride Canıbol)
-Processing pair: 6921 (Şehri Filiz) and 6886 (Zeynep Yılmaz)
+Skipped: One of the records (6921, 6886) already merged.
 Processing pair: 6924 (Arzu Odabaşı) and 6325 (Yankı Özkan Yıldırır)
+Columns mismatch details for 6924 and 6325: Name=0.25, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6924 (Arzu Odabaşı) and 6827 (Müzeyyen Yanıkbaş)
+Columns mismatch details for 6924 and 6827: Name=0.41, City=1.00, Date=0.80, Reason=0.42
 Processing pair: 6924 (Arzu Odabaşı) and 6872 (Hülya Tazegül)
-Processing pair: 6924 (Arzu Odabaşı) and 6906 (Fatma Kabataş)
+Skipped: One of the records (6924, 6906) already merged.
 Processing pair: 6928 (Pınar Türkmen) and 5195 (Aysel Kurt)
+Columns mismatch details for 6928 and 5195: Name=0.17, City=1.00, Date=0.80, Reason=0.21
 Processing pair: 6929 (Emine Ertaş Erdem) and 5051 (Kübra Aşkın)
-Processing pair: 6929 (Emine Ertaş Erdem) and 6891 (Aysel Taş)
-Processing pair: 6934 (Arzu Yıldırım) and 6895 (Fatma Etişgen)
-Processing pair: 6934 (Arzu Yıldırım) and 6910 (Serpil Kamay)
-Processing pair: 6934 (Arzu Yıldırım) and 6921 (Şehri Filiz)
-Processing pair: 6935 (Sakine Akkuş) and 5558 (Fatoş Mutlugüneş)
-Processing pair: 6935 (Sakine Akkuş) and 5563 (Sinem Metin Şahin)
+Skipped: One of the records (6929, 6891) already merged.
+Skipped: One of the records (6934, 6895) already merged.
+Skipped: One of the records (6934, 6910) already merged.
+Skipped: One of the records (6934, 6921) already merged.
+Skipped: One of the records (6935, 5558) already merged.
+Skipped: One of the records (6935, 5563) already merged.
 Processing pair: 6935 (Sakine Akkuş) and 6823 (Didem Soral)
+Columns mismatch details for 6935 and 6823: Name=0.26, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 6939 (Gülhan Kırmızı) and 6937 (Münevver Kırmızı)
+Columns mismatch details for 6939 and 6937: Name=0.67, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 6940 (Remziye Çakmak) and 6926 (Nadile Akpolat)
+Columns mismatch details for 6940 and 6926: Name=0.36, City=1.00, Date=0.90, Reason=0.28
 Processing pair: 6943 (Dilber K.) and 5462 (Dilem İçoğlu Öz)
-Processing pair: 6943 (Dilber K.) and 5463 (Bilem İçoğlu)
+Skipped: One of the records (6943, 5463) already merged.
 Processing pair: 6946 (Hatice Alan) and 5816 (Edibe Demirbilek)
+Columns mismatch details for 6946 and 5816: Name=0.30, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6946 (Hatice Alan) and 6326 (Hazal Şimşek)
+Columns mismatch details for 6946 and 6326: Name=0.35, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6947 (Medine Taşkın) and 5570 (İntizar Mustafa)
+Columns mismatch details for 6947 and 5570: Name=0.21, City=1.00, Date=0.90, Reason=0.19
 Processing pair: 6949 (Selma Civek) and 4958 (Fatma Akta)
+Columns mismatch details for 6949 and 4958: Name=0.38, City=1.00, Date=0.80, Reason=0.16
 Processing pair: 6949 (Selma Civek) and 6083 (Özlem Çingil)
+Columns mismatch details for 6949 and 6083: Name=0.35, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6949 (Selma Civek) and 6505 (Sibel Özkişi)
-Processing pair: 6949 (Selma Civek) and 6888 (Şahnur Akay)
+Columns mismatch details for 6949 and 6505: Name=0.43, City=1.00, Date=0.80, Reason=0.43
+Skipped: One of the records (6949, 6888) already merged.
 Processing pair: 6950 (İpek Tekin) and 6858 (Halime Taşkıran)
 Processing pair: 6951 (Pınar Dilek Demirci) and 6756 (Halime Ceviz)
+Columns mismatch details for 6951 and 6756: Name=0.39, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 6954 (Ayşe Çakır) and 6757 (Kifayet Alan)
+Columns mismatch details for 6954 and 6757: Name=0.36, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 6955 (Yeliz Gümüş) and 5663 (Esen Yaman)
 Processing pair: 6956 (Funda Akbaş) and 5947 (Rabia Aydın)
-Processing pair: 6959 (Fatima Yıldız) and 4945 (Şükran Cantaş)
-Processing pair: 6963 (Hale Kocakırbaş) and 6751 (Gülay Armağan)
-Processing pair: 6964 (Ayışığı Kocakırbaş) and 5345 (Aleyna Can)
+Columns mismatch details for 6956 and 5947: Name=0.27, City=1.00, Date=0.80, Reason=0.21
+Skipped: One of the records (6959, 4945) already merged.
+Skipped: One of the records (6963, 6751) already merged.
+Skipped: One of the records (6964, 5345) already merged.
 Processing pair: 6968 (Ayşe Yıldırım) and 5090 (Hediye İnanç)
 Processing pair: 6971 (Soney Öğmen) and 5374 (Öznur Belli)
-Processing pair: 6971 (Soney Öğmen) and 5797 (Hamiyet Uğur)
+Skipped: One of the records (6971, 5797) already merged.
 Processing pair: 6972 (Gülşen Altürk) and 5359 (Rahime Ok)
 Processing pair: 6975 (Neriman Seçkin) and 6750 (Reyhan Aykurt)
+Columns mismatch details for 6975 and 6750: Name=0.37, City=1.00, Date=0.80, Reason=0.31
 Processing pair: 6978 (Betül Zınk) and 5113 (Cemile Ertürkoğlu)
-Processing pair: 6980 (Sevgi Kılıç) and 5125 (Sebiha Sepil)
-Processing pair: 6981 (Ayşe Kılıç) and 5125 (Sebiha Sepil)
+Columns mismatch details for 6978 and 5113: Name=0.30, City=1.00, Date=0.80, Reason=0.29
+Skipped: One of the records (6980, 5125) already merged.
+Skipped: One of the records (6981, 5125) already merged.
 Processing pair: 6981 (Ayşe Kılıç) and 6980 (Sevgi Kılıç)
+Columns mismatch details for 6981 and 6980: Name=0.67, City=1.00, Date=1.00, Reason=1.00
 Processing pair: 6985 (Çiğdem Şahin) and 6979 (Nergis Karataş)
 Processing pair: 6988 (Nurgül Doğan) and 6384 (Nesrin Dayangençsevim)
-Processing pair: 6990 (Yeliz Karahasanoğlu) and 6971 (Soney Öğmen)
-Processing pair: 6994 (Semra Yaşar) and 5135 (Fatma Güraslan)
-Processing pair: 6994 (Semra Yaşar) and 5887 (Ayşe Bilgehan Üney)
+Columns mismatch details for 6988 and 6384: Name=0.36, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (6990, 6971) already merged.
+Skipped: One of the records (6994, 5135) already merged.
+Skipped: One of the records (6994, 5887) already merged.
 Processing pair: 6994 (Semra Yaşar) and 6963 (Hale Kocakırbaş)
 Processing pair: 6996 (Havva E.) and 6386 (Songül Malkoç)
-Processing pair: 6998 (Gülhanım Gület) and 4844 (Özden Durak)
+Columns mismatch details for 6996 and 6386: Name=0.10, City=1.00, Date=0.80, Reason=0.25
+Skipped: One of the records (6998, 4844) already merged.
 Processing pair: 7000 (Nejla Yıldız) and 6401 (Emine Biçer)
-Processing pair: 7000 (Nejla Yıldız) and 6407 (Nimet Gözübüyük)
+Columns mismatch details for 7000 and 6401: Name=0.17, City=1.00, Date=0.80, Reason=0.18
+Skipped: One of the records (7000, 6407) already merged.
 Processing pair: 7001 (Kezban Gök) and 5373 (Helin Palandöken)
+Columns mismatch details for 7001 and 5373: Name=0.38, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 7001 (Kezban Gök) and 5379 (Lina Hamit)
-Processing pair: 7001 (Kezban Gök) and 6589 (Fatma Nur Çelik)
-Processing pair: 7002 (Fatma Öztürk) and 5377 (Selma Aslan)
-Processing pair: 7002 (Fatma Öztürk) and 6859 (Fatma Yüksel)
+Columns mismatch details for 7001 and 5379: Name=0.20, City=1.00, Date=0.80, Reason=0.31
+Skipped: One of the records (7001, 6589) already merged.
+Skipped: One of the records (7002, 5377) already merged.
+Skipped: One of the records (7002, 6859) already merged.
 Processing pair: 7002 (Fatma Öztürk) and 6998 (Gülhanım Gület)
+Columns mismatch details for 7002 and 6998: Name=0.31, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 7005 (Bahar Adıyaman) and 6157 (Eda Şahin)
-Processing pair: 7005 (Bahar Adıyaman) and 7004 (Fatma Adıyaman)
+Skipped: One of the records (7005, 7004) already merged.
 Processing pair: 7011 (Birgül Örmeci) and 6774 (Ferdane Çöl)
+Columns mismatch details for 7011 and 6774: Name=0.17, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 7012 (Duygu Yerci) and 6162 (Seda Taşman)
-Processing pair: 7012 (Duygu Yerci) and 6978 (Betül Zınk)
+Skipped: One of the records (7012, 6978) already merged.
 Processing pair: 7017 (Sevil B.) and 6429 (Elif Muhammet)
 Processing pair: 7019 (Şahide Nargis) and 5477 (Fatma Eroğlu)
-Processing pair: 7019 (Şahide Nargis) and 6343 (Şenay Gedik)
-Processing pair: 7024 (Gülbeyaz İpek) and 5409 (Zerrin Demir Güvener)
-Processing pair: 7024 (Gülbeyaz İpek) and 5797 (Hamiyet Uğur)
-Processing pair: 7024 (Gülbeyaz İpek) and 6220 (Mehtap Ay)
+Skipped: One of the records (7019, 6343) already merged.
+Skipped: One of the records (7024, 5409) already merged.
+Skipped: One of the records (7024, 5797) already merged.
+Skipped: One of the records (7024, 6220) already merged.
 Processing pair: 7024 (Gülbeyaz İpek) and 6600 (Esra Adile Seyfi)
+Columns mismatch details for 7024 and 6600: Name=0.28, City=1.00, Date=0.80, Reason=0.29
 Processing pair: 7025 (Tülay Mayuncur) and 6178 (Fatma Şerban)
-Processing pair: 7027 (Esra Çakmak) and 6175 (Zahide Akgül)
+Columns mismatch details for 7025 and 6178: Name=0.31, City=1.00, Date=0.80, Reason=0.19
+Skipped: One of the records (7027, 6175) already merged.
 Processing pair: 7028 (Müzeyyen Ayık) and 7023 (Nadide Şahin)
-Processing pair: 7029 (Rubaşa Demir) and 6183 (Halime Yelmez)
+Columns mismatch details for 7028 and 7023: Name=0.16, City=1.00, Date=0.90, Reason=0.19
+Skipped: One of the records (7029, 6183) already merged.
 Processing pair: 7037 (Leyla Kasa) and 4893 (Tuğba Anlak)
-Processing pair: 7037 (Leyla Kasa) and 5254 (Zübeyde Kamay)
-Processing pair: 7037 (Leyla Kasa) and 6485 (Muhterem Göçmen)
-Processing pair: 7037 (Leyla Kasa) and 6683 (Demet Filcan)
-Processing pair: 7037 (Leyla Kasa) and 6693 (Feride Canıbol)
+Columns mismatch details for 7037 and 4893: Name=0.29, City=1.00, Date=0.80, Reason=0.11
+Skipped: One of the records (7037, 5254) already merged.
+Skipped: One of the records (7037, 6485) already merged.
+Skipped: One of the records (7037, 6683) already merged.
+Skipped: One of the records (7037, 6693) already merged.
 Processing pair: 7039 (Server Güven) and 5674 (Gülhanım Ekber)
+Columns mismatch details for 7039 and 5674: Name=0.23, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 7041 (Meliha Doğan) and 5257 (Hasibe Aşuroğlu)
-Processing pair: 7042 (Mukaddes Topval) and 6814 (Ezgi Köseoğlu)
-Processing pair: 7043 (Ayşegül Kaplan) and 6655 (Demet Üçer)
-Processing pair: 7046 (Nekana Yusubova) and 5405 (Zarifa Shokirova)
+Skipped: One of the records (7042, 6814) already merged.
+Skipped: One of the records (7043, 6655) already merged.
+Skipped: One of the records (7046, 5405) already merged.
 Processing pair: 7046 (Nekana Yusubova) and 5909 (Odıkhon Mamadalieva)
-Processing pair: 7046 (Nekana Yusubova) and 6203 (Ebru Berçin)
+Columns mismatch details for 7046 and 5909: Name=0.29, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (7046, 6203) already merged.
 Processing pair: 7047 (Emine Çetin) and 5713 (Cansel Bağlı)
+Columns mismatch details for 7047 and 5713: Name=0.26, City=1.00, Date=0.80, Reason=0.19
 Processing pair: 7048 (Selma T.) and 5432 (Gülsime Öziş)
-Processing pair: 7048 (Selma T.) and 5581 (Nurhan Yaktı)
+Skipped: One of the records (7048, 5581) already merged.
 Processing pair: 7050 (Gülay Kaman) and 6554 (Gönül Cihangir)
+Columns mismatch details for 7050 and 6554: Name=0.48, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 7051 (Sevilay Kaman) and 6195 (Hülya Çelik)
+Columns mismatch details for 7051 and 6195: Name=0.25, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 7052 (Esra Küşioğlu) and 5429 (Yonca Duman)
 Processing pair: 7056 (Ayşe K.) and 6195 (Hülya Çelik)
+Columns mismatch details for 7056 and 6195: Name=0.22, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 7059 (Neşide Dırmıkçı) and 6817 (Kezban İncebacak)
 Processing pair: 7060 (İlona Tcaciuc) and 5944 (Güneş Kanak)
+Columns mismatch details for 7060 and 5944: Name=0.25, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 7060 (İlona Tcaciuc) and 6470 (Beyaz Bal)
 Processing pair: 7062 (Makbule Seyfi) and 4923 (Feher Alipoor)
+Columns mismatch details for 7062 and 4923: Name=0.23, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 7062 (Makbule Seyfi) and 7056 (Ayşe K.)
 Processing pair: 7065 (Dilek Gülüç) and 5184 (Belma Yavuz)
-Processing pair: 7066 (Ruzkat Alkan) and 6209 (Selime G.)
+Skipped: One of the records (7066, 6209) already merged.
 Processing pair: 7066 (Ruzkat Alkan) and 7036 (Meryem Oktay)
 Processing pair: 7067 (Mediha Baştürk) and 5682 (Kader Kaya)
+Columns mismatch details for 7067 and 5682: Name=0.25, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 7068 (Zahide Polat) and 5436 (Nilgün Ertan)
-Processing pair: 7068 (Zahide Polat) and 6175 (Zahide Akgül)
+Columns mismatch details for 7068 and 5436: Name=0.25, City=1.00, Date=0.90, Reason=0.38
+Skipped: One of the records (7068, 6175) already merged.
 Processing pair: 7072 (Şahide Aykutlu) and 6477 (Songül Yılmaz)
+Columns mismatch details for 7072 and 6477: Name=0.15, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 7075 (Burcu Çağlayan) and 5187 (Zübeyde Demirbozan)
+Columns mismatch details for 7075 and 5187: Name=0.19, City=1.00, Date=0.80, Reason=0.10
 Processing pair: 7078 (Emine Ş.) and 5187 (Zübeyde Demirbozan)
-Processing pair: 7078 (Emine Ş.) and 6067 (Hüsne Aslan)
-Processing pair: 7078 (Emine Ş.) and 7075 (Burcu Çağlayan)
+Skipped: One of the records (7078, 6067) already merged.
+Skipped: One of the records (7078, 7075) already merged.
 Processing pair: 7079 (Songül Acar) and 4959 (Habibe Çevik)
+Columns mismatch details for 7079 and 4959: Name=0.09, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 7079 (Songül Acar) and 6476 (Nurgül Erbaş)
-Processing pair: 7080 (Akılcan Cumaniyazova) and 6631 (Zahide Feyzioğlu)
-Processing pair: 7080 (Akılcan Cumaniyazova) and 6633 (Gülay Çatuk)
-Processing pair: 7080 (Akılcan Cumaniyazova) and 6910 (Serpil Kamay)
+Columns mismatch details for 7079 and 6476: Name=0.43, City=1.00, Date=0.80, Reason=0.19
+Skipped: One of the records (7080, 6631) already merged.
+Skipped: One of the records (7080, 6633) already merged.
+Skipped: One of the records (7080, 6910) already merged.
 Processing pair: 7080 (Akılcan Cumaniyazova) and 7025 (Tülay Mayuncur)
-Processing pair: 7080 (Akılcan Cumaniyazova) and 7060 (İlona Tcaciuc)
+Columns mismatch details for 7080 and 7025: Name=0.29, City=1.00, Date=0.80, Reason=0.21
+Skipped: One of the records (7080, 7060) already merged.
 Processing pair: 7081 (Hacer Gündoğdu) and 6241 (Tayyibe Genç)
-Processing pair: 7082 (Şenay Gör) and 7056 (Ayşe K.)
-Processing pair: 7082 (Şenay Gör) and 7062 (Makbule Seyfi)
-Processing pair: 7083 (Aslı Kaya) and 6220 (Mehtap Ay)
-Processing pair: 7083 (Aslı Kaya) and 6263 (Dilek Aypar)
+Columns mismatch details for 7081 and 6241: Name=0.38, City=1.00, Date=0.80, Reason=0.21
+Skipped: One of the records (7082, 7056) already merged.
+Skipped: One of the records (7082, 7062) already merged.
+Skipped: One of the records (7083, 6220) already merged.
+Skipped: One of the records (7083, 6263) already merged.
 Processing pair: 7083 (Aslı Kaya) and 6600 (Esra Adile Seyfi)
-Processing pair: 7083 (Aslı Kaya) and 7024 (Gülbeyaz İpek)
-Processing pair: 7088 (Özlem E.) and 7062 (Makbule Seyfi)
+Skipped: One of the records (7083, 7024) already merged.
+Skipped: One of the records (7088, 7062) already merged.
 Processing pair: 7089 (Makbule Aksoy) and 6289 (Emine Ebren)
-Processing pair: 7089 (Makbule Aksoy) and 7065 (Dilek Gülüç)
+Columns mismatch details for 7089 and 6289: Name=0.17, City=1.00, Date=0.80, Reason=0.20
+Skipped: One of the records (7089, 7065) already merged.
 Processing pair: 7090 (Derya Fakir) and 7086 (Özlem Özden)
+Columns mismatch details for 7090 and 7086: Name=0.18, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 7091 (Leyla Oğuz) and 6227 (Şükriye Yılmaz)
+Columns mismatch details for 7091 and 6227: Name=0.33, City=1.00, Date=0.80, Reason=0.11
 Processing pair: 7095 (Hilal Demir) and 4949 (Firuza Akhmedova)
+Columns mismatch details for 7095 and 4949: Name=0.30, City=1.00, Date=0.80, Reason=0.33
 Processing pair: 7106 (Nazlı Umakoğlu) and 7029 (Rubaşa Demir)
 Processing pair: 7108 (Hüsne Coşaran) and 4977 (Ayşe Özlem Bağdemir)
+Columns mismatch details for 7108 and 4977: Name=0.25, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 7108 (Hüsne Coşaran) and 6258 (Melek Çapan)
-Processing pair: 7108 (Hüsne Coşaran) and 7035 (Gülbeyaz Aslan)
+Skipped: One of the records (7108, 7035) already merged.
 Processing pair: 7111 (Burcu Yanaray Soylu) and 5474 (Kübra Karasu)
-Processing pair: 7113 (Ayşe Türkoğlu) and 4985 (Feride Genç)
+Skipped: One of the records (7113, 4985) already merged.
 Processing pair: 7113 (Ayşe Türkoğlu) and 5233 (Seher Çetintaş)
-Processing pair: 7113 (Ayşe Türkoğlu) and 6214 (Mediha Aksu)
+Columns mismatch details for 7113 and 5233: Name=0.15, City=1.00, Date=0.80, Reason=0.42
+Skipped: One of the records (7113, 6214) already merged.
 Processing pair: 7113 (Ayşe Türkoğlu) and 6257 (Dilber Kılıç)
-Processing pair: 7113 (Ayşe Türkoğlu) and 6867 (Gönül Kargılı)
-Processing pair: 7113 (Ayşe Türkoğlu) and 6876 (Aliye Heyeva)
-Processing pair: 7113 (Ayşe Türkoğlu) and 7025 (Tülay Mayuncur)
-Processing pair: 7114 (Fatma Özalp) and 6870 (Saliha Karakaya)
+Skipped: One of the records (7113, 6867) already merged.
+Skipped: One of the records (7113, 6876) already merged.
+Skipped: One of the records (7113, 7025) already merged.
+Skipped: One of the records (7114, 6870) already merged.
 Processing pair: 7115 (Derya Demiral) and 5215 (Nurşen Elgün)
+Columns mismatch details for 7115 and 5215: Name=0.24, City=1.00, Date=0.80, Reason=0.16
 Processing pair: 7115 (Derya Demiral) and 5628 (Derya Demirkan)
+Columns mismatch details for 7115 and 5628: Name=0.89, City=1.00, Date=0.70, Reason=0.16
 Processing pair: 7116 (Reyhan Arıdağ) and 5406 (Feray Şahin)
+Columns mismatch details for 7116 and 5406: Name=0.33, City=1.00, Date=0.80, Reason=0.18
 Processing pair: 7116 (Reyhan Arıdağ) and 5657 (Semra Ezel)
-Processing pair: 7118 (Kezban Ülger) and 5219 (Emine Selim)
+Skipped: One of the records (7118, 5219) already merged.
 Processing pair: 7118 (Kezban Ülger) and 7042 (Mukaddes Topval)
+Columns mismatch details for 7118 and 7042: Name=0.22, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 7119 (Edibe Göçer) and 7058 (Nuray Yaraş)
-Processing pair: 7126 (Sevcihan Çiftçi) and 5255 (Sevil Bektaş)
+Skipped: One of the records (7126, 5255) already merged.
 Processing pair: 7126 (Sevcihan Çiftçi) and 6993 (Ayşe Doğan)
+Columns mismatch details for 7126 and 6993: Name=0.24, City=1.00, Date=0.90, Reason=0.27
 Processing pair: 7129 (Hatice Akkaya) and 5280 (Katherine Çetin)
+Columns mismatch details for 7129 and 5280: Name=0.36, City=1.00, Date=0.80, Reason=0.29
 Processing pair: 7129 (Hatice Akkaya) and 6521 (Şule Seçil Tengir)
+Columns mismatch details for 7129 and 6521: Name=0.13, City=1.00, Date=0.80, Reason=0.32
 Processing pair: 7129 (Hatice Akkaya) and 6522 (Hürrem Babaoğlu)
+Columns mismatch details for 7129 and 6522: Name=0.36, City=1.00, Date=0.80, Reason=0.25
 Processing pair: 7129 (Hatice Akkaya) and 6641 (Nilgün Çay)
-Processing pair: 7129 (Hatice Akkaya) and 6920 (Tuğba Dilek)
-Processing pair: 7129 (Hatice Akkaya) and 7110 (Ümran Bağcı)
-Processing pair: 7131 (Ayşe Selen Ayla) and 5004 (Hatice Ü.)
+Skipped: One of the records (7129, 6920) already merged.
+Skipped: One of the records (7129, 7110) already merged.
+Skipped: One of the records (7131, 5004) already merged.
 Processing pair: 7131 (Ayşe Selen Ayla) and 5010 (Dilan Tutucu)
-Processing pair: 7131 (Ayşe Selen Ayla) and 5744 (Simge Alay)
-Processing pair: 7131 (Ayşe Selen Ayla) and 6086 (Kezban Hacıoğlu)
+Columns mismatch details for 7131 and 5010: Name=0.22, City=1.00, Date=0.80, Reason=0.27
+Skipped: One of the records (7131, 5744) already merged.
+Skipped: One of the records (7131, 6086) already merged.
 Processing pair: 7132 (Nilüfer Sevil Gökmen) and 5505 (Saadet Sezgin)
+Columns mismatch details for 7132 and 5505: Name=0.36, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 7133 (Elif Bakantepe) and 6018 (Esra Gülyol)
+Columns mismatch details for 7133 and 6018: Name=0.16, City=1.00, Date=0.80, Reason=0.18
 Processing pair: 7137 (Meral Kaz) and 5755 (Filiz Coşkun)
-Processing pair: 7137 (Meral Kaz) and 6297 (Sabiha İvenç)
+Skipped: One of the records (7137, 6297) already merged.
 Processing pair: 7138 (Gülşen U.) and 5754 (Rita Darı Winkler)
+Columns mismatch details for 7138 and 5754: Name=0.15, City=1.00, Date=0.80, Reason=0.22
 Processing pair: 7139 (Güler Koca) and 6989 (Songül Budak)
+Columns mismatch details for 7139 and 6989: Name=0.36, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 7141 (Gülistan Kaya) and 5946 (Zeliha Güvendik)
+Columns mismatch details for 7141 and 5946: Name=0.29, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 7143 (Aysun Uslu) and 6679 (Nükhet Kızılkaya)
+Columns mismatch details for 7143 and 6679: Name=0.15, City=1.00, Date=0.90, Reason=0.11
 Processing pair: 7152 (Gülümser Dane) and 6684 (Fatma Gezen)
+Columns mismatch details for 7152 and 6684: Name=0.25, City=1.00, Date=0.80, Reason=0.42
 Processing pair: 7155 (Sevim Fil) and 6527 (Fatma Birgül Baykara)
-Processing pair: 7155 (Sevim Fil) and 7036 (Meryem Oktay)
-Processing pair: 7155 (Sevim Fil) and 7081 (Hacer Gündoğdu)
-Processing pair: 7157 (Cemile Karataş) and 5036 (Saadet K.)
+Skipped: One of the records (7155, 7036) already merged.
+Skipped: One of the records (7155, 7081) already merged.
+Skipped: One of the records (7157, 5036) already merged.
 Processing pair: 7157 (Cemile Karataş) and 5529 (Emine Keleş)
 Processing pair: 7159 (Hatice Şekerci) and 6908 (Ayşe Gökçe)
+Columns mismatch details for 7159 and 6908: Name=0.33, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 7161 (Gülten Sansür) and 4876 (Lütfiye Yüksel)
-Processing pair: 7161 (Gülten Sansür) and 5942 (Remziye Tüdeş)
-Processing pair: 7161 (Gülten Sansür) and 7106 (Nazlı Umakoğlu)
+Columns mismatch details for 7161 and 4876: Name=0.37, City=1.00, Date=0.80, Reason=0.16
+Skipped: One of the records (7161, 5942) already merged.
+Skipped: One of the records (7161, 7106) already merged.
 Processing pair: 7166 (Halime C.) and 5774 (Nermin Akçay)
-Processing pair: 7167 (Derya Çakır) and 5263 (Derya Çolak)
-Processing pair: 7167 (Derya Çakır) and 5543 (Ceylan Timuroğlu)
-Processing pair: 7167 (Derya Çakır) and 5780 (Demet Karakaş)
+Columns mismatch details for 7166 and 5774: Name=0.19, City=1.00, Date=0.80, Reason=0.17
+Skipped: One of the records (7167, 5263) already merged.
+Skipped: One of the records (7167, 5543) already merged.
+Skipped: One of the records (7167, 5780) already merged.
 Processing pair: 7167 (Derya Çakır) and 7024 (Gülbeyaz İpek)
+Columns mismatch details for 7167 and 7024: Name=0.42, City=1.00, Date=0.80, Reason=0.32
 Processing pair: 7175 (Nuray Balaban) and 7069 (Nevriye Ertürk)
+Columns mismatch details for 7175 and 7069: Name=0.30, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 7178 (Ferda Gökdemir) and 5545 (Kadriye Güçlü)
+Columns mismatch details for 7178 and 5545: Name=0.22, City=1.00, Date=0.80, Reason=0.24
 Processing pair: 7179 (Memnune Özdemir) and 7177 (Kadime Şanlı)
-Processing pair: 7180 (Gültekin Akkaya) and 6631 (Zahide Feyzioğlu)
+Columns mismatch details for 7179 and 7177: Name=0.22, City=1.00, Date=0.90, Reason=0.22
+Skipped: One of the records (7180, 6631) already merged.
 Processing pair: 7180 (Gültekin Akkaya) and 6934 (Arzu Yıldırım)
+Columns mismatch details for 7180 and 6934: Name=0.07, City=1.00, Date=0.80, Reason=0.20
 Processing pair: 7180 (Gültekin Akkaya) and 7025 (Tülay Mayuncur)
-Processing pair: 7180 (Gültekin Akkaya) and 7060 (İlona Tcaciuc)
+Columns mismatch details for 7180 and 7025: Name=0.34, City=1.00, Date=0.80, Reason=0.21
+Skipped: One of the records (7180, 7060) already merged.
 Processing pair: 7180 (Gültekin Akkaya) and 7080 (Akılcan Cumaniyazova)
-Processing pair: 7181 (Yasemin Keleş) and 5782 (Yasemin Altun)
-Processing pair: 7181 (Yasemin Keleş) and 6693 (Feride Canıbol)
+Skipped: One of the records (7181, 5782) already merged.
+Skipped: One of the records (7181, 6693) already merged.
 Processing pair: 7181 (Yasemin Keleş) and 7037 (Leyla Kasa)
-Processing pair: 7181 (Yasemin Keleş) and 7046 (Nekana Yusubova)
+Skipped: One of the records (7181, 7046) already merged.
 Processing pair: 7184 (Emel Ekin) and 7045 (Gülcan Bahçeci)
 Processing pair: 7189 (Emine Arslan) and 5310 (Neslihan Kaya)
-Processing pair: 7189 (Emine Arslan) and 7018 (Oya Kargıner)
+Skipped: One of the records (7189, 7018) already merged.
 Processing pair: 7190 (Elif Şişman) and 5312 (Selva Hıdır Ali)
-Processing pair: 7190 (Elif Şişman) and 5368 (Elif Arslan)
-Processing pair: 7191 (Z.u.) and 6950 (İpek Tekin)
+Skipped: One of the records (7190, 5368) already merged.
+Skipped: One of the records (7191, 6950) already merged.
 Processing pair: 7192 (Pervin T.) and 6287 (Ebru Duman)
+Columns mismatch details for 7192 and 6287: Name=0.21, City=1.00, Date=0.80, Reason=0.27
 Processing pair: 7192 (Pervin T.) and 7063 (Sevda Gül Erkuş)
+Columns mismatch details for 7192 and 7063: Name=0.25, City=1.00, Date=0.80, Reason=0.17
 Processing pair: 7193 (Derya Boğa) and 4878 (Sultan Bilen)
-Processing pair: 7193 (Derya Boğa) and 7184 (Emel Ekin)
-Processing pair: 7195 (Berrin Özçekirdek) and 7184 (Emel Ekin)
+Columns mismatch details for 7193 and 4878: Name=0.27, City=1.00, Date=0.80, Reason=0.24
+Skipped: One of the records (7193, 7184) already merged.
+Skipped: One of the records (7195, 7184) already merged.
 Processing pair: 7195 (Berrin Özçekirdek) and 7193 (Derya Boğa)
+Columns mismatch details for 7195 and 7193: Name=0.22, City=1.00, Date=0.90, Reason=0.27
