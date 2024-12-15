@@ -78,7 +78,7 @@ features = compare.compute(pairs, df)
 matches = features[features.sum(axis=1) >= 3].index
 
 # Birleştirme fonksiyonları
-def is_other_columns_matching(row1, row2, threshold=0.8):
+def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_threshold=0.85):
     """
     Diğer sütunlar arasında uyumu kontrol eder (City, Date, Reason, Relation with murderer).
     Ayrıca isim ve soyadı uyumunu kontrol eder.
@@ -104,10 +104,15 @@ def is_other_columns_matching(row1, row2, threshold=0.8):
         score += 1
     total_checks += 1
 
-    # İlk isim kontrolü
-    if string_similarity(name1_first, name2_first) >= 0.75:
+    # İlk isim benzerliği kontrolü
+    first_name_similarity = string_similarity(name1_first, name2_first)
+    if first_name_similarity >= first_name_similarity_threshold:
         score += 1
     total_checks += 1
+
+    # Eğer isimlerin ilk kelimeleri tamamen farklıysa eşleşmeyi reddet
+    if first_name_similarity < 0.5:  # %50'nin altında benzerlik varsa
+        return False
 
     # Diğer sütunları kontrol et
     for col in ['City', 'Date', 'Reason', 'Relation with murderer']:
@@ -115,8 +120,9 @@ def is_other_columns_matching(row1, row2, threshold=0.8):
             score += 1
         total_checks += 1
 
-    # Eşleşme oranını hesapla
+    # Uyum oranını hesapla
     return score / total_checks >= 0.75  # %75 eşleşme oranı gerekiyorsa
+
 
 
 def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"):
