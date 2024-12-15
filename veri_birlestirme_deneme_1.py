@@ -77,7 +77,6 @@ compare.numeric('Age', 'Age', method='gauss', offset=2.0, label='Age')  # Yaş t
 features = compare.compute(pairs, df)
 matches = features[features.sum(axis=1) >= 3].index
 
-# Birleştirme fonksiyonları
 def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_threshold=0.85, surname_similarity_threshold=0.7, strict_difference_threshold=0.5, max_age_difference=15):
     """
     Diğer sütunlar arasında uyumu kontrol eder (City, Date, Reason, Relation with murderer).
@@ -122,6 +121,10 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
     if first_name_similarity < strict_difference_threshold and surname_similarity < 0.8:
         return False
 
+    # Kardeş veya farklı bireylerin ayrımı
+    if first_name_similarity < 0.5 and surname_similarity >= 0.8:
+        return False
+
     # Yaş farkı kontrolü
     age1 = parse_age(row1.get("Age"))
     age2 = parse_age(row2.get("Age"))
@@ -133,6 +136,11 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
     for col in ['City', 'Date', 'Reason', 'Relation with murderer']:
         if string_similarity(str(row1[col]), str(row2[col])) >= threshold:
             score += 1
+        total_checks += 1
+
+    # Eksik eşleşmeler için toleranslı eşik
+    if surname_similarity >= 0.6 and first_name_similarity < strict_difference_threshold:
+        score += 1
         total_checks += 1
 
     # Uyum oranını hesapla
