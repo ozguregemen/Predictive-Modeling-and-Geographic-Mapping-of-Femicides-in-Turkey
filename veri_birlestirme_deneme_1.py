@@ -148,10 +148,6 @@ matches = features[features.sum(axis=1) >= 3].index
 #     # Uyum oranını hesapla
 #     return score / total_checks >= 0.75  # %75 eşleşme oranı gerekiyorsa
 def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_threshold=0.85, surname_similarity_threshold=0.7, strict_difference_threshold=0.5, max_age_difference=15):
-    """
-    Diğer sütunlar arasında uyumu kontrol eder (City, Date, Reason, Relation with murderer).
-    İsim ve soyadı uyumunu kontrol eder, aile bağını dikkate alır ve eksik eşleşmeleri yakalar.
-    """
     from Levenshtein import ratio as string_similarity
 
     def extract_name_parts(full_name):
@@ -172,24 +168,9 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
     name1_first, name1_last = extract_name_parts(row1["Name"])
     name2_first, name2_last = extract_name_parts(row2["Name"])
 
-    score = 0
-    total_checks = 0
-
-    # Soyadı kontrolü (kısaltmaları dikkate al)
+    # İsim ve soyadı benzerliği
     surname_similarity = string_similarity(name1_last, name2_last)
-    if surname_similarity >= surname_similarity_threshold:
-        score += 1
-    total_checks += 1
-
-    # İlk isim kontrolü
     first_name_similarity = string_similarity(name1_first, name2_first)
-    if first_name_similarity >= first_name_similarity_threshold:
-        score += 1
-    total_checks += 1
-
-    # Eğer isimlerin ilk kelimeleri çok farklıysa eşleşmeyi reddet
-    if first_name_similarity < strict_difference_threshold and surname_similarity < 0.8:
-        return False
 
     # Kardeş veya farklı bireylerin ayrımı
     if surname_similarity >= 0.8 and first_name_similarity < 0.5:
@@ -202,12 +183,10 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
         if abs(age1 - age2) > max_age_difference:
             return False
 
-    # Tarih kontrolü
-    if row1["Date"] != row2["Date"]:
-        return False
-
     # Diğer sütunları kontrol et
-    for col in ['City', 'Reason', 'Relation with murderer']:
+    score = 0
+    total_checks = 0
+    for col in ['City', 'Date', 'Reason', 'Relation with murderer']:
         if string_similarity(str(row1[col]), str(row2[col])) >= threshold:
             score += 1
         total_checks += 1
@@ -219,8 +198,7 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
             total_checks += 1
 
     # Uyum oranını hesapla
-    return score / total_checks >= 0.75  # %75 eşleşme oranı gerekiyorsa
-
+    return score / total_checks >= 0.75
 
 
 
@@ -241,8 +219,15 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         debug_logs.append(f"Processing pair: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
 
         if not is_other_columns_matching(df.loc[record1], df.loc[record2]):
+            # Hangi sütunların eşleşmediğini detaylıca logla
+            debug_logs.append(f"Columns mismatch details for {record1} and {record2}: "
+                              f"Name={Levenshtein.ratio(df.loc[record1, 'Name'], df.loc[record2, 'Name']):.2f}, "
+                              f"City={Levenshtein.ratio(str(df.loc[record1, 'City']), str(df.loc[record2, 'City'])):.2f}, "
+                              f"Date={Levenshtein.ratio(str(df.loc[record1, 'Date']), str(df.loc[record2, 'Date'])):.2f}, "
+                              f"Reason={Levenshtein.ratio(str(df.loc[record1, 'Reason']), str(df.loc[record2, 'Reason'])):.2f}")
             logs.append(f"Skipped merge due to mismatch in other columns: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
             continue
+
 
         for column in df.columns:
             if pd.isna(df.loc[record1, column]) or df.loc[record1, column] in ["Bilinmiyor", None]:
