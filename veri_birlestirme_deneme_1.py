@@ -78,10 +78,10 @@ features = compare.compute(pairs, df)
 matches = features[features.sum(axis=1) >= 3].index
 
 # Birleştirme fonksiyonları
-def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_threshold=0.85):
+def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_threshold=0.85, surname_similarity_threshold=0.7, strict_difference_threshold=0.5, max_age_difference=15):
     """
     Diğer sütunlar arasında uyumu kontrol eder (City, Date, Reason, Relation with murderer).
-    Ayrıca isim ve soyadı uyumunu kontrol eder.
+    İsim ve soyadı uyumunu kontrol eder, aile bağını dikkate alır ve eksik eşleşmeleri yakalar.
     """
     from Levenshtein import ratio as string_similarity
 
@@ -92,6 +92,13 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
         last_name = parts[-1] if len(parts) > 1 else ""
         return first_name, last_name
 
+    def parse_age(age):
+        """Yaş değerini sayısal bir tipe çevirir."""
+        try:
+            return int(age)
+        except (ValueError, TypeError):
+            return None
+
     # İsim ve soyadı ayrıştır
     name1_first, name1_last = extract_name_parts(row1["Name"])
     name2_first, name2_last = extract_name_parts(row2["Name"])
@@ -99,20 +106,28 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
     score = 0
     total_checks = 0
 
-    # Soyadı kontrolü
-    if string_similarity(name1_last, name2_last) >= 0.9:
+    # Soyadı kontrolü (kısaltmaları dikkate al)
+    surname_similarity = string_similarity(name1_last, name2_last)
+    if surname_similarity >= surname_similarity_threshold:
         score += 1
     total_checks += 1
 
-    # İlk isim benzerliği kontrolü
+    # İlk isim kontrolü
     first_name_similarity = string_similarity(name1_first, name2_first)
     if first_name_similarity >= first_name_similarity_threshold:
         score += 1
     total_checks += 1
 
-    # Eğer isimlerin ilk kelimeleri tamamen farklıysa eşleşmeyi reddet
-    if first_name_similarity < 0.5:  # %50'nin altında benzerlik varsa
+    # Eğer isimlerin ilk kelimeleri çok farklıysa eşleşmeyi reddet
+    if first_name_similarity < strict_difference_threshold and surname_similarity < 0.8:
         return False
+
+    # Yaş farkı kontrolü
+    age1 = parse_age(row1.get("Age"))
+    age2 = parse_age(row2.get("Age"))
+    if age1 is not None and age2 is not None:
+        if abs(age1 - age2) > max_age_difference:
+            return False
 
     # Diğer sütunları kontrol et
     for col in ['City', 'Date', 'Reason', 'Relation with murderer']:
@@ -122,6 +137,7 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
 
     # Uyum oranını hesapla
     return score / total_checks >= 0.75  # %75 eşleşme oranı gerekiyorsa
+
 
 
 
