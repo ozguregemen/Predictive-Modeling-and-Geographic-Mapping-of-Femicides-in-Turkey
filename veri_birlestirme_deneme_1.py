@@ -98,7 +98,8 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
     surname_similarity = string_similarity(name1_last, name2_last)
     first_name_similarity = string_similarity(name1_first, name2_first)
 
-    if surname_similarity >= 0.8 and first_name_similarity < 0.5:
+    # Kardeş veya farklı bireylerin ayrımı
+    if surname_similarity >= 0.8 and first_name_similarity < 0.7:
         return False
 
     age1 = parse_age(row1.get("Age"))
@@ -113,7 +114,7 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
             score += 1
         total_checks += 1
 
-    if surname_similarity >= 0.5 and surname_similarity < 0.6:
+    if surname_similarity >= 0.6 and surname_similarity < 0.7:
         if any([string_similarity(str(row1[col]), str(row2[col])) >= 0.9 for col in ['Date', 'City']]):
             score += 1
             total_checks += 1
@@ -138,13 +139,11 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         debug_logs.append(f"Processing pair: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
 
         if not is_other_columns_matching(df.loc[record1], df.loc[record2]):
-            # Hangi sütunların eşleşmediğini detaylıca logla
-            debug_logs.append(f"Columns mismatch details for {record1} and {record2}: "
+            debug_logs.append(f"Mismatch for {record1} and {record2}: "
                               f"Name={Levenshtein.ratio(df.loc[record1, 'Name'], df.loc[record2, 'Name']):.2f}, "
                               f"City={Levenshtein.ratio(str(df.loc[record1, 'City']), str(df.loc[record2, 'City'])):.2f}, "
                               f"Date={Levenshtein.ratio(str(df.loc[record1, 'Date']), str(df.loc[record2, 'Date'])):.2f}, "
                               f"Reason={Levenshtein.ratio(str(df.loc[record1, 'Reason']), str(df.loc[record2, 'Reason'])):.2f}")
-            logs.append(f"Skipped merge due to mismatch in other columns: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
             continue
 
 
