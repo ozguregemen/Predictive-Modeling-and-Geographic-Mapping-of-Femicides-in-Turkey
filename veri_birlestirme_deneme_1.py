@@ -81,44 +81,41 @@ matches = features[features.sum(axis=1) >= 3].index
 def is_other_columns_matching(row1, row2, threshold=0.8):
     """
     Diğer sütunlar arasında uyumu kontrol eder (City, Date, Reason, Relation with murderer).
-    Esnek karşılaştırma için Levenshtein oranı kullanır.
-    Ayrıca kısaltılmış isimleri ve soyadı uyumunu kontrol eder.
+    Ayrıca isim ve soyadı uyumunu kontrol eder.
     """
     from Levenshtein import ratio as string_similarity
 
-    def extract_first_name(name):
-        """İlk ismi çıkarır."""
-        return name.split()[0]
+    def extract_name_parts(full_name):
+        """Tam isimden ilk isim ve soyadı çıkarır."""
+        parts = full_name.split()
+        first_name = parts[0] if parts else ""
+        last_name = parts[-1] if len(parts) > 1 else ""
+        return first_name, last_name
 
-    def extract_last_name(name):
-        """Soyadı çıkarır."""
-        parts = name.split()
-        return parts[-1] if len(parts) > 1 else ""
+    # İsim ve soyadı ayrıştır
+    name1_first, name1_last = extract_name_parts(row1["Name"])
+    name2_first, name2_last = extract_name_parts(row2["Name"])
 
     score = 0
     total_checks = 0
 
-    # İsim ve soyadı uyumu kontrolü
-    name1, name2 = str(row1["Name"]), str(row2["Name"])
-    first_name_similarity = string_similarity(extract_first_name(name1), extract_first_name(name2))
-    last_name_similarity = string_similarity(extract_last_name(name1), extract_last_name(name2))
-
-    # Eğer soyadlar tamamen eşleşmiyorsa, eşleşme yok
-    if last_name_similarity < 0.9:
-        return False
-
-    # Eğer soyadlar eşleşiyor ve ilk isim benzerliği yeterliyse devam et
-    if first_name_similarity >= 0.75:
+    # Soyadı kontrolü
+    if string_similarity(name1_last, name2_last) >= 0.9:
         score += 1
     total_checks += 1
 
-    # Diğer sütunlar arasında uyumu kontrol et
+    # İlk isim kontrolü
+    if string_similarity(name1_first, name2_first) >= 0.75:
+        score += 1
+    total_checks += 1
+
+    # Diğer sütunları kontrol et
     for col in ['City', 'Date', 'Reason', 'Relation with murderer']:
         if string_similarity(str(row1[col]), str(row2[col])) >= threshold:
             score += 1
         total_checks += 1
 
-    # Uyum oranını hesapla
+    # Eşleşme oranını hesapla
     return score / total_checks >= 0.75  # %75 eşleşme oranı gerekiyorsa
 
 
