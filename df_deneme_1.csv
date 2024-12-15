@@ -65,7 +65,6 @@ Name,Age,City,Date,Reason,Relation with murderer
 {'Edanur Demir'},{'Reşit Değil'},{'Gaziantep'},{'12/10/2024'},{'Tespit Edilemeyen'},{'Babası'}
 {'Medine Demir'},{'Reşit Değil'},{'Gaziantep'},{'12/10/2024'},{'Tespit Edilemeyen'},{'Babası'}
 {'Azra Demir'},{'Reşit Değil'},{'Gaziantep'},{'12/10/2024'},{'Tespit Edilemeyen'},{'Babası'}
-{'Gülcan U.'},{'Reşit'},{'İstanbul'},{'12/10/2024'},{'Tespit Edilemeyen'},{'Kocası'}
 {'Berivan Önala'},{'Reşit'},{'İstanbul'},{'10/10/2024'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Sıla Yeniçeri'},{'Reşit Değil'},{'Tekirdağ'},{'07/10/2024'},{'Tespit Edilemeyen'},{'Tanıdığı Birileri'}
 {'Bedriye Işık'},{'Reşit'},{'Diyarbaır'},{'06/10/2024'},"{'Boşanma Talebi, Tartışm'}",{'Kocası'}
@@ -2036,7 +2035,6 @@ Name,Age,City,Date,Reason,Relation with murderer
 {'Ceylan Ortayayla'},{'Reşit'},{'İzmir'},{'01/12/2019'},{'Boşanma Talebi'},{'Kocası'}
 {'Sevgi Polat'},{'Reşit'},{'İzmir'},{'26/11/2019'},{'Tartışma'},{'Kocası'}
 {'Zeynep Kurt'},{'Reşit'},{'İstanbul'},{'25/11/2019'},{'Tehdit'},"{'Kocası, Tanıdığı Birisi'}"
-{'Zeynep K.'},{'Reşit'},{'İstanbul'},{'25/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Nihal Akar'},{'Reşit'},{'İstanbul'},{'24/11/2019'},{'Hasta Olduğu İçin'},{'Babası'}
 {'Firdus Aliyeva'},{'Reşit'},{'Alanya'},{'24/11/2019'},{'Tartışma'},{'Tanıdığı Birisi'}
 {'Ayşe Tuba Arslan'},{'Reşit'},{'Eskişehir'},{'24/11/2019'},{'Kıskançlık'},{'Eski Kocası'}
