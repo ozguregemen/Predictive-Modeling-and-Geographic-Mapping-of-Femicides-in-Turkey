@@ -98,8 +98,12 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
     surname_similarity = string_similarity(name1_last, name2_last)
     first_name_similarity = string_similarity(name1_first, name2_first)
 
-    # Kardeş veya farklı bireylerin ayrımı
-    if surname_similarity >= 0.8 and first_name_similarity < 0.7:
+    # Yeni kontrolü buraya ekliyoruz
+    if surname_similarity >= 0.8 and first_name_similarity < 0.5:
+        return False
+
+    dynamic_threshold = 0.7 + (0.2 * surname_similarity)
+    if first_name_similarity < dynamic_threshold:
         return False
 
     age1 = parse_age(row1.get("Age"))
@@ -113,7 +117,7 @@ def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_t
         if string_similarity(str(row1[col]), str(row2[col])) >= threshold:
             score += 1
         total_checks += 1
-
+# Kısaltmalar ve eksik eşleşmeleri değerlendirme
     if surname_similarity >= 0.6 and surname_similarity < 0.7:
         if any([string_similarity(str(row1[col]), str(row2[col])) >= 0.9 for col in ['Date', 'City']]):
             score += 1
