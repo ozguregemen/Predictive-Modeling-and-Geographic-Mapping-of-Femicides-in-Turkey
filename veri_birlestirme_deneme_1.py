@@ -4,6 +4,8 @@ import pandas as pd
 import codecs
 import recordlinkage
 import Levenshtein  # Benzerlik ölçümü için Levenshtein kütüphanesi
+import re
+import unicodedata
 
 def extract_name_parts(name):
     """
@@ -31,23 +33,36 @@ def resolve_last_name(row1, row2):
 
 def process_age_column_anitsayaci(df):
     """
-    anitsayaci.csv dosyasındaki yaş sütununda 'Reşit' ve 'Reşit değil' ifadelerini >18 ve <18 ile değiştirir.
-    Süslü parantez ve kesme işaretlerini temizler, sayısal dönüşüm uygular.
+    Yaş sütununda 'Reşit' ve 'Reşit değil' ifadelerini >18 ve <18 ile değiştirir.
+    Süslü parantez ve özel karakterleri temizler, bozuk karakterleri düzeltir.
     """
     if 'Age' in df.columns:
-        # Süslü parantez ve kesme işaretlerini temizle
+        # Unicode normalizasyonu ve temizleme
         df['Age'] = (
             df['Age']
             .astype(str)
-            .str.replace('{', '', regex=False)
-            .str.replace('}', '', regex=False)
-            .str.replace("'", '', regex=False)
-            .str.strip()
+            .apply(lambda x: unicodedata.normalize('NFKC', x))  # Unicode normalizasyonu
+            .str.replace(r"[{}\']", '', regex=True)  # Süslü parantez ve kesme işaretlerini kaldır
+            .str.strip()  # Fazladan boşlukları kaldır
         )
-        # 'Reşit' ve 'Reşit değil' ifadelerini dönüştür
-        df['Age'] = df['Age'].apply(lambda x: '>18' if x == 'Reşit' else ('<18' if x == 'Reşit değil' else x))
-        # Sayısal değerleri dönüştür
-        df['Age'] = pd.to_numeric(df['Age'], errors='coerce')
+
+        # Temizleme sonrası eşleştirme
+        def convert_age(value):
+            normalized_value = value.lower().strip()
+            if normalized_value in ['reşit', 'resit', 'reşi', 'resıt']:
+                return '>18'
+            elif normalized_value in ['reşit değil', 'resit degil', 'reşi değil', 'resıt degil']:
+                return '<18'
+            try:
+                # Eğer sayısal bir değer varsa direkt döndür
+                return float(normalized_value)
+            except ValueError:
+                return None  # Tanınmayan değerler NaN olarak işaretlenir
+
+        df['Age'] = df['Age'].apply(convert_age)
+
+        # # Benzersiz değerleri kontrol için log
+        # print("Final Age values after processing:", df['Age'].unique())
     return df
 
 def merge_duplicates(df):
@@ -144,7 +159,11 @@ def merge_records(df, matches, log_path= r"C:\Users\ozgur\Documents\GitHub\pytho
 
         # Verileri birleştir
         for column in df.columns:
-            if pd.isna(df.loc[record1, column]) or df.loc[record1, column] in ["Bilinmiyor", None]:
+            if column == 'Age':
+        # Sayısal olmayan ifadeleri koru
+                if pd.isna(df.loc[record1, column]) or not str(df.loc[record1, column]).isnumeric():
+                    df.loc[record1, column] = df.loc[record2, column]
+            elif pd.isna(df.loc[record1, column]) or df.loc[record1, column] in ["Bilinmiyor", None]:
                 df.loc[record1, column] = df.loc[record2, column]
 
         logs.append(f"Merged: {record1} ({df.loc[record1, 'Name']}) with {record2} ({df.loc[record2, 'Name']})")
@@ -184,6 +203,8 @@ try:
     
     # Yaş sütununu dönüştür
     anitsayaci_data_deneme = process_age_column_anitsayaci(anitsayaci_data_deneme)
+    # # Benzersiz değerleri kontrol edin
+    # print("Final Age values in anitsayaci_data_deneme:", anitsayaci_data_deneme['Age'].unique())
 except Exception as e:
     print(f"Error loading femicide data from anitsayaci.csv: {e}")
     sys.exit(1)
@@ -230,8 +251,13 @@ df_deneme.to_csv('df_deneme_1.csv', index=False)
 file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_deneme_1.csv"
 df = pd.read_csv(file_path)
 
-# Yaş sütununu sayısal türe dönüştür
-df['Age'] = pd.to_numeric(df['Age'], errors='coerce')
+# # Yaş sütununu sayısal türe dönüştür
+# df['Age'] = pd.to_numeric(df['Age'], errors='coerce')
+
+# Yaş verilerini ayrıştır
+df['NumericAge'] = pd.to_numeric(df['Age'], errors='coerce')  # Sayısal değerleri koru
+df['AgeCategory'] = df['Age'].where(df['NumericAge'].isna(), None)  # Sayısal olmayanları taşı
+
 
 # İndeksleme ve eşleştirme
 indexer = recordlinkage.Index()
@@ -243,7 +269,8 @@ compare = recordlinkage.Compare()
 compare.string('Name', 'Name', method='jarowinkler', threshold=0.85, label='Name')
 compare.string('City', 'City', method='levenshtein', threshold=0.8, label='City')
 compare.string('Date', 'Date', method='levenshtein', threshold=0.8, label='Date')
-compare.numeric('Age', 'Age', method='gauss', offset=2.0, label='Age')  # Yaş toleransı
+compare.numeric('NumericAge', 'NumericAge', method='gauss', offset=2.0, label='Age')  # Yaş toleransı
+
 
 # Benzerlik hesaplama ve eşleşme seçimi
 features = compare.compute(pairs, df)
@@ -251,6 +278,19 @@ matches = features[features.sum(axis=1) >= 3].index
 
 # Birleştirilmiş veriyi kaydet
 merged_df = merge_records(df, matches)
+
+# İstenmeyen sütunları kaldır
+columns_to_remove = ['NumericAge', 'AgeCategory']
+merged_df = merged_df.drop(columns=columns_to_remove, errors='ignore')  # Sütun yoksa hata verme
+
+# Sütun türlerini kontrol ederek uygun değerlerle doldur
+for column in merged_df.columns:
+    if merged_df[column].dtype == 'float64':
+        merged_df[column] = merged_df[column].fillna(float('NaN'))  # NaN yaz
+    else:
+        merged_df[column] = merged_df[column].fillna("null")  # Diğer türlerde null yaz
+
+# Düzenlenmiş dosyayı kaydet
 output_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_df_deneme_1.csv"
 merged_df.to_csv(output_path, index=False, encoding='utf-8-sig')
 
