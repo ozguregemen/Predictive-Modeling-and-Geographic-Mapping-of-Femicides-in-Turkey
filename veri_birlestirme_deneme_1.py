@@ -29,6 +29,27 @@ def resolve_last_name(row1, row2):
         return last_name1
     return last_name2
 
+def process_age_column_anitsayaci(df):
+    """
+    anitsayaci.csv dosyasındaki yaş sütununda 'Reşit' ve 'Reşit değil' ifadelerini >18 ve <18 ile değiştirir.
+    Süslü parantez ve kesme işaretlerini temizler, sayısal dönüşüm uygular.
+    """
+    if 'Age' in df.columns:
+        # Süslü parantez ve kesme işaretlerini temizle
+        df['Age'] = (
+            df['Age']
+            .astype(str)
+            .str.replace('{', '', regex=False)
+            .str.replace('}', '', regex=False)
+            .str.replace("'", '', regex=False)
+            .str.strip()
+        )
+        # 'Reşit' ve 'Reşit değil' ifadelerini dönüştür
+        df['Age'] = df['Age'].apply(lambda x: '>18' if x == 'Reşit' else ('<18' if x == 'Reşit değil' else x))
+        # Sayısal değerleri dönüştür
+        df['Age'] = pd.to_numeric(df['Age'], errors='coerce')
+    return df
+
 def merge_duplicates(df):
     """
     Aynı Name değerine sahip satırları birleştirir.
@@ -148,23 +169,24 @@ try:
     csv_path_1 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
     anitsayaci_data_deneme = pd.read_csv(csv_path_1, encoding='utf-8')
     print("Successfully loaded femicide data from anitsayaci.csv")
+
+    # Verileri temizleme
+    for col in anitsayaci_data_deneme.columns:
+        anitsayaci_data_deneme[col] = (
+            anitsayaci_data_deneme[col]
+            .astype(str)
+            .str.replace('{', '', regex=False)  # Süslü parantezleri kaldır
+            .str.replace('}', '', regex=False)  # Süslü parantezleri kaldır
+            .str.replace('{None}', '', regex=False)  # 'None' ifadelerini kaldır
+            .str.replace("'", '', regex=False)  # Tek tırnak işaretlerini kaldır
+            .str.strip()  # Fazladan boşlukları kaldır
+    )
+    
+    # Yaş sütununu dönüştür
+    anitsayaci_data_deneme = process_age_column_anitsayaci(anitsayaci_data_deneme)
 except Exception as e:
     print(f"Error loading femicide data from anitsayaci.csv: {e}")
     sys.exit(1)
-
-for col in anitsayaci_data_deneme.columns:
-    anitsayaci_data_deneme[col] = (
-        anitsayaci_data_deneme[col]
-        .astype(str)
-        .str.replace('{', '', regex=False)  # Süslü parantezleri kaldır
-        .str.replace('}', '', regex=False)  # Süslü parantezleri kaldır
-        .str.replace('{None}', '', regex=False)  # 'None' ifadelerini kaldır
-        .str.replace("'", '', regex=False)  # Tek tırnak işaretlerini kaldır
-        .str.strip()  # Fazladan boşlukları kaldır
-    )
-
-# Yaş sütununu sayısal türe dönüştür
-anitsayaci_data_deneme['Age'] = pd.to_numeric(anitsayaci_data_deneme['Age'], errors='coerce')
 
 # finalproduct.csv dosyasını yükle
 try:
