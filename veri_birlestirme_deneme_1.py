@@ -5,6 +5,116 @@ import codecs
 import recordlinkage
 import Levenshtein  # Benzerlik ölçümü için Levenshtein kütüphanesi
 
+def extract_name_parts(name):
+    """
+    Name sütunundan isim ve soyisim bilgilerini ayırır.
+    """
+    parts = name.split()
+    if len(parts) > 1:
+        first_name = " ".join(parts[:-1])  # Soyisim dışındaki tüm kelimeler
+        last_name = parts[-1]  # Son kelime soyisim
+    else:
+        first_name = parts[0]  # Tek kelime varsa isim olarak kabul edilir
+        last_name = parts[0]
+    return first_name, last_name
+
+def resolve_last_name(row1, row2):
+    """
+    Daha uzun karaktere sahip soyisim bilgisini seçer.
+    """
+    _, last_name1 = extract_name_parts(row1["Name"])
+    _, last_name2 = extract_name_parts(row2["Name"])
+
+    if len(last_name1) >= len(last_name2):
+        return last_name1
+    return last_name2
+
+def should_merge_records(row1, row2):
+    """
+    İki satırın birleştirilip birleştirilmeyeceğine karar verir.
+    """
+    from Levenshtein import ratio as string_similarity
+
+    # İsim ve soyisim ayrıştırma
+    name1_first, name1_last = extract_name_parts(row1["Name"])
+    name2_first, name2_last = extract_name_parts(row2["Name"])
+
+    # İsim benzerliği kontrolü
+    first_name_similarity = string_similarity(name1_first, name2_first)
+    surname_similarity = string_similarity(name1_last, name2_last)
+
+    # Dinamik eşik kontrolü
+    dynamic_threshold = 0.7 + (0.2 * surname_similarity)
+    if first_name_similarity < dynamic_threshold:
+        return False
+
+    # Kardeş veya farklı bireylerin ayrımı
+    if surname_similarity >= 0.8 and first_name_similarity < 0.5:
+        return False
+
+    # Tarih kontrolü
+    if row1["Date"] != row2["Date"]:
+        return False
+
+    # Şehir kontrolü
+    if string_similarity(str(row1["City"]), str(row2["City"])) < 0.8:
+        return False
+
+    # Yaş kontrolü
+    try:
+        age1 = int(row1["Age"])
+        age2 = int(row2["Age"])
+        if abs(age1 - age2) > 3:
+            return False
+    except (ValueError, TypeError):
+        pass  # Yaş eksik veya hatalıysa kontrolü atla
+
+    # Eğer her şey uyumluysa eşleşme yapılabilir
+    return True
+
+def merge_records(df, matches, log_path= r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"):
+    merged_indices = set()
+    logs = []
+    debug_logs = []
+
+    for record1, record2 in matches:
+        if record1 in merged_indices or record2 in merged_indices:
+            debug_logs.append(f"Skipped: One of the records ({record1}, {record2}) already merged.")
+            continue
+
+        if record1 not in df.index or record2 not in df.index:
+            debug_logs.append(f"Skipped: One of the records ({record1}, {record2}) does not exist.")
+            continue
+
+        debug_logs.append(f"Processing pair: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+
+        if not should_merge_records(df.loc[record1], df.loc[record2]):
+            debug_logs.append(f"Records not merged: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+            continue
+
+        # İsim ve soyisim birleştirme
+        name1_first, _ = extract_name_parts(df.loc[record1, "Name"])
+        resolved_last_name = resolve_last_name(df.loc[record1], df.loc[record2])
+        df.loc[record1, "Name"] = f"{name1_first} {resolved_last_name}"
+
+        # Verileri birleştir
+        for column in df.columns:
+            if pd.isna(df.loc[record1, column]) or df.loc[record1, column] in ["Bilinmiyor", None]:
+                df.loc[record1, column] = df.loc[record2, column]
+
+        logs.append(f"Merged: {record1} ({df.loc[record1, 'Name']}) with {record2} ({df.loc[record2, 'Name']})")
+        df.drop(record2, inplace=True)
+        merged_indices.update([record1, record2])
+
+    with open(log_path, "w", encoding="utf-8") as log_file:
+        log_file.write("\n".join(logs))
+    with open("debug_log.txt", "w", encoding="utf-8") as debug_file:
+        debug_file.write("\n".join(debug_logs))
+
+    return df
+
+
+
 # UTF-8 standardını ayarladık.
 try:
     sys.stdout.reconfigure(encoding='utf-8')  
@@ -77,101 +187,7 @@ compare.numeric('Age', 'Age', method='gauss', offset=2.0, label='Age')  # Yaş t
 features = compare.compute(pairs, df)
 matches = features[features.sum(axis=1) >= 3].index
 
-def is_other_columns_matching(row1, row2, threshold=0.8, first_name_similarity_threshold=0.85, surname_similarity_threshold=0.6, strict_difference_threshold=0.5, max_age_difference=15):
-    from Levenshtein import ratio as string_similarity
 
-    def extract_name_parts(full_name):
-        parts = full_name.split()
-        first_name = parts[0] if parts else ""
-        last_name = parts[-1] if len(parts) > 1 else ""
-        return first_name, last_name
-
-    def parse_age(age):
-        try:
-            return int(age)
-        except (ValueError, TypeError):
-            return None
-
-    name1_first, name1_last = extract_name_parts(row1["Name"])
-    name2_first, name2_last = extract_name_parts(row2["Name"])
-
-    surname_similarity = string_similarity(name1_last, name2_last)
-    first_name_similarity = string_similarity(name1_first, name2_first)
-
-    # Yeni kontrolü buraya ekliyoruz
-    if surname_similarity >= 0.8 and first_name_similarity < 0.5:
-        return False
-
-    dynamic_threshold = 0.7 + (0.2 * surname_similarity)
-    if first_name_similarity < dynamic_threshold:
-        return False
-
-    age1 = parse_age(row1.get("Age"))
-    age2 = parse_age(row2.get("Age"))
-    if age1 is not None and age2 is not None and abs(age1 - age2) > max_age_difference:
-        return False
-
-    score = 0
-    total_checks = 0
-    for col in ['City', 'Date', 'Reason', 'Relation with murderer']:
-        if string_similarity(str(row1[col]), str(row2[col])) >= threshold:
-            score += 1
-        total_checks += 1
-# Kısaltmalar ve eksik eşleşmeleri değerlendirme
-    if surname_similarity >= 0.6 and surname_similarity < 0.7:
-        if any([string_similarity(str(row1[col]), str(row2[col])) >= 0.9 for col in ['Date', 'City']]):
-            score += 1
-            total_checks += 1
-
-    return score / total_checks >= 0.75
-
-
-def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"):
-    merged_indices = set()
-    logs = []
-    debug_logs = []
-
-    for record1, record2 in matches:
-        if record1 in merged_indices or record2 in merged_indices:
-            debug_logs.append(f"Skipped: One of the records ({record1}, {record2}) already merged.")
-            continue
-
-        if record1 not in df.index or record2 not in df.index:
-            debug_logs.append(f"Skipped: One of the records ({record1}, {record2}) does not exist.")
-            continue
-
-        debug_logs.append(f"Processing pair: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
-
-        if not is_other_columns_matching(df.loc[record1], df.loc[record2]):
-            debug_logs.append(f"Mismatch for {record1} and {record2}: "
-                              f"Name={Levenshtein.ratio(df.loc[record1, 'Name'], df.loc[record2, 'Name']):.2f}, "
-                              f"City={Levenshtein.ratio(str(df.loc[record1, 'City']), str(df.loc[record2, 'City'])):.2f}, "
-                              f"Date={Levenshtein.ratio(str(df.loc[record1, 'Date']), str(df.loc[record2, 'Date'])):.2f}, "
-                              f"Reason={Levenshtein.ratio(str(df.loc[record1, 'Reason']), str(df.loc[record2, 'Reason'])):.2f}")
-            continue
-
-
-        for column in df.columns:
-            if pd.isna(df.loc[record1, column]) or df.loc[record1, column] in ["Bilinmiyor", None]:
-                df.loc[record1, column] = df.loc[record2, column]
-
-        original_name1 = df.loc[record1, 'Name']
-        original_name2 = df.loc[record2, 'Name']
-        if 'Merged_Info' not in df.columns:
-            df['Merged_Info'] = None  # Yeni sütun eklenmesi
-        df.loc[record1, 'Merged_Info'] = f"Merged with: {record2} ({original_name2})"
-
-
-        logs.append(f"Merged: {record1} ({original_name1}) with {record2} ({original_name2})")
-        df.drop(record2, inplace=True)
-        merged_indices.update([record1, record2])
-
-    with open(log_path, "w", encoding="utf-8") as log_file:
-        log_file.write("\n".join(logs))
-    with open("debug_log.txt", "w", encoding="utf-8") as debug_file:
-        debug_file.write("\n".join(debug_logs))
-
-    return df
 
 # Birleştirilmiş veriyi kaydet
 merged_df = merge_records(df, matches)
