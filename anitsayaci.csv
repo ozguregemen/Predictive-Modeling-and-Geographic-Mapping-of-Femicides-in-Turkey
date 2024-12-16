@@ -1828,7 +1828,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Dilek Akbulut'},{'Reşit'},{'Ankara'},{'05/08/2020'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Yonca Tatarka'},{'Reşit'},{'Balıkesir'},{'04/08/2020'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Durdu Çetinkaya'},{'Reşit'},{'Antalya'},{'04/08/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Emine Yanıkoğlu'},{'Reşit'},{'Tespit Edilemeyen'},{'03/08/2020'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Atesli Silah'},{'Tutuklu'}
+{'Emine Yanıkoğlu'},{'20'},{'Ankara'},{'03/08/2020'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Atesli Silah'},{'Tutuklu'}
 {'Hatice Şimşek'},{'Reşit'},{'Antalya'},{'03/08/2020'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'N.Y.'},{'Reşit Değil'},{'Batman'},{'02/08/2020'},{'Tespit Edilemyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Tespit Edilmeyen'}
 {'Fatma Altun'},{'Reşit'},{'İstanbul'},{'02/08/2020'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
