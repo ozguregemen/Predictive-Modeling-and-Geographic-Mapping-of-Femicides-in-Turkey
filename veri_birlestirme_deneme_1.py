@@ -53,7 +53,6 @@ def merge_duplicates(df):
 
     return merged_df
 
-
 def should_merge_records(row1, row2):
     """
     İki satırın birleştirilip birleştirilmeyeceğine karar verir.
