@@ -113,8 +113,6 @@ def merge_records(df, matches, log_path= r"C:\Users\ozgur\Documents\GitHub\pytho
 
     return df
 
-
-
 # UTF-8 standardını ayarladık.
 try:
     sys.stdout.reconfigure(encoding='utf-8')  
