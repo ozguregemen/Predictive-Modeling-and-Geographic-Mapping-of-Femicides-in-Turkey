@@ -258,7 +258,6 @@ df = pd.read_csv(file_path)
 df['NumericAge'] = pd.to_numeric(df['Age'], errors='coerce')  # Sayısal değerleri koru
 df['AgeCategory'] = df['Age'].where(df['NumericAge'].isna(), None)  # Sayısal olmayanları taşı
 
-
 # İndeksleme ve eşleştirme
 indexer = recordlinkage.Index()
 indexer.block('City')  # Şehir bilgisine göre bloklama
@@ -270,7 +269,6 @@ compare.string('Name', 'Name', method='jarowinkler', threshold=0.85, label='Name
 compare.string('City', 'City', method='levenshtein', threshold=0.8, label='City')
 compare.string('Date', 'Date', method='levenshtein', threshold=0.8, label='Date')
 compare.numeric('NumericAge', 'NumericAge', method='gauss', offset=2.0, label='Age')  # Yaş toleransı
-
 
 # Benzerlik hesaplama ve eşleşme seçimi
 features = compare.compute(pairs, df)
