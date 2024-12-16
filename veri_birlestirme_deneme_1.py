@@ -152,6 +152,20 @@ except Exception as e:
     print(f"Error loading femicide data from anitsayaci.csv: {e}")
     sys.exit(1)
 
+for col in anitsayaci_data_deneme.columns:
+    anitsayaci_data_deneme[col] = (
+        anitsayaci_data_deneme[col]
+        .astype(str)
+        .str.replace('{', '', regex=False)  # Süslü parantezleri kaldır
+        .str.replace('}', '', regex=False)  # Süslü parantezleri kaldır
+        .str.replace('{None}', '', regex=False)  # 'None' ifadelerini kaldır
+        .str.replace("'", '', regex=False)  # Tek tırnak işaretlerini kaldır
+        .str.strip()  # Fazladan boşlukları kaldır
+    )
+
+# Yaş sütununu sayısal türe dönüştür
+anitsayaci_data_deneme['Age'] = pd.to_numeric(anitsayaci_data_deneme['Age'], errors='coerce')
+
 # finalproduct.csv dosyasını yükle
 try:
     csv_path_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\finalproduct.csv"
@@ -160,20 +174,6 @@ try:
 except Exception as e:
     print(f"Error loading femicide data from finalproduct.csv: {e}")
     sys.exit(1)
-
-# Verileri temizleme
-for col in anitsayaci_data_deneme.columns:
-    anitsayaci_data_deneme[col] = (
-        anitsayaci_data_deneme[col]
-        .astype(str)
-        .str.replace('{', '', regex=False)  # Süslü parantezleri kaldır
-        .str.replace('}', '', regex=False)  # Süslü parantezleri kaldır
-        .str.replace('{None}', '', regex=False)  # 'None' ifadelerini kaldır
-        .str.strip()  # Fazladan boşlukları kaldır
-    )
-
-# Yaş sütununu sayısal türe dönüştür
-anitsayaci_data_deneme['Age'] = pd.to_numeric(anitsayaci_data_deneme['Age'], errors='coerce')
 
 # finalproduct.csv sütun isimlerini düzenle
 kadin_c_d_data_deneme = kadin_c_d_data_deneme.rename(columns={
