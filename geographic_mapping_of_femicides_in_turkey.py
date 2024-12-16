@@ -616,3 +616,4 @@ plt.tight_layout()
 output_map_path = "mean_femicide_rate_map_turkey.png"
 plt.savefig(output_map_path, dpi=300)
 plt.show()
+
