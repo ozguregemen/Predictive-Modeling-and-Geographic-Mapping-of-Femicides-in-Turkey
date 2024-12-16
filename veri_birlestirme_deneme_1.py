@@ -290,6 +290,13 @@ for column in merged_df.columns:
     else:
         merged_df[column] = merged_df[column].fillna("null")  # Diğer türlerde null yaz
 
+# Anlamsız verileri bulma
+anlamsiz_veriler = ['Bilinmiyor', 'bilinmiyor', 'Tespit Edilemeyen', 'tespit edilemeyen', 'Tespit Edilemeyen-','Tespit Edilemyen','Tespit Edilmeyen','Tespit Edileyemeyn','Tespit Edllemeyen','Tespit Edliemeyen','Tespite Edilemeyen','Tespit Edllmeyen','Tespit Edileyen','Tespit Edilemeyn','Tespit Edilemeyene','Tespit Edielemeyen','Tespit  Edilemeyen','Tespit Edilemeyene','Tespit EdilemeyenBilinmiyor','Tespit Edilemeyenr','Tespit Edlemeyen','Tespi Edilemeyen']
+# Reason sütununda anlamlı olmayan verileri temizleme
+merged_df['Reason'] = merged_df['Reason'].apply(lambda x: "null" if x in anlamsiz_veriler else x)
+# Relation with murderer sütununda anlamlı olmayan verileri temizleme
+merged_df['Relation with murderer'] = merged_df['Reason'].apply(lambda x: "null" if x in anlamsiz_veriler else x)
+
 # Düzenlenmiş dosyayı kaydet
 output_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_df_deneme_1.csv"
 merged_df.to_csv(output_path, index=False, encoding='utf-8-sig')
