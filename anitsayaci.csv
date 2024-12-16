@@ -1747,7 +1747,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Gül Gülsüm'},{'Reşit'},{'İstanbul'},{'11/10/2020'},{'Reddedilme'},{'Dini Nihahlı Eşi'},{'Var'},{'Boğularak'},{'Tutuklu'}
 {'Bihter Yalçınsoy'},{'Reşit'},{'İzmir'},{'08/10/2020'},"{'Boşanma Talebi, Reddedilm'}",{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Hülya Güllüce'},{'Reşit'},{'Adana'},{'05/10/2020'},{'Kıskançlık'},{'Dini Nikahlı Eşi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Tuğba Keleş'},{'Reşit'},{'Adana'},{'02/10/2020'},"{'Tespit Edilemeyen, Reddedilme'}",{'Tanımadığı Birisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Tuğba Keleş'},{'Reşit'},{'Adana'},{'02/10/2020'},"{'Reddedilme'}",{'Tanımadığı Birisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Emel Orhan'},{'Reşit'},{'Orhaniye'},{'02/10/2020'},"{'Tartışma, Kıskançlık'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Seher Öztürk'},{'Reşit'},{'Mersin'},{'02/10/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Soruşturma Sürüyor'}
 {'Sinem Kaya'},{'Reşit'},{'Aydın'},{'02/10/2020'},{'Reddedilme'},{'Dini Nikahlı Eşi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
