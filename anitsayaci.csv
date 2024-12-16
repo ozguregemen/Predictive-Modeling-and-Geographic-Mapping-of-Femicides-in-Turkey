@@ -4968,70 +4968,70 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Melike Tanhal'},{'Reşit Değil'},{'Kocaeli'},{'01/01/2009'},{'Tespit Edilemeyen'},{'Akrabaları'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Meryem Tanhal'},{'Reşit'},{'Kocaeli'},{'01/01/2009'},{'Tespit Edilemeyen'},{'Akrabaları'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Hatice Özkaçak'},{'Reşit'},{'Kars'},{'01/01/2009'},{'Tespit Edilemeyen'},{'Akrabası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
-{'Medine Kızmaz'},{None},{None},{'31/12/2008'},{'Boşanmak isteme'},{'Kocası ve erkek kardeşleri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Fatma Aktaş'},{None},{None},{'28/12/2008'},{'Hırsızlık'},{'Akrabası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'Şennur Özkan'},{None},{None},{'23/12/2008'},{'Boşanmak isteme'},{'Kocası'},{'Yok'},{'Vurucu Silah'},{None}
-{'Durdu Karataş'},{None},{None},{'22/12/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'İlknur İslam'},{None},{None},{'21/12/2008'},{'Hırsızlık'},{'Komşusu'},{'Yok'},{'Kesici Silah'},{None}
-{'Fadime Durmuş'},{None},{None},{'19/12/2008'},{'Kriz ve İşsizlik'},{'Oğlu'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Sever Ölmez'},{None},{None},{'19/12/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Dini nikahlı kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'Binnur Çiçek'},{None},{None},{'09/12/2008'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Türkan Korkmaz'},{None},{None},{'08/12/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Sevgilisi ve arkadaşları'},{'Yok'},{'İşkence'},{None}
-{'Alev Kara'},{None},{None},{'01/12/2008'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Dilek Avcı'},{None},{None},{'20/11/2008'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Boğma'},{'Tutuklu'}
-{'Aysel Çadır'},{None},{None},{'19/11/2008'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Sevgilisi'},{'Gerçekleşmemiş'},{'Ateşli Silah'},{None}
-{'Zöhre Güneli'},{None},{None},{'16/11/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
-{'Fatma Babatlı'},{None},{None},{'09/11/2008'},{'Boşanma'},{'Kocası'},{'Var'},{'Ateşli Silah'},{None}
-{'Sabire Akçakaya'},{None},{None},{'05/11/2008'},{'Tespit Edilemeyen'},"{'Yengesi, amcası ve amcasının oğlu'}",{'Yok'},{'İşkence'},{None}
-{'Emine Akay'},{None},{None},{'03/11/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Babası'},{'Tespit Edilemeyen'},{'Kesici alet'},{None}
-{'Döne Aşut'},{None},{None},{'27/09/2008'},{'Para'},{'Oğlu'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Pınar Yücel'},{None},{None},{'27/09/2008'},{'Fuhuşu Reddetme'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
-{'Gizem Kılıç'},{None},{None},{'25/09/2008'},{'Cinsel saldırı'},{'Komşusu'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Ayşe Yalçın'},{None},{None},{'23/09/2008'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Bilinmiyor'},{None}
-{'Türkan Balcı'},{None},{None},{'04/09/2008'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{None}
-{'Emine Badıllı'},{None},{None},{'27/07/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Sevilay Taşdemir'},{None},{None},{'25/07/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
-{'Nimet Küçükyılmaz'},{None},{None},{'24/07/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Pınar Özdemir'},{None},{None},{'19/07/2008'},{'Boşanma'},{'Kocası'},{'Var'},{'Kesici Alet'},{None}
-{'Kadın Kalem'},{None},{None},{'18/07/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Dilek Bozkına'},{None},{None},{'10/07/2008'},{'Şiddet'},{'İntihar'},{'Tespit Edilemeyen'},{'Asılarak'},{None}
-{'Yeter Karabulut'},{None},{None},{'08/07/2008'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Yeliz Özdoğru'},{None},{None},{'27/06/2008'},{'Cinsel saldırı'},{'Tanıdığı Biri'},{'Yok'},{'Kesici Alet'},{None}
-{'Nuray Vardar'},{None},{None},{'24/06/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Menekşe Karahan'},{None},{None},{'23/06/2008'},{'Reddetme'},{'Kızının sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Dilek Saner'},{None},{None},{'31/05/2008'},{'Boşanma'},{'Eski Kocası'},{'Var'},{'Bıçaklama'},{None}
-{'Asiye F.'},{None},{None},{'29/05/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Oğlu'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Yeliz Günel'},{None},{None},{'19/05/2008'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Boğma'},{None}
-{'Sultan Hanedar'},{None},{None},{'17/05/2008'},{'Kriz ve İşsizlik'},{'Kocası'},{'Yok'},"{'Kesici Alet, Darp'}",{None}
-{'Kadriye Acar'},{None},{None},{'13/05/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Atlama (Şüpheli Ölüm)'},{None}
-{'Yuliya Bukreyeva'},{None},{None},{'07/05/2008'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Düşme'},{None}
-{'Fatma Kuş'},{None},{None},{'26/04/2008'},{'Tecavüz'},{'Tanımadığı Birisi'},{'Yok'},{'Vurucu Alet'},{None}
-{'Nazime Sango'},{None},{None},{'15/04/2008'},{'Reddetme'},{'Ağabeyi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'İlknur Gelen'},{None},{None},{'01/04/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Çağla Arin'},{None},{None},{'29/03/2008'},{'Reddetme'},{'Arkadaşı'},{'Var'},{'Kesici Alet'},{None}
-{'Elmas Yıldız'},{None},{None},{'28/03/2008'},{'Tespit Edilemeyen'},{'Oğlu'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Aycan Baran'},{None},{None},{'27/03/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Komşusu'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Sevil Seyan'},{None},{None},{'26/03/2008'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Atılma'},{None}
-{'Pippa Bacca'},{None},{None},{'08/03/2008'},{'Tespit Edilemeyen'},{'Tanımadığı birisi'},{'Yok'},{'Boğulma'},{''}
-{'Tülay Gürsoy'},{None},{None},{'07/03/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Münire Yılmaz'},{None},{None},{'04/03/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Dini nikahlı kocası'},{'Var(Korunma Talebi)'},{'Kesici Alet'},{None}
-{'Hatice Ekti'},{None},{None},{'02/03/2008'},{'Kriz ve İşsizlik'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Sultan Kocakaya'},{None},{None},{'29/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Oğlu'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
-{'Pınar Keskin'},{None},{None},{'24/02/2008'},{'Para'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Emine Akkaya'},{None},{None},{'19/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kuzeni'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'Ayşegül Serin'},{None},{'İzmit'},{'14/02/2008'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
-{'Ayşe Sel'},{None},{None},{'08/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Babası'},{'Yok'},{'Boğulma'},{None}
-{'Saniye Özkan'},{None},{None},{'08/02/2008'},{'Madde bağımlılığı'},{'Oğlu'},{'Gerçekleşmemiş'},{'İşkence'},{None}
-{'Beyhan Yavuz'},{None},{None},{'05/02/2008'},{'Reddetme'},{'Dini nikahlı kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Asya Yavuz'},{None},{None},{'05/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eniştesi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Tuğba Rençber'},{None},{None},{'04/02/2008'},{'Ayrılık'},{'Dini nikahlı kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Şerife Hicret Rençber'},{None},{None},{'04/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Üvey baba'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Binevş Yürekli'},{None},{None},{'03/02/2008'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
-{'Sıdıka Karakış'},{None},{None},{'01/02/2008'},{'Tespit Edilemeyen'},{'Üvey oğlu'},{'Tespit Edilemeyen'},{'Vurucu Silah'},{None}
-{'Beyaz Alkan'},{None},{None},{'01/02/2008'},{'Şiddetli Geçimsizlik'},{'Kocası'},{'Var'},{'Belirtilmemiş'},{None}
-{'Serpil Aydoğdu'},{None},{None},{'31/01/2008'},{'Boşanma'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
-{'Tuğçe Ayata'},{None},{None},{'27/01/2008'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'Gülceren Karakaş'},{None},{None},{'10/01/2008'},{'Tespit Edilemeyen'},{'Tanımadığı Biri'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
+{'Medine Kızmaz'},{25},{Mardin},{'31/12/2008'},{'Boşanmak isteme'},{'Kocası ve erkek kardeşleri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Fatma Aktaş'},{81},{Bursa},{'28/12/2008'},{'Hırsızlık'},{'Akrabası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Şennur Özkan'},{41},{Eskişehir},{'23/12/2008'},{'Boşanmak isteme'},{'Kocası'},{'Yok'},{'Vurucu Silah'},{None}
+{'Durdu Karataş'},{52},{Antalya},{'22/12/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'İlknur İslam'},{20},{İstanbul},{'21/12/2008'},{'Hırsızlık'},{'Komşusu'},{'Yok'},{'Kesici Silah'},{None}
+{'Fadime Durmuş'},{57},{Manisa},{'19/12/2008'},{'Kriz ve İşsizlik'},{'Oğlu'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Sever Ölmez'},{26},{Diyarbakır},{'19/12/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Dini nikahlı kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Binnur Çiçek'},{26},{İzmir},{'09/12/2008'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Türkan Korkmaz'},{51},{Bursa},{'08/12/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Sevgilisi ve arkadaşları'},{'Yok'},{'İşkence'},{None}
+{'Alev Kara'},{25},{Kırşehir},{'01/12/2008'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Dilek Avcı'},{17},{Kocaeli},{'20/11/2008'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Boğma'},{'Tutuklu'}
+{'Aysel Çadır'},{30},{Şanlıurfa},{'19/11/2008'},{'Töre'},{'Sevgilisi'},{'Gerçekleşmemiş'},{'Ateşli Silah'},{None}
+{'Zöhre Güneli'},{23},{Elazığ},{'16/11/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
+{'Fatma Babatlı'},{35},{Diyarbakır},{'09/11/2008'},{'Boşanma'},{'Kocası'},{'Var'},{'Ateşli Silah'},{None}
+{'Sabire Akçakaya'},{11},{Kırşehir},{'05/11/2008'},{'Tespit Edilemeyen'},"{'Yengesi, amcası ve amcasının oğlu'}",{'Yok'},{'İşkence'},{None}
+{'Emine Akay'},{20},{İzmir},{'03/11/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Babası'},{'Tespit Edilemeyen'},{'Kesici alet'},{None}
+{'Döne Aşut'},{75},{Ankara},{'27/09/2008'},{'Para'},{'Oğlu'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Pınar Yücel'},{18},{Antalya},{'27/09/2008'},{'Fuhuşu Reddetme'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
+{'Gizem Kılıç'},{14},{İstanbul},{'25/09/2008'},{'Cinsel saldırı'},{'Komşusu'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Ayşe Yalçın'},{50},{Samsun},{'23/09/2008'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Bilinmiyor'},{None}
+{'Türkan Balcı'},{35},{Antalya},{'04/09/2008'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{None}
+{'Emine Badıllı'},{25},{Şanlıurfa},{'27/07/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Sevilay Taşdemir'},{26},{İstanbul},{'25/07/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
+{'Nimet Küçükyılmaz'},{50},{Bursa},{'24/07/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Pınar Özdemir'},{30},{İzmir},{'19/07/2008'},{'Boşanma'},{'Kocası'},{'Var'},{'Kesici Alet'},{None}
+{'Kadın Kalem'},{21},{Konya},{'18/07/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Dilek Bozkına'},{20},{Gaziantep},{'10/07/2008'},{'Şiddet'},{'İntihar'},{'Tespit Edilemeyen'},{'Asılarak'},{None}
+{'Yeter Karabulut'},{20},{Sivas},{'08/07/2008'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Yeliz Özdoğru'},{14},{Sinop},{'27/06/2008'},{'Cinsel saldırı'},{'Tanıdığı Biri'},{'Yok'},{'Kesici Alet'},{None}
+{'Nuray Vardar'},{36},{Manisa},{'24/06/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Menekşe Karahan'},{None},{Malatya},{'23/06/2008'},{'Reddetme'},{'Kızının sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Dilek Saner'},{30},{Adana},{'31/05/2008'},{'Boşanma'},{'Eski Kocası'},{'Var'},{'Bıçaklama'},{None}
+{'Asiye F.'},{46},{Bursa},{'29/05/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Oğlu'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Yeliz Günel'},{23},{Antalya},{'19/05/2008'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Boğma'},{None}
+{'Sultan Hanedar'},{23},{Antalya},{'17/05/2008'},{'Kriz ve İşsizlik'},{'Kocası'},{'Yok'},"{'Kesici Alet, Darp'}",{None}
+{'Kadriye Acar'},{24},{Denizli},{'13/05/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Atlama (Şüpheli Ölüm)'},{None}
+{'Yuliya Bukreyeva'},{25},{Antalya},{'07/05/2008'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Düşme'},{None}
+{'Fatma Kuş'},{68},{Antalya},{'26/04/2008'},{'Tecavüz'},{'Tanımadığı Birisi'},{'Yok'},{'Vurucu Alet'},{None}
+{'Nazime Sango'},{20},{İstanbul},{'15/04/2008'},{'Reddetme'},{'Ağabeyi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'İlknur Gelen'},{38},{Bursa},{'01/04/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Çağla Arin'},{22},{Şanlıurfa},{'29/03/2008'},{'Reddetme'},{'Arkadaşı'},{'Var'},{'Kesici Alet'},{None}
+{'Elmas Yıldız'},{50},{Bursa},{'28/03/2008'},{'Tartışma/Mental hastalık'},{'Oğlu'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Aycan Baran'},{13},{Diyarbakır},{'27/03/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Komşusu'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Sevil Seyan'},{24},{İstanbul},{'26/03/2008'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Atılma'},{None}
+{'Pippa Bacca'},{34},{Kocaeli},{'08/03/2008'},{'Tespit Edilemeyen'},{'Tanımadığı birisi'},{'Yok'},{'Boğulma'},{''}
+{'Tülay Gürsoy'},{34},{İzmir},{'07/03/2008'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{Tutuklu}
+{'Münire Yılmaz'},{37},{İzmir},{'04/03/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Dini nikahlı kocası'},{'Var(Korunma Talebi)'},{'Kesici Alet'},{None}
+{'Hatice Ekti'},{32},{Hatay},{'02/03/2008'},{'Kriz ve İşsizlik'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Sultan Kocakaya'},{39},{Adana},{'29/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Oğlu'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
+{'Pınar Keskin'},{19},{Amasya},{'24/02/2008'},{'Para'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Emine Akkaya'},{22},{Bilecik},{'19/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kuzeni'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Ayşegül Serin'},{24},{'İzmit'},{'14/02/2008'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
+{'Ayşe Sel'},{15},{İzmir},{'08/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Babası'},{'Yok'},{'Boğulma'},{None}
+{'Saniye Özkan'},{60},{İstanbul},{'08/02/2008'},{'Madde bağımlılığı'},{'Oğlu'},{'Gerçekleşmemiş'},{'İşkence'},{None}
+{'Beyhan Yavuz'},{37},{Mardin},{'05/02/2008'},{'Reddetme'},{'Dini nikahlı kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Asya Yavuz'},{27},{Mardin},{'05/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eniştesi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Tuğba Rençber'},{28},{Antalya},{'04/02/2008'},{'Ayrılık'},{'Dini nikahlı kocası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
+{'Şerife Hicret Rençber'},{13},{Antalya},{'04/02/2008'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Üvey baba'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{Tutuklu}
+{'Binevş Yürekli'},{33},{Şanlıurfa},{'03/02/2008'},{'Cinnet'},{'Kocası'},{'Tespit Edilemeyen'},{'Kesici Alet'},{İntihar}
+{'Sıdıka Karakış'},{63},{Eskişehir},{'01/02/2008'},{'Tespit Edilemeyen'},{'Üvey oğlu'},{'Tespit Edilemeyen'},{'Vurucu Silah'},{None}
+{'Beyaz Alkan'},{30},{Van},{'01/02/2008'},{'Şiddetli Geçimsizlik'},{'Kocası'},{'Var'},{'Belirtilmemiş'},{None}
+{'Serpil Aydoğdu'},{30},{İstanbul},{'31/01/2008'},{'Boşanma'},{'Kocası'},{'Yok'},{'Bıçaklama'},{Tutuklu}
+{'Tuğçe Ayata'},{17},{İstanbul},{'27/01/2008'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Gülceren Karakaş'},{30},{İstanbul},{'10/01/2008'},{'Nefret Suçu'},{'Tanımadığı Biri'},{'Tespit Edilemeyen'},{'Kesici Alet'},{Tutuklu}
 {'Hashatun Danışmaz'},{42},{'Trabzon'},{'09/01/2008'},{'Boşanma'},{'Kocası'},{'Var'},{'Ateşli Silah'},{Tutuklu}
 {'Emel Çalış'},{20},{'Ankara'},{'07/01/2008'},{'Reddetme'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{İntihar}
 {'Gönül Özcan'},{37},{'Adana'},{'06/01/2008'},{'Kriz ve İşsizlik'},{'Damadı'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{İntihar}
