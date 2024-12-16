@@ -29,6 +29,24 @@ def resolve_last_name(row1, row2):
         return last_name1
     return last_name2
 
+def merge_duplicates(df):
+    """
+    Aynı Name değerine sahip satırları birleştirir.
+    None veya boş değerleri dolu olanlarla doldurur.
+    """
+    grouped = df.groupby("Name", as_index=False)
+
+    def merge_rows(group):
+        merged_row = group.iloc[0].copy()
+        for column in group.columns:
+            if column != "Name":
+                # Eğer mevcut hücre None veya boşsa, diğer satırdan dolu olanı al
+                merged_row[column] = group[column].dropna().iloc[0] if pd.isna(merged_row[column]) else merged_row[column]
+        return merged_row
+
+    merged_df = grouped.apply(merge_rows, include_groups = False)
+    return merged_df.reset_index(drop=True)
+
 def should_merge_records(row1, row2):
     """
     İki satırın birleştirilip birleştirilmeyeceğine karar verir.
@@ -155,7 +173,12 @@ kadin_c_d_data_deneme = kadin_c_d_data_deneme.rename(columns={
 # Ortak sütunları birleştirme
 common_columns = list(set(anitsayaci_data_deneme.columns).intersection(set(kadin_c_d_data_deneme.columns)))
 df_deneme = pd.concat([anitsayaci_data_deneme[common_columns], kadin_c_d_data_deneme[common_columns]], ignore_index=True)
-df_deneme = df_deneme.drop_duplicates(subset=['Name'])
+# Tekrarlayan kayıtları birleştirerek temizleme.
+df_deneme = merge_duplicates(df_deneme)
+
+# Tarihi doğru sırada sıralama
+df_deneme['SortableDate'] = df_deneme['Date'].str[-4:] + '/' + df_deneme['Date'].str[3:5] + '/' + df_deneme['Date'].str[:2]
+df_deneme = df_deneme.sort_values(by='SortableDate').drop(columns=['SortableDate'])
 
 # İstenilen sütun sırası
 desired_column_order = ['Name', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer']
@@ -184,8 +207,6 @@ compare.numeric('Age', 'Age', method='gauss', offset=2.0, label='Age')  # Yaş t
 # Benzerlik hesaplama ve eşleşme seçimi
 features = compare.compute(pairs, df)
 matches = features[features.sum(axis=1) >= 3].index
-
-
 
 # Birleştirilmiş veriyi kaydet
 merged_df = merge_records(df, matches)
