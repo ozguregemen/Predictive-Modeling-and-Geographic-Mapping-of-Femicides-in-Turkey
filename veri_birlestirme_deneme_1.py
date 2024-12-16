@@ -40,12 +40,19 @@ def merge_duplicates(df):
         merged_row = group.iloc[0].copy()
         for column in group.columns:
             if column != "Name":
-                # Eğer mevcut hücre None veya boşsa, diğer satırdan dolu olanı al
+                # Sütunun tamamen boş olup olmadığını kontrol et
+                if group[column].dropna().empty:
+                    continue
+                # Eğer mevcut hücre boşsa, diğer satırdan dolu olanı al
                 merged_row[column] = group[column].dropna().iloc[0] if pd.isna(merged_row[column]) else merged_row[column]
         return merged_row
 
-    merged_df = grouped.apply(merge_rows, include_groups = False)
-    return merged_df.reset_index(drop=True)
+    # include_groups=False eklenerek uyarı düzeltildi
+    grouped = df.groupby("Name", as_index=False)
+    merged_df = grouped.apply(merge_rows, include_groups=False).reset_index(drop=True)
+
+    return merged_df
+
 
 def should_merge_records(row1, row2):
     """
@@ -157,7 +164,17 @@ except Exception as e:
 
 # Verileri temizleme
 for col in anitsayaci_data_deneme.columns:
-    anitsayaci_data_deneme[col] = anitsayaci_data_deneme[col].astype(str).str.replace('{None}', '', regex=False).str.strip()
+    anitsayaci_data_deneme[col] = (
+        anitsayaci_data_deneme[col]
+        .astype(str)
+        .str.replace('{', '', regex=False)  # Süslü parantezleri kaldır
+        .str.replace('}', '', regex=False)  # Süslü parantezleri kaldır
+        .str.replace('{None}', '', regex=False)  # 'None' ifadelerini kaldır
+        .str.strip()  # Fazladan boşlukları kaldır
+    )
+
+# Yaş sütununu sayısal türe dönüştür
+anitsayaci_data_deneme['Age'] = pd.to_numeric(anitsayaci_data_deneme['Age'], errors='coerce')
 
 # finalproduct.csv sütun isimlerini düzenle
 kadin_c_d_data_deneme = kadin_c_d_data_deneme.rename(columns={
@@ -169,6 +186,9 @@ kadin_c_d_data_deneme = kadin_c_d_data_deneme.rename(columns={
     kadin_c_d_data_deneme.columns[6]: 'Relation with murderer',
     kadin_c_d_data_deneme.columns[7]: 'Reason'
 })
+
+# Yaş sütununu sayısal türe dönüştür
+kadin_c_d_data_deneme['Age'] = pd.to_numeric(kadin_c_d_data_deneme['Age'], errors='coerce')
 
 # Ortak sütunları birleştirme
 common_columns = list(set(anitsayaci_data_deneme.columns).intersection(set(kadin_c_d_data_deneme.columns)))
