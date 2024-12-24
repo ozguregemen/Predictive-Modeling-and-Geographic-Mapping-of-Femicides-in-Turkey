@@ -74,8 +74,6 @@ app.layout = html.Div([
 ])
 
 
-
-
 def format_details(victim_list, cause_list):
     details = "**Details**\n\n"
     details += "| Victim       | Cause       |\n"
