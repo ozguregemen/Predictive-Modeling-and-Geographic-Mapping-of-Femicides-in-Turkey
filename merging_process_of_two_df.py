@@ -310,13 +310,14 @@ except AttributeError:
 # anitsayaci.csv dosyasını yükle
 try:
     csv_path_1 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
-    anitsayaci_data_deneme = pd.read_csv(csv_path_1, encoding='utf-8')
+    anitsayaci_data = pd.read_csv(csv_path_1, encoding='utf-8')
+    anitsayaci_data = apply_normalization(anitsayaci_data, column_name='City')
     print("Successfully loaded femicide data from anitsayaci.csv")
 
     # Verileri temizleme
-    for col in anitsayaci_data_deneme.columns:
-        anitsayaci_data_deneme[col] = (
-            anitsayaci_data_deneme[col]
+    for col in anitsayaci_data.columns:
+        anitsayaci_data[col] = (
+            anitsayaci_data[col]
             .astype(str)
             .str.replace('{', '', regex=False)  # Süslü parantezleri kaldır
             .str.replace('}', '', regex=False)  # Süslü parantezleri kaldır
@@ -326,7 +327,7 @@ try:
     )
     
     # Yaş sütununu dönüştür
-    anitsayaci_data_deneme = process_age_column_anitsayaci(anitsayaci_data_deneme)
+    anitsayaci_data_deneme = process_age_column_anitsayaci(anitsayaci_data)
     # # Benzersiz değerleri kontrol edin
     # print("Final Age values in anitsayaci_data_deneme:", anitsayaci_data_deneme['Age'].unique())
 except Exception as e:
@@ -337,7 +338,9 @@ except Exception as e:
 try:
     csv_path_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\kadincinayetleriorg.csv"
     kadin_c_d_data_deneme = pd.read_csv(csv_path_2, encoding='utf-8')
+    kadin_c_d_data_deneme = apply_normalization(kadin_c_d_data_deneme, column_name='İl')
     print("Successfully loaded femicide data from finalproduct.csv.")
+    
 except Exception as e:
     print(f"Error loading femicide data from finalproduct.csv: {e}")
     sys.exit(1)
