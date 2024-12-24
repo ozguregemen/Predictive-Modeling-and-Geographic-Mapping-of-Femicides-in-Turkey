@@ -2,7 +2,7 @@ import json
 import pandas as pd
 import plotly.express as px
 
-# Veriyi yükleyin
+# Adım 1: Veriyi yükleyin
 df = pd.read_csv(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femicide_df.csv')
 
 # Şehir bazında toplam cinayet sayılarını hesaplayın
@@ -22,13 +22,13 @@ fig = px.choropleth(
     featureidkey='properties.name',
     color='Femicide Count',
     color_continuous_scale='Reds',
-    title='Türkiye Kadın Cinayeti Haritası'
+    title='Türkiye Femicide Map (2008-2024)'
 )
 
 # Hover özelliğini iyileştirin
 fig.update_traces(
-    marker_line_width=1,  # Varsayılan sınır çizgisi
-    marker_line_color='white',
+    marker_line_width=2,  # Sınır çizgisi genişliği arttırıldı
+    marker_line_color='black',  # Sınır çizgisi rengi siyah yapıldı
     hovertemplate="<b>%{location}</b><br>Femicide Count: %{z}<extra></extra>"
 )
 
@@ -36,6 +36,16 @@ fig.update_traces(
 fig.update_geos(
     fitbounds="locations",  # Verilere göre haritayı ölçekle
     visible=False  # Harita tabanını gizle
+)
+
+# Başlığı ortala ve daha aşağı çek, büyüt
+fig.update_layout(
+    title={
+        'text': 'Türkiye Femicide Map (2008-2024)',
+        'x': 0.5,
+        'y': 0.9,  # Daha aşağı konumlandırıldı
+        'font': {'size': 24}  # Yazı boyutu büyütüldü
+    }
 )
 
 # Haritayı göster
