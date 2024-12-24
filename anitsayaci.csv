@@ -160,7 +160,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Gülhan Baytok'},{'Reşit'},{'Malatya'},{'30/07/2024'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Sözen Tutci'},{'Reşit'},{'Kocaeli'},{'28/07/2024'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Var (Uzaklaştırma Kararı)'},{'Ateşli Silah'},{'Tutuklu'}
 {'Cansu Tarak'},{'Reşit'},{'Edirne'},{'26/07/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Nurten Yapıcıoğlu'},{'Reşit'},{'Gümüşhane'},{'26/07/2024'},{'Tespit Edilemeyen'},{'Akrabası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Nurten Yapıcıoğlu'},{'55'},{'Gümüşhane'},{'26/07/2024'},{'Tespit Edilemeyen'},{'Akrabası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Fatma Ö.'},{'Reşit'},{'Mersin'},{'25/07/2024'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Elif Avcı'},{'Reşit'},{'Mersin'},{'25/07/2024'},{'Kızını Korumaya Çalışırken'},{'Damadı'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Saliha K.'},{'Reşit'},{'İstanbul'},{'19/07/2024'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
@@ -1345,7 +1345,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Aleyna Mert'},{'Reşit Değil'},{'Hatay'},{'30/09/2021'},{'Tespit Edilemeyen'},{'Babası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Melike Can'},{'Reşit'},{'İstanbul'},{'29/09/2021'},{'Tartışma'},{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Tatyana Fedorova'},{'Reşit'},{'Fethiye'},{'29/09/2021'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Darp'},{'Tutuklu'}
-{'Özlem C.'},{'Reşit'},{'Ardahan'},{'27/09/2021'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
+{'Özlem C.'},{'36'},{'Ardahan'},{'27/09/2021'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
 {'Nurgül Altıntaş'},{'Reşit'},{'İstanbul'},{'26/09/2021'},{'Tartışma'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Hatice Senem'},{'Reşit'},{'Kocaeli'},{'25/09/2021'},{'Tartışma'},{'Kocası'},{'Yok'},"{'Darp, İşkence'}",{'Tutuklu'}
 {'Tuğba D.'},{'Reşit'},{'Adana'},{'22/09/2021'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
