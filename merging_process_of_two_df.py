@@ -21,7 +21,6 @@ def normalize_city_name(city):
 
     # Return the city name as-is to be handled by manual_overrides
     return city
-
 # Şehir isimlerini normalize eden ve eşleştiren fonksiyon
 def apply_normalization(df, column_name='City'):
     """Apply normalization and manual overrides to a DataFrame."""
@@ -334,7 +333,7 @@ except Exception as e:
     print(f"Error loading femicide data from anitsayaci.csv: {e}")
     sys.exit(1)
 
-# finalproduct.csv dosyasını yükle
+# kadincinayetleriorg.csv dosyasını yükle
 try:
     csv_path_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\kadincinayetleriorg.csv"
     kadin_c_d_data_deneme = pd.read_csv(csv_path_2, encoding='utf-8')
