@@ -211,7 +211,7 @@ except Exception as e:
 
 # finalproduct.csv dosyasını yükle
 try:
-    csv_path_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\finalproduct.csv"
+    csv_path_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\kadincinayetleriorg.csv"
     kadin_c_d_data_deneme = pd.read_csv(csv_path_2, encoding='utf-8')
     print("Successfully loaded femicide data from finalproduct.csv.")
 except Exception as e:
@@ -245,10 +245,10 @@ df_deneme = df_deneme.sort_values(by='SortableDate').drop(columns=['SortableDate
 # İstenilen sütun sırası
 desired_column_order = ['Name', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer']
 df_deneme = df_deneme[desired_column_order]
-df_deneme.to_csv('df_deneme_1.csv', index=False)
+df_deneme.to_csv('unfiltered_merged_femicide_df.csv', index=False)
 
 # Record linkage işlemleri
-file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_deneme_1.csv"
+file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\unfiltered_merged_femicide_df.csv"
 df = pd.read_csv(file_path)
 
 # # Yaş sütununu sayısal türe dönüştür
