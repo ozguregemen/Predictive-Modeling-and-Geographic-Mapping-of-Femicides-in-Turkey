@@ -22,6 +22,12 @@ def normalize_city_name(city):
     # Return the city name as-is to be handled by manual_overrides
     return city
 
+# Şehir isimlerini normalize eden ve eşleştiren fonksiyon
+def apply_normalization(df, column_name='City'):
+    """Apply normalization and manual overrides to a DataFrame."""
+    df[column_name] = df[column_name].apply(normalize_city_name).map(manual_overrides).fillna(df[column_name])
+    return df
+
 def extract_name_parts(name):
     """
     Name sütunundan isim ve soyisim bilgilerini ayırır.
@@ -288,6 +294,11 @@ manual_overrides = {
     'yozgat': 'Yozgat', 'Yozgat': 'Yozgat',
     'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak', 'Zinguldak': 'Zonguldak', 'Ereğli': 'Zonguldak',
     'Devrek' : 'Zonguldak'
+}
+
+# Normalize manual overrides
+manual_overrides = {
+    normalize_city_name(k): normalize_city_name(v) for k, v in manual_overrides.items()
 }
 
 # UTF-8 standardını ayarladık.
