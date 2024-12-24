@@ -132,7 +132,7 @@ def should_merge_records(row1, row2):
     # Eğer her şey uyumluysa eşleşme yapılabilir
     return True
 
-def merge_records(df, matches, log_path= r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merge_log.txt"):
+def merge_records(df, matches, log_path= r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_merge_log.txt"):
     merged_indices = set()
     logs = []
     debug_logs = []
@@ -172,7 +172,7 @@ def merge_records(df, matches, log_path= r"C:\Users\ozgur\Documents\GitHub\pytho
 
     with open(log_path, "w", encoding="utf-8") as log_file:
         log_file.write("\n".join(logs))
-    with open("debug_log.txt", "w", encoding="utf-8") as debug_file:
+    with open("df_merge_debug_log.txt", "w", encoding="utf-8") as debug_file:
         debug_file.write("\n".join(debug_logs))
 
     return df
