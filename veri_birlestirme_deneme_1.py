@@ -293,7 +293,7 @@ anlamsiz_veriler = ['Bilinmiyor', 'bilinmiyor', 'Tespit Edilemeyen', 'tespit edi
 # Reason sütununda anlamlı olmayan verileri temizleme
 merged_df['Reason'] = merged_df['Reason'].apply(lambda x: "null" if x in anlamsiz_veriler else x)
 # Relation with murderer sütununda anlamlı olmayan verileri temizleme
-merged_df['Relation with murderer'] = merged_df['Reason'].apply(lambda x: "null" if x in anlamsiz_veriler else x)
+merged_df['Relation with murderer'] = merged_df['Relation with murderer'].apply(lambda x: "null" if x in anlamsiz_veriler else x)
 
 # Düzenlenmiş dosyayı kaydet
 output_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_df_deneme_1.csv"
