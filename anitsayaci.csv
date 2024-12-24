@@ -4894,27 +4894,26 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Seher Haşimoğlu'},{None},{None},{'06/08/2009'},{'Ayrılık'},{'Eski Kocası'},{'Var - Sığınmaevi'},{'Ateşli Silah'},{None}
 {'Nurdan Çiftçi'},{None},{None},{'04/08/2009'},{'Kıskançlık'},{'Patron'},{'Yok'},{'Tespit Edilemeyen'},{None}
 {'Zübeyde Yıldız'},{None},{None},{'02/08/2009'},{'Boşanma'},{'Eski Kocası'},{'Gerçekleşmemiş'},{'Kesici Alet'},{None}
-{'Meryem Galip'},{None},{None},{'01/08/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
-{'Özlem Pamukçu'},{None},{None},{'01/08/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
-{'Ayşe Köse'},{None},{None},{'01/08/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Dövülme'},{None}
-{'Ferfure Akbaş'},{None},{None},{'01/08/2009'},{'Aldatma Şüphesi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Özlem Özcan K.'},{None},{None},{'30/07/2009'},{'Boşanma'},{'Kocası'},{'Gerçekleşmemiş'},{'Tespit Edilemeyen'},{None}
-{'Ayşe Topaloğlu'},{None},{None},{'28/07/2009'},{'Ayrılık'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{None}
-{'Nazife Akbaş'},{None},{None},{'27/07/2009'},{'Namus'},{'Akraba'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
-{'Şükran Aydar'},{None},{None},{'26/07/2009'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Gülbinşah Yirci'},{None},{None},{'25/07/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
-{'Dilek Daşdanoğlu'},{None},{None},{'20/07/2009'},{'Boşanma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Özlem Işık'},{None},{None},{'19/07/2009'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},"{'Kesici Alet, Ezme'}",{None}
-{'Meryem Kaçan'},{None},{None},{'19/07/2009'},{'Boşanma'},{'Aile Meclisi - Erkek Kardeşi'},{'Yok'},{'Kesici Alet'},{None}
-{'Esra Ulu'},{None},{None},{'15/07/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
-{'Belgin Demir'},{None},{None},{'13/07/2009'},{'Ayrılık'},{'Kocası'},{'Yok'},{'Bilinmiyor'},{None}
-{'Yeter Sertkaya'},{None},{None},{'09/07/2009'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
-{'Didar Hayta'},{None},{None},{'06/07/2009'},{'Ayrılık'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Tuğba B.'},{None},{None},{'04/07/2009'},{'Kıskançlık'},{'Akraba'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
-{'Emine Karadağ'},{None},{None},{'11/06/2009'},{'Ayrılık'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Sevim Kutlu'},{None},{None},{'02/06/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Ayşe Aydemir'},{None},{None},{'02/06/2009'},{'Kıskançlık'},{'Akraba'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
-{'Esra Akyüz'},{None},{None},{'01/06/2009'},{'Tecavüze uğrayıp katledildi'},{'Tanımadığı biri'},{'Yok'},{'Dövülme'},{None}
+{'Meryem Galip'},{50},{Sakarya},{'01/08/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
+{'Özlem Pamukçu'},{23},{Muğla},{'01/08/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
+{'Ayşe Köse'},{34},{İstanbul},{'01/08/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Dövülme'},{None}
+{'Ferfure Akbaş'},{44},{İstanbul},{'01/08/2009'},{'Aldatma Şüphesi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Özlem Özcan K.'},{34},{Afyonkarahisar},{'30/07/2009'},{'Boşanma'},{'Kocası'},{'Gerçekleşmemiş'},{'Tespit Edilemeyen'},{None}
+{'Nazife Akbaş'},{85},{Aydın},{'27/07/2009'},{'Namus'},{'Akraba'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Şükran Aydar'},{51},{İstanbul},{'26/07/2009'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Gülbinşah Yirci'},{24},{Mersin},{'25/07/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
+{'Dilek Daşdanoğlu'},{28},{İstanbul},{'20/07/2009'},{'Boşanma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Özlem Işık'},{31},{Konya},{'25/04/2014'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},"{'Kesici Alet, Ezme'}",{None}
+{'Meryem Kaçan'},{23},{Gaziantep},{'19/07/2009'},{'Boşanma'},{'Aile Meclisi - Erkek Kardeşi'},{'Yok'},{'Kesici Alet'},{None}
+{'Esra Ulu'},{24},{Kütahya},{'15/07/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
+{'Belgin Demir'},{44},{Manisa},{'13/07/2009'},{'Ayrılık'},{'Kocası'},{'Yok'},{'Bilinmiyor'},{None}
+{'Yeter Sertkaya'},{49},{İzmir},{'09/07/2009'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
+{'Didar Hayta'},{26},{Mersin},{'06/07/2009'},{'Ayrılık'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Tuğba B.'},{21},{İzmir},{'04/07/2009'},{'Kıskançlık'},{'Akraba'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Emine Karadağ'},{29},{İzmir},{'11/06/2009'},{'Ayrılık'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Sevim Kutlu'},{32},{Adana},{'02/06/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Ayşe Aydemir'},{45},{Adana},{'02/06/2009'},{'Kıskançlık'},{'Akraba'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Esra Akyüz'},{6},{Hatay},{'01/06/2009'},{'Tecavüze uğrayıp katledildi'},{'Tanımadığı biri'},{'Yok'},{'Dövülme'},{None}
 {'Filiz Karataş'},{20},{Gaziantep},{'30/05/2009'},{'Ayrılık'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{None}
 {'Meryem Özgan'},{Reşit},{Bursa},{'25/05/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Dövülme'},{İntihar}
 {'Selva Üner'},{None},{None},{'23/05/2009'},{'Ayrılık'},{'Akraba'},{'Var'},{'Ateşli Silah'},{None}
