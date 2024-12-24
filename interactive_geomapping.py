@@ -1,6 +1,6 @@
+import json
 import pandas as pd
 import plotly.express as px
-import json
 
 # Veriyi yükleyin
 df = pd.read_csv(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femicide_df.csv')
@@ -18,18 +18,25 @@ with open(geojson_path, 'r', encoding='utf-8') as file:
 fig = px.choropleth(
     city_counts,
     geojson=turkey_geojson,
-    locations='City',  # Veri çerçevesindeki şehir isimleri
-    featureidkey='properties.name',  # GeoJSON'daki şehir isimleri
+    locations='City',
+    featureidkey='properties.name',
     color='Femicide Count',
     color_continuous_scale='Reds',
     title='Türkiye Kadın Cinayeti Haritası'
 )
 
-# Harita ayarları
-fig.update_geos(
-    fitbounds="locations",  # Haritayı verilere uygun şekilde ölçeklendir
-    visible=False  # Arka plan haritasını gizle
+# Hover özelliğini iyileştirin
+fig.update_traces(
+    marker_line_width=1,  # Varsayılan sınır çizgisi
+    marker_line_color='white',
+    hovertemplate="<b>%{location}</b><br>Femicide Count: %{z}<extra></extra>"
 )
 
-fig.show()
+# Harita ayarlarını Türkiye ile sınırlayın
+fig.update_geos(
+    fitbounds="locations",  # Verilere göre haritayı ölçekle
+    visible=False  # Harita tabanını gizle
+)
 
+# Haritayı göster
+fig.show()
