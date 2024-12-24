@@ -29,7 +29,6 @@ fig = px.choropleth(
     featureidkey='properties.name',
     color='Femicide_Count',
     color_continuous_scale='Reds',
-    title='Türkiye Femicide Map (2008-2024)',
     custom_data=['Femicide_Count', 'Victim_List', 'Cause_List']  # Özel veriler olarak isimleri ve öldürülme şekillerini ekle
 )
 
@@ -53,18 +52,28 @@ fig.update_geos(
 # Dash uygulaması için layout
 app.layout = html.Div([
     html.H1('Türkiye Femicide Map (2008-2024)', style={'textAlign': 'center'}),
-    dcc.Graph(id='map', figure=fig),
-    dcc.Markdown(id='details', style={
-        'padding': '20px',
-        'border': '1px solid black',
-        'margin': '20px',
-        'fontSize': '16px',
-        'lineHeight': '1.5',
-        'maxHeight': '300px',
-        'overflowY': 'auto',
-        'backgroundColor': '#f9f9f9'
-    })
+    html.Div([
+        dcc.Markdown(id='details', style={
+            'flex': '1',
+            'order': 1,  # Öncelikli sıraya koyar
+            'padding': '20px',
+            'border': '1px solid black',
+            'margin': '10px',
+            'fontSize': '16px',
+            'lineHeight': '1.5',
+            'maxHeight': '80vh',
+            'overflowY': 'auto',
+            'backgroundColor': '#f9f9f9'
+        }),
+        dcc.Graph(id='map', figure=fig, style={
+            'flex': '3',
+            'order': 2,  # İkinci sıraya koyar
+            'height': '80vh'
+        }),
+    ], style={'display': 'flex'})
 ])
+
+
 
 
 def format_details(victim_list, cause_list):
