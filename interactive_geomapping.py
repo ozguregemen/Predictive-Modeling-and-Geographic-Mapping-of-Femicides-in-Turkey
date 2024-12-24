@@ -9,19 +9,19 @@ df = pd.read_csv(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_fe
 city_counts = df['City'].value_counts().reset_index()
 city_counts.columns = ['City', 'Femicide Count']
 
-# GeoJSON dosyasını yükleyin
-geojson_path = r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json'
-with open(geojson_path, 'r', encoding='utf-8') as file:
-    turkey_geojson = json.load(file)
+# Şehir koordinatlarını içeren JSON dosyasını yükleyin
+json_path = r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\iller.json'
+with open(json_path, 'r', encoding='utf-8') as file:
+    city_data = json.load(file)
 
-# Şehir koordinatlarını hazırlayın
+# Şehir isimleri ve koordinatlarını hazırlayın
 city_coords = [
     {
-        'City': feature['properties']['name'],
-        'lat': feature['properties']['latitude'],
-        'lon': feature['properties']['longitude']
+        'City': entry['il_adi'],
+        'lat': entry['lat'],
+        'lon': entry['lon']
     }
-    for feature in turkey_geojson['features']
+    for entry in city_data
 ]
 
 coords_df = pd.DataFrame(city_coords)
