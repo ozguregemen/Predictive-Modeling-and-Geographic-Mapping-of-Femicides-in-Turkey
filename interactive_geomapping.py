@@ -1,6 +1,6 @@
-import json
-import plotly.express as px
 import pandas as pd
+import plotly.express as px
+import json
 
 # Veriyi yükleyin
 df = pd.read_csv(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femicide_df.csv')
@@ -9,45 +9,27 @@ df = pd.read_csv(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_fe
 city_counts = df['City'].value_counts().reset_index()
 city_counts.columns = ['City', 'Femicide Count']
 
-# Şehir koordinatlarını içeren JSON dosyasını yükleyin
-json_path = r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\iller.json'
-with open(json_path, 'r', encoding='utf-8') as file:
-    city_data = json.load(file)
-
-# Şehir isimleri ve koordinatlarını hazırlayın
-city_coords = [
-    {
-        'City': entry['il_adi'],
-        'lat': entry['lat'],
-        'lon': entry['lon']
-    }
-    for entry in city_data
-]
-
-coords_df = pd.DataFrame(city_coords)
-
-# Cinayet verisi ile koordinatları birleştirin
-merged_data = pd.merge(city_counts, coords_df, on='City')
+# GeoJSON dosyasını yükleyin
+geojson_path = r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json'
+with open(geojson_path, 'r', encoding='utf-8') as file:
+    turkey_geojson = json.load(file)
 
 # Haritayı oluşturun
-fig = px.scatter_mapbox(
-    merged_data,
-    lat='lat',
-    lon='lon',
-    size='Femicide Count',
-    hover_name='City',
-    hover_data={'Femicide Count': True},
-    color_discrete_sequence=['purple'],
-    size_max=30,
-    zoom=5,
+fig = px.choropleth(
+    city_counts,
+    geojson=turkey_geojson,
+    locations='City',  # Veri çerçevesindeki şehir isimleri
+    featureidkey='properties.name',  # GeoJSON'daki şehir isimleri
+    color='Femicide Count',
+    color_continuous_scale='Reds',
     title='Türkiye Kadın Cinayeti Haritası'
 )
 
 # Harita ayarları
-fig.update_layout(
-    mapbox_style="carto-positron",
-    margin={"r":0,"t":0,"l":0,"b":0},
-    title_x=0.5
+fig.update_geos(
+    fitbounds="locations",  # Haritayı verilere uygun şekilde ölçeklendir
+    visible=False  # Arka plan haritasını gizle
 )
 
 fig.show()
+
