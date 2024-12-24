@@ -82,16 +82,16 @@ def format_details(victim_list, cause_list):
 )
 def display_details(click_data):
     if click_data is None:
-        return "<b>Select a city to see details.</b>"
+        return "**Select a city to see details.**"
 
     city = click_data['points'][0]['location']
     selected = city_counts[city_counts['City'] == city]
 
     if selected.empty:
-        return "<b>No details available for this city.</b>"
+        return "**No details available for this city.**"
 
     selected = selected.iloc[0]
-    return f"<b>City:</b> {city}<br><br>" + format_details(selected['Victim_List'], selected['Cause_List'])
+    return f"**City: {city}**\n\n" + format_details(selected['Victim_List'], selected['Cause_List'])
 
 if __name__ == '__main__':
     app.run_server(debug=True)
