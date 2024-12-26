@@ -3371,7 +3371,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Muazzez Türkyılmaz'},{None},{'Antalya'},{'20/08/2016'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{'Kaçak'}
 {'Zehra K.'},{None},{'Manisa'},{'19/08/2016'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Naime Öztemurcu'},{None},{'Çorum'},{'18/08/2016'},{'Tartışma'},{'Damadı'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'K.Ç.'},{None},{'Bitlis'},{'17/08/2016'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Kaçak'}
+{'K.Ç.'},{26},{'Bitlis'},{'16/08/2016'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Kaçak'}
 {'Gülhanım Ekber'},{None},{'Trabzon'},{'17/08/2016'},{'Tartışma'},{'Abisi'},{'Yok'},{'Kesici Alet'},{'Kaçak'}
 {'Gülten Gülpınar'},{None},{'Adana'},{'17/08/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
 {'Neşadiye Gökmen'},{None},{'Manisa'},{'15/08/2016'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
