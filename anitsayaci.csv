@@ -4638,205 +4638,202 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Leyla Ganigülü'},{None},{'Gaziantep'},{'01/01/2011'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Mine Elagöz'},{'40'},{'İstanbul'},{'28/12/2009'},{'Seri Cinayet'},{'Seri Katil - 3 Kadın ölümü'},{'Yok'},{'İşkence'},{None}
 {'Züleyha B.'},{'32'},{'Mersin'},{'08/09/2011'},{'Kriz ve İşsizlik'},{'Kocası'},{'yok'},{'İşkence'},{None}
-{'Hanife Yıldız'},{None},{None},{'30/12/2010'},{'Anlaşmazlık'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{None}
-{'Özlem Yıldız'},{None},{None},{'30/12/2010'},{'Anlaşmazlık'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{None}
-{'Elif Yıldız'},{None},{None},{'30/12/2010'},{'Anlaşmazlık'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{None}
-{'Gülseren S.'},{None},{None},{'27/12/2010'},{'Boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Sevda B.'},{None},{None},{'24/12/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
+{'Hanife Yıldız'},{42},{Sakarya},{'30/12/2010'},{'Anlaşmazlık'},{'Eşinin abisi'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
+{'Özlem Yıldız'},{18},{Sakarya},{'30/12/2010'},{'Anlaşmazlık'},{'Amcası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
+{'Elif Yıldız'},{12},{Sakarya},{'30/12/2010'},{'Anlaşmazlık'},{'Amcası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
+{'Gülseren S.'},{Reşit},{İstanbul},{'27/12/2010'},{'Boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'Kesici Alet'},{Tutuklu}
+{'Sevda B.'},{23},{Ankara},{'24/12/2010'},{'Kayınpederine sinirlenerek'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{Tutuklu}
 {'Hale Kocakırbaş'},{None},{None},{'23/12/2010'},{'Boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Lütfiye Bakaçhan'},{None},{None},{'21/12/2010'},{'Kıskançlık'},{'Aile Meclisi'},{'yok'},{'Ateşli Silah'},{None}
-{'Gülten Sansür'},{None},{None},{'17/12/2010'},{'Boşanma'},{'Tanıdığı Biri'},{'Gerçekleşmemiş'},{'Ateşli Silah'},{None}
-{'Ayşe Yıldırım'},{None},{None},{'17/12/2010'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Gülşen Altürk'},{None},{None},{'15/12/2010'},{'Boşanma'},{'Akraba'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'Soney Vural'},{None},{None},{'13/12/2010'},{'Töre Cinayeti'},{'Abisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Kadime Şanlı'},{None},{None},{'08/12/2010'},{'Kıskançlık'},{'Kocası'},{'Bilinmiyor'},{'Bıçaklama'},{None}
-{'Ayşe Paşalı'},{None},{None},{'07/12/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eski Kocası'},{'Gerçekleşmemiş'},{'Kesici Alet'},{None}
-{'S.K.'},{None},{None},{'04/12/2010'},{'Reddetme'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Arzu G.'},{None},{None},{'04/12/2010'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Fatma Avcı'},{None},{None},{'04/12/2010'},{'Tespit Edilemeyen'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Leyla Algan'},{None},{None},{'29/11/2010'},{'Tespit Edilemeyen'},{'Eski Sevgilisi'},{'Yok'},{'Boğma'},{None}
-{'Betül Zing'},{None},{None},{'23/11/2010'},{'Reddetme'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Betül Zıng'},{None},{None},{'23/11/2010'},{'Reddetme'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Nergis Karataş'},{None},{None},{'22/11/2010'},{'Reddetme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Ayşe Kılıç'},{None},{None},{'19/11/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Tanıdığı Biri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Sevgi Kılıç'},{None},{None},{'19/11/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Tanıdığı Biri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Çiğdem Ş.'},{None},{None},{'16/11/2010'},{'Tespit Edilemeyen'},{'Nişanlısı'},{'Yok'},{'Ateşli Silah'},{None}
-{'Sevgi Taşkın'},{None},{None},{'15/11/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Gerçekleşmemiş'},{'İşkence'},{None}
-{'Serap Toraman'},{None},{None},{'14/11/2010'},{'Kıskançlık'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Emine Antep'},{None},{None},{'14/11/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Yok'},{'İşkence'},{None}
-{'Saniye Tekdemir'},{None},{None},{'13/11/2010'},{'Kriz ve İşsizlik'},{'Akraba'},{'Yok'},{'İşkence'},{None}
-{'Meral Ergül'},{None},{None},{'12/11/2010'},{'Bilinmiyor'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
-{'Songül Budak'},{None},{None},{'12/11/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Sevgi Erciyes'},{None},{None},{'09/11/2010'},{'Tespit Edilemeyen'},{'Tanıdığı Biri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Nurgül Doğan'},{None},{None},{'08/11/2010'},{'Tespit Edilemeyen'},{'Tanıdığı Biri'},{'Yok'},{'Bıçakla'},{None}
-{'İlona Tcaciuc'},{None},{None},{'06/11/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
-{'Yeliz Karahasanoğlu'},{None},{None},{'05/11/2010'},{'Tartışma'},{'Tanımadığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Elvan Yıldırım'},{None},{None},{'01/11/2010'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Tülay C.'},{None},{None},{'30/10/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Lütfiye Bakaçhan'},{22},{Şanlıurfa},{'21/12/2010'},{'Kavgayı ayırmak isterken'},{'Eşi'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
+{'Gülten Sansur'},{43},{Adana},{'11/03/2010'},{'Polis Çağırma'},{'Eski Damadı'},{'Gerçekleşmemiş'},{'Ateşli Silah'},{Tutuklu}
+{'Ayşe Yıldırım'},{33},{Konya},{'17/12/2010'},{'Namus'},{'Eski imam nikahlı eşi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Gülşen Altürk'},{27},{Mersin},{'15/12/2010'},{'Boşanma'},{'Akraba'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Soney Vural'},{26},{İstanbul},{'13/12/2010'},{'Töre Cinayeti'},{'Abisi'},{'Yok'},{'Ateşli Silah'},{Ağırlaştırılmış Müebbet}
+{'Kadime Şanlı'},{42},{Malatya},{'20/02/2010'},{'Kıskançlık'},{'Kocası'},{'Bilinmiyor'},{'Bıçaklama'},{Tutuklu}
+{'Ayşe Paşalı'},{42},{Ankara},{'07/12/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eski Kocası'},{'Gerçekleşmemiş'},{'Kesici Alet'},{Ağırlaştırılmış Müebbet}
+{'S.K.'},{15},{Erzurum},{'04/12/2010'},{'Kız vermeme'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{İntihar}
+{'Arzu G.'},{23},{İstanbul},{'04/12/2010'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Fatma Avcı'},{15},{Van},{'04/12/2010'},{'Tespit Edilemeyen'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Ateşli Silah'},{İntihar}
+{'Leyla Algan'},{28},{Bursa},{'29/11/2010'},{'Tehdit'},{'Eski Sevgilisi'},{'Yok'},{'Boğma'},{None}
+{'Betül Zıng'},{32},{Mersin},{'23/11/2010'},{'Reddetme'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Nergis Karataş'},{18},{İzmir},{'22/11/2010'},{'Reddetme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{İntihar}
+{'Ayşe Kılıç'},{21},{Gaziantep},{'19/11/2010'},{'Namus'},{'Babası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
+{'Sevgi Kılıç'},{20},{Gaziantep},{'19/11/2010'},{'Namus'},{'Babası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
+{'Çiğdem Ş.'},{20},{İzmir},{'16/11/2010'},{'Tespit Edilemeyen'},{'Nişanlısı'},{'Yok'},{'Ateşli Silah'},{None}
+{'Sevgi Taşkın'},{25},{Bursa},{'15/11/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Gerçekleşmemiş'},{'İşkence'},{Tutuklu}
+{'Serap Toraman'},{None},{İzmir},{'14/11/2010'},{'Kıskançlık'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Emine Antep'},{39},{Sakarya},{'14/11/2010'},{'Kıskançlık Krizi'},{'Kocası'},{'Yok'},{'İşkence'},{Tutuklu}
+{'Saniye Tekdemir'},{73},{Kayseri},{'13/11/2010'},{'Kriz ve İşsizlik'},{'Akraba'},{'Yok'},{'Bıçaklama'},{Tutuklu}
+{'Meral Ergül'},{24},{İzmir},{'12/11/2010'},{'Bilinmiyor'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
+{'Songül Budak'},{30},{Muğla},{'12/11/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Sevgi Erciyas'},{44},{Konya},{'09/11/2010'},{'Tespit Edilemeyen'},{'Tanıdığı Biri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Nurgül Doğan'},{38},{Gaziantep},{'08/11/2010'},{'Tespit Edilemeyen'},{'Tanıdığı Biri'},{'Yok'},{'Bıçakla'},{None}
+{'İlona Tcaciuc'},{37},{İstanbul},{'06/11/2010'},{'Tespit Edilemeyen'},{'Patronu'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Yeliz Karahasanoğlu'},{28},{İstanbul},{'05/11/2010'},{'Tartışma'},{'Tanımadığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Elvan Yıldırım'},{34},{Ankara},{'01/11/2010'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Tülay C.'},{36},{Mersin},{'30/10/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
 {'Ayşe Doğan'},{None},{None},{'29/10/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Bıçaklama'},{None}
-{'Vahide Erdem'},{None},{None},{'28/10/2010'},{'Boşanma'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Semra Yaşar'},{None},{None},{'28/10/2010'},{'Boşanma'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Ayten Alptekin'},{None},{None},{'27/10/2010'},{'Ayrılık'},{'Sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Vahide Erdem'},{40},{Uşak},{'28/10/2010'},{'Boşanma'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Semra Yaşar'},{35},{İstanbul},{'28/10/2010'},{'Boşanma'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Ayten Alptekin'},{44},{İstanbul},{'27/10/2010'},{'Ayrılık Talebi'},{'Sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{İntihar}
 {'Müfide T.'},{None},{None},{'25/10/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
-{'Havva E.'},{None},{None},{'25/10/2010'},{'Namus'},{'Aile Meclisi'},{'Yok'},{'Asılma'},{None}
-{'Aynur Güney'},{None},{None},{'24/10/2010'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
-{'Ceren Cennet Demirtay'},{None},{None},{'23/10/2010'},{'Evlilik Teklifini Reddetme'},{'Eski Sevgilisi'},{'Yok'},{'Boğulma'},{None}
-{'Gülhanım Gülep'},{None},{None},{'22/10/2010'},{'Para'},{'Akraba'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Songül Kılıç'},{None},{None},{'22/10/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit EdilemeyenBilinmiyor'},{'Tespit Edilemeyen'},{None}
-{'Necla Yıldız'},{None},{None},{'21/10/2010'},{'Kıskançlık'},{'Tanıdığı Biri'},{'Gerçekleşmemiş'},{'Bıçaklama'},{None}
-{'Nejla Yıldız'},{None},{None},{'21/10/2010'},{'Tespit Edilemeyen'},{'Kızının Eski Sevgilisi'},{'Yok'},{'Kesici Alet'},{None}
-{'Fatma Öztürk'},{None},{None},{'18/10/2010'},{'Kızını Korurken'},{'Damadı'},{'Yok'},{'Ateşli Silah'},{None}
-{'Hanife Z.'},{None},{None},{'17/10/2010'},{'Tespit Edilemeyen'},{'Erkek Kardeşi'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Hediye Pamuk'},{None},{None},{'16/10/2010'},{'Boşanma'},{'Erkek Kardeşi'},{'Yok'},{'Kesici Alet'},{None}
-{'Hacer Gündoğdu'},{None},{None},{'16/10/2010'},{'Boşanma'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Sevilay Kaman'},{None},{None},{'15/10/2010'},{'Kız kardeşini korurken'},{'Kardeşinin Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Güley Kaman'},{None},{None},{'15/10/2010'},{'Boşanma'},{'Tanıdığı Biri'},{'Yok'},{'Ateşli Silah'},{None}
-{'Pınar Kartal'},{None},{None},{'12/10/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Sevgilisi'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Halime Oran'},{None},{None},{'06/10/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
-{'Duygu Yerci'},{None},{None},{'04/10/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'sevgilisi'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'Birgül Ö.'},{None},{None},{'04/10/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Atike Ceylan'},{None},{None},{'01/10/2010'},{'Para'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'İpek Şardağ'},{None},{None},{'28/09/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'Gülten Yıldız'},{None},{None},{'27/09/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Bıçaklama'},{None}
-{'Beyhan K.'},{None},{None},{'25/09/2010'},{'Kıskançlık'},{'Kocası'},{'Bilinmiyor'},{'Bilinmiyor'},{None}
-{'Şahide Nargıs'},{None},{None},{'24/09/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Aygün Kırdanşan'},{None},{None},{'23/09/2010'},{'Reddetme'},{'Tanımadığı Biri'},{'Yok'},{'Boğma'},{None}
-{'Gülşen Ateş'},{None},{None},{'23/09/2010'},{'Para'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Songül Durmaz'},{None},{None},{'22/09/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
-{'Zeycan Aydoğdu'},{None},{None},{'18/09/2010'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Boğma'},{None}
-{'Fatma Bozbağ'},{None},{None},{'18/09/2010'},{'Kıskançlık'},{'Kocası'},{'Bilinmiyor'},{'Bilinmiyor'},{None}
-{'Leyla A.'},{None},{None},{'17/09/2010'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
-{'Nadide Şahin'},{None},{None},{'16/09/2010'},{'Boşanma'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Havva E.'},{15},{Diyarbakır},{'25/10/2010'},{'Tecavüz Sonrası Örtbas'},{'Akrabaları'},{'Yok'},{'Asılma'},{None}
+{'Aynur Güney'},{None},{Sakarya},{'24/10/2010'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{Tutuklu}
+{'Ceren Cennet Demirtay'},{23},{Ankara},{'23/10/2010'},{'Evlilik Teklifini Reddetme'},{'Eski Sevgilisi'},{'Yok'},{'Boğulma'},{İntihar}
+{'Gülhanım Gülep'},{40},{İstanbul},{'22/10/2010'},{'Para'},{'Akraba'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Songül Kılıç'},{40},{İstanbul},{'22/10/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Nejla Yıldız'},{40},{Ankara},{'21/10/2010'},{'Tespit Edilemeyen'},{'Kızının Eski Sevgilisi'},{'Var'},{'Kesici Alet'},{None}
+{'Fatma Öztürk'},{38},{İstanbul},{'18/10/2010'},{'Kızını Korurken'},{'Damadı'},{'Yok'},{'Ateşli Silah'},{None}
+{'Hanife Z.'},{32},{Adana},{'17/10/2010'},{'Tespit Edilemeyen'},{'Erkek Kardeşi'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Hediye Pamuk'},{25},{Adana},{'16/10/2010'},{'Boşanma'},{'Erkek Kardeşi'},{'Yok'},{'Kesici Alet'},{None}
+{'Hacer Gündoğdu'},{48},{İstanbul},{'16/10/2010'},{'Boşanma'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Sevilay Kaman'},{38},{Ankara},{'15/10/2010'},{'Kız kardeşini korurken'},{'Kardeşinin Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{İntihar}
+{'Gülay Kaman'},{33},{Ankara},{'15/10/2010'},{'Boşanma'},{'Tanıdığı Biri'},{'Yok'},{'Ateşli Silah'},{İntihar}
+{'Pınar Kartal'},{25},{Aydın},{'12/10/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Sevgilisi'},{'Tespit Edilemeyen'},{'Bıçaklama'},{İntihar}
+{'Halime Oran'},{32},{Kütahya},{'06/10/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Duygu Yerci'},{30},{Mersin},{'04/10/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'sevgilisi'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Birgül Ö.'},{28},{İzmir},{'04/10/2010'},{'Boşanma'},{'Eski eşi'},{'Tespit Edilemeyen'},{'Arabayla ezme ve Bıçaklama'},{None}
+{'Atike Ceylan'},{71},{Mersin},{'01/10/2010'},{'Para'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'İpek Şardağ'},{84},{Sakarya},{'28/08/2010'},{'Tecavüz sonrası örtbas'},{'Tanıdığı Birisi'},{'Yok'},{'Boğma'},{None}
+{'Gülten Yıldız'},{78},{Bursa},{'27/09/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Bıçaklama'},{None}
+{'Beyhan K.'},{None},{İstanbul},{'25/09/2010'},{'Kıskançlık'},{'Kocası'},{'Bilinmiyor'},{'Kesici Alet'},{None}
+{'Şahide Nargis'},{55},{Hatay},{'24/09/2010'},{'Tespit Edilemeyen'},{'Üvey Oğlu'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Aygün Kıranşan'},{24},{Malatya},{'23/09/2010'},{'Reddetme'},{'Tanımadığı Biri'},{'Yok'},{'Boğma'},{None}
+{'Gülşen Ateş'},{None},{İstanbul},{'18/07/2010'},{'Miras'},{'Eşinin abisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Songül Durmaz'},{54},{Düzce},{'22/09/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Zeycan Aydoğdu'},{20},{Kocaeli},{'18/09/2010'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Boğma'},{None}
+{'Fatma Bozdağ'},{41},{Eskişehir},{'18/09/2010'},{'Kıskançlık'},{'Kocası'},{'Bilinmiyor'},{'Bilinmiyor'},{None}
+{'Leyla A.'},{29},{Antalya},{'17/09/2010'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
+{'Nadide Şahin'},{34},{Gaziantep},{'16/09/2010'},{'Boşanma'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
 {'Tülay M.'},{None},{None},{'14/09/2010'},{'Boşanma'},{'Eski Kocası'},{'Tespit EdilemeyenBilinmiyor'},{'Tespit Edilemeyen'},{None}
-{'Öznur Uluişden'},{None},{None},{'14/09/2010'},{'Tespit Edilemeyen'},{'Tanıdığı Biri'},{'Yok'},{'Boğma'},{None}
-{'Gülbeyaz İpek'},{None},{None},{'14/09/2010'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'İşkence'},{None}
-{'Müzeyyen Ayık'},{None},{None},{'13/09/2010'},{'Boşanma'},{'Erkek Kardeşi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Rubaşa Demir'},{None},{None},{'09/09/2010'},{'Kıskançlık'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
-{'Zübeyde Kılıç'},{None},{None},{'09/09/2010'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Var'},{'Kesici Alet'},{None}
-{'Özgür Yaman'},{None},{None},{'05/09/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Bıçaklama'},{None}
-{'Perihan B.'},{None},{None},{'04/09/2010'},{'Tespit Edilemeyen'},{'Akraba'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Merve Çardak'},{'Reşit'},{'İstanbul'},{'01/09/2010'},{'Tespit Edilemeyen'},"{'Kocası, Kocasının Akrabaları'}",{'Yok'},{'Darp'},{'Tutuklu'}
-{'Meryem Oktay'},{None},{None},{'29/08/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Leyla Kasa'},{None},{None},{'29/08/2010'},{'Tespit Edilemeyen'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{None}
-{'Rahime Peker'},{None},{None},{'27/08/2010'},{'Tespit Edilemeyen'},{'Akraba'},{'Yok'},{'Kesici Alet'},{None}
-{'Server Güven'},{None},{None},{'26/08/2010'},{'Kriz ve İşsizlik'},{'Sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Mukaddes Topval'},{None},{None},{'24/08/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit EdilemeyenBilinmiyor'},{'İşkence'},{None}
-{'Gülcan Bahçeci'},{None},{None},{'23/08/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Dövülme'},{None}
-{'Gülbeyaz Arslan'},{None},{None},{'23/08/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{'Bıçaklama'},{None}
-{'Fatma Toprak'},{None},{None},{'23/08/2010'},{'Para'},{'Tanıdığı Biri'},{'yok'},{'Tespit Edilemeyen'},{None}
-{'Zeynep Toprak'},{None},{None},{'23/08/2010'},{'Para'},{'Tanıdığı Biri'},{'yok'},{'Ateşli Silah'},{None}
-{'Ayten Kıvılcım'},{None},{None},{'21/08/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
-{'Nazlı Umakoğlu'},{None},{None},{'18/08/2010'},{'Reddetme'},{'Kocası'},{'Tespit EdilemeyenBilinmiyor'},{'Boğma'},{None}
-{'Şengül Yalçıner'},{None},{None},{'16/08/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
-{'Dilek Ö.'},{None},{None},{'13/08/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit EdilemeyenBilinmiyor'},{'Ateşli Silah'},{None}
-{'Neşide Dırmıkçı'},{None},{None},{'11/08/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Öznur Uluişden'},{11},{Eskişehir},{'14/09/2010'},{'Tespit Edilemeyen'},{'Tanıdığı Biri'},{'Yok'},{'Boğma'},{None}
+{'Gülbeyaz İpek'},{23},{İstanbul},{'14/09/2010'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'İşkence'},{None}
+{'Müzeyyen Ayık'},{29},{Gaziantep},{'13/09/2010'},{'Boşanma'},{'Erkek Kardeşi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Rubaşa Demir'},{43},{Adana},{'09/09/2010'},{'Kıskançlık'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Zübeyde Kılıç'},{None},{İstanbul},{'09/09/2010'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Var'},{'Kesici Alet'},{None}
+{'Özgür Yaman'},{33},{Kastamonu},{'05/09/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Bıçaklama'},{None}
+{'Perihan B.'},{62},{Samsun},{'04/09/2010'},{'Tespit Edilemeyen'},{'Akraba'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Merve Çardak'},{'23'},{'İstanbul'},{'01/09/2010'},{'Tespit Edilemeyen'},"{'Kocası, Kocasının Akrabaları'}",{'Yok'},{'Darp'},{'Tutuklu'}
+{'Meryem Oktay'},{48},{İstanbul},{'29/08/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Leyla Kasa'},{30},{İstanbul},{'29/08/2010'},{'Tespit Edilemeyen'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{None}
+{'Rahime Peker'},{57},{Muğla},{'27/08/2010'},{'Tespit Edilemeyen'},{'Akraba'},{'Yok'},{'Kesici Alet'},{None}
+{'Server Güven'},{33},{Trabzon},{'26/08/2010'},{'Kriz ve İşsizlik'},{'Sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Mukaddes Topval'},{24},{Adana},{'24/08/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit EdilemeyenBilinmiyor'},{'İşkence'},{None}
+{'Gülcan Bahçeci'},{35},{Adana},{'23/08/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Dövülme'},{None}
+{'Gülbeyaz Arslan'},{44},{İstanbul},{'23/08/2010'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Bıçaklama'},{Tutuklu}
+{'Fatma Toprak'},{60},{Eskişehir},{'23/08/2010'},{'Anlaşmazlık'},{'Komşusu'},{'Yok'},{'Ateşli Silah'},{None}
+{'Zeynep Toprak'},{48},{Eskişehir},{'23/08/2010'},{'Anlaşmazlık'},{'Komşusu'},{'Yok'},{'Ateşli Silah'},{None}
+{'Ayten Kıvılcım'},{17},{Muğla},{'21/08/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
+{'Nazlı Umakoğlu'},{42},{Adana},{'18/08/2010'},{'Reddetme'},{'Kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Şengül Yalçıner'},{53},{Bursa},{'16/08/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Dilek Ö.'},{None},{None},{'13/08/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Naşide Dırmıkçı'},{61},{İstanbul},{'11/08/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
 {'Nevin Öztürk'},{None},{None},{'06/08/2010'},{'Boşanma'},{'Akraba'},{'Yok'},{'Bıçaklama'},{None}
-{'Makbule Seyfi'},{None},{None},{'04/08/2010'},{'Kıskançlık'},{'Sevgilisi'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Tülin Kök'},{None},{None},{'04/08/2010'},{'Tespit Edilemeyen'},{'Tanımadığı Biri'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Mediha Baştürk'},{None},{None},{'03/08/2010'},{'Boşanma'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
-{'Nevin Ertürk'},{None},{None},{'01/08/2010'},{'Boşanma'},{'Kocası'},{'Gerçekleşmemiş'},{'Bıçaklama'},{None}
-{'Günay Eldemir'},{None},{None},{'01/08/2010'},{'Para'},{'Tanıdığı Birileri'},{'Yok'},{'Kesici Alet'},{None}
-{'Sevda Gül Erkuş'},{None},{None},{'01/08/2010'},{'Annesini Korurken'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
-{'Zahide Polat'},{None},{None},{'30/07/2010'},{'Boşanma Talebi'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{None}
-{'Sinem Yurdanur'},{None},{None},{'26/07/ 2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Dövülme'},{''}
-{'Şahide Aykutlu'},{None},{None},{'25/07/2010'},{'Tespit Edilemeyen'},{'Tanıdığı Biri'},{'Yok'},{'Ateşli Silah'},{None}
-{'Gülbahar Sağlam'},{None},{None},{'25/07/2010'},{'Reddetme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Simhan Dernek'},{None},{None},{'23/07/2010'},{'Para'},{'Tanıdığı Biri'},{'Yok'},{'Ateşli Silah'},{None}
-{'Çilem Kolbaşı'},{None},{None},{'21/07/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Tanıdığı Biri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Aslı Baş'},{None},{'Bodrum'},{'21/07/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{'Tespit Edilemeyen'}
-{'Songül Acar'},{None},{None},{'20/07/2010'},{'kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Kardelen Ateş'},{None},{None},{'19/07/2010'},{'Para'},{'babası'},{'yok'},{'Ateşli Silah'},{None}
-{'Şenay Gör'},{None},{None},{'15/07/2010'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Aslı Kaya'},{None},{None},{'13/07/2010'},{'Para'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'Özlem Özden'},{None},{None},{'11/07/2010'},{'Ayrılık'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Gülfer Ergün'},{None},{None},{'10/07/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Özlem Ergün'},{None},{None},{'10/07/2010'},{'Tespit Edilemeyen'},{'Babası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Özlem E.'},{None},{None},{'09/07/2010'},{'Kriz ve İşsizlik'},{'Babası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Derya F.'},{None},{None},{'06/07/2010'},{'Kriz ve İşsizlik'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Nurhayat Ferimaz'},{None},{None},{'27/06/2010'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Boğma'},{None}
-{'Hilal Demir'},{None},{None},{'25/06/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eski Sevgilisi'},{'Yok'},{'Bıçaklama'},{None}
-{'Hülya Yolcubal'},{None},{None},{'18/06/2010'},{'Reddetme'},{'sevgilisi'},{'Gerçekleşmemiş'},{'Tespit Edilemeyen'},{None}
-{'Aysel Çalışır'},{None},{None},{'17/06/2010'},{'Reddetme'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Birsen İçli'},{None},{None},{'12/06/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Tüfekle'},{None}
-{'Ebru Karagöz'},{None},{None},{'11/06/2010'},{'Para'},{'sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Terfe Karaca'},{None},{None},{'03/06/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Tanıdığı Biri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Jale Sürer'},{None},{None},{'03/06/2010'},{'Bilinmiyor'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Songülsanem Elönü'},{None},{None},{'01/06/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'İkramiye Köse'},{None},{None},{'29/05/2010'},{'Kriz ve İşsizlik'},{'Oğlu'},{'Yok'},{'Bıçaklama'},{None}
-{'Umahan Kalkan'},{None},{None},{'28/05/2010'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Burcu Soylu'},{None},{None},{'27/05/2010'},{'Boşanma'},{'Kocası'},{'Tespit EdilemeyenBilinmiyor'},{'Ateşli Silah'},{None}
-{'Nuray Etoğlangil'},{None},{None},{'26/05/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Ayşe Türkoğlu'},{None},{None},{'24/05/2010'},{'Boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Zaharonova Kerimbekinova'},{None},{None},{'20/05/2010'},{'Tespit Edilemeyen'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Derya Demiral'},{None},{None},{'19/05/2010'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Dövülme'},{None}
-{'Filiz Peker'},{None},{None},{'17/05/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
-{'Yıldız Gasır'},{None},{None},{'15/05/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{None}
-{'Kezban Ülger'},{None},{None},{'14/05/2010'},{'boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
-{'Edibe Göçer'},{None},{None},{'14/05/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Reyhan Arıdağ'},{None},{None},{'14/05/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Bıçakla'},{None}
-{'Serap Demirel'},{None},{None},{'12/05/2010'},{'Boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
-{'Gülayşe Bilgi'},{None},{None},{'09/05/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Sevgi Aslan'},{None},{None},{'06/05/2010'},{'Kıskançlık'},{'Babası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Tuğba Yıldırım'},{None},{None},{'05/05/2010'},{'Ayrılık'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Hatun G.'},{None},{None},{'05/05/2010'},{'Töre'},{'Kocası'},{'Yok'},{'Tespit Edilemeyen'},{None}
-{'N.E.'},{None},{None},{'04/05/2010'},{'Reddedilme'},{'Tanıdığı Birisi'},{'Yok'},{'Yakılma'},{None}
-{'Leyla Bakan'},{None},{None},{'29/04/2010'},{'Boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{None}
-{'Serdar Şeran'},{None},{None},{'29/04/2010'},{'Nefret Cinayeti'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tutuklandı'}
-{'Azra Has'},{None},{None},{'27/04/2010'},{'Nefret Cinayeti'},{'Bilinmiyor'},{'Yok'},{'Ateşli Silah'},{None}
-{'Esra Kaya'},{None},{None},{'27/04/2010'},{'Töre Cinayeti'},{'Erkek Kardeşi'},{'Yok'},{'Bıçaklama'},{None}
-{'Ayşe Selen Ayla'},{None},{None},{'26/04/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Nilüfer Sevil Gökmen'},{None},{None},{'25/04/2010'},{'Tespit Edilemeyen'},{'Akraba'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Bakiye Seyhan'},{None},{None},{'23/04/2010'},{'Para'},{'Tanıdığı Biri'},{'Yok'},{'Bıçaklama'},{None}
-{'Aynur Kaçar'},{None},{None},{'20/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Oya Karginer'},{None},{None},{'19/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Bilinmiyor'},{None}
-{'Nazire Ekberova'},{None},{None},{'09/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'yok'},{'İşkence'},{None}
-{'Güler K.'},{None},{None},{'09/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Aysun Ç.'},{None},{None},{'07/04/2010'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
-{'Aslıhan Yılmaz'},{None},{None},{'05/04/2010'},"{'Tartışma, Kendi hayatına karar verme'}",{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Hafize Topluca'},{None},{None},{'03/04/2010'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Lütfiye Dümen'},{None},{None},{'01/04/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit EdilemeyenBilinmiyor'},{'Ateşli Silah'},{None}
-{'Gülistan K.'},{None},{None},{'01/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Dövülme'},{None}
-{'Dilek A.'},{None},{None},{'01/04/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'G.Ç.'},{None},{None},{'01/04/2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Hicran U.'},{None},{None},{'01/04/2010'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Bıçaklama'},{None}
-{'Songül Selen'},{None},{None},{'01/04/2010'},{'Hırsızlık'},{'Tanımadığı Birisi'},{'Yok'},{'Belirtilmemiş'},{None}
-{'Dilsah Yerboğa'},{None},{None},{'31/03/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Firdevs Aydoğdu'},{None},{None},{'30/03/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Fatma Köfte'},{None},{None},{'22/03/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit EdilemeyenBilinmiyor'},{'Boğma'},{None}
-{'Dilek Fil'},{None},{None},{'19/03/2010'},{'Reddetme'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Sevim Fil'},{None},{None},{'19/03/2010'},{'Ayrılık'},{'Tanıdığı Biri'},{'yok'},{'Ateşli Silah'},{None}
-{'Hacer Balsak'},{None},{None},{'18/03/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Makbule Seyfi'},{41},{Ankara},{'04/08/2010'},{'Kıskançlık'},{'Sevgilisi'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Tülin Kök'},{42},{Aydın},{'04/08/2010'},{'Tespit Edilemeyen'},{'Tanımadığı Biri'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Mediha Baştürk'},{19},{Eskişehir},{'03/08/2010'},{'Boşanma'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
+{'Nevin Ertürk'},{46},{Eskişehir},{'01/08/2010'},{'Boşanma'},{'Kocası'},{'Gerçekleşmemiş'},{'Bıçaklama'},{None}
+{'Günay Eldemir'},{57},{Ankara},{'01/08/2010'},{'Para'},{'Tanıdığı Birileri'},{'Yok'},{'Kesici Alet'},{None}
+{'Sevda Gül Erkuş'},{22},{Ankara},{'01/08/2010'},{'Annesini Korurken'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
+{'Zahide Polat'},{20},{Şanlıurfa},{'30/07/2010'},{'Boşanma Talebi'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{None}
+{'Sinem Yurdanur'},{18},{Bursa},{'26/07/ 2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Dövülme'},{''}
+{'Şahide Aykutlu'},{27},{Adana},{'25/07/2010'},{'Tespit Edilemeyen'},{'Tanıdığı Biri'},{'Yok'},{'Ateşli Silah'},{None}
+{'Gülbahar Sağlam'},{20},{Adana},{'25/07/2010'},{'Reddetme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Simhan Dernek'},{35},{Antalya},{'23/07/2010'},{'Para'},{'Tanıdığı Biri'},{'Yok'},{'Ateşli Silah'},{None}
+{'Çilem Kolbaşı'},{19},{İzmir},{'21/07/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Tanıdığı Biri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Aslı Baş'},{32},{'Bodrum'},{'21/07/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{'Tespit Edilemeyen'}
+{'Songül Acar'},{44},{İzmir},{'20/07/2010'},{'kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
+{'Kardelen Ateş'},{10},{İstanbul},{'18/07/2010'},{'Miras'},{'Amcası'},{'yok'},{'Ateşli Silah'},{None}
+{'Şenay Gör'},{43},{Ankara},{'15/07/2010'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'Aslı Kaya'},{24},{İstanbul},{'13/07/2010'},{'Para'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Özlem Özden'},{24},{Karaman},{'11/07/2010'},{'Ayrılık'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Gülser Ergün'},{53},{Ankara},{'10/07/2010'},{'Kredi Kartı Borcu'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Özlem Ergün'},{34},{Ankara},{'10/07/2010'},{'Kredi Kartı Borcu'},{'Babası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Derya F.'},{24},{Karaman},{'06/07/2010'},{'Kriz ve İşsizlik'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Nurhayat Ferimaz'},{45},{Tekirdağ},{'27/06/2010'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Boğma'},{None}
+{'Hilal Demir'},{24},{İstanbul},{'25/06/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eski Sevgilisi'},{'Yok'},{'Bıçaklama'},{None}
+{'Hülya Yolcubal'},{38},{Muğla},{'18/06/2010'},{'Reddetme'},{'sevgilisi'},{'Gerçekleşmemiş'},{'Tespit Edilemeyen'},{None}
+{'Aysel Çalışır'},{29},{Bursa},{'17/06/2010'},{'Reddetme'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Birsen İçli'},{31},{Diyarbakır},{'12/06/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Tüfekle'},{None}
+{'Ebru Karagöz'},{24},{İstanbul},{'11/06/2010'},{'Para'},{'sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Terfe Karaca'},{48},{Şanlıurfa},{'03/06/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Tanıdığı Biri'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Jale Sürer'},{21},{Adana},{'03/06/2010'},{'Bilinmiyor'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Songülsanem Elönü'},{18},{İstanbul},{'01/06/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'İşkence'},{None}
+{'İkramiye Köse'},{50},{Kayseri},{'29/05/2010'},{'Kriz ve İşsizlik'},{'Oğlu'},{'Yok'},{'Bıçaklama'},{None}
+{'Umahan Kalkan'},{77},{Kütahya},{'28/05/2010'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
+{'Burcu Soylu'},{21},{Hatay},{'27/05/2010'},{'Boşanma Talebi'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
+{'Nuray Etoğlangil'},{38},{Gaziantep},{'26/05/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{İntihar}
+{'Ayşe Türkoğlu'},{36},{İstanbul},{'24/05/2010'},{'Boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Zaharonova Kerimbekinova'},{None},{Tekirdağ},{'20/05/2010'},{'Tespit Edilemeyen'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Derya Demiral'},{21},{İstanbul},{'19/05/2010'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Dövülme'},{None}
+{'Filiz Peker'},{26},{Antalya},{'17/05/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Yıldız Gasır'},{Reşit},{Şırnak},{'15/05/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{None}
+{'Kezban Ülger'},{22},{Adana},{'14/05/2010'},{'Boşanma Talebi'},{'Kocası'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
+{'Edibe Göçer'},{Reşit},{Mersin},{'14/05/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Reyhan Arıdağ'},{24},{Mersin},{'14/05/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Bıçakla'},{None}
+{'Serap Demirel'},{38},{Mersin},{'12/05/2010'},{'Boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
+{'Gülayşe Bilgi'},{None},{Muğla},{'09/05/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Sevgi Aslan'},{40},{Ankara},{'06/05/2010'},{'Kıskançlık'},{'Babası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Tuğba Yıldırım'},{25},{İstanbul},{'05/05/2010'},{'Ayrılık'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Hatun G.'},{None},{Erzurum},{'05/05/2010'},{'Töre'},{'Kocası'},{'Yok'},{'Tespit Edilemeyen'},{None}
+{'N.E.'},{None},{Çorum},{'04/05/2010'},{'Reddedilme'},{'Tanıdığı Birisi'},{'Yok'},{'Yakılma'},{None}
+{'Leyla Bakan'},{29},{Manisa},{'29/04/2010'},{'Boşanma'},{'Kocası'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{None}
+{'Serdar Şeran'},{31},{İstanbul},{'29/04/2010'},{'Nefret Cinayeti'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tutuklandı'}
+{'Azra Has'},{None},{İzmir},{'27/04/2010'},{'Seri Katil Cinayeti'},{'Bilinmiyor'},{'Yok'},{'Ateşli Silah'},{None}
+{'Esra Kaya'},{22},{Ağrı},{'27/04/2010'},{'Töre Cinayeti'},{'Erkek Kardeşi'},{'Yok'},{'Bıçaklama'},{None}
+{'Ayşe Selen Ayla'},{22},{İzmir},{'26/04/2010'},{'Seri Katil Cinayeti'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Nilüfer Sevil Gökmen'},{41},{Adana},{'25/04/2010'},{'Tespit Edilemeyen'},{'Akraba'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Aynur Kaçar'},{None},{İstanbul},{'20/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Oya Karginer'},{35},{Gaziantep},{'19/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Bilinmiyor'},{None}
+{'Nazire Ekberova'},{38},{Iğdır},{'09/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'yok'},{'İşkence'},{None}
+{'Güler Koca'},{32},{Muğla},{'09/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Aysun Uslu'},{25},{Aydın},{'06/04/2010'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{Tutuklu}
+{'Aysel Uslu'},{50},{Aydın},{'06/04/2010'},{'Tespit Edilemeyen'},{'Eski Damadı'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{Tutuklu}
+{'Aslıhan Yılmaz'},{25},{Mersin},{'05/04/2010'},"{'Tartışma, Kendi hayatına karar verme'}",{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Hafize Topluca'},{27},{Aydın},{'03/04/2010'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Lütfiye Dümen'},{41},{Tekirdağ},{'31/03/2010'},{'Cinnet'},{'Tespit Edilemeyen'},{'Tespit EdilemeyenBilinmiyor'},{'Ateşli Silah'},{None}
+{'Gülistan K.'},{28},{Diyarbakır},{'01/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Dövülme'},{None}
+{'Dilek Alır'},{42},{Adana},{'27/03/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
+{'G.Ç.'},{'Reşit Değil'},{Edirne},{'01/04/2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Hicran U.'},{None},{Konya},{'01/04/2010'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Bıçaklama'},{None}
+{'Songül Selen'},{18},{İstanbul},{'01/04/2010'},{'Hırsızlık'},{'Tanımadığı Birisi'},{'Yok'},{'Belirtilmemiş'},{None}
+{'Dilşah Yelboğa'},{45},{Batman},{'31/03/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Kesici alet'},{None}
+{'Firdevs Aydoğdu'},{30},{Çankırı},{'30/03/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Fatma Köfte'},{47},{Kahramanmaraş},{'22/03/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{'Boğma'},{None}
+{'Dilek Fil'},{None},{İstanbul},{'19/03/2010'},{'Reddetme'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Sevim Fil'},{None},{İstanbul},{'19/03/2010'},{'Arada kalma'},{'Kızının sevgilisi'},{'yok'},{'Ateşli Silah'},{None}
+{'Hacer Balsak'},{51},{Diyarbakır},{'18/03/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
 {'Derya Demirel'},{None},{None},{'18/03/2010'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Dövülme'},{None}
-{'Kardelen Kurtoğlu'},{None},{None},{'15/03/2010'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Bıçaklama'},{None}
-{'Hatice Öztürk'},{None},{None},{'15/03/2010'},{'Ayrılma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Ceyda Şeker'},{None},{None},{'12/03/2010'},{'Para'},{'Babası'},{'yok'},{'Ateşli Silah'},{None}
-{'Saadet Ulus'},{None},{None},{'12/03/2010'},{'Reddetme'},{'Tanımadığı Biri'},{'Gerçekleşmemiş'},{'İşkence'},{None}
+{'Kardelen Kurtoğlu'},{9},{Ankara},{'15/03/2010'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Bıçaklama'},{None}
+{'Hatice Öztürk'},{23},{Samsun},{'15/03/2010'},{'Ayrılma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Ceyda Şeker'},{15},{Bursa},{'12/03/2010'},{'Cinnet'},{'Babası'},{'yok'},{'Ateşli Silah'},{Tutuklu}
+{'Hatice Şeker'},{37},{Bursa},{'12/03/2010'},{'Cinnet'},{'Kocası'},{'yok'},{'Ateşli Silah'},{Tutuklu}
+{'Saadet Ulus'},{24},{Ardahan},{'12/03/2010'},{'Reddetme'},{'Tanımadığı Biri'},{'Gerçekleşmemiş'},{'İşkence'},{None}
 {'Sevil B.'},{None},{None},{'12/03/2010'},{'Boşanma'},{'Kocası'},{'Bilinmiyor'},{'Bıçaklama'},{None}
-{'Nahide A.'},{None},{None},{'11/03/2010'},{'Barışmayı Reddetme'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Özlem Talas'},{None},{None},{'10/03/2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Yüksek Yerden Düşme'},{None}
-{'Zübeyde Yorulmaz'},{None},{None},{'10/03/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit EdilemeyenBilinmiyor'},{'Tespit EdilemeyenBilinmiyor'},{None}
-{'Hediye B.'},{None},{None},{'05/03/2010'},{'Sevgilisinin Olması'},{'Erkek Kardeşi'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Derya Çakır'},{None},{None},{'05/03/2010'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},"{'Ateşli Silah, Kesici Alet'}",{None}
-{'Suzan Yılmaz'},{None},{None},{'28/02/2010'},{'Reddetme'},{'Akraba'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Melis Özçağatay'},{None},{None},{'26/02/2010'},{'Kriz ve İşsizlik'},{'Babası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Cansu Özçağatay'},{None},{None},{'26/02/2010'},{'Kriz ve İşsizlik'},{'Babası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Durdunaz Hakverdi'},{None},{None},{'25/02/2010'},{'Reddetme'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
-{'Atike Cağnan Özçağatay'},{None},{None},{'24/02/2010'},{'Kriz ve İşsizlik'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Ferda Gökdemir'},{None},{None},{'20/02/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Babası'},{'Gerçekleşmemiş'},{'Bıçaklama'},{None}
-{'Memnune Özdemir'},{None},{None},{'20/02/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'yok'},{'İşkence'},{None}
-{'Gültekin Akkaya'},{None},{None},{'19/02/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'yok'},{'Ateşli Silah'},{None}
-{'Yasemin Keleş'},{None},{None},{'18/02/2010'},{'Reddetme'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Şehime Bahçe'},{None},{None},{'18/02/2010'},{'Kıskançlık'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Bıçaklama'},{None}
-{'Emriye Çuhadar'},{None},{None},{'17/02/2010'},{'Reddetme'},{'Tanımadığı Biri'},{'Yok'},{'Asılma'},{None}
-{'Serpil Demirtaş'},{None},{None},{'15/02/2010'},{'Boşanma'},{'Kocası'},{'Gerçekleşmemiş'},{'Ateşli Silah'},{None}
-{'Emel Ekin'},{None},{None},{'13/02/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Gerçekleşmemiş'},{'Bıçaklama'},{None}
-{'Hayati Y.'},{None},{None},{'09/02/2010'},{'Nefret Cinayeti'},{'Tanımadığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
-{'İnci Bilici'},{None},{None},{'06/02/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit EdilemeyenBilinmiyor'},{'İşkence'},{None}
-{'Meryem Seyhan'},{None},{None},{'06/02/2010'},{'Tecavüze uğrayıp katledildi'},{'Tanıdığı Biri'},{'yok'},{'Bıçaklama'},{None}
-{'Ebru Şahin'},{None},{None},{'05/02/2010'},{'Boşanma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
-{'Esra Yaşar'},{None},{None},{'05/02/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
-{'Ece Arslan'},{None},{None},{'31/01/2010'},{'Çete Davası'},{'Tanıdığı Biri'},{'Yok'},{'Tespit Edilemeyen'},{None}
-{'Elif Şişman'},{None},{None},{'28/01/2010'},{'Kriz ve İşsizlik'},{'Arkadaşı'},{'Yok'},{'İşkence'},{None}
+{'Nahide A.'},{50},{Edirne},{'11/03/2010'},{'Barışmayı Reddetme'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Özlem Ada'},{25},{Kayseri},{'09/03/2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Yüksek Yerden Düşme'},{None}
+{'Zübeyde Yorulmaz'},{18},{İstanbul},{'10/03/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{None}
+{'Hediye B.'},{25},{Adana},{'05/03/2010'},{'Sevgilisinin Olması'},{'Erkek Kardeşi'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Derya Çakır'},{25},{İstanbul},{'05/03/2010'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},"{'Ateşli Silah, Kesici Alet'}",{None}
+{'Suzan Yılmaz'},{35},{İstanbul},{'28/02/2010'},{'Reddetme'},{'Akraba'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Melis Özçağatay'},{10},{Çanakkale},{'26/02/2010'},{'Kriz ve İşsizlik'},{'Babası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Cansu Özçağatay'},{17},{Çanakkale},{'26/02/2010'},{'Kriz ve İşsizlik'},{'Babası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Durdunaz Hakverdi'},{20},{Mersin},{'25/02/2010'},{'Reddetme'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Atike Cağnan Özçağatay'},{44},{Çanakkale},{'24/02/2010'},{'Kriz ve İşsizlik'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Ferda Gökdemir'},{30},{Diyarbakır},{'20/02/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Babası'},{'Gerçekleşmemiş'},{'Bıçaklama'},{None}
+{'Memnune Özdemir'},{40},{Malatya},{'20/02/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'yok'},{'İşkence'},{None}
+{'Gültekin Akkaya'},{38},{İstanbul},{'19/02/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'yok'},{'Ateşli Silah'},{None}
+{'Yasemin Keleş'},{29},{İstanbul},{'18/02/2010'},{'Reddetme'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Şehime Bahçe'},{50},{Bursa},{'18/02/2010'},{'Kıskançlık'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Bıçaklama'},{None}
+{'Emriye Çuhadar'},{28},{Düzce},{'17/02/2010'},{'Reddetme'},{'Tanımadığı Biri'},{'Yok'},{'Asılma'},{None}
+{'Serpil Çakıroğlu'},{35},{Sakarya},{'15/02/2010'},{'Boşanma'},{'Kocası'},{'Gerçekleşmemiş'},{'Ateşli Silah'},{None}
+{'Emel Ekin'},{35},{Adana},{'13/02/2010'},{'Kadın hayatına dair bir karar vermek istediği için'},{'Kocası'},{'Gerçekleşmemiş'},{'Bıçaklama'},{None}
+{'Hayati Y.'},{35},{Antalya},{'09/02/2010'},{'Nefret Cinayeti'},{'Tanımadığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
+{'İnci Bilici'},{44},{Yalova},{'06/02/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit EdilemeyenBilinmiyor'},{'İşkence'},{None}
+{'Ebru Şahin'},{23},{Adana},{'05/02/2010'},{'Boşanma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Esra Yaşar'},{27},{İzmir},{'05/02/2010'},{'Seri Katil Cinayeti'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
+{'Ece Arslan'},{28},{İstanbul},{'31/01/2010'},{'Çete Davası'},{'Tanıdığı Biri'},{'Yok'},{'Tespit Edilemeyen'},{None}
+{'Elif Şişman'},{29},{Kocaeli},{'28/01/2010'},{'Kriz ve İşsizlik'},{'Arkadaşı'},{'Yok'},{'İşkence'},{None}
 {'Emine Arslan'},{34},{Gaziantep},{'28/01/2010'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
 {'Burcu Çağlayan'},{22},{Antalya},{'14/01/2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Atılma'},{None}
 {'Mürüvvet Yaradılmış'},{55},{'İzmir'},{'01/01/2010'},{'Para'},{'Tanımadığı Birisi'},{'Yok'},{'Belirtilmemiş'},{'Tutuklu'}
