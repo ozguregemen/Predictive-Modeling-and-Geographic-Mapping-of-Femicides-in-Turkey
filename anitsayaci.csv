@@ -3726,7 +3726,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Ömür Alarçin'},{None},{None},{'13/05/2015'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
 {'Güller Durmuş'},{None},{None},{'10/05/2015'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
 {'Nargize Türkeova'},{None},{None},{'09/05/2015'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Darp'},{None}
-{'Güler Dursun'},{None},{None},{'09/05/2015'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Güler Dursun'},{None},{Giresun},{'09/05/2015'},{'Boşanma Talebi'},{'Kocası'},{'Var'},{'Ateşli Silah'},{None}
 {'Seda Camgöz'},{None},{None},{'06/05/2015'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{None}
 {'Değer Deniz'},{None},{None},{'06/05/2015'},{'Para'},{'Tanımadığı Birisi'},{'Yok'},{'Boğma'},{None}
 {'Ersel Gül'},{None},{None},{'03/05/2015'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
