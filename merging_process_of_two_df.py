@@ -21,6 +21,7 @@ def normalize_city_name(city):
 
     # Return the city name as-is to be handled by manual_overrides
     return city
+
 # Şehir isimlerini normalize eden ve eşleştiren fonksiyon
 def apply_normalization(df, column_name='City'):
     """Apply normalization and manual overrides to a DataFrame."""
@@ -88,31 +89,25 @@ def process_age_column_anitsayaci(df):
 def merge_duplicates(df):
     """
     Aynı Name değerine sahip satırları birleştirir.
+    None veya boş değerleri dolu olanlarla doldurur.
     """
-    if 'Name' not in df.columns:
-        raise KeyError("The 'Name' column is missing from the DataFrame.")
-    
     grouped = df.groupby("Name", as_index=False)
-
-    # def merge_rows(group):
-    #     merged_row = group.iloc[0].copy()
-    #     for column in group.columns:
-    #         if column != "Name":
-    #             if pd.isna(merged_row[column]):
-    #                 merged_row[column] = group[column].dropna().iloc[0]
-    #     return merged_row
 
     def merge_rows(group):
         merged_row = group.iloc[0].copy()
         for column in group.columns:
             if column != "Name":
-            # Eğer tüm değerler NaN ise, kontrol et
-                non_na_values = group[column].dropna()
-            if not non_na_values.empty:
-                merged_row[column] = non_na_values.iloc[0]
+                # Sütunun tamamen boş olup olmadığını kontrol et
+                if group[column].dropna().empty:
+                    continue
+                # Eğer mevcut hücre boşsa, diğer satırdan dolu olanı al
+                merged_row[column] = group[column].dropna().iloc[0] if pd.isna(merged_row[column]) else merged_row[column]
         return merged_row
 
+    # include_groups=False eklenerek uyarı düzeltildi
+    grouped = df.groupby("Name", as_index=False)
     merged_df = grouped.apply(merge_rows, include_groups=False).reset_index(drop=True)
+
     return merged_df
 
 def should_merge_records(row1, row2):
@@ -360,9 +355,6 @@ kadin_c_d_data_deneme = kadin_c_d_data_deneme.rename(columns={
     kadin_c_d_data_deneme.columns[6]: 'Relation with murderer',
     kadin_c_d_data_deneme.columns[7]: 'Reason'
 })
-
-# # Veriyi kontrol edin
-# print(kadin_c_d_data_deneme.head())
 
 # Yaş sütununu sayısal türe dönüştür
 kadin_c_d_data_deneme['Age'] = pd.to_numeric(kadin_c_d_data_deneme['Age'], errors='coerce')
