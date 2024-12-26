@@ -338,7 +338,7 @@ try:
     csv_path_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\kadincinayetleriorg.csv"
     kadin_c_d_data_deneme = pd.read_csv(csv_path_2, encoding='utf-8')
     kadin_c_d_data_deneme = apply_normalization(kadin_c_d_data_deneme, column_name='İl')
-    print("Successfully loaded femicide data from finalproduct.csv.")
+    print("Successfully loaded femicide data from kadincinayetleriorg.csv")
     
 except Exception as e:
     print(f"Error loading femicide data from finalproduct.csv: {e}")
