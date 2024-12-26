@@ -402,6 +402,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Zeynep Gül Kuşçu'},{'Reşit'},{'Mardin'},{'29/12/2023'},{'Aldatma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Yeliz Yolcuoğlu'},{'Reşit'},{'Zonguldak'},{'28/12/2023'},{'Tartışma'},{'Dini Nikahlı Eşi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Dudu Uslu'},{'Reşit'},{'Mersin'},{'26/12/2023'},{'Tartışma'},{'Kardeşi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Filiz Çankıroğlu'},{'41'},{'Bayburt'},{'26/12/2023'},{'Tartışma'},{'Eski iş arkadaşı'},{'Yok'},{'Boğma'},{'Tutuklu'}
 {'Zehra Barbak'},{'Reşit'},{'İzmir'},{'25/12/2023'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Sultan Başer'},{'Reşit'},{'Ankara'},{'25/12/2023'},"{'Tartışma, Kıskançlık'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Gözde Karamuş'},{'Reşit'},{'İzmir'},{'22/12/2023'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihara Teşebbüs'}
