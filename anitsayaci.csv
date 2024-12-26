@@ -17,7 +17,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Bahriye Kalaycı'},{'Reşit'},{'Konya'},{'02/11/2024'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{'İntihara Teşebbüs'}
 {'Şirin Elmas Hanilçi'},{'Reşit Değil'},{'İstanbul'},{'02/11/2024'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},"{'Boğularak, Cinsel İstismar'}",{'Tutuklu'}
 {'Tuğba Yavaş'},{'Reşit'},{'Çanakkale'},{'01/11/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Yüksekten Düşme'},{'Tutuklu'}
-{'M.G.'},{'Reşit'},{'Kayseri'},{'01/11/2024'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Asılarak'},{'Soruşturma Sürüyor'}
 {'Ayşe Koçak'},{'Reşit'},{'İstanbul'},{'31/10/2024'},{'Tartışma'},{'Kardeşi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Yasemin Yorulmaz'},{'Reşit'},{'Muğla'},{'31/10/2024'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'},{'Yok'},"{'Darp, Kesici Alet'}",{'Tutuklu'}
 {'Tuba Adım'},{'Reşit'},{'Batman'},{'30/10/2024'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
