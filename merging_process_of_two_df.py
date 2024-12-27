@@ -8,18 +8,12 @@ import re
 import unicodedata
 
 def normalize_city_name(city):
-    """Normalize city names to prepare them for manual overrides."""
+    """Normalize city names."""
     if not isinstance(city, str):
         return ""
-    
-    # Strip unnecessary characters and normalize Unicode (e.g., remove combining marks)
+
     city = city.strip("{}").strip("'").strip()
-    city = unicodedata.normalize('NFKC', city)
-
-    # Standardize capitalization (e.g., "iSTANBUL" -> "Istanbul")
-    city = city.title()
-
-    # Return the city name as-is to be handled by manual_overrides
+    city = unicodedata.normalize('NFKC', city).title()
     return city
 
 # Şehir isimlerini normalize eden ve eşleştiren fonksiyon
@@ -37,8 +31,8 @@ def extract_name_parts(name):
         first_name = " ".join(parts[:-1])  # Soyisim dışındaki tüm kelimeler
         last_name = parts[-1]  # Son kelime soyisim
     else:
-        first_name = parts[0]  # Tek kelime varsa isim olarak kabul edilir
-        last_name = parts[0]
+        first_name = parts[0]  # Tek kelime varsa sadece isim olarak kabul edilir
+        last_name = ""  # Soyisim yok
     return first_name, last_name
 
 def resolve_last_name(row1, row2):
@@ -110,7 +104,7 @@ def merge_duplicates(df):
 
     return merged_df
 
-def should_merge_records(row1, row2):
+def should_merge_records(row1, row2, age_tolerance=3, date_tolerance=2):
     """
     İki satırın birleştirilip birleştirilmeyeceğine karar verir.
     """
@@ -133,30 +127,53 @@ def should_merge_records(row1, row2):
     if surname_similarity >= 0.8 and first_name_similarity < 0.5:
         return False
 
-    # Tarih kontrolü
-    if row1["Date"] != row2["Date"]:
+    # İsim ve soyisim tamamen aynıysa diğer kriterlere geçilir
+    if name1_first == name2_first and name1_last == name2_last:
+        pass  # Diğer kriterler değerlendirilir
+
+    # Tarih kontrolü (±2 gün tolerans, DD/MM/YYYY formatı için)
+    try:
+        date1 = pd.to_datetime(row1["Date"], format="%d/%m/%Y", errors="coerce")
+        date2 = pd.to_datetime(row2["Date"], format="%d/%m/%Y", errors="coerce")
+        if pd.isnull(date1) or pd.isnull(date2):
+            return False  # Eksik tarih varsa eşleşme yok
+        date_diff = abs((date1 - date2).days)
+        if date_diff > date_tolerance:  # ±2 gün tolerans
+            return False
+    except Exception:
         return False
 
     # Şehir kontrolü
-    if string_similarity(str(row1["City"]), str(row2["City"])) < 0.8:
-        return False
+    try:
+        city1 = normalize_city_name(row1["City"]) if row1["City"] else None
+        city2 = normalize_city_name(row2["City"]) if row2["City"] else None
+        if city1 and city2:
+            if city1 != city2:
+                return False
+    except Exception:
+        pass
 
     # Yaş kontrolü
     try:
-        age1 = int(row1["Age"])
-        age2 = int(row2["Age"])
-        if abs(age1 - age2) > 3:
-            return False
+        age1 = int(row1["Age"]) if row1["Age"] is not None else None
+        age2 = int(row2["Age"]) if row2["Age"] is not None else None
+        if age1 is not None and age2 is not None:
+            if abs(age1 - age2) > age_tolerance:
+                return False
     except (ValueError, TypeError):
-        pass  # Yaş eksik veya hatalıysa kontrolü atla
+        pass
 
     # Eğer her şey uyumluysa eşleşme yapılabilir
     return True
 
-def merge_records(df, matches, log_path= r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_merge_log.txt"):
-    merged_indices = set()
+def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_merge_log.txt"):
+    """
+    Eşleşen kayıtları birleştirir, hataları loglar ve tarih sırasına göre düzenler.
+    """
     logs = []
     debug_logs = []
+    merged_indices = set()
+    merged_rows = []
 
     for record1, record2 in matches:
         if record1 in merged_indices or record2 in merged_indices:
@@ -173,30 +190,64 @@ def merge_records(df, matches, log_path= r"C:\Users\ozgur\Documents\GitHub\pytho
             debug_logs.append(f"Records not merged: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
             continue
 
-        # İsim ve soyisim birleştirme
-        name1_first, _ = extract_name_parts(df.loc[record1, "Name"])
-        resolved_last_name = resolve_last_name(df.loc[record1], df.loc[record2])
-        df.loc[record1, "Name"] = f"{name1_first} {resolved_last_name}"
-
-        # Verileri birleştir
+        # Yeni birleştirilmiş satır oluştur
+        merged_row = df.loc[record1].copy()
         for column in df.columns:
-            if column == 'Age':
-        # Sayısal olmayan ifadeleri koru
-                if pd.isna(df.loc[record1, column]) or not str(df.loc[record1, column]).isnumeric():
-                    df.loc[record1, column] = df.loc[record2, column]
-            elif pd.isna(df.loc[record1, column]) or df.loc[record1, column] in ["Bilinmiyor", None]:
-                df.loc[record1, column] = df.loc[record2, column]
+            value1 = df.loc[record1, column]
+            value2 = df.loc[record2, column]
 
-        logs.append(f"Merged: {record1} ({df.loc[record1, 'Name']}) with {record2} ({df.loc[record2, 'Name']})")
-        df.drop(record2, inplace=True)
+            if pd.isna(value1) and not pd.isna(value2):
+                merged_row[column] = value2
+            elif not pd.isna(value1) and pd.isna(value2):
+                merged_row[column] = value1
+            elif value1 != value2:
+                if column == "Name":
+                    # Daha uzun olan ismi seç
+                    merged_row[column] = value1 if len(value1) > len(value2) else value2
+                elif column == "Date":
+                    # Daha erken tarihi seç
+                    date1 = pd.to_datetime(value1, format="%d/%m/%Y", errors="coerce")
+                    date2 = pd.to_datetime(value2, format="%d/%m/%Y", errors="coerce")
+                    if pd.notna(date1) and pd.notna(date2):
+                        merged_row[column] = min(date1, date2).strftime("%d/%m/%Y")
+                    else:
+                        merged_row[column] = value1 if pd.notna(date1) else value2
+                elif column == "Age":
+                    # Tam yaş bilgisini seç
+                    if str(value1).isnumeric() and str(value2).isnumeric():
+                        merged_row[column] = value1 if int(value1) < int(value2) else value2
+                    elif str(value1).isnumeric():
+                        merged_row[column] = value1  # Tam yaş bilgisi varsa onu kullan
+                    elif str(value2).isnumeric():
+                        merged_row[column] = value2  # Tam yaş bilgisi varsa onu kullan
+                    else:
+                        merged_row[column] = value1  # Varsayılan olarak ilk değeri koru
+                else:
+                    logs.append(f"Çelişki: {column} sütununda {value1} ve {value2}")
+                    merged_row[column] = value1  # Varsayılan olarak ilk kaydın değeri alınır
+
+        # Yeni satırı ekle
+        merged_rows.append(merged_row)
         merged_indices.update([record1, record2])
 
+        logs.append(f"Merged: {record1} ({df.loc[record1, 'Name']}) with {record2} ({df.loc[record2, 'Name']})")
+
+    # Yeni satırları ekle ve eski satırları çıkar
+    merged_df = df.drop(index=list(merged_indices))
+    merged_df = pd.concat([merged_df, pd.DataFrame(merged_rows)], ignore_index=True)
+
+    # Tarih sırasına göre düzenle
+    merged_df["SortableDate"] = pd.to_datetime(merged_df["Date"], format="%d/%m/%Y", errors="coerce")
+    merged_df = merged_df.sort_values(by="SortableDate").drop(columns=["SortableDate"]).reset_index(drop=True)
+
+    # Log dosyasını kaydet
     with open(log_path, "w", encoding="utf-8") as log_file:
         log_file.write("\n".join(logs))
     with open("df_merge_debug_log.txt", "w", encoding="utf-8") as debug_file:
         debug_file.write("\n".join(debug_logs))
 
-    return df
+    return merged_df
+
 
 manual_overrides = {
     # Standard mappings (existing)
@@ -296,10 +347,10 @@ manual_overrides = {
     'Devrek' : 'Zonguldak'
 }
 
-# Normalize manual overrides
-manual_overrides = {
-    normalize_city_name(k): normalize_city_name(v) for k, v in manual_overrides.items()
-}
+# # Normalize manual overrides
+# manual_overrides = {
+#     normalize_city_name(k): normalize_city_name(v) for k, v in manual_overrides.items()
+# }
 
 # UTF-8 standardını ayarladık.
 try:
