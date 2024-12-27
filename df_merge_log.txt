@@ -1,105 +1,473 @@
+Çelişki: Reason sütununda Tespit Edilemeyen ve Seri Cinayet
+Çelişki: Relation with murderer sütununda Bilinmiyor ve Seri Katil - 3 Kadın ölümü
+Çelişki: NumericAge sütununda 41.0 ve 40.0
 Merged: 185 (Mine Alagöz) with 184 (Mine Elagöz)
-Merged: 239 (Ceyda Şekerci) with 237 (Ceyda Şeker)
-Merged: 240 (Hatice Şekerci) with 234 (Hatice Şeker)
-Merged: 328 (Derya Fakir) with 327 (Derya F.)
-Merged: 419 (Birgül Örmeci) with 418 (Birgül Örmeci)
-Merged: 436 (Gülhanım Gület) with 435 (Gülhanım Gülep)
-Merged: 515 (Telli Duvakoğlu) with 513 (Telli Divanoğlu)
+Çelişki: Reason sütununda Kriz ve İşsizlik ve Bilinmiyor
+Merged: 218 (Atike Cağnan Özçağatay) with 217 (Atike Canan Özçağatay)
+Çelişki: Reason sütununda Diğer ve Polis Çağırma
+Çelişki: Relation with murderer sütununda Akrabası ve Eski Damadı
+Merged: 234 (Gülten Sansür) with 233 (Gülten Sansur)
+Çelişki: Reason sütununda Cinnet ve Bilinmiyor
+Çelişki: NumericAge sütununda 15.0 ve 17.0
+Merged: 237 (Ceyda Şeker) with 236 (Ceyda Şekerci)
+Çelişki: Reason sütununda Cinnet ve Bilinmiyor
+Merged: 239 (Hatice Şeker) with 235 (Hatice Şekerci)
+Çelişki: Reason sütununda Kriz ve İşsizlik ve Kadının ayrılma/ boşanma isteği
+Merged: 328 (Derya F.) with 327 (Derya Fakir)
+Çelişki: Reason sütununda Kredi Kartı Borcu ve Maddi kaynaklı
+Çelişki: NumericAge sütununda 34.0 ve 40.0
+Merged: 332 (Özlem Ergün) with 329 (Özlem E.)
+Çelişki: Reason sütununda Kredi Kartı Borcu ve Maddi kaynaklı
+Çelişki: NumericAge sütununda 53.0 ve 57.0
+Merged: 333 (Gülser Ergün) with 331 (Gülfer E.)
+Çelişki: Reason sütununda Boşanma ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Eski eşi ve Eski kocası
+Merged: 419 (Birgül Ö.) with 418 (Birgül Örmeci)
+Çelişki: Reason sütununda Hırsızlık ve Para
+Çelişki: Relation with murderer sütununda Akrabası ve Akraba
+Merged: 437 (Gülhanım Gület) with 435 (Gülhanım Gülep)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Bilinmiyor
+Merged: 447 (Tülay C.) with 446 (Tülay Coşar)
+Çelişki: Reason sütununda Erkeğin barışma isteğinin reddedilmesi ve Reddetme
+Çelişki: Relation with murderer sütununda Eski kocası ve Eski Kocası
+Merged: 467 (Betül Zınk) with 466 (Betül Zıng)
+Çelişki: Reason sütununda Gündelik hayata dair ve Töre Cinayeti
+Çelişki: Relation with murderer sütununda Erkek kardeşi ve Abisi
+Merged: 476 (Soney Öğmen) with 475 (Soney Vural)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Diğer
+Çelişki: Relation with murderer sütununda Sevgilisi ve Eski erkek arkadaşı
+Merged: 514 (Telli Duvakoğlu) with 513 (Telli Divanoğlu)
+Çelişki: Reason sütununda Maddi kaynaklı ve Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle
 Merged: 544 (Sevgi Sağlam) with 543 (Sevgi S.)
-Merged: 631 (Ayten Demirörs) with 630 (Ayten D.)
-Merged: 668 (Züleyha Bildiş) with 666 (Züleyha B.)
-Merged: 689 (Hayriye Yakıcı) with 688 (Hayriye Yakıcı)
-Merged: 1874 (Derya Erdoğan) with 1873 (Derya Erdoğan)
-Merged: 2005 (Bahar Turhan) with 2003 (Bahar Turhan)
-Merged: 2030 (Hamiyet Uğur) with 2029 (Hamiyet Uğur)
-Merged: 2046 (Emine Başdan/Baştan) with 2045 (Emine Baştan)
-Merged: 2094 (Filiz Çoşkun) with 2093 (Filiz Coşkun)
-Merged: 2156 (Fettaha Alahmad) with 2155 (Fettaha Alahmad)
-Merged: 2173 (Arzu Navruz) with 2172 (Arzu Navruz)
-Merged: 2197 (Hanife Şener) with 2193 (Hanife Şeker)
-Merged: 2256 (Seycan Birişik) with 2255 (Seycan Birişik)
-Merged: 2264 (Hüsne Kocamanoğlu) with 2262 (Hüsne K.)
-Merged: 2284 (Raciye Gülbüz) with 2283 (Raciye G.)
-Merged: 2336 (Gamze Tuncel) with 2333 (Gamze Tuncel)
-Merged: 2354 (Ronava Kolarx) with 2352 (Ronava Kalorx)
-Merged: 2358 (Bediha Uysal) with 2357 (Bediha Uysal)
+Çelişki: Reason sütununda Aldatılma şüphesi ve Kıskançlık
+Merged: 560 (Gamze Gezeroğlu) with 556 (Gamze Gezeroğlı)
+Çelişki: Reason sütununda Bilinmiyor ve Kocası
+Merged: 566 (Gülnara Unayık) with 565 (Gülnara U.)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Maddi kaynaklı
+Merged: 631 (Ayten D.) with 630 (Ayten Demirörs)
+Çelişki: Reason sütununda Kadının ayrılma/ boşanma isteği ve Kriz ve İşsizlik
+Merged: 668 (Züleyha Bildiş) with 667 (Züleyha B.)
+Çelişki: Reason sütununda Kadının ayrılma/ boşanma isteği ve Ayrılık
+Çelişki: NumericAge sütununda 47.0 ve 51.0
+Merged: 689 (Hayriye Yakıcı) with 688 (Hayriye Y.)
+Çelişki: Reason sütununda Namus/ töre ve Namus
+Çelişki: Relation with murderer sütununda Erkek kardeşi ve Abisi
+Merged: 1876 (Derya Erdoğan) with 1874 (Derya E.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Çelişki: NumericAge sütununda 47.0 ve 48.0
+Merged: 1913 (Nurcan G.) with 1912 (Nurcan Gülten)
+Çelişki: Reason sütununda Diğer ve Nefret Cinayeti
+Çelişki: Relation with murderer sütununda Saldırgan ve Tanıdığı Birisi
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 1941 (Nilay Özden) with 1939 (Nilay)
+Çelişki: Reason sütununda Maddi kaynaklı ve Tespit Edilemeyen
+Çelişki: Relation with murderer sütununda Erkek arkadaşı ve Tespit Edilemeyen
+Merged: 1945 (Mükerrem Altındağ) with 1943 (Mükerrem Alemdağ)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Nişanlısı ve Erkek arkadaşı
+Merged: 1965 (Neslihan T.) with 1962 (Neslihan Tarlacı)
+Çelişki: Reason sütununda Bilinmiyor ve Tespit Edilemeyen
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 1999 (Aliye Canal) with 1997 (Aliye C.)
+Çelişki: Reason sütununda Bilinmiyor ve Tespit Edilemeyen
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2000 (Pembe Canal) with 1998 (Pembe C.)
+Çelişki: Reason sütununda Boşanma Talebi ve Kadının ayrılma/ boşanma isteği
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2005 (Bahar Turan) with 2004 (Bahar Turhan)
+Çelişki: Reason sütununda Kaza ve Kaza iddiası
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2030 (Hamiyet U.) with 2029 (Hamiyet Uğur)
+Çelişki: Reason sütununda Kızını Korurken ve Dolaylı
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2046 (Emine Başdan/Baştan) with 2044 (Emine Baştan)
+Çelişki: NumericAge sütununda nan ve nan
+Çelişki: AgeCategory sütununda nan ve nan
+Merged: 2077 (Aynur Kanbur) with 2075 (Aynur Kambur)
+Çelişki: Reason sütununda Boşanma Talebi ve Bilinmiyor
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2093 (Filiz Çoşkun) with 2092 (Filiz Coşkun)
+Çelişki: Reason sütununda Kadının ayrılma/ boşanma isteği ve Boşanma Talebi
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2112 (Simge Alay) with 2109 (Simge A.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Sevgilisi ve Erkek arkadaşı
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2114 (Nuborakhon Usmanova) with 2113 (Nuborakhon Usmonova)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2155 (Fettaha Alahmad) with 2154 (Fettaha A.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2173 (Arzu N.) with 2171 (Arzu Navruz)
+Çelişki: Reason sütununda Mal Paylaşımı ve Maddi kaynaklı
+Çelişki: Relation with murderer sütununda Erkek Kardeşi ve Erkek kardeşi
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2196 (Hanife Şener) with 2193 (Hanife Şeker)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Çelişki: Relation with murderer sütununda Kocası ve Sevgilisi
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2222 (Gizem Şolpal) with 2220 (Gizem Şopal)
+Çelişki: Reason sütununda Erkeğin reddedilmesi ve Reddetme
+Çelişki: Relation with murderer sütununda Tanıdığı bir erkek ve Tanıdığı Birisi
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2242 (Alev K.) with 2237 (Alev Karaduman)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2247 (Ümmihan Kara) with 2244 (Ümmihan K.)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Tanıdığı Birisi ve Kocası
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2256 (Seycan B.) with 2255 (Seycan Birişik)
+Çelişki: Reason sütununda Tartışma ve Kadının ayrılma/ boşanma isteği
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2263 (Müberra B.) with 2261 (Müberra Balkuş)
+Çelişki: Reason sütununda Diğer ve Tartışma
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2265 (Hüsne Kocamanoğlu) with 2262 (Hüsne K.)
+Çelişki: Reason sütununda Boşanma Talebi ve Bilinmiyor
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2284 (Raciye G.) with 2283 (Raciye Gülbüz)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Çelişki: Relation with murderer sütununda Dini nikahlı kocası ve Sevgilisi
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2293 (Merve Coşkun) with 2291 (Merve Çoşkun)
+Çelişki: Reason sütununda Aldatılma şüphesi ve Tespit Edilemeyen
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2335 (Gamze Tuncel) with 2333 (Gamze T.)
+Çelişki: Reason sütununda Kıskançlık ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Tanıdığı Birisi ve Tanıdığı bir erkek
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2354 (Ronava Kolarx) with 2353 (Ronava Kalorx)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Tespit Edilemeyen ve Tanıdığı bir erkek
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2358 (Bediha U.) with 2357 (Bediha Uysal)
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2373 (Sultan E.) with 2370 (Sultan Eren)
+Çelişki: Reason sütununda Ayrılma Talebi ve Erkeğin barışma isteğinin reddedilmesi
+Çelişki: Relation with murderer sütununda Eski Sevgilisi ve Eski erkek arkadaşı
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2396 (Cansu Ç.) with 2394 (Cansu Çartı)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Çelişki: Relation with murderer sütununda Tanıdığı bir erkek ve Tanıdığı Birisi
+Çelişki: AgeCategory sütununda None ve nan
 Merged: 2436 (Musttrarly K.) with 2435 (Musttrariy K.)
-Merged: 2449 (Gamze Kızılateş) with 2447 (Gamze K.)
-Merged: 2468 (Pınar Çiçek) with 2464 (Pınar Ç.)
-Merged: 2490 (Müzeyyen Karagülle) with 2489 (Müzeyyen Karagülle)
-Merged: 2502 (Safiye Karakoç) with 2500 (Safiye K.)
-Merged: 2518 (Fatma Eroğlu) with 2517 (Fatma E.)
-Merged: 2565 (Karanfil Dirlik) with 2564 (Karanfil D.)
-Merged: 2568 (Güzide Yıldırım) with 2567 (Güzide Yıldırım)
-Merged: 2611 (Sevim Görmek) with 2609 (Sevim Görmez)
-Merged: 2628 (Nahiye Atay) with 2627 (Nahiye Atay)
-Merged: 2662 (Sode Çelik) with 2661 (Sode Ç.)
-Merged: 2676 (Fatma Yumuşak) with 2674 (Fatma Yumuşak)
-Merged: 2689 (Hilal Baş) with 2688 (Hilal Baş)
-Merged: 2715 (Selda Karaçelik) with 2714 (Selda Karaçelik)
-Merged: 2723 (Dilek İnce) with 2722 (Dilek İ.)
-Merged: 2770 (Rojbin İlhan) with 2769 (Rojbin İlhan)
-Merged: 2786 (Zeynep Fedekar) with 2785 (Zeynep Fedakar)
-Merged: 2813 (Asiye Kılıçer) with 2812 (Asiye Kılıçel)
-Merged: 2854 (Hatice Öztürk) with 2853 (Hatice Öztürk)
-Merged: 2888 (Sibel Yıkılmaz) with 2887 (Sibel Y.)
-Merged: 2902 (Türkay İsayova) with 2900 (Türkay İseyeva)
-Merged: 2911 (Zübeyde Kamay) with 2910 (Zübeyde Kamay)
-Merged: 2926 (Satı Fındık) with 2925 (Satı F.)
-Merged: 2999 (Zemzem Selver) with 2998 (Zemzem Server)
-Merged: 3011 (Süreyya Can) with 3010 (Süreyya Can)
-Merged: 3018 (Güneş Karaçuban) with 3015 (Güneş Karabuçan)
-Merged: 3058 (Nazıra Babajonava) with 3057 (Nazıra Babajanova)
-Merged: 3081 (Jale Çağlar) with 3080 (Jale Çağlar)
-Merged: 3098 (Esma Aksakal) with 3097 (Esma A.)
-Merged: 3116 (Khomedova Mekhriboni) with 3115 (Khomedova Mekhrİbonİ)
-Merged: 3131 (Şeyda Ayyıldız) with 3130 (Şeyda Ayyıldız)
-Merged: 3180 (Rojbin Yetiş) with 3179 (Rojin Yetiş)
-Merged: 3187 (Hürü Ergi) with 3186 (Hürü Ergi)
-Merged: 3196 (Gülseren Kartalci) with 3194 (Gülseren Kartalci)
-Merged: 3202 (Esme El Hüseyin) with 3200 (Esme El H.)
-Merged: 3215 (Rojda Bulgan) with 3213 (Rojda Bulga)
-Merged: 3224 (Sevgi Völler) with 3223 (Sevgi V.)
-Merged: 3227 (Sevda Çopur) with 3226 (Sevda Ç.)
-Merged: 3249 (Menekşe Ay) with 3247 (Menekşe A.)
-Merged: 3255 (Sibel Gülbaba) with 3253 (Sibel G.)
-Merged: 3337 (Saadet Kocaoğlan) with 3336 (Saadet Kocaoğlan)
-Merged: 3342 (Zeynep Öztürk) with 3341 (Zeynep Öztürk)
-Merged: 3344 (Seher Polat) with 3343 (Seher Polat)
-Merged: 3396 (Songül Dinler) with 3395 (Songül Dinler)
-Merged: 3404 (Özgü Oturak) with 3402 (Özgü O.)
-Merged: 3407 (Nergis Yavaş) with 3406 (Nergis Yavaş)
-Merged: 3412 (Müzeyyen Boylu Issı) with 3411 (Müzeyyen Boylu İssi)
-Merged: 3414 (Fındık Şahin) with 3413 (Fındık Şahin)
-Merged: 3432 (Sarantuya Tsendsuren) with 3431 (Sarantunya Tsendsuren)
-Merged: 3442 (Elif Özden Uzun) with 3441 (Elif Özde Uzun)
-Merged: 3449 (Firdevs Sarıoğlu) with 3447 (Firdevs S.)
-Merged: 3480 (Filiz Kurtuluş) with 3479 (Filiz Kurtuluş)
-Merged: 3533 (Emrah Konal) with 3531 (Emrah K.)
-Merged: 3548 (Emine Beykoz) with 3546 (Emine Beykoz)
-Merged: 3549 (Meryem Beykoz) with 3547 (Meryem Beykoz)
-Merged: 3556 (Meryem Köken) with 3555 (Meryem Köken)
-Merged: 3580 (Sultan Bilen) with 3578 (Sultan B.)
-Merged: 3592 (Meral Güral) with 3590 (Meral Güral)
-Merged: 3595 (Esin Özkaya) with 3594 (Esin Özkaya)
-Merged: 3606 (Hülya Üstün) with 3605 (Hülya Sülün)
-Merged: 3669 (Döndü Akkeçe) with 3667 (Döndü Akkeçe)
-Merged: 3673 (Halidiye El Hamit) with 3672 (Halidiye El Hamid)
-Merged: 3682 (Nevin Nilitaş) with 3681 (Nevin N.)
-Merged: 3687 (Nihal Akar) with 3684 (Nihal A.)
-Merged: 3690 (Sevgi Polat) with 3689 (Sevgi P.)
-Merged: 3692 (Ceylan Ortayayla) with 3691 (Ceylan O.)
-Merged: 3828 (Selda Başaran) with 3827 (Selda B.)
-Merged: 3835 (Gül Karadağ) with 3833 (Gül Karadağ)
-Merged: 3932 (Sümeyya Ateş) with 3931 (Sümeyye Ateş)
-Merged: 3984 (Sevim Sökmensürer) with 3982 (Sevim Sökmensürer)
-Merged: 4046 (Nefik Öztürk) with 4045 (Nefik Öztürk)
-Merged: 4075 (Yurdagül Özkan) with 4074 (Yurdagül Ö)
-Merged: 4100 (Seher Çatalca) with 4099 (Seher Çatalca)
-Merged: 4224 (Necla Demirtaş) with 4223 (Necla Demirbaş)
-Merged: 4368 (Zekkiye Hossini) with 4367 (Zekiye Hossini)
-Merged: 4408 (Tuğba Dursun) with 4405 (Tuğba Dursun)
-Merged: 4675 (Sinem Sökmen) with 4674 (Sinem Sönmez)
-Merged: 5047 (Saiba Akdağ) with 5046 (Saiba Akbağ)
-Merged: 5083 (Semiha Karaman) with 5082 (Semiha K.)
-Merged: 5116 (Zeliha Yağmur) with 5113 (Zeliha Y.)
+Çelişki: Reason sütununda Aldatılma şüphesi ve Tartışma
+Çelişki: Relation with murderer sütununda Eski kocası ve Eski Kocası
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2445 (Ebru Gürpınar) with 2443 (Ebru Dere/Gürpınar)
+Çelişki: Reason sütununda Kıskançlık ve Aldatılma şüphesi
+Çelişki: Relation with murderer sütununda Tanıdığı Birisi ve Erkek arkadaşı
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2447 (Gamze K.) with 2446 (Gamze Kızılateş)
+Çelişki: NumericAge sütununda nan ve nan
+Çelişki: AgeCategory sütununda nan ve nan
+Merged: 2451 (Hatice K.) with 2444 (Hatice Kemal)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Bilinmiyor
+Çelişki: NumericAge sütununda 35.0 ve 22.0
+Merged: 2467 (Pınar Ç.) with 2466 (Pınar Çiçek)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Çelişki: Relation with murderer sütununda Erkek arkadaşı ve Sevgilisi
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2490 (Müzeyyen Karagülle) with 2489 (Müzeyyen K.)
+Çelişki: Reason sütununda Namus/ töre ve Tartışma
+Çelişki: Relation with murderer sütununda Akrabası ve Akraba
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2501 (Safiye Karakoç) with 2500 (Safiye K.)
+Çelişki: Reason sütununda Bilinmiyor ve Tespit Edilemeyen
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2517 (Fatma Eroğlu) with 2516 (Fatma E.)
+Çelişki: Reason sütununda Kendi Hayatına Karar Vermek Istediği İçin, Namus ve Namus
+Çelişki: Relation with murderer sütununda Abileri ve Abisi, Eniştesi
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2524 (Sinem Ç.) with 2520 (Sinem Çelik)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Sevgilisi ve Erkek arkadaşı
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2549 (Menekşe S.) with 2547 (Menekşe Sevgen)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2564 (Karanfil D.) with 2563 (Karanfil Dirlik)
+Çelişki: Reason sütununda Kadının ayrılma/ boşanma isteği ve Tartışma
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2568 (Güzide Yıldırım) with 2567 (Güzide Y.)
+Çelişki: Reason sütununda Para ve Maddi kaynaklı
+Çelişki: Relation with murderer sütununda Torunu ve Akrabası
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2610 (Sevim Görmez) with 2609 (Sevim Görmek)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Çelişki: Relation with murderer sütununda Üvey oğlu ve Üvey Oğlu
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2628 (Nahiye Atay) with 2627 (Nahiye A.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2657 (İsmanperi A.) with 2653 (İsmanperi Atasever)
+Çelişki: Reason sütununda Maddi kaynaklı ve Tartışma
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2662 (Sode Ç.) with 2661 (Sode Çelik)
+Çelişki: Reason sütununda Kadının ayrılma/ boşanma isteği ve Tespit Edilemeyen
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2672 (Naime Koçakoğlu) with 2670 (Naime K.)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2675 (Fatma Yumuşak) with 2674 (Fatma Y.)
+Çelişki: Reason sütununda Bilinmiyor ve Tespit Edilemeyen
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2689 (Hilal Baş) with 2688 (Hilal B.)
+Çelişki: Reason sütununda Boşanma Talebi ve Kadının ayrılma/ boşanma isteği
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2706 (Şenay A.) with 2704 (Şenay Akdoğan)
+Çelişki: Reason sütununda Boşanma Talebi ve Tartışma
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 2715 (Selda Karaçelik) with 2714 (Selda Çelik)
+Çelişki: Reason sütununda Tartışma, Ayrılma Talebi ve Diğer
+Çelişki: Relation with murderer sütununda Sevgilisi ve Erkek arkadaşı
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2724 (Dilek İ.) with 2722 (Dilek İnce)
+Çelişki: Relation with murderer sütununda Kocası ve Eski Kocası
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 2735 (Gülay Gökdemir) with 2731 (Gülay G.)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 2736 (Betül Kaçar) with 2734 (Betül K.)
+Çelişki: Reason sütununda Kadının ayrılma/ boşanma isteği ve Tartışma
+Çelişki: AgeCategory sütununda None ve nan
+Merged: 2741 (Ayşe Zengin) with 2740 (Ayşe Z.)
+Çelişki: Reason sütununda Tartışma, Aldatma Şüphesi ve Aldatılma şüphesi
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 2770 (Rojbin İlhan) with 2769 (Rojbin İ.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Merged: 2786 (Zeynep Fedakar) with 2785 (Zeynep Fedekar)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Merged: 2792 (Halime Sadad) with 2790 (Halime Sadat)
+Çelişki: Reason sütununda Tecavüz ve Cinsel saldırı
+Çelişki: Relation with murderer sütununda Tanıdığı Birisi ve Saldırgan
+Merged: 2809 (Şefika S.) with 2808 (Şefika Sever)
+Çelişki: Reason sütununda Aldatma ve Aldatılma şüphesi
+Merged: 2813 (Asiye Kılıçel) with 2812 (Asiye Kılıçer)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 2854 (Hatice Öztürk) with 2853 (Hatice Ö.)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 2870 (İlknur Çelik) with 2865 (İlknur Ç.)
+Çelişki: Reason sütununda Bilinmiyor ve Tespit Edilemeyen
+Çelişki: Relation with murderer sütununda Sevgilisi ve Tespit Edilemeyen
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 2873 (Müzeyyen Laçin) with 2872 (Müzeyyen Yalçın)
+Çelişki: Reason sütununda Cinsel saldırı ve Tecavüz
+Çelişki: Relation with murderer sütununda Saldırgan ve Tanımadığı\xa0Birisi
+Merged: 2879 (Yrskul Zheenbek Kyzy) with 2877 (Yryskul Zheenbek Kyzy)
+Çelişki: Reason sütununda Boşanma Talebi ve Reddedilme
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 2888 (Sibel Y.) with 2887 (Sibel Yıkılmaz)
+Çelişki: Relation with murderer sütununda Sevgilisi ve Erkek arkadaşı
+Merged: 2901 (Türkay İseyeva) with 2900 (Türkay İsayova)
+Merged: 2912 (Zübeyde Kamay) with 2911 (Zübeyde K.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Merged: 2924 (Çiğdem Alpaslan) with 2923 (Çiğdem Alparslan)
+Çelişki: Reason sütununda Boşanma Talebi ve Kadının ayrılma/ boşanma isteği
+Merged: 2927 (Satı F.) with 2925 (Satı Fındık)
+Çelişki: Reason sütununda Dolaylı ve Kızını Korurken
+Çelişki: Relation with murderer sütununda Tanıdığı bir erkek ve Kızının Eski Sevgilisi
+Merged: 2958 (Fadime Yün) with 2957 (Fadime Y.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Merged: 3000 (Zemzem Server) with 2998 (Zemzem Selver)
+Çelişki: Reason sütununda Bilinmiyor ve Tespit Edilemeyen
+Çelişki: Relation with murderer sütununda Kocası ve Kocasi
+Merged: 3012 (Süreyya Can) with 3011 (Süreyya C.)
+Çelişki: Reason sütununda Aldatılma şüphesi ve Kıskançlık
+Çelişki: Relation with murderer sütununda Dini nikahlı kocası ve Kocası
+Merged: 3018 (Güneş Karaçuban) with 3017 (Güneş Karabuçan)
+Çelişki: Reason sütununda Reddedilme ve Gündelik hayata dair
+Çelişki: Relation with murderer sütununda Sevgilisi ve Erkek arkadaşı
+Merged: 3060 (Nazıra Babajanova) with 3058 (Nazıra Babajonava)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Kocası ve Erkek arkadaşı
+Merged: 3082 (Jale Ç.) with 3081 (Jale Çağlar)
+Çelişki: Reason sütununda Aldatılma şüphesi ve Kıskançlık
+Merged: 3096 (Esma Aksakal) with 3095 (Esma A.)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Sevgilisi ve Erkek arkadaşı
+Merged: 3116 (Khomedova Mekhrİbonİ) with 3115 (Khomedova Mekhriboni)
+Çelişki: Reason sütununda Bilinmiyor ve Tartşma
+Merged: 3124 (Özlem Uçar) with 3123 (Özlem U.)
+Çelişki: Reason sütununda Boşanma Talebi ve Kadının ayrılma/ boşanma isteği
+Merged: 3131 (Şeyda A.) with 3129 (Şeyda Ayyıldız)
+Çelişki: Reason sütununda Bilinmiyor ve Boşanma Talebi
+Merged: 3180 (Rojin Yetiş) with 3179 (Rojbin Yetiş)
+Çelişki: Reason sütununda Bilinmiyor ve Boşanma Talebi
+Merged: 3182 (Emine Topluca) with 3181 (Emine T.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Merged: 3188 (Hürü E.) with 3186 (Hürü Ergi)
+Çelişki: Relation with murderer sütununda Sevgilsi ve Erkek arkadaşı
+Merged: 3197 (Gülseren K.) with 3194 (Gülseren Kartalci)
+Çelişki: Reason sütununda Aldatılma şüphesi ve Tartışma
+Merged: 3205 (Esme El Hüseyin) with 3203 (Esme El H.)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Çelişki: Relation with murderer sütununda Akrabası ve Kayınpederi
+Merged: 3212 (Meral Uzda) with 3208 (Meral U.)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Tartışma
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3213 (Sadiye Andiç) with 3210 (Sadiye Andış)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Kadının ayrılma/ boşanma isteği
+Merged: 3216 (Rojda Bulga) with 3215 (Rojda Bulgan)
+Çelişki: Reason sütununda Reddedilme ve Kadının ayrılma/ boşanma isteği
+Çelişki: Relation with murderer sütununda Sevgilisi ve Dini nikahlı kocası
+Merged: 3224 (Sevgi V.) with 3222 (Sevgi Völler)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Tartışma
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3227 (Sevda Ç.) with 3226 (Sevda Çopur)
+Çelişki: Reason sütununda Tartışma ve Gündelik hayata dair
+Merged: 3248 (Menekşe A.) with 3247 (Menekşe Ay)
+Çelişki: Reason sütununda Bilinmiyor ve Reddedilme
+Merged: 3255 (Sibel Gülbaba) with 3254 (Sibel G.)
+Çelişki: Reason sütununda Kadının ayrılma/ boşanma isteği ve Boşanma Talebi
+Merged: 3293 (Aynur Canıtez) with 3287 (Aynur C.)
+Çelişki: Reason sütununda Bilinmiyor ve Boşanma Talebi
+Merged: 3326 (Leyla Etiz) with 3325 (Leyli E.)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3336 (Saadet K.) with 3334 (Saadet Kocaoğlan)
+Çelişki: Reason sütununda Tartışma ve Maddi kaynaklı
+Merged: 3341 (Zeynep Ö.) with 3340 (Zeynep Öztürk)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3343 (Seher Polat) with 3342 (Seher P.)
+Çelişki: Reason sütununda Kıskançlık ve Tespit Edilemeyen
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3355 (Eda Kaymaklı) with 3352 (Eda K.)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3390 (Ayşe Zeynep Paşaoğlu) with 3388 (Ayşe Zeynep P.)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Bilinmiyor
+Merged: 3395 (Songül D.) with 3394 (Songül Dinler)
+Çelişki: Reason sütununda Kıskançlık ve Gündelik hayata dair
+Merged: 3403 (Özgü O.) with 3401 (Özgü Oturak)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3405 (Nergis Yavaş) with 3404 (Nergis Y.)
+Çelişki: Reason sütununda Kadının ayrılma/ boşanma isteği ve Boşanma Talebi, Tartışma
+Merged: 3409 (Müzeyyen Boylu İssi) with 3408 (Müzeyyen Boylu Issı)
+Çelişki: Reason sütununda Tartışma ve Maddi kaynaklı
+Merged: 3411 (Sultan S.) with 3402 (Sultan Satılmış)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3414 (Fındık Şahin) with 3412 (Fındık Ş.)
+Merged: 3431 (Sarantuya Tsendsuren) with 3430 (Sarantunya Tsendsuren)
+Çelişki: Reason sütununda Aldatılma şüphesi ve Tartışma
+Çelişki: Relation with murderer sütununda Dini nikahlı kocası ve Kocası
+Merged: 3441 (Elif Özde Uzun) with 3439 (Elif Özden Uzun)
+Çelişki: Reason sütununda Bilinmiyor ve Tespit Edilemeyen
+Çelişki: Relation with murderer sütununda Erkek arkadaşı ve Sevgilisi
+Merged: 3449 (Firdevs Sarıoğlu) with 3448 (Firdevs S.)
+Çelişki: Reason sütununda Kıskançlık ve Dolaylı
+Çelişki: Relation with murderer sütununda Kız kardeşinin eski kocası ve Akrabası
+Merged: 3459 (Fatma Akdağ) with 3456 (Fatma Akta)
+Çelişki: Reason sütununda Gündelik hayata dair ve Tartışma
+Merged: 3479 (Filiz Kurtuluş) with 3478 (Filiz K.)
+Çelişki: Reason sütununda Bilinmiyor ve Tespit Edilemeyen
+Çelişki: Relation with murderer sütununda Erkek arkadaşı ve Sevgilisi
+Merged: 3532 (Emrah K.) with 3530 (Emrah Konal)
+Çelişki: Reason sütununda Bilinmiyor ve Tespit Edilemeyen
+Merged: 3541 (Emine Nuyan) with 3537 (Emine N.)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3547 (Emine B.) with 3546 (Emine Beykoz)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3548 (Meryem B.) with 3545 (Meryem Beykoz)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Merged: 3556 (Meryem K.) with 3554 (Meryem Köken)
+Çelişki: Reason sütununda Kaza iddiası ve Tespit Edilemeyen
+Çelişki: Relation with murderer sütununda Tanıdığı bir erkek ve Sevgilisi
+Merged: 3557 (Zeynep Atagün) with 3555 (Zeynep Atagül)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3563 (Sibel Çetinel) with 3561 (Sibel Ç.)
+Çelişki: Reason sütununda Maddi kaynaklı ve Tartışma
+Çelişki: Relation with murderer sütununda Erkek kardeşi ve Kardeşi
+Merged: 3579 (Sultan Bilen) with 3577 (Sultan B.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Merged: 3591 (Meral G.) with 3588 (Meral Güral)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3594 (Esin Özkaya) with 3593 (Esin Ö.)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3596 (Kader Aydın) with 3590 (Kader A.)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3597 (Nazlıcan Aydın) with 3592 (Nazlıcan A.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Çelişki: Relation with murderer sütununda Sevgilisi ve Erkek arkadaşı
+Merged: 3608 (Hülya Üstün) with 3606 (Hülya Sülün)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3653 (Muteber Akbulut) with 3651 (Mutebar A.)
+Çelişki: Reason sütununda Tartışma ve Bilinmiyor
+Merged: 3664 (Seda Ç.) with 3661 (Seda Çelik)
+Çelişki: Reason sütununda Namus/ töre ve Husumet
+Çelişki: Relation with murderer sütununda Kocası ve Akrabası
+Merged: 3669 (Döndü A.) with 3668 (Döndü Akkeçe)
+Çelişki: Reason sütununda Tartışma ve Aldatılma şüphesi
+Çelişki: Relation with murderer sütununda Kocası ve Dini nikahlı kocası
+Çelişki: AgeCategory sütununda nan ve None
+Merged: 3672 (Halidiye El Hamit) with 3670 (Halidiye El Hamid)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3681 (Nevin N.) with 3680 (Nevin Nilitaş)
+Çelişki: Reason sütununda Hasta Olduğu İçin ve Diğer
+Merged: 3685 (Nihal Akar) with 3683 (Nihal A.)
+Çelişki: Reason sütununda Bilinmiyor ve Tartışma
+Merged: 3689 (Sevgi P.) with 3688 (Sevgi Polat)
+Çelişki: Reason sütununda Boşanma Talebi ve Tartışma
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3692 (Ceylan Ortayayla) with 3690 (Ceylan O.)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3725 (Melike Demirok) with 3724 (Melike D.)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3827 (Selda Başaran) with 3826 (Selda B.)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3833 (Fatma Kökoğlu) with 3829 (Fatma K.)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3834 (Gül K.) with 3831 (Gül Karadağ)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3931 (Sümeyya A.) with 3929 (Sümeyye Ateş)
+Çelişki: Reason sütununda Tartışma ve Ayrılma Talebi
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 3980 (Sevim Sökmensuer) with 3978 (Sevim Sökmensürer)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4042 (Nuray Altınay) with 4040 (Nuray Altunay)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4046 (Nefik Ö.) with 4044 (Nefik Öztürk)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4073 (Yurdagül Özkan) with 4072 (Yurdagül Ö)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4098 (Seher Ç.) with 4096 (Seher Çatalca)
+Çelişki: Relation with murderer sütununda Eski Sevgilisi ve Tespit Edilemeyen
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4223 (Necla Demirbaş) with 4222 (Necla Demirtaş)
+Çelişki: Reason sütununda Tespit Edilemeyen ve Tartışma
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4263 (Emel Demirtaş) with 4262 (Emel D.)
+Çelişki: Relation with murderer sütununda Sevgilisi ve Tanıdığı Birisi
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4369 (Zekkiye Hossini) with 4367 (Zekiye Hossini)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4408 (Tuğba D.) with 4405 (Tuğba Dursun)
+Çelişki: Relation with murderer sütununda Eski Sevgilisi ve Tanıdığı Birisi
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4674 (Sinem Sönmez) with 4672 (Sinem Sökmen)
+Çelişki: Reason sütununda Kız kardeşini korurken ve Kız kardeşini korumaya çalışırken
+Çelişki: Relation with murderer sütununda Eniştesi ve Baldızı
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4701 (Ezgi Taşıran) with 4700 (Ezgi Taşkıran)
+Çelişki: Reason sütununda Reddedilme ve Tartışma
+Çelişki: Relation with murderer sütununda Kocası ve Sevgilisi
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4734 (Rabia Yılmaz) with 4731 (Rabia Aydınlı)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 4735 (Nazlı Erva Öztürk) with 4733 (Nazlı Evra Öztürk)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 5047 (Saiba Akdağ) with 5044 (Saiba Akbağ)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 5081 (Semiha K.) with 5080 (Semiha Karaman)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 5112 (Zeliha Yağmur) with 5111 (Zeliha Y.)
+Çelişki: Reason sütununda Aldatma Şüphesi ve Tartışma
+Çelişki: Relation with murderer sütununda Kocası ve Dini Nikahlı Eşi
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 5227 (Damla Dakın) with 5221 (Damla Dakım)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 5236 (Sehliye Özel) with 5235 (Sehliye Ö.)
+Çelişki: Reason sütununda Tartışma, Boşanma Talebi ve Boşanma Talebi, Tartışma
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 5329 (Gözde Karamuş) with 5328 (Gözde Karamus)
+Çelişki: NumericAge sütununda nan ve nan
+Merged: 5458 (Asya Can) with 5457 (Asya C.)
