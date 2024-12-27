@@ -49,10 +49,9 @@ def resolve_last_name(row1, row2):
 def process_age_column_anitsayaci(df):
     """
     Yaş sütununda 'Reşit' ve 'Reşit değil' ifadelerini >18 ve <18 ile değiştirir.
-    Süslü parantez ve özel karakterleri temizler, bozuk karakterleri düzeltir.
+    Tam yaş bilgisi varsa bunu korur.
     """
     if 'Age' in df.columns:
-        # Unicode normalizasyonu ve temizleme
         df['Age'] = (
             df['Age']
             .astype(str)
@@ -70,36 +69,38 @@ def process_age_column_anitsayaci(df):
                 return '<18'
             try:
                 # Eğer sayısal bir değer varsa direkt döndür
-                return float(normalized_value)
+                return int(normalized_value) if normalized_value.isdigit() else float(normalized_value)
             except ValueError:
                 return None  # Tanınmayan değerler NaN olarak işaretlenir
 
         df['Age'] = df['Age'].apply(convert_age)
 
-        # # Benzersiz değerleri kontrol için log
-        # print("Final Age values after processing:", df['Age'].unique())
     return df
 
 def merge_duplicates(df):
     """
     Aynı Name değerine sahip satırları birleştirir.
-    None veya boş değerleri dolu olanlarla doldurur.
+    Yaş bilgisini numerik olanı tercih ederek birleştirir.
     """
     grouped = df.groupby("Name", as_index=False)
 
     def merge_rows(group):
         merged_row = group.iloc[0].copy()
         for column in group.columns:
-            if column != "Name":
-                # Sütunun tamamen boş olup olmadığını kontrol et
-                if group[column].dropna().empty:
-                    continue
-                # Eğer mevcut hücre boşsa, diğer satırdan dolu olanı al
+            if column == "Age":
+                ages = group['Age'].dropna()
+                # Numerik yaş varsa onu seç
+                numeric_ages = ages[ages.apply(lambda x: str(x).isdigit())]
+                if not numeric_ages.empty:
+                    merged_row['Age'] = numeric_ages.min()
+                else:
+                    merged_row['Age'] = ages.iloc[0] if not ages.empty else None
+            elif column != "Name":
+                # Diğer sütunlar için mevcut mantık
                 merged_row[column] = group[column].dropna().iloc[0] if pd.isna(merged_row[column]) else merged_row[column]
         return merged_row
 
-    # include_groups=False eklenerek uyarı düzeltildi
-    grouped = df.groupby("Name", as_index=False)
+    # Yeni Pandas davranışına uygun olarak `include_groups=False` eklendi
     merged_df = grouped.apply(merge_rows, include_groups=False).reset_index(drop=True)
 
     return merged_df
