@@ -213,13 +213,13 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                     else:
                         merged_row[column] = value1 if pd.notna(date1) else value2
                 elif column == "Age":
-                    # Tam yaş bilgisini seç
+                    # Numerik yaş bilgisi varsa öncelikli olarak onu seç
                     if str(value1).isnumeric() and str(value2).isnumeric():
                         merged_row[column] = value1 if int(value1) < int(value2) else value2
                     elif str(value1).isnumeric():
-                        merged_row[column] = value1  # Tam yaş bilgisi varsa onu kullan
+                        merged_row[column] = value1
                     elif str(value2).isnumeric():
-                        merged_row[column] = value2  # Tam yaş bilgisi varsa onu kullan
+                        merged_row[column] = value2
                     else:
                         merged_row[column] = value1  # Varsayılan olarak ilk değeri koru
                 else:
@@ -247,7 +247,6 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         debug_file.write("\n".join(debug_logs))
 
     return merged_df
-
 
 manual_overrides = {
     # Standard mappings (existing)
