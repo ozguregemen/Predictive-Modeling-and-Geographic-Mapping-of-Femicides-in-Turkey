@@ -245,7 +245,6 @@ Merged: 2792 (Halime Sadad) with 2790 (Halime Sadat)
 Merged: 2809 (Şefika S.) with 2808 (Şefika Sever)
 Çelişki: Reason sütununda Aldatma ve Aldatılma şüphesi
 Merged: 2813 (Asiye Kılıçel) with 2812 (Asiye Kılıçer)
-Çelişki: NumericAge sütununda nan ve nan
 Merged: 2854 (Hatice Öztürk) with 2853 (Hatice Ö.)
 Çelişki: Reason sütununda Bilinmiyor ve Tartışma
 Merged: 2870 (İlknur Çelik) with 2865 (İlknur Ç.)
