@@ -997,7 +997,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Keziban Demir'},{'Reşit'},{'Konya'},{'08/07/2022'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'N.Ö.'},{'Reşit'},{'İstanbul'},{'07/07/2022'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Nurten Orak'},{'Reşit'},{'İstanbul'},{'06/07/2022'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Esra Yamak'},{'Reşit'},{'İstanbul'},{'06/07/2022'},{'Tespit Edilemeyen'},{'Kardeşi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Nurgül Gürsoy Dilek'},{'Reşit'},{'Mersin'},{'06/07/2022'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Saliha Birincibubar'},{'Reşit'},{'Edirne'},{'05/07/2022'},{'Tespit Edilemeyen'},{'Oğlu'},{'Yok'},{'Yakılarak'},{'Tutuklu'}
 {'Nuray Orak'},{'Reşit'},{'İstanbul'},{'05/07/2022'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Ateşli Silah'},{'İntihara Teşebbüs'}
@@ -2432,10 +2431,9 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Mesude Haşimi'},{'Reşit'},{'Burdur'},{'09/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilmeyen'},{'Yok'},{'Tespit Edilmeyen'},{'Tespit Edilemeyen'}
 {'Masoudeh Hashemi'},{'Reşit'},{'Burdur'},{'08/02/2019'},{'Reddedilme'},{'Dini Nikahlı Eşi'},{'Yok'},"{'Darp, Kesici Alet'}",{'Tutuklu'}
 {'Saja Jamel Mansur'},{'Reşit'},{'Bursa'},{'07/02/2019'},{'Tartışma'},{'Kocası'},{'Var Uzaklaştırma Kararı'},{'Kesici Alet'},{'Tutuklu'}
-{'Meryem Bal'},{'Reşit'},{'Balıkesir'},{'07/02/2019'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Meryem Bal'},{'23'},{'Balıkesir'},{'06/02/2019'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Esme Aksakal'},{'Reşit'},{'İstanbul'},{'07/02/2019'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Siwar Keblaw'},{'Reşit'},{'Kocaeli'},{'07/02/2019'},{'Namas'},{'Abisi'},{'Yok'},"{'Boğulma, Yüksekten Atma'}",{'Tutuklu'}
-{'Meryem Baskındağlı'},{'Reşit'},{'Balıkesir'},{'06/02/2019'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Aysel Zeren'},{'Reşit'},{'Malatya'},{'06/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Aynur C.'},{'Reşit'},{'Bursa'},{'05/02/2019'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Özden Şahin'},{'Reşit'},{'Gaziantep'},{'04/02/2019'},{'Miras kavgası'},{'Damadı'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
@@ -3074,7 +3072,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Emani Al Rahmun'},{None},{'Sakarya'},{'06/07/2017'},{'İntikam'},{'Tanımadığı Birileri'},{'Yok'},{'Vurucu Alet'},{'Tutuklu'}
 {'El Bouzekkaouı Ghızlame'},{None},{'İstanbul'},{'05/07/2017'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Belirtilmemiş'},{'Aranıyor'}
 {'Hatice Özkara'},{None},{'Manisa'},{'05/07/2017'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Aranıyor'}
-{'Zahra Sinol'},{None},{'Şanlıurfa'},{'04.07.2017'},{'Tespit Edilemeyen'},{'Babası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Zahra Sinol'},{None},{'Şanlıurfa'},{'04/07/2017'},{'Tespit Edilemeyen'},{'Babası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Güzide Y.'},{None},{'Gaziantep'},{'02/07/2017'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Songül Yanil'},{None},{'Hatay'},{'01/07/2017'},{'Ayrılma Talebi'},{'Kocası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Karanfil D.'},{None},{'Elazığ'},{'30/06/2017'},{'Tartışma'},{'Oğlu'},{'Var'},{'Darp'},{'Aranıyor'}
@@ -4736,7 +4734,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Günay Eldemir'},{57},{Ankara},{'01/08/2010'},{'Para'},{'Tanıdığı Birileri'},{'Yok'},{'Kesici Alet'},{None}
 {'Sevda Gül Erkuş'},{22},{Ankara},{'01/08/2010'},{'Annesini Korurken'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
 {'Zahide Polat'},{20},{Şanlıurfa},{'30/07/2010'},{'Boşanma Talebi'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{None}
-{'Sinem Yurdanur'},{18},{Bursa},{'26/07/ 2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Dövülme'},{''}
+{'Sinem Yurdanur'},{18},{Bursa},{'26/07/2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Dövülme'},{''}
 {'Şahide Aykutlu'},{27},{Adana},{'25/07/2010'},{'Tespit Edilemeyen'},{'Tanıdığı Biri'},{'Yok'},{'Ateşli Silah'},{None}
 {'Gülbahar Sağlam'},{20},{Adana},{'25/07/2010'},{'Reddetme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
 {'Simhan Dernek'},{35},{Antalya},{'23/07/2010'},{'Para'},{'Tanıdığı Biri'},{'Yok'},{'Ateşli Silah'},{None}
