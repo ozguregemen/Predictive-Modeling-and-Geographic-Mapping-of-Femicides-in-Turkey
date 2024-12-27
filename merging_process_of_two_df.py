@@ -89,18 +89,15 @@ def merge_duplicates(df):
         for column in group.columns:
             if column == "Age":
                 ages = group['Age'].dropna()
-                # Numerik yaş varsa onu seç
-                numeric_ages = ages[ages.apply(lambda x: str(x).isdigit())]
+                numeric_ages = ages[ages.apply(lambda x: isinstance(x, (int, float)))]
                 if not numeric_ages.empty:
-                    merged_row['Age'] = numeric_ages.min()
+                    merged_row['Age'] = numeric_ages.min()  # Daha küçük olan yaş seçilir
                 else:
                     merged_row['Age'] = ages.iloc[0] if not ages.empty else None
             elif column != "Name":
-                # Diğer sütunlar için mevcut mantık
                 merged_row[column] = group[column].dropna().iloc[0] if pd.isna(merged_row[column]) else merged_row[column]
         return merged_row
 
-    # Yeni Pandas davranışına uygun olarak `include_groups=False` eklendi
     merged_df = grouped.apply(merge_rows, include_groups=False).reset_index(drop=True)
 
     return merged_df
@@ -203,45 +200,47 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                 merged_row[column] = value1
             elif value1 != value2:
                 if column == "Name":
-                    # Daha uzun olan ismi seç
                     merged_row[column] = value1 if len(value1) > len(value2) else value2
                 elif column == "Date":
-                    # Daha erken tarihi seç
                     date1 = pd.to_datetime(value1, format="%d/%m/%Y", errors="coerce")
                     date2 = pd.to_datetime(value2, format="%d/%m/%Y", errors="coerce")
                     if pd.notna(date1) and pd.notna(date2):
                         merged_row[column] = min(date1, date2).strftime("%d/%m/%Y")
                     else:
                         merged_row[column] = value1 if pd.notna(date1) else value2
-                elif column == "Age":
-                    # Yaş birleştirme mantığı
-                    if value1 in [">18", "<18"] and isinstance(value2, (int, float)):
-                        merged_row[column] = value2  # Tam yaş bilgisi öncelikli
-                    elif value2 in [">18", "<18"] and isinstance(value1, (int, float)):
-                        merged_row[column] = value1  # Tam yaş bilgisi öncelikli
-                    elif isinstance(value1, (int, float)) and isinstance(value2, (int, float)):
-                        merged_row[column] = min(value1, value2)  # Daha küçük olanı seç
+                elif column == "City":
+                    # Şehir birleştirme mantığı
+                    if value1 is None or str(value1).lower() in ['none', 'null', '']:
+                        merged_row[column] = value2
+                    elif value2 is None or str(value2).lower() in ['none', 'null', '']:
+                        merged_row[column] = value1
                     else:
+                        logs.append(f"Çelişki: {column} sütununda {value1} ve {value2}")
                         merged_row[column] = value1  # Varsayılan olarak ilk değeri koru
+                elif column == "Age":
+                    if (value1 in [">18", "<18"] and isinstance(value2, (int, float))):
+                        merged_row[column] = value2
+                    elif (value2 in [">18", "<18"] and isinstance(value1, (int, float))):
+                        merged_row[column] = value1
+                    elif isinstance(value1, (int, float)) and isinstance(value2, (int, float)):
+                        merged_row[column] = min(value1, value2)
+                    else:
+                        merged_row[column] = value1
                 else:
                     logs.append(f"Çelişki: {column} sütununda {value1} ve {value2}")
-                    merged_row[column] = value1  # Varsayılan olarak ilk kaydın değeri alınır
+                    merged_row[column] = value1
 
-        # Yeni satırı ekle
         merged_rows.append(merged_row)
         merged_indices.update([record1, record2])
 
         logs.append(f"Merged: {record1} ({df.loc[record1, 'Name']}) with {record2} ({df.loc[record2, 'Name']})")
 
-    # Yeni satırları ekle ve eski satırları çıkar
     merged_df = df.drop(index=list(merged_indices))
     merged_df = pd.concat([merged_df, pd.DataFrame(merged_rows)], ignore_index=True)
 
-    # Tarih sırasına göre düzenle
     merged_df["SortableDate"] = pd.to_datetime(merged_df["Date"], format="%d/%m/%Y", errors="coerce")
     merged_df = merged_df.sort_values(by="SortableDate").drop(columns=["SortableDate"]).reset_index(drop=True)
 
-    # Log dosyasını kaydet
     with open(log_path, "w", encoding="utf-8") as log_file:
         log_file.write("\n".join(logs))
     with open("df_merge_debug_log.txt", "w", encoding="utf-8") as debug_file:
