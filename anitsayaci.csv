@@ -2481,8 +2481,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Menekşe A.'},{'Reşit'},{'Mersin'},{'07/01/2019'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Meşkude Karataş'},{'Reşit'},{'Ordu'},{'06/01/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
 {'H.İ.'},{'Reşit'},{'Manisa'},{'05/01/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
-{'Zeynep Hüsünbeyi'},{'Reşit'},{'Ukrayna'},{'05/01/2019'},{'Tartışma'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
-{'Buket Yıldız'},{'Reşit'},{'Ukrayna'},{'05/01/2019'},{'Reddedilme'},{'Tanıdığı Birisi'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Mevşude Karataş'},{'Reşit'},{'Ordu'},{'05/01/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
 {'Ayşe Yiğit'},{'Reşit'},{'Kayseri'},{'05/01/2019'},{'Tespit Edilemeyen'},{'Oğlu'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Kader Erenuluğ'},{'Reşit'},{'İzmir'},{'04/01/2019'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
