@@ -2893,7 +2893,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'İsmi Bilinmiyor'},{'Reşit'},{'Kilis'},{'08/01/2018'},{'Bilinmiyor'},{'Bilinmiyor'},{'Bilinmiyor'},{'Bilinmiyor'},{'Soruşturma Sürüyor'}
 {'Zeynep Fedakar'},{'Reşit'},{'Bilecik'},{'07/01/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Vurucu Alet'},{'Tutuklu'}
 {'Şükran Orhan'},{'Reşit'},{'Samsun'},{'06/01/2018'},{'Bilinmiyor'},{'Bilinmiyor'},{'Yok'},{'Bilinmiyor'},{'Soruşturma Sürüyor'}
-{'Mediha Akdağ'},{'Reşit'},{'Konya'},{'06/01/2018'},"{'Boşanma Talebi, Kendi hayatına karar vermek istemesiReşit'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Mediha Akdağ'},{'Reşit'},{'Aksaray'},{'06/01/2018'},"{'Boşanma Talebi, Kendi hayatına karar vermek istemesiReşit'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Havva Baştürk'},{'Reşit'},{'Kütahya'},{'05/01/2018'},{'Bilinmiyor'},{'Bilinmiyor'},{'Yok'},{'Bilinmiyor'},{'Soruşturma Sürüyor'}
 {'Ecem Balcı'},{'Reşit Değil'},{'Kocaeli'},{'05/01/2018'},{'Belirtilmemiş'},{'Tanıdığı Birisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Ceyda Aycan'},{'Reşit'},{'Karaman'},{'03/01/2018'},{'Reddedilme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
