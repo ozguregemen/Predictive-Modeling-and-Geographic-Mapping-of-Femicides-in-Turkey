@@ -213,13 +213,19 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                     else:
                         merged_row[column] = value1 if pd.notna(date1) else value2
                 elif column == "Age":
-                    # Numerik yaş bilgisi varsa öncelikli olarak onu seç
-                    if str(value1).isnumeric() and str(value2).isnumeric():
-                        merged_row[column] = value1 if int(value1) < int(value2) else value2
-                    elif str(value1).isnumeric():
-                        merged_row[column] = value1
-                    elif str(value2).isnumeric():
-                        merged_row[column] = value2
+                    # Tam yaş bilgisi varsa öncelikli olarak onu seç
+                    try:
+                        age1 = int(value1) if str(value1).isnumeric() else None
+                        age2 = int(value2) if str(value2).isnumeric() else None
+                    except ValueError:
+                        age1, age2 = None, None
+
+                    if age1 is not None and age2 is not None:
+                        merged_row[column] = age1 if age1 < age2 else age2
+                    elif age1 is not None:
+                        merged_row[column] = age1
+                    elif age2 is not None:
+                        merged_row[column] = age2
                     else:
                         merged_row[column] = value1  # Varsayılan olarak ilk değeri koru
                 else:
