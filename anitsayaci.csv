@@ -3147,10 +3147,8 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Ayşe Çilingir'},{None},{'Trabzon'},{'24/04/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Asılarak'},{'Tespit Edilemeyen'}
 {'Saadet Sezgin'},{None},{'Adana'},{'23/04/2017'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Selime Çakır'},{None},{'Kütahya'},{'23/04/2017'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Gamze Pehlivan'},{None},{'Kıbrıs'},{'21/04/2017'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},"{'Kesici Alet, Yanma'}",{'Tutuklu'}
 {'Nacat Muhammed Ali Omar Krut'},{'Reşit'},{'Ankara'},{'21/04/2017'},"{'Tartışma, Aldatma Şüphesi'}",{'Kocası'},{'Yok'},{'Yakılarak'},{'Tutuklu'}
 {'Nuran Soydinç'},{None},{'Antalya'},{'19/04/2017'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Burcu Okumuş'},{None},{'Kıbrıs'},{'19/04/2017'},{'Ayrılma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'İntihar'}
 {'Pınar T.'},{None},{'İzmir'},{'18/04/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Duygu Kadakal'},{None},{'İstanbul'},{'16/04/2017'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Şennur Cangöz'},{None},{'Manisa'},{'15/04/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Boğularak'},{'Tespit Edilemeyen'}
@@ -3445,7 +3443,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Zekiye Keskin'},{None},{'Samsun'},{'01/05/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Soruşturma Sürüyor'}
 {'Nuborakhon Usmanova'},{None},{'İstanbul'},{'30/04/2016'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Simge A.'},{None},{'İzmir'},{'26/04/2016'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Kaçak'}
-{'Esmira Bairamova'},{None},{'Gürcistan'},{'22/04/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'İrine Karamanyan'},{None},{'Antalya'},{'22/04/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Yağmur Önüt'},{None},{'İstanbul'},{'20/04/2016'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Sultan Zora'},{None},{'Denizli'},{'19/04/2016'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
