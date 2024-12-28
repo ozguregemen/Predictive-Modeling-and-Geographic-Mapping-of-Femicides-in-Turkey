@@ -48,28 +48,28 @@ def resolve_last_name(row1, row2):
 
 def process_age_column_anitsayaci(df):
     """
-    Yaş sütununda >18, <18 gibi ifadeleri normalize eder.
-    Tam sayısal yaş bilgisi varsa önceliklidir.
+    Yaş sütununda 'Reşit' ve 'Reşit değil' ifadelerini >18 ve <18 ile değiştirir.
+    Tam yaş bilgisi varsa bunu korur.
     """
     if 'Age' in df.columns:
         df['Age'] = (
             df['Age']
             .astype(str)
             .apply(lambda x: unicodedata.normalize('NFKC', x))  # Unicode normalizasyonu
-            .str.replace(r"[{}']", '', regex=True)  # Süslü parantezleri ve tırnakları kaldır
+            .str.replace(r"[{}\']", '', regex=True)  # Süslü parantez ve kesme işaretlerini kaldır
             .str.strip()  # Fazladan boşlukları kaldır
         )
 
-        # Temizleme sonrası dönüştürme
+        # Temizleme sonrası eşleştirme
         def convert_age(value):
             normalized_value = value.lower().strip()
-            if normalized_value in ['reşit', '>18']:
+            if normalized_value in ['reşit', 'resit', 'reşi', 'resıt']:
                 return '>18'
-            elif normalized_value in ['reşit değil', '<18']:
+            elif normalized_value in ['reşit değil', 'resit degil', 'reşi değil', 'resıt degil']:
                 return '<18'
             try:
-                # Eğer tam sayısal bir değer varsa direkt döndür
-                return int(normalized_value) if normalized_value.isdigit() else None
+                # Eğer sayısal bir değer varsa direkt döndür
+                return int(normalized_value) if normalized_value.isdigit() else int(normalized_value)
             except ValueError:
                 return None  # Tanınmayan değerler NaN olarak işaretlenir
 
@@ -79,102 +79,88 @@ def process_age_column_anitsayaci(df):
 
 def merge_duplicates(df):
     """
-    Merges duplicate rows based on the 'Name' column, prioritizing precise numeric age values.
+    Aynı Name değerine sahip satırları birleştirir.
+    Yaş bilgisini numerik olanı tercih ederek birleştirir.
     """
     grouped = df.groupby("Name", as_index=False)
 
     def merge_rows(group):
-        merged_row = group.iloc[0].copy()  # Start with the first row as the base
-
-        for idx, row in group.iterrows():
-            for column in group.columns:
-                value1 = merged_row[column]
-                value2 = row[column]
-
-                # If one value is missing, use the other
-                if pd.isna(value1) and not pd.isna(value2):
-                    merged_row[column] = value2
-                elif not pd.isna(value1) and pd.isna(value2):
-                    continue
-                elif value1 != value2:
-                    if column == "Age":
-                        # Prioritize precise numeric ages
-                        value1_str = str(value1) if not pd.isna(value1) else ""
-                        value2_str = str(value2) if not pd.isna(value2) else ""
-
-                        if value1_str.isdigit() and not value2_str.isdigit():
-                            continue
-                        elif not value1_str.isdigit() and value2_str.isdigit():
-                            merged_row[column] = value2
-                        elif value1_str.isdigit() and value2_str.isdigit():
-                            merged_row[column] = max(int(value1), int(value2))  # Keep the greater numeric age
-                        elif value1_str.startswith(">") or value1_str.startswith("<"):
-                            merged_row[column] = value2 if value2_str.isdigit() else value1
-                    else:
-                        # For other columns, prefer the longer or non-empty value
-                        if len(str(value1)) >= len(str(value2)):
-                            merged_row[column] = value1
-                        else:
-                            merged_row[column] = value2
-
+        merged_row = group.iloc[0].copy()
+        for column in group.columns:
+            if column == "Age":
+                ages = group['Age'].dropna()
+                numeric_ages = ages[ages.apply(lambda x: isinstance(x, (int, int)))]
+                if not numeric_ages.empty:
+                    merged_row['Age'] = numeric_ages.min()  # Daha küçük olan yaş seçilir
+                else:
+                    merged_row['Age'] = ages.iloc[0] if not ages.empty else None
+            elif column != "Name":
+                merged_row[column] = group[column].dropna().iloc[0] if pd.isna(merged_row[column]) else merged_row[column]
         return merged_row
 
-    merged_rows = grouped.apply(merge_rows, include_groups=False).reset_index(drop=True)
-    return merged_rows
+    merged_df = grouped.apply(merge_rows, include_groups=False).reset_index(drop=True)
+
+    return merged_df
 
 def should_merge_records(row1, row2, age_tolerance=3, date_tolerance=2):
     """
     İki satırın birleştirilip birleştirilmeyeceğine karar verir.
     """
 
-    # 1. Tarih Kontrolü
-    try:
-        date1 = pd.to_datetime(row1["Date"], format="%d/%m/%Y", errors="coerce")
-        date2 = pd.to_datetime(row2["Date"], format="%d/%m/%Y", errors="coerce")
-        if pd.isnull(date1) or pd.isnull(date2):  # Eksik tarih varsa eşleşme yapılmaz
-            return False
-        if abs((date1 - date2).days) > date_tolerance:  # Tarihler tolerans dışındaysa birleştirme yapılmaz
-            return False
-    except Exception:
-        return False
-
-    # 2. İsim Kontrolü
+    # İsim ve soyisim ayrıştırma
     name1_first, name1_last = extract_name_parts(row1["Name"])
     name2_first, name2_last = extract_name_parts(row2["Name"])
 
+    # İsim benzerliği kontrolü
     first_name_similarity = string_similarity(name1_first, name2_first)
     surname_similarity = string_similarity(name1_last, name2_last)
 
+    # Dinamik eşik kontrolü
     dynamic_threshold = 0.7 + (0.2 * surname_similarity)
     if first_name_similarity < dynamic_threshold:
         return False
 
-    # 3. Şehir Kontrolü (şehir bilgisi eksikse atlanır)
-    city1 = normalize_city_name(row1["City"]) if row1["City"] else None
-    city2 = normalize_city_name(row2["City"]) if row2["City"] else None
-    if city1 and city2 and city1 != city2:
-        pass  # Şehirler farklı olsa da eşleşme devam eder
-
-    # 4. Yaş Kontrolü
-    try:
-        age1 = row1["Age"]
-        age2 = row2["Age"]
-        if age1 is not None and age2 is not None:
-            if str(age1).isdigit() and str(age2).isdigit():
-                if abs(int(age1) - int(age2)) > age_tolerance:
-                    return False  # Net yaşlar arasında büyük fark varsa birleştirme yapılmaz
-            elif str(age1).isdigit():
-                return True  # Net yaş bilgisi olan satır tercih edilir
-            elif str(age2).isdigit():
-                return True  # Net yaş bilgisi olan satır tercih edilir
-            elif (">" in str(age1) or "<" in str(age1)) and (">" in str(age2) or "<" in str(age2)):
-                # Yaş aralıkları birleştirilebilir, ek karşılaştırma yapılabilir
-                if (">18" in str(age1) and "<18" in str(age2)) or ("<18" in str(age1) and ">18" in str(age2)):
-                    return False  # Çelişkili yaş aralıkları
-    except (ValueError, TypeError):
+    # Kardeş veya farklı bireylerin ayrımı
+    if surname_similarity >= 0.8 and first_name_similarity < 0.5:
         return False
 
-    # Eğer tüm kriterler uyuyorsa eşleşme yapılabilir
+    # İsim ve soyisim tamamen aynıysa diğer kriterlere geçilir
+    if name1_first == name2_first and name1_last == name2_last:
+        pass  # Diğer kriterler değerlendirilir
+
+    # Tarih kontrolü (±2 gün tolerans, DD/MM/YYYY formatı için)
+    try:
+        date1 = pd.to_datetime(row1["Date"], format="%d/%m/%Y", errors="coerce")
+        date2 = pd.to_datetime(row2["Date"], format="%d/%m/%Y", errors="coerce")
+        if pd.isnull(date1) or pd.isnull(date2):
+            return False  # Eksik tarih varsa eşleşme yok
+        date_diff = abs((date1 - date2).days)
+        if date_diff > date_tolerance:  # ±2 gün tolerans
+            return False
+    except Exception:
+        return False
+
+    # Şehir kontrolü
+    try:
+        city1 = normalize_city_name(row1["City"]) if row1["City"] else None
+        city2 = normalize_city_name(row2["City"]) if row2["City"] else None
+        if city1 and city2:
+            if city1 != city2:
+                return False
+    except Exception:
+        pass
+
+    # Yaş kontrolü
+    try:
+        age1 = int(row1["Age"]) if row1["Age"] is not None else None
+        age2 = int(row2["Age"]) if row2["Age"] is not None else None
+        if age1 is not None and age2 is not None:
+            if abs(age1 - age2) > age_tolerance:
+                return False
+    except (ValueError, TypeError):
+        pass
+
+    # Eğer her şey uyumluysa eşleşme yapılabilir
     return True
 
 def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_merge_log.txt"):
@@ -197,7 +183,10 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
 
         debug_logs.append(f"Processing pair: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
 
-        # İki satırı birleştir
+        if not should_merge_records(df.loc[record1], df.loc[record2]):
+            debug_logs.append(f"Records not merged: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+            continue
+
         merged_row = df.loc[record1].copy()
         for column in df.columns:
             value1 = df.loc[record1, column]
@@ -206,49 +195,47 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
             if pd.isna(value1) and not pd.isna(value2):
                 merged_row[column] = value2
             elif not pd.isna(value1) and pd.isna(value2):
-                continue
+                merged_row[column] = value1
             elif value1 != value2:
                 if column == "Name":
-                    # Daha uzun isim veya soyisim seçilir
-                    merged_row[column] = value1 if len(str(value1)) > len(str(value2)) else value2
+                    # Daha uzun olan ismi tercih et
+                    merged_row[column] = value1 if len(value1) > len(value2) else value2
                 elif column == "Date":
                     # Tarihler arasında toleranslı karşılaştırma
                     date1 = pd.to_datetime(value1, format="%d/%m/%Y", errors="coerce")
                     date2 = pd.to_datetime(value2, format="%d/%m/%Y", errors="coerce")
-                    merged_row[column] = min(date1, date2).strftime("%d/%m/%Y") if pd.notna(date1) and pd.notna(date2) else value1
-                elif column == "City":
-                    # Şehir bilgisi eksikse dolu olan tercih edilir
-                    if value1 in ["Unknown", None, ""]:
-                        merged_row[column] = value2
-                    elif value2 in ["Unknown", None, ""]:
-                        continue
-                elif column == "Age":
-                    # Net sayısal yaş öncelikli
-                    value1_str = str(value1) if not pd.isna(value1) else ""
-                    value2_str = str(value2) if not pd.isna(value2) else ""
-
-                    if value1_str.isdigit() and not value2_str.isdigit():
-                        continue
-                    elif not value1_str.isdigit() and value2_str.isdigit():
-                        merged_row[column] = value2
-                    elif value1_str.isdigit() and value2_str.isdigit():
-                        merged_row[column] = max(int(value1), int(value2))  # Daha büyük net yaş alınır
-                    elif value1_str.startswith(">") or value1_str.startswith("<"):
-                        merged_row[column] = value2 if value2_str.isdigit() else value1
-
-                else:
-                    # Daha uzun veya açıklayıcı metni tercih et
-                    if len(str(value1)) >= len(str(value2)):
-                        merged_row[column] = value1
+                    if pd.notna(date1) and pd.notna(date2):
+                        merged_row[column] = min(date1, date2).strftime("%d/%m/%Y")
                     else:
+                        merged_row[column] = value1 if pd.notna(date1) else value2
+                elif column == "Age":
+                    # Tam yaş bilgisi öncelikli olmalı
+                    if isinstance(value2, (int, int)) and not isinstance(value1, (int, int)):
                         merged_row[column] = value2
+                    elif isinstance(value1, (int, int)) and not isinstance(value2, (int, int)):
+                        merged_row[column] = value1
+                    elif isinstance(value1, (int, int)) and isinstance(value2, (int, int)):
+                        merged_row[column] = min(value1, value2)
+                    else:
+                        merged_row[column] = value1
+                elif column == "City":
+                    # Şehir birleştirme ve normalizasyon
+                    if value1 in ["Unknown", "null", "", "None", "'None'"]:
+                        merged_row[column] = value2
+                    elif value2 in ["Unknown", "null", "", "None", "'None'"]:
+                        merged_row[column] = value1
+                    elif value1 != value2:
+                        logs.append(f"City conflict: {value1} vs {value2}. Keeping {value1}")
+                        merged_row[column] = value1
+                else:
+                    logs.append(f"Conflict in {column}: {value1} vs {value2}. Keeping {value1}")
+                    merged_row[column] = value1
 
         merged_rows.append(merged_row)
         merged_indices.update([record1, record2])
 
         logs.append(f"Merged: {record1} ({df.loc[record1, 'Name']}) with {record2} ({df.loc[record2, 'Name']})")
 
-    # Birleştirilen kayıtları veri çerçevesinden çıkar ve birleştirilen satırları ekle
     merged_df = df.drop(index=list(merged_indices))
     merged_df = pd.concat([merged_df, pd.DataFrame(merged_rows)], ignore_index=True)
 
@@ -263,6 +250,7 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         debug_file.write("\n".join(debug_logs))
 
     return merged_df
+
 
 manual_overrides = {
     # Standard mappings (existing)
@@ -488,9 +476,6 @@ merged_df['Reason'] = merged_df['Reason'].apply(lambda x: "null" if x in anlamsi
 # Relation with murderer sütununda anlamlı olmayan verileri temizleme
 merged_df['Relation with murderer'] = merged_df['Relation with murderer'].apply(lambda x: "null" if x in anlamsiz_veriler else x)
 
-# Age sütununu tam sayıya dönüştür
-merged_df['Age'] = merged_df['Age'].apply(
-    lambda x: int(float(x)) if pd.notnull(x) and str(x).replace('.', '', 1).isdigit() else x)
 # Düzenlenmiş dosyayı kaydet
 output_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femicide_df.csv"
 merged_df.to_csv(output_path, index=False, encoding='utf-8-sig')
