@@ -476,6 +476,9 @@ merged_df['Reason'] = merged_df['Reason'].apply(lambda x: "null" if x in anlamsi
 # Relation with murderer sütununda anlamlı olmayan verileri temizleme
 merged_df['Relation with murderer'] = merged_df['Relation with murderer'].apply(lambda x: "null" if x in anlamsiz_veriler else x)
 
+# Age sütununu tam sayıya dönüştür
+merged_df['Age'] = merged_df['Age'].apply(
+    lambda x: int(float(x)) if pd.notnull(x) and str(x).replace('.', '', 1).isdigit() else x)
 # Düzenlenmiş dosyayı kaydet
 output_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femicide_df.csv"
 merged_df.to_csv(output_path, index=False, encoding='utf-8-sig')
