@@ -2896,8 +2896,8 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Ecem Balcı'},{'Reşit Değil'},{'Kocaeli'},{'05/01/2018'},{'Belirtilmemiş'},{'Tanıdığı Birisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Ceyda Aycan'},{'Reşit'},{'Karaman'},{'03/01/2018'},{'Reddedilme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Ceyda Aycan'},{'Reşit'},{'Karaman'},{'03/01/2018'},{'Reddedilme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
-{'Elif Mina'},{'Reşit Değil'},{'İstanbul'},{'02/01/2018'},{'Annesinin Boşanma Talebi'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Miray Hira'},{'Reşit Değil'},{'İstanbul'},{'02/01/2018'},{'Annesinin Boşanma Talebi'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Elif Mina Yardım'},{'Reşit Değil'},{'İstanbul'},{'02/01/2018'},{'Annesinin Boşanma Talebi'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Miray Hira Yardım'},{'Reşit Değil'},{'İstanbul'},{'02/01/2018'},{'Annesinin Boşanma Talebi'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Ayten Keklik'},{'Reşit Değil'},{'Burdur'},{'31/12/2017'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},"{'Kesici Alet, Boğma'}",{'Tutuklu'}
 {'Hatice Yılmaz'},{None},{'Çorum'},{'29/12/2017'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Gamze İlhan'},{None},{'Adana'},{'26/12/2017'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{'Aranıyor'}
