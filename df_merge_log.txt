@@ -1,58 +1,80 @@
+Conflict in Age: 40 vs 41. Keeping 40
 Conflict in Reason: Seri Cinayet vs Tespit Edilemeyen. Keeping Seri Cinayet
 Conflict in Relation with murderer: Seri Katil - 3 Kadın ölümü vs Bilinmiyor. Keeping Seri Katil - 3 Kadın ölümü
 Conflict in NumericAge: 40.0 vs 41.0. Keeping 40.0
 Merged: 185 (Mine Elagöz) with 184 (Mine Alagöz)
+Conflict in Age: 44 vs 44.0. Keeping 44
 Conflict in Reason: Kriz ve İşsizlik vs Bilinmiyor. Keeping Kriz ve İşsizlik
 Merged: 218 (Atike Cağnan Özçağatay) with 217 (Atike Canan Özçağatay)
+Conflict in Age: 15 vs 17.0. Keeping 15
 Conflict in Reason: Cinnet vs Bilinmiyor. Keeping Cinnet
 Conflict in NumericAge: 15.0 vs 17.0. Keeping 15.0
 Merged: 237 (Ceyda Şeker) with 236 (Ceyda Şekerci)
+Conflict in Age: 43.0 vs 43. Keeping 43.0
 Conflict in Reason: Diğer vs Polis Çağırma. Keeping Diğer
 Conflict in Relation with murderer: Akrabası vs Eski Damadı. Keeping Akrabası
 Merged: 238 (Gülten Sansür) with 233 (Gülten Sansur)
+Conflict in Age: 37 vs 37.0. Keeping 37
 Conflict in Reason: Cinnet vs Bilinmiyor. Keeping Cinnet
 Merged: 240 (Hatice Şeker) with 239 (Hatice Şekerci)
+Conflict in Age: 24.0 vs 24. Keeping 24.0
 Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Kriz ve İşsizlik. Keeping Kadının ayrılma/ boşanma isteği
 Merged: 328 (Derya Fakir) with 327 (Derya F.)
+Conflict in Age: 53 vs 57.0. Keeping 53
 Conflict in Reason: Kredi Kartı Borcu vs Maddi kaynaklı. Keeping Kredi Kartı Borcu
 Conflict in NumericAge: 53.0 vs 57.0. Keeping 53.0
 Merged: 332 (Gülser Ergün) with 329 (Gülfer E.)
+Conflict in Age: 34 vs 40.0. Keeping 34
 Conflict in Reason: Kredi Kartı Borcu vs Maddi kaynaklı. Keeping Kredi Kartı Borcu
 Conflict in NumericAge: 34.0 vs 40.0. Keeping 34.0
 Merged: 333 (Özlem Ergün) with 331 (Özlem E.)
+Conflict in Age: 28.0 vs 28. Keeping 28.0
 Conflict in Reason: Bilinmiyor vs Boşanma. Keeping Bilinmiyor
 Conflict in Relation with murderer: Eski kocası vs Eski eşi. Keeping Eski kocası
 Merged: 418 (Birgül Örmeci) with 417 (Birgül Ö.)
+Conflict in Age: 40 vs 40.0. Keeping 40
 Conflict in Reason: Para vs Hırsızlık. Keeping Para
 Conflict in Relation with murderer: Akraba vs Akrabası. Keeping Akraba
 Merged: 436 (Gülhanım Gülep) with 435 (Gülhanım Gület)
+Conflict in Age: 36 vs 36.0. Keeping 36
 Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
 Merged: 447 (Tülay C.) with 446 (Tülay Coşar)
+Conflict in Age: 32.0 vs 32. Keeping 32.0
 Conflict in Reason: Erkeğin barışma isteğinin reddedilmesi vs Reddetme. Keeping Erkeğin barışma isteğinin reddedilmesi
 Conflict in Relation with murderer: Eski kocası vs Eski Kocası. Keeping Eski kocası
 Merged: 467 (Betül Zınk) with 466 (Betül Zıng)
+Conflict in Age: 26.0 vs 26. Keeping 26.0
 Conflict in Reason: Gündelik hayata dair vs Töre Cinayeti. Keeping Gündelik hayata dair
 Conflict in Relation with murderer: Erkek kardeşi vs Abisi. Keeping Erkek kardeşi
 Merged: 476 (Soney Öğmen) with 475 (Soney Vural)
+Conflict in Age: 34.0 vs 34. Keeping 34.0
 Conflict in Reason: Diğer vs Tespit Edilemeyen. Keeping Diğer
 Conflict in Relation with murderer: Eski erkek arkadaşı vs Sevgilisi. Keeping Eski erkek arkadaşı
 Merged: 514 (Telli Divanoğlu) with 512 (Telli Duvakoğlu)
+Conflict in Age: 26 vs 26.0. Keeping 26
 Conflict in Reason: Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle vs Maddi kaynaklı. Keeping Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle
 Merged: 544 (Sevgi S.) with 543 (Sevgi Sağlam)
+Conflict in Age: 23.0 vs 23. Keeping 23.0
 Conflict in Reason: Aldatılma şüphesi vs Kıskançlık. Keeping Aldatılma şüphesi
 Merged: 559 (Gamze Gezeroğlu) with 556 (Gamze Gezeroğlı)
+Conflict in Age: 24.0 vs 24. Keeping 24.0
 Conflict in Reason: Bilinmiyor vs Kocası. Keeping Bilinmiyor
 Merged: 566 (Gülnara Unayık) with 565 (Gülnara U.)
+Conflict in Age: 45.0 vs 45. Keeping 45.0
 Conflict in Reason: Maddi kaynaklı vs Tespit Edilemeyen. Keeping Maddi kaynaklı
 Merged: 631 (Ayten Demirörs) with 630 (Ayten D.)
+Conflict in Age: 32 vs 32.0. Keeping 32
 Conflict in Reason: Kriz ve İşsizlik vs Kadının ayrılma/ boşanma isteği. Keeping Kriz ve İşsizlik
 Merged: 667 (Züleyha B.) with 666 (Züleyha Bildiş)
+Conflict in Age: 47.0 vs 51. Keeping 47.0
 Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Ayrılık. Keeping Kadının ayrılma/ boşanma isteği
 Conflict in NumericAge: 47.0 vs 51.0. Keeping 47.0
 Merged: 689 (Hayriye Yakıcı) with 688 (Hayriye Y.)
+Conflict in Age: 25.0 vs 25. Keeping 25.0
 Conflict in Reason: Namus/ töre vs Namus. Keeping Namus/ töre
 Conflict in Relation with murderer: Erkek kardeşi vs Abisi. Keeping Erkek kardeşi
 Merged: 1875 (Derya Erdoğan) with 1874 (Derya E.)
+Conflict in Age: 47 vs 48.0. Keeping 47
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Conflict in NumericAge: 47.0 vs 48.0. Keeping 47.0
 Merged: 1913 (Nurcan G.) with 1912 (Nurcan Gülten)
@@ -60,9 +82,11 @@ Conflict in Reason: Diğer vs Nefret Cinayeti. Keeping Diğer
 Conflict in Relation with murderer: Saldırgan vs Tanıdığı Birisi. Keeping Saldırgan
 Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 1940 (Nilay Özden) with 1939 (Nilay)
+Conflict in Age: 41.0 vs 41. Keeping 41.0
 Conflict in Reason: Maddi kaynaklı vs Tespit Edilemeyen. Keeping Maddi kaynaklı
 Conflict in Relation with murderer: Erkek arkadaşı vs Tespit Edilemeyen. Keeping Erkek arkadaşı
 Merged: 1945 (Mükerrem Altındağ) with 1944 (Mükerrem Alemdağ)
+Conflict in Age: 23 vs 23.0. Keeping 23
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Conflict in Relation with murderer: Nişanlısı vs Erkek arkadaşı. Keeping Nişanlısı
 Merged: 1963 (Neslihan T.) with 1961 (Neslihan Tarlacı)
@@ -81,6 +105,7 @@ Merged: 2030 (Hamiyet Uğur) with 2029 (Hamiyet U.)
 Conflict in Reason: Dolaylı vs Kızını Korurken. Keeping Dolaylı
 Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2045 (Emine Baştan) with 2044 (Emine Başdan/Baştan)
+Conflict in Age: nan vs nan. Keeping nan
 Conflict in NumericAge: nan vs nan. Keeping nan
 Conflict in AgeCategory: nan vs nan. Keeping nan
 Merged: 2077 (Aynur Kanbur) with 2075 (Aynur Kambur)
@@ -161,9 +186,11 @@ Conflict in Reason: Aldatılma şüphesi vs Kıskançlık. Keeping Aldatılma ş
 Conflict in Relation with murderer: Erkek arkadaşı vs Tanıdığı Birisi. Keeping Erkek arkadaşı
 Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2447 (Gamze Kızılateş) with 2446 (Gamze K.)
+Conflict in Age: nan vs nan. Keeping nan
 Conflict in NumericAge: nan vs nan. Keeping nan
 Conflict in AgeCategory: nan vs nan. Keeping nan
 Merged: 2450 (Hatice K.) with 2444 (Hatice Kemal)
+Conflict in Age: 22.0 vs 35.0. Keeping 22.0
 Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
 Conflict in NumericAge: 22.0 vs 35.0. Keeping 22.0
 Merged: 2466 (Pınar Çiçek) with 2464 (Pınar Ç.)
@@ -218,6 +245,7 @@ Merged: 2686 (Hilal B.) with 2685 (Hilal Baş)
 Conflict in Reason: Boşanma Talebi vs Kadının ayrılma/ boşanma isteği. Keeping Boşanma Talebi
 Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2702 (Şenay A.) with 2701 (Şenay Akdoğan)
+Conflict in Age: 32.0 vs >18. Keeping 32.0
 Conflict in Reason: Tartışma vs Boşanma Talebi. Keeping Tartışma
 Merged: 2712 (Selda Çelik) with 2711 (Selda Karaçelik)
 Conflict in Reason: Diğer vs Tartışma, Ayrılma Talebi. Keeping Diğer
@@ -227,6 +255,7 @@ Merged: 2720 (Dilek İnce) with 2719 (Dilek İ.)
 Conflict in Relation with murderer: Kocası vs Eski Kocası. Keeping Kocası
 Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2732 (Gülay Gökdemir) with 2730 (Gülay G.)
+Conflict in Age: 11.0 vs <18. Keeping 11.0
 Merged: 2733 (Betül Kaçar) with 2727 (Betül K.)
 Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Tartışma. Keeping Kadının ayrılma/ boşanma isteği
 Conflict in AgeCategory: None vs nan. Keeping None
@@ -234,154 +263,222 @@ Merged: 2738 (Ayşe Zengin) with 2736 (Ayşe Z.)
 Conflict in Reason: Aldatılma şüphesi vs Tartışma, Aldatma Şüphesi. Keeping Aldatılma şüphesi
 Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2767 (Rojbin İ.) with 2766 (Rojbin İlhan)
+Conflict in Age: >18 vs 79.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 2781 (Zeynep Fedakar) with 2780 (Zeynep Fedekar)
+Conflict in Age: >18 vs 38.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 2786 (Halime Sadad) with 2785 (Halime Sadat)
+Conflict in Age: >18 vs 74.0. Keeping >18
 Conflict in Reason: Tecavüz vs Cinsel saldırı. Keeping Tecavüz
 Conflict in Relation with murderer: Tanıdığı Birisi vs Saldırgan. Keeping Tanıdığı Birisi
 Merged: 2804 (Şefika S.) with 2802 (Şefika Sever)
+Conflict in Age: >18 vs 31.0. Keeping >18
 Conflict in Reason: Aldatma vs Aldatılma şüphesi. Keeping Aldatma
 Merged: 2808 (Asiye Kılıçel) with 2807 (Asiye Kılıçer)
+Conflict in Age: >18 vs 23. Keeping >18
 Merged: 2849 (Hatice Ö.) with 2848 (Hatice Öztürk)
+Conflict in Age: 23.0 vs >18. Keeping 23.0
 Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 2863 (İlknur Çelik) with 2860 (İlknur Ç.)
+Conflict in Age: 28.0 vs >18. Keeping 28.0
 Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
 Conflict in Relation with murderer: Sevgilisi vs Tespit Edilemeyen. Keeping Sevgilisi
 Merged: 2868 (Müzeyyen Laçin) with 2867 (Müzeyyen Yalçın)
+Conflict in Age: 26.0 vs >18. Keeping 26.0
 Conflict in Reason: Cinsel saldırı vs Tecavüz. Keeping Cinsel saldırı
 Conflict in Relation with murderer: Saldırgan vs Tanımadığı\xa0Birisi. Keeping Saldırgan
 Merged: 2874 (Yrskul Zheenbek Kyzy) with 2872 (Yryskul Zheenbek Kyzy)
 Conflict in Reason: Boşanma Talebi vs Reddedilme. Keeping Boşanma Talebi
 Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 2883 (Sibel Y.) with 2882 (Sibel Yıkılmaz)
+Conflict in Age: >18 vs 33.0. Keeping >18
 Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
 Merged: 2897 (Türkay İseyeva) with 2895 (Türkay İsayova)
+Conflict in Age: 31.0 vs >18. Keeping 31.0
 Merged: 2908 (Zübeyde Kamay) with 2906 (Zübeyde K.)
+Conflict in Age: >18 vs 34.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 2919 (Çiğdem Alpaslan) with 2917 (Çiğdem Alparslan)
+Conflict in Age: >18 vs 38.0. Keeping >18
 Conflict in Reason: Boşanma Talebi vs Kadının ayrılma/ boşanma isteği. Keeping Boşanma Talebi
 Merged: 2921 (Satı F.) with 2920 (Satı Fındık)
+Conflict in Age: 52.0 vs >18. Keeping 52.0
 Conflict in Reason: Dolaylı vs Kızını Korurken. Keeping Dolaylı
 Conflict in Relation with murderer: Tanıdığı bir erkek vs Kızının Eski Sevgilisi. Keeping Tanıdığı bir erkek
 Merged: 2953 (Fadime Yün) with 2952 (Fadime Y.)
+Conflict in Age: 37.0 vs >18. Keeping 37.0
 Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 2995 (Zemzem Selver) with 2993 (Zemzem Server)
+Conflict in Age: >18 vs 27.0. Keeping >18
 Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
 Conflict in Relation with murderer: Kocasi vs Kocası. Keeping Kocasi
 Merged: 3007 (Süreyya C.) with 3006 (Süreyya Can)
+Conflict in Age: 31.0 vs >18. Keeping 31.0
 Conflict in Reason: Aldatılma şüphesi vs Kıskançlık. Keeping Aldatılma şüphesi
 Conflict in Relation with murderer: Dini nikahlı kocası vs Kocası. Keeping Dini nikahlı kocası
 Merged: 3013 (Güneş Karaçuban) with 3012 (Güneş Karabuçan)
+Conflict in Age: 52.0 vs >18. Keeping 52.0
 Conflict in Reason: Gündelik hayata dair vs Reddedilme. Keeping Gündelik hayata dair
 Conflict in Relation with murderer: Erkek arkadaşı vs Sevgilisi. Keeping Erkek arkadaşı
 Merged: 3053 (Nazıra Babajonava) with 3052 (Nazıra Babajanova)
+Conflict in Age: 58.0 vs >18. Keeping 58.0
 Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Conflict in Relation with murderer: Erkek arkadaşı vs Kocası. Keeping Erkek arkadaşı
 Merged: 3076 (Jale Çağlar) with 3075 (Jale Ç.)
+Conflict in Age: >18 vs 76.0. Keeping >18
 Conflict in Reason: Kıskançlık vs Aldatılma şüphesi. Keeping Kıskançlık
 Merged: 3093 (Esma A.) with 3091 (Esma Aksakal)
+Conflict in Age: >18 vs 33.0. Keeping >18
 Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
 Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
 Merged: 3111 (Khomedova Mekhrİbonİ) with 3110 (Khomedova Mekhriboni)
+Conflict in Age: 28.0 vs >18. Keeping 28.0
 Conflict in Reason: Bilinmiyor vs Tartşma. Keeping Bilinmiyor
 Merged: 3120 (Özlem Uçar) with 3118 (Özlem U.)
+Conflict in Age: >18 vs 33.0. Keeping >18
 Conflict in Reason: Boşanma Talebi vs Kadının ayrılma/ boşanma isteği. Keeping Boşanma Talebi
 Merged: 3125 (Şeyda A.) with 3124 (Şeyda Ayyıldız)
+Conflict in Age: 19.0 vs >18. Keeping 19.0
 Conflict in Reason: Bilinmiyor vs Boşanma Talebi. Keeping Bilinmiyor
 Merged: 3175 (Rojin Yetiş) with 3174 (Rojbin Yetiş)
+Conflict in Age: 25.0 vs >18. Keeping 25.0
 Conflict in Reason: Bilinmiyor vs Boşanma Talebi. Keeping Bilinmiyor
 Merged: 3177 (Emine Topluca) with 3176 (Emine T.)
+Conflict in Age: >18 vs 55.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3183 (Hürü E.) with 3179 (Hürü Ergi)
+Conflict in Age: >18 vs 30.0. Keeping >18
 Conflict in Relation with murderer: Sevgilsi vs Erkek arkadaşı. Keeping Sevgilsi
 Merged: 3192 (Gülseren K.) with 3190 (Gülseren Kartalci)
+Conflict in Age: 20.0 vs >18. Keeping 20.0
 Conflict in Reason: Aldatılma şüphesi vs Tartışma. Keeping Aldatılma şüphesi
 Merged: 3199 (Esme El Hüseyin) with 3198 (Esme El H.)
+Conflict in Age: >18 vs 26.0. Keeping >18
 Conflict in Reason: Tespit Edilemeyen vs Kadının ayrılma/ boşanma isteği. Keeping Tespit Edilemeyen
 Merged: 3209 (Rojda Bulga) with 3208 (Rojda Bulgan)
+Conflict in Age: 58.0 vs >18. Keeping 58.0
 Conflict in Reason: Tespit Edilemeyen vs Tartışma. Keeping Tespit Edilemeyen
 Merged: 3210 (Sadiye Andiç) with 3206 (Sadiye Andış)
+Conflict in Age: 29.0 vs >18. Keeping 29.0
 Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Conflict in Relation with murderer: Akrabası vs Kayınpederi. Keeping Akrabası
 Merged: 3211 (Meral Uzda) with 3203 (Meral U.)
+Conflict in Age: 58.0 vs >18. Keeping 58.0
 Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Reddedilme. Keeping Kadının ayrılma/ boşanma isteği
 Conflict in Relation with murderer: Dini nikahlı kocası vs Sevgilisi. Keeping Dini nikahlı kocası
 Merged: 3219 (Sevgi Völler) with 3217 (Sevgi V.)
+Conflict in Age: >18 vs 38.0. Keeping >18
 Conflict in Reason: Tespit Edilemeyen vs Tartışma. Keeping Tespit Edilemeyen
 Merged: 3223 (Sevda Ç.) with 3221 (Sevda Çopur)
+Conflict in Age: 55.0 vs >18. Keeping 55.0
 Conflict in Reason: Gündelik hayata dair vs Tartışma. Keeping Gündelik hayata dair
 Merged: 3242 (Menekşe Ay) with 3241 (Menekşe A.)
+Conflict in Age: >18 vs 30.0. Keeping >18
 Conflict in Reason: Reddedilme vs Bilinmiyor. Keeping Reddedilme
 Merged: 3248 (Sibel G.) with 3246 (Sibel Gülbaba)
+Conflict in Age: 46.0 vs >18. Keeping 46.0
 Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Boşanma Talebi. Keeping Kadının ayrılma/ boşanma isteği
 Merged: 3284 (Aynur Canıtez) with 3280 (Aynur C.)
+Conflict in Age: 48.0 vs >18. Keeping 48.0
 Conflict in Reason: Bilinmiyor vs Boşanma Talebi. Keeping Bilinmiyor
 Merged: 3319 (Leyla Etiz) with 3318 (Leyli E.)
+Conflict in Age: >18 vs 41.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3329 (Saadet Kocaoğlan) with 3328 (Saadet K.)
+Conflict in Age: >18 vs 45.0. Keeping >18
 Conflict in Reason: Tartışma vs Maddi kaynaklı. Keeping Tartışma
 Merged: 3334 (Zeynep Ö.) with 3333 (Zeynep Öztürk)
+Conflict in Age: >18 vs 28.0. Keeping >18
 Merged: 3336 (Seher P.) with 3335 (Seher Polat)
+Conflict in Age: 38.0 vs >18. Keeping 38.0
 Conflict in Reason: Kıskançlık vs Tespit Edilemeyen. Keeping Kıskançlık
 Merged: 3351 (Eda Kaymaklı) with 3346 (Eda K.)
+Conflict in Age: 48.0 vs >18. Keeping 48.0
 Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 3383 (Ayşe Zeynep Paşaoğlu) with 3380 (Ayşe Zeynep P.)
+Conflict in Age: 24.0 vs >18. Keeping 24.0
 Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
 Merged: 3388 (Songül Dinler) with 3387 (Songül D.)
+Conflict in Age: 32.0 vs >18. Keeping 32.0
 Conflict in Reason: Gündelik hayata dair vs Kıskançlık. Keeping Gündelik hayata dair
 Merged: 3395 (Özgü Oturak) with 3394 (Özgü O.)
+Conflict in Age: >18 vs 45.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3399 (Nergis Y.) with 3398 (Nergis Yavaş)
+Conflict in Age: >18 vs 49.0. Keeping >18
 Conflict in Reason: Tartışma vs Maddi kaynaklı. Keeping Tartışma
 Merged: 3403 (Sultan S.) with 3396 (Sultan Satılmış)
+Conflict in Age: 43.0 vs >18. Keeping 43.0
 Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Boşanma Talebi, Tartışma. Keeping Kadının ayrılma/ boşanma isteği
 Merged: 3404 (Müzeyyen Boylu İssi) with 3401 (Müzeyyen Boylu Issı)
+Conflict in Age: >18 vs 58.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3408 (Fındık Ş.) with 3407 (Fındık Şahin)
+Conflict in Age: 34.0 vs >18. Keeping 34.0
 Merged: 3424 (Sarantuya Tsendsuren) with 3423 (Sarantunya Tsendsuren)
+Conflict in Age: 29.0 vs >18. Keeping 29.0
 Conflict in Reason: Aldatılma şüphesi vs Tartışma. Keeping Aldatılma şüphesi
 Conflict in Relation with murderer: Dini nikahlı kocası vs Kocası. Keeping Dini nikahlı kocası
 Merged: 3434 (Elif Özde Uzun) with 3433 (Elif Özden Uzun)
+Conflict in Age: 29.0 vs >18. Keeping 29.0
 Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
 Conflict in Relation with murderer: Erkek arkadaşı vs Sevgilisi. Keeping Erkek arkadaşı
 Merged: 3443 (Firdevs Sarıoğlu) with 3439 (Firdevs S.)
+Conflict in Age: >18 vs 40.0. Keeping >18
 Conflict in Reason: Kıskançlık vs Dolaylı. Keeping Kıskançlık
 Conflict in Relation with murderer: Kız kardeşinin eski kocası vs Akrabası. Keeping Kız kardeşinin eski kocası
 Merged: 3455 (Fatma Akdağ) with 3449 (Fatma Akta)
+Conflict in Age: >18 vs 49.0. Keeping >18
 Conflict in Reason: Tartışma vs Gündelik hayata dair. Keeping Tartışma
 Merged: 3472 (Filiz K.) with 3471 (Filiz Kurtuluş)
+Conflict in Age: >18 vs 36.0. Keeping >18
 Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
 Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
 Merged: 3524 (Emrah Konal) with 3523 (Emrah K.)
+Conflict in Age: 35.0 vs >18. Keeping 35.0
 Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
 Merged: 3535 (Emine Nuyan) with 3531 (Emine N.)
+Conflict in Age: >18 vs 23.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3539 (Meryem Beykoz) with 3538 (Meryem B.)
+Conflict in Age: >18 vs 35.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3541 (Emine Beykoz) with 3540 (Emine B.)
+Conflict in Age: >18 vs 50.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3549 (Meryem K.) with 3547 (Meryem Köken)
+Conflict in Age: 17.0 vs >18. Keeping 17.0
 Conflict in Reason: Kaza iddiası vs Tespit Edilemeyen. Keeping Kaza iddiası
 Conflict in Relation with murderer: Tanıdığı bir erkek vs Sevgilisi. Keeping Tanıdığı bir erkek
 Merged: 3550 (Zeynep Atagün) with 3548 (Zeynep Atagül)
+Conflict in Age: 36.0 vs >18. Keeping 36.0
 Merged: 3555 (Sibel Çetinel) with 3554 (Sibel Ç.)
+Conflict in Age: >18 vs 34.0. Keeping >18
 Conflict in Reason: Tartışma vs Maddi kaynaklı. Keeping Tartışma
 Conflict in Relation with murderer: Kardeşi vs Erkek kardeşi. Keeping Kardeşi
 Merged: 3572 (Sultan B.) with 3571 (Sultan Bilen)
+Conflict in Age: >18 vs 28.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3581 (Meral G.) with 3580 (Meral Güral)
+Conflict in Age: >18 vs 62.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3588 (Esin Ö.) with 3586 (Esin Özkaya)
+Conflict in Age: 13.0 vs <18. Keeping 13.0
 Merged: 3589 (Nazlıcan Aydın) with 3584 (Nazlıcan A.)
+Conflict in Age: 42.0 vs >18. Keeping 42.0
 Merged: 3590 (Kader Aydın) with 3585 (Kader A.)
+Conflict in Age: 40.0 vs >18. Keeping 40.0
 Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Conflict in Relation with murderer: Erkek arkadaşı vs Sevgilisi. Keeping Erkek arkadaşı
 Merged: 3601 (Hülya Sülün) with 3600 (Hülya Üstün)
+Conflict in Age: 49.0 vs >18. Keeping 49.0
 Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 3646 (Muteber Akbulut) with 3644 (Mutebar A.)
+Conflict in Age: >18 vs 33.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3657 (Seda Ç.) with 3652 (Seda Çelik)
+Conflict in Age: >18 vs 40.0. Keeping >18
 Conflict in Reason: Husumet vs Namus/ töre. Keeping Husumet
 Conflict in Relation with murderer: Akrabası vs Kocası. Keeping Akrabası
 Merged: 3662 (Döndü Akkeçe) with 3659 (Döndü A.)
@@ -389,18 +486,23 @@ Conflict in Reason: Tartışma vs Aldatılma şüphesi. Keeping Tartışma
 Conflict in Relation with murderer: Kocası vs Dini nikahlı kocası. Keeping Kocası
 Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 3665 (Halidiye El Hamit) with 3664 (Halidiye El Hamid)
+Conflict in Age: >18 vs 31.0. Keeping >18
 Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3675 (Nevin Nilitaş) with 3673 (Nevin N.)
+Conflict in Age: >18 vs 40.0. Keeping >18
 Conflict in Reason: Hasta Olduğu İçin vs Diğer. Keeping Hasta Olduğu İçin
 Merged: 3677 (Nihal Akar) with 3676 (Nihal A.)
+Conflict in Age: 48.0 vs >18. Keeping 48.0
 Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 3682 (Sevgi P.) with 3681 (Sevgi Polat)
+Conflict in Age: >18 vs 26.0. Keeping >18
 Conflict in Reason: Tartışma vs Boşanma Talebi. Keeping Tartışma
 Merged: 3685 (Ceylan O.) with 3684 (Ceylan Ortayayla)
 Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3718 (Melike Demirok) with 3717 (Melike D.)
 Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3821 (Selda B.) with 3819 (Selda Başaran)
+Conflict in Age: >18 vs 42.0. Keeping >18
 Merged: 3826 (Gül Karadağ) with 3825 (Gül K.)
 Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3827 (Fatma Kökoğlu) with 3822 (Fatma K.)
@@ -443,6 +545,7 @@ Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4728 (Nazlı Erva Öztürk) with 4727 (Nazlı Evra Öztürk)
 Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 5039 (Saiba Akbağ) with 5037 (Saiba Akdağ)
+Conflict in Age: 28.0 vs >18. Keeping 28.0
 Merged: 5074 (Semiha K.) with 5073 (Semiha Karaman)
 Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 5107 (Zeliha Yağmur) with 5105 (Zeliha Y.)
