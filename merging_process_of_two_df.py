@@ -94,9 +94,14 @@ def merge_duplicates(df):
                     merged_row['Age'] = numeric_ages.min()  # Daha küçük olan yaş seçilir
                 else:
                     merged_row['Age'] = ages.iloc[0] if not ages.empty else None
+            elif column == "City":
+                cities = group['City'].dropna()
+                preferred_city = cities[cities != "Unknown"].iloc[0] if not cities.empty else "Unknown"
+                merged_row['City'] = preferred_city
             elif column != "Name":
                 merged_row[column] = group[column].dropna().iloc[0] if pd.isna(merged_row[column]) else merged_row[column]
         return merged_row
+
 
     merged_df = grouped.apply(merge_rows, include_groups=False).reset_index(drop=True)
 
@@ -106,27 +111,6 @@ def should_merge_records(row1, row2, age_tolerance=3, date_tolerance=2):
     """
     İki satırın birleştirilip birleştirilmeyeceğine karar verir.
     """
-
-    # İsim ve soyisim ayrıştırma
-    name1_first, name1_last = extract_name_parts(row1["Name"])
-    name2_first, name2_last = extract_name_parts(row2["Name"])
-
-    # İsim benzerliği kontrolü
-    first_name_similarity = string_similarity(name1_first, name2_first)
-    surname_similarity = string_similarity(name1_last, name2_last)
-
-    # Dinamik eşik kontrolü
-    dynamic_threshold = 0.7 + (0.2 * surname_similarity)
-    if first_name_similarity < dynamic_threshold:
-        return False
-
-    # Kardeş veya farklı bireylerin ayrımı
-    if surname_similarity >= 0.8 and first_name_similarity < 0.5:
-        return False
-
-    # İsim ve soyisim tamamen aynıysa diğer kriterlere geçilir
-    if name1_first == name2_first and name1_last == name2_last:
-        pass  # Diğer kriterler değerlendirilir
 
     # Tarih kontrolü (±2 gün tolerans, DD/MM/YYYY formatı için)
     try:
@@ -150,6 +134,27 @@ def should_merge_records(row1, row2, age_tolerance=3, date_tolerance=2):
     except Exception:
         pass
 
+    # İsim ve soyisim ayrıştırma
+    name1_first, name1_last = extract_name_parts(row1["Name"])
+    name2_first, name2_last = extract_name_parts(row2["Name"])
+
+    # İsim benzerliği kontrolü
+    first_name_similarity = string_similarity(name1_first, name2_first)
+    surname_similarity = string_similarity(name1_last, name2_last)
+
+    # Dinamik eşik kontrolü
+    dynamic_threshold = 0.7 + (0.2 * surname_similarity)
+    if first_name_similarity < dynamic_threshold:
+        return False
+
+    # Kardeş veya farklı bireylerin ayrımı
+    if surname_similarity >= 0.8 and first_name_similarity < 0.5:
+        return False
+
+    # İsim ve soyisim tamamen aynıysa diğer kriterlere geçilir
+    if name1_first == name2_first and name1_last == name2_last:
+        pass  # Diğer kriterler değerlendirilir
+
     # Yaş kontrolü
     try:
         age1 = int(row1["Age"]) if row1["Age"] is not None else None
@@ -162,6 +167,95 @@ def should_merge_records(row1, row2, age_tolerance=3, date_tolerance=2):
 
     # Eğer her şey uyumluysa eşleşme yapılabilir
     return True
+
+
+# def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_merge_log.txt"):
+#     """
+#     Eşleşen kayıtları birleştirir, hataları loglar ve tarih sırasına göre düzenler.
+#     """
+#     logs = []
+#     debug_logs = []
+#     merged_indices = set()
+#     merged_rows = []
+
+#     for record1, record2 in matches:
+#         if record1 in merged_indices or record2 in merged_indices:
+#             debug_logs.append(f"Skipped: One of the records ({record1}, {record2}) already merged.")
+#             continue
+
+#         if record1 not in df.index or record2 not in df.index:
+#             debug_logs.append(f"Skipped: One of the records ({record1}, {record2}) does not exist.")
+#             continue
+
+#         debug_logs.append(f"Processing pair: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+
+#         if not should_merge_records(df.loc[record1], df.loc[record2]):
+#             debug_logs.append(f"Records not merged: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+#             continue
+
+#         merged_row = df.loc[record1].copy()
+#         for column in df.columns:
+#             value1 = df.loc[record1, column]
+#             value2 = df.loc[record2, column]
+
+#             if pd.isna(value1) and not pd.isna(value2):
+#                 merged_row[column] = value2
+#             elif not pd.isna(value1) and pd.isna(value2):
+#                 merged_row[column] = value1
+#             elif value1 != value2:
+#                 if column == "Name":
+#                     # Daha uzun olan ismi tercih et
+#                     merged_row[column] = value1 if len(value1) > len(value2) else value2
+#                 elif column == "Date":
+#                     # Tarihler arasında toleranslı karşılaştırma
+#                     date1 = pd.to_datetime(value1, format="%d/%m/%Y", errors="coerce")
+#                     date2 = pd.to_datetime(value2, format="%d/%m/%Y", errors="coerce")
+#                     if pd.notna(date1) and pd.notna(date2):
+#                         merged_row[column] = min(date1, date2).strftime("%d/%m/%Y")
+#                     else:
+#                         merged_row[column] = value1 if pd.notna(date1) else value2
+#                 elif column == "Age":
+#                     # Tam yaş bilgisi öncelikli olmalı
+#                     if isinstance(value2, (int, float)) and not isinstance(value1, (int, float)):
+#                         merged_row[column] = value2
+#                     elif isinstance(value1, (int, float)) and not isinstance(value2, (int, float)):
+#                         merged_row[column] = value1
+#                     elif isinstance(value1, (int, float)) and isinstance(value2, (int, float)):
+#                         merged_row[column] = min(value1, value2)
+#                     else:
+#                         merged_row[column] = value1
+#                 elif column == "City":
+#                     # Şehir birleştirme ve normalizasyon
+#                     if value1 in ["Unknown", "null", "", "None", "'None'"]:
+#                         merged_row[column] = value2
+#                     elif value2 in ["Unknown", "null", "", "None", "'None'"]:
+#                         merged_row[column] = value1
+#                     elif value1 != value2:
+#                         logs.append(f"City conflict: {value1} vs {value2}. Keeping {value1}")
+#                         merged_row[column] = value1
+#                 else:
+#                     logs.append(f"Conflict in {column}: {value1} vs {value2}. Keeping {value1}")
+#                     merged_row[column] = value1
+
+#         merged_rows.append(merged_row)
+#         merged_indices.update([record1, record2])
+
+#         logs.append(f"Merged: {record1} ({df.loc[record1, 'Name']}) with {record2} ({df.loc[record2, 'Name']})")
+
+#     merged_df = df.drop(index=list(merged_indices))
+#     merged_df = pd.concat([merged_df, pd.DataFrame(merged_rows)], ignore_index=True)
+
+#     # Tarih sırasına göre sıralama
+#     merged_df["SortableDate"] = pd.to_datetime(merged_df["Date"], format="%d/%m/%Y", errors="coerce")
+#     merged_df = merged_df.sort_values(by="SortableDate").drop(columns=["SortableDate"]).reset_index(drop=True)
+
+#     # Log dosyasını kaydet
+#     with open(log_path, "w", encoding="utf-8") as log_file:
+#         log_file.write("\n".join(logs))
+#     with open("df_merge_debug_log.txt", "w", encoding="utf-8") as debug_file:
+#         debug_file.write("\n".join(debug_logs))
+
+#     return merged_df
 
 def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_merge_log.txt"):
     """
@@ -181,16 +275,24 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
             debug_logs.append(f"Skipped: One of the records ({record1}, {record2}) does not exist.")
             continue
 
-        debug_logs.append(f"Processing pair: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
-
-        if not should_merge_records(df.loc[record1], df.loc[record2]):
-            debug_logs.append(f"Records not merged: {record1} ({df.loc[record1, 'Name']}) and {record2} ({df.loc[record2, 'Name']})")
+        row1, row2 = df.loc[record1], df.loc[record2]
+        
+        # Tarih ve şehir kontrolü
+        city1 = normalize_city_name(row1["City"]) if row1["City"] else None
+        city2 = normalize_city_name(row2["City"]) if row2["City"] else None
+        if city1 != city2:
+            debug_logs.append(f"City mismatch: {city1} vs {city2}. Skipping merge.")
+            continue
+        
+        if not should_merge_records(row1, row2):
+            debug_logs.append(f"Records not merged: {record1} ({row1['Name']}) and {record2} ({row2['Name']})")
             continue
 
-        merged_row = df.loc[record1].copy()
+        # Veriyi birleştir
+        merged_row = row1.copy()
         for column in df.columns:
-            value1 = df.loc[record1, column]
-            value2 = df.loc[record2, column]
+            value1 = row1[column]
+            value2 = row2[column]
 
             if pd.isna(value1) and not pd.isna(value2):
                 merged_row[column] = value2
@@ -208,23 +310,13 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                         merged_row[column] = min(date1, date2).strftime("%d/%m/%Y")
                     else:
                         merged_row[column] = value1 if pd.notna(date1) else value2
-                elif column == "Age":
-                    # Tam yaş bilgisi öncelikli olmalı
-                    if isinstance(value2, (int, float)) and not isinstance(value1, (int, float)):
-                        merged_row[column] = value2
-                    elif isinstance(value1, (int, float)) and not isinstance(value2, (int, float)):
-                        merged_row[column] = value1
-                    elif isinstance(value1, (int, float)) and isinstance(value2, (int, float)):
-                        merged_row[column] = min(value1, value2)
-                    else:
-                        merged_row[column] = value1
                 elif column == "City":
-                    # Şehir birleştirme ve normalizasyon
+                    # Şehir birleştirme: "Unknown" değerlerini göz ardı et
                     if value1 in ["Unknown", "null", "", "None", "'None'"]:
                         merged_row[column] = value2
                     elif value2 in ["Unknown", "null", "", "None", "'None'"]:
                         merged_row[column] = value1
-                    elif value1 != value2:
+                    else:
                         logs.append(f"City conflict: {value1} vs {value2}. Keeping {value1}")
                         merged_row[column] = value1
                 else:
@@ -234,7 +326,7 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         merged_rows.append(merged_row)
         merged_indices.update([record1, record2])
 
-        logs.append(f"Merged: {record1} ({df.loc[record1, 'Name']}) with {record2} ({df.loc[record2, 'Name']})")
+        logs.append(f"Merged: {record1} ({row1['Name']}) with {record2} ({row2['Name']})")
 
     merged_df = df.drop(index=list(merged_indices))
     merged_df = pd.concat([merged_df, pd.DataFrame(merged_rows)], ignore_index=True)
@@ -250,7 +342,6 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         debug_file.write("\n".join(debug_logs))
 
     return merged_df
-
 
 manual_overrides = {
     # Standard mappings (existing)
