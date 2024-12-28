@@ -2091,10 +2091,10 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Sevgi Polat'},{'Reşit'},{'İzmir'},{'26/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Zeynep Kurt'},{'Reşit'},{'İstanbul'},{'25/11/2019'},{'Tehdit'},"{'Kocası, Tanıdığı Birisi'}",{'Yok'},{'Yüksekten Düşme'},{'Tutuklu'}
 {'Nihal Akar'},{'Reşit'},{'İstanbul'},{'24/11/2019'},{'Hasta Olduğu İçin'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Firdus Aliyeva'},{'Reşit'},{'Alanya'},{'24/11/2019'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Firdus Aliyeva'},{51},{'Alanya'},{'24/11/2019'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Ayşe Tuba Arslan'},{'Reşit'},{'Eskişehir'},{'24/11/2019'},{'Kıskançlık'},{'Eski Kocası'},{'Var'},{'Kesici Alet'},{'Tutuklu'}
 {'Nevin Nilitaş'},{'Reşit'},{'Akhisar'},{'20/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Sibel Kaya'},{'Reşit'},{'Hatay'},{'20/11/2019'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Sibel Kaya'},{41},{'Hatay'},{'20/11/2019'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Ebru Öztürk'},{'Reşit'},{'Isparta'},{'19/11/2019'},{'Tartışma'},{'Kardeşi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Saliha Büyükkayaoğlu'},{'Reşit'},{'Kastamonu'},{'19/11/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Güleda Cankel'},{'Reşit'},{'Isparta'},{'19/11/2019'},{'Tartışma'},{'Sevgilisi'},{'Yok'},"{'Darp, Kesici Alet'}",{'Tutuklu'}
@@ -2707,7 +2707,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Hacer Tülü'},{'Reşit'},{'Bodrum'},{'22/06/2018'},{'Kaza'},{'Tanımadığı Birileri'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Döne Aksu'},{'Reşit'},{'Manisa'},{'20/06/2018'},{'Reddedilme'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Gülşen Yakar'},{'Reşit'},{'Gaziantep'},{'20/06/2018'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Gülsüm Köse'},{'Reşit'},{'Gaziantep'},{'20/06/2018'},{'Kızını Korurken'},{'Damadı'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Gülsüm Köse'},{42},{'Gaziantep'},{'20/06/2018'},{'Kızını Korurken'},{'Damadı'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Dima Ashalem'},{'Reşit'},{'Bursa'},{'20/06/2018'},{'Reddedllme'},{'Amcası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Nurşen Elgün'},{'Reşit'},{'İstanbul'},{'20/06/2018'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Boğularak'},{'Soruşturma Sürüyor'}
 {'Ecrin Elgün'},{'Reşit Değil'},{'İstanbul'},{'20/06/2018'},{'Tespit Edilemeyen'},{'Babası'},{'Yok'},{'Boğularak'},{'Soruşturma Sürüyor'}
