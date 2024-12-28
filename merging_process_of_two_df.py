@@ -209,6 +209,10 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                     else:
                         merged_row[column] = value1 if pd.notna(date1) else value2
                 elif column == "Age":
+                    # Yaş için öncelik sırası: Net bilgi > Belirsiz bilgi (>18, <18)
+                    value1_str = str(value1) if not pd.isna(value1) else ""
+                    value2_str = str(value2) if not pd.isna(value2) else ""
+
                     # Tam yaş bilgisi öncelikli olmalı
                     if isinstance(value2, (int, int)) and not isinstance(value1, (int, int)):
                         merged_row[column] = value2
@@ -216,6 +220,20 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                         merged_row[column] = value1
                     elif isinstance(value1, (int, int)) and isinstance(value2, (int, int)):
                         merged_row[column] = min(value1, value2)
+                    elif value1_str.startswith(">") or value1_str.startswith("<") or value2_str.startswith(">") or value2_str.startswith("<"):
+                        # Eğer bir değer kesin yaş bilgisi içeriyorsa onu seç
+                        if value1_str.isdigit() and not value2_str.isdigit():
+                            continue  # value1 kesin yaşsa, onu koru
+                        elif value2_str.isdigit() and not value1_str.isdigit():
+                            merged_row[column] = value2  # value2 kesin yaşsa, onu al
+                        elif value1_str.isdigit() and value2_str.isdigit():
+                            merged_row[column] = max(int(value1), int(value2))  # İki kesin yaş varsa daha büyük olanı seç
+                        else:
+                            # İkisi de belirsizse, belirsizliği koru (öncelikli olarak value1)
+                            if value1_str.startswith(">") and value2_str.startswith(">"):
+                                merged_row[column] = ">18"  # Belirsizlik korunur ama uyumlu hale getirilir
+                            elif value1_str.startswith("<") and value2_str.startswith("<"):
+                                merged_row[column] = "<18"
                     else:
                         merged_row[column] = value1
                 elif column == "City":
@@ -475,6 +493,11 @@ anlamsiz_veriler = ['Bilinmiyor', 'bilinmiyor', 'Tespit Edilemeyen', 'tespit edi
 merged_df['Reason'] = merged_df['Reason'].apply(lambda x: "null" if x in anlamsiz_veriler else x)
 # Relation with murderer sütununda anlamlı olmayan verileri temizleme
 merged_df['Relation with murderer'] = merged_df['Relation with murderer'].apply(lambda x: "null" if x in anlamsiz_veriler else x)
+
+# Age sütununu tam sayıya dönüştür
+merged_df['Age'] = merged_df['Age'].apply(
+    lambda x: int(float(x)) if pd.notnull(x) and str(x).replace('.', '', 1).isdigit() else x
+)
 
 # Düzenlenmiş dosyayı kaydet
 output_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femicide_df.csv"
