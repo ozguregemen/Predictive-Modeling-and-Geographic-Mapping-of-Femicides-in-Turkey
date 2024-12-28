@@ -163,7 +163,6 @@ def should_merge_records(row1, row2, age_tolerance=3, date_tolerance=2):
     # Eğer her şey uyumluysa eşleşme yapılabilir
     return True
 
-
 def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\df_merge_log.txt"):
     """
     Eşleşen kayıtları birleştirir, hataları loglar ve tarih sırasına göre düzenler.
@@ -226,8 +225,12 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                     elif value2 in ["Unknown", "null", "", "None", "'None'"]:
                         merged_row[column] = value1
                     elif value1 != value2:
-                        logs.append(f"City conflict: {value1} vs {value2}. Keeping {value1}")
+                        logs.append(f"Conflict in City: {value1} vs {value2}. Keeping {value1}")
                         merged_row[column] = value1
+                elif column in ["Reason", "Relation with murderer"]:
+                    # Çakışmayı logla ve birini tercih et
+                    logs.append(f"Conflict in {column}: {value1} vs {value2}. Keeping {value1}")
+                    merged_row[column] = value1
                 else:
                     logs.append(f"Conflict in {column}: {value1} vs {value2}. Keeping {value1}")
                     merged_row[column] = value1
@@ -251,7 +254,6 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         debug_file.write("\n".join(debug_logs))
 
     return merged_df
-
 
 manual_overrides = {
     # Standard mappings (existing)
