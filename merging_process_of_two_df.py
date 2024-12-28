@@ -145,8 +145,9 @@ def should_merge_records(row1, row2, age_tolerance=3, date_tolerance=2):
         city1 = normalize_city_name(row1["City"]) if row1["City"] else None
         city2 = normalize_city_name(row2["City"]) if row2["City"] else None
         if city1 and city2:
-            if city1 != city2:
-                return False
+            if city1 != city2 and city1 != "Unknown" and city2 != "Unknown":
+                return False  # İki dolu ama farklı şehir varsa eşleşme yapılmaz
+
     except Exception:
         pass
 
@@ -237,18 +238,21 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                     else:
                         merged_row[column] = value1
                 elif column == "City":
-                    # Şehir birleştirme ve normalizasyon
-                    if value1 in ["Unknown", "null", "", "None", "'None'"]:
-                        merged_row[column] = value2
-                    elif value2 in ["Unknown", "null", "", "None", "'None'"]:
-                        merged_row[column] = value1
-                    elif value1 != value2:
-                        logs.append(f"City conflict: {value1} vs {value2}. Keeping {value2}")
-                        merged_row[column] = value2
-                else:
-                    logs.append(f"Conflict in {column}: {value1} vs {value2}. Keeping {value2}")
-                    merged_row[column] = value2
+                    # Eksik değerleri tanımlıyoruz
+                    missing_values = ["Unknown", "null", "", "None", "'None'", "{None}"]
 
+                    # Eğer value1 eksikse, value2'yi al
+                    if value1 in missing_values:
+                        merged_row[column] = value2
+                    # Eğer value2 eksikse, value1'i al
+                    elif value2 in missing_values:
+                        merged_row[column] = value1
+                    # Eğer her iki değer de dolu ve farklıysa, birleştirme yapma
+                    elif value1 != value2:
+                        logs.append(f"City conflict: {value1} vs {value2}. Keeping None")
+                        merged_row[column] = "None"  # Çelişki durumunda şehir bilgisi boş bırakılabilir
+                    else:
+                        merged_row[column] = value1  # Eğer değerler aynıysa, herhangi birini al
         merged_rows.append(merged_row)
         merged_indices.update([record1, record2])
 
