@@ -243,11 +243,11 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                     elif value2 in ["Unknown", "null", "", "None", "'None'"]:
                         merged_row[column] = value1
                     elif value1 != value2:
-                        logs.append(f"City conflict: {value1} vs {value2}. Keeping {value1}")
-                        merged_row[column] = value1
+                        logs.append(f"City conflict: {value1} vs {value2}. Keeping {value2}")
+                        merged_row[column] = value2
                 else:
-                    logs.append(f"Conflict in {column}: {value1} vs {value2}. Keeping {value1}")
-                    merged_row[column] = value1
+                    logs.append(f"Conflict in {column}: {value1} vs {value2}. Keeping {value2}")
+                    merged_row[column] = value2
 
         merged_rows.append(merged_row)
         merged_indices.update([record1, record2])
@@ -268,7 +268,6 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
         debug_file.write("\n".join(debug_logs))
 
     return merged_df
-
 
 manual_overrides = {
     # Standard mappings (existing)
