@@ -3303,7 +3303,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Güler Oğuz'},{None},{'Erzincan'},{'28/10/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Raciye G.'},{None},{'Ordu'},{'27/10/2016'},{'Boşanma Talebi'},{'Damadı'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Derya Demirkan'},{None},{'İstanbul'},{'26/10/2016'},{'Kızını Görme Talebi'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
-{'Fulya Özdemir'},{None},{'Kaş'},{'25/10/2016'},{'Tespit Edilemeyen'},"{'Tanıdığı Birisi, Arkadaşı'}",{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Fulya Özdemir'},{None},{'Kaş'},{'25/10/2016'},{'Tespit Edilemeyen'},"{'Arkadaşı'}",{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Mehtap Özkanlı'},{None},{'İzmir'},{'24/10/2016'},{'Ayrılma Talebi'},{'Sevgilisi'},{'Var'},{'Kesici Alet'},{'Tutuklu'}
 {'Sevim Sağdıç'},{None},{'Denizli'},{'21/10/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
 {'Müteran Usta'},{None},{'Samsun'},{'18/10/2016'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Darp'},{'Tespit Edilemeyen'}
