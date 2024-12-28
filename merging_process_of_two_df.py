@@ -504,3 +504,5 @@ output_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femic
 merged_df.to_csv(output_path, index=False, encoding='utf-8-sig')
 
 print(f"Eşleşen ve birleştirilen veri, '{output_path}' dosyasına kaydedildi.")
+
+# 28/12/2024 18:37 tarihinde yazdığım, çalışıyor olana en yakın kod. Şehir datasını eşleme işi sıkıntılı. 
