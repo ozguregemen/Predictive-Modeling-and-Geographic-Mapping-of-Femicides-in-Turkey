@@ -247,7 +247,7 @@ def merge_records(df, matches, log_path=r"C:\Users\ozgur\Documents\GitHub\python
                         merged_row[column] = value2
                 else:
                     logs.append(f"Conflict in {column}: {value1} vs {value2}. Keeping {value2}")
-                    merged_row[column] = value1
+                    merged_row[column] = value2
 
         merged_rows.append(merged_row)
         merged_indices.update([record1, record2])
