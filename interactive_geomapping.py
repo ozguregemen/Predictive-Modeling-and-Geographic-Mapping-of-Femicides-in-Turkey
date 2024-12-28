@@ -76,8 +76,8 @@ app.layout = html.Div([
 
 def format_details(victim_list, cause_list):
     details = "**Details**\n\n"
-    details += "| Victim       | Cause       |\n"
-    details += "|--------------|-------------|\n"
+    details += "| Victim        |  Cause       |\n"
+    details += "|---------------|--------------|\n"
     for victim, cause in zip(victim_list, cause_list):
         details += f"| {victim} | {cause} |\n"
     return details
