@@ -183,7 +183,7 @@ Aliona Kisakova,35,İstanbul,19/12/2009,Kadın hayatına dair bir karar vermek i
 Gülfem Kukuk,54,İstanbul,22/12/2009,Ayrılık,Akraba
 Necmiye Cankut,24,İstanbul,26/12/2009,Şiddeti Reddetme,Kocası
 Gülseren Serin,45,İstanbul,26/12/2009,Boşanma,Kocası
-Mine Elagöz,41,İstanbul,28/12/2009,null,null
+Mine Elagöz,41,İstanbul,28/12/2009,Seri Cinayet,Seri Katil - 3 Kadın ölümü
 Hatice Taptık,30,Iğdır,30/12/2009,Kıskançlık,Kocası
 Mürüvvet Yaradılmış,55,İzmir,01/01/2010,Para,Tanımadığı Birisi
 Zehra Özkan,34,Konya,01/01/2010,Tartışma,"Sevgilisi, Akrabası"
@@ -215,7 +215,7 @@ Kadime Şanlı,42,Malatya,20/02/2010,Kıskançlık,Kocası
 Ferda Gökdemir,30,Diyarbakır,20/02/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Üvey Babası
 Nuray Balaban,44,Eskişehir,22/02/2010,null,Oğlu
 Melike Balaban,18,Eskişehir,22/02/2010,null,Erkek kardeşi
-Atike Cağnan Özçağatay,44,Çanakkale,23/02/2010,Kriz ve İşsizlik,Kocası
+Atike Cağnan Özçağatay,44,Çanakkale,23/02/2010,null,Kocası
 Durdunaz Hakverdi,20,Mersin,25/02/2010,Reddetme,Eski Sevgilisi
 Cansu Özçağatay,17,Çanakkale,26/02/2010,Kriz ve İşsizlik,Babası
 Melis Özçağatay,10,Çanakkale,26/02/2010,Kriz ve İşsizlik,Babası
@@ -229,11 +229,11 @@ Müzeyyen Neşeli,55,İzmir,07/03/2010,Boşanma Talebi,Kocası
 Medine Kılıç,0,Malatya,08/03/2010,null,Babası
 Özlem Ada,25,Kayseri,09/03/2010,null,Sevgilisi
 Zübeyde Yorulmaz,18,İstanbul,10/03/2010,null,null
-Gülten Sansur,43,Adana,11/03/2010,Diğer,Akrabası
+Gülten Sansur,43,Adana,11/03/2010,Polis Çağırma,Eski Damadı
 Nahide A.,50,Edirne,11/03/2010,Barışmayı Reddetme,Kocası
 Saadet Ulus,24,Ardahan,12/03/2010,Reddetme,Tanımadığı Biri
-Ceyda Şekerci,15,Bursa,12/03/2010,Cinnet,Babası
-Hatice Şekerci,37,Bursa,12/03/2010,Cinnet,Kocası
+Ceyda Şekerci,15,Bursa,12/03/2010,null,Babası
+Hatice Şekerci,37,Bursa,12/03/2010,null,Kocası
 Sevil B.,36,null,12/03/2010,Boşanma,Kocası
 Kardelen Kurtoğlu,9,Ankara,15/03/2010,null,Tanımadığı Birisi
 Derya Demirel,null,null,18/03/2010,Kıskançlık,Kocası
@@ -321,10 +321,10 @@ Nurhayat Ferimaz,45,Tekirdağ,27/06/2010,Kıskançlık,Kocası
 Yüksel Köse,50,Ankara,28/06/2010,null,Kocası
 Çilem Kolbastı,19,İzmir,01/07/2010,Diğer,Akrabası
 Leyla Oğuz,57,Bursa,03/07/2010,Hırsızlık,Saldırgan
-Derya Fakir,24,Karaman,06/07/2010,Kriz ve İşsizlik,Kocası
+Derya Fakir,24,Karaman,06/07/2010,Kadının ayrılma/ boşanma isteği,Kocası
 Makbule Aksoy,30,Bursa,09/07/2010,Kadının ayrılma/ boşanma isteği,Kocası
-Gülser Ergün,53,Ankara,09/07/2010,Kredi Kartı Borcu,Kocası
-Özlem Ergün,34,Ankara,09/07/2010,Kredi Kartı Borcu,Babası
+Gülser Ergün,53,Ankara,09/07/2010,Maddi kaynaklı,Kocası
+Özlem Ergün,34,Ankara,09/07/2010,Maddi kaynaklı,Babası
 Özlem Özden,24,Karaman,11/07/2010,Ayrılık,Eski Sevgilisi
 Aslı Kaya,24,İstanbul,13/07/2010,Para,Eski Sevgilisi
 E.f.,2,Amasya,13/07/2010,Cinsel saldırı,Saldırgan
@@ -409,7 +409,7 @@ Gülten Yıldız,78,Bursa,27/09/2010,Erkeğin istediği bir şeyin gerçekleşme
 İsmihan Yeşeri,58,Konya,30/09/2010,null,Kocası
 Atike Ceylan,71,Mersin,01/10/2010,Para,null
 Duygu Yerci,30,Mersin,04/10/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,sevgilisi
-Birgül Örmeci,28,İzmir,04/10/2010,Boşanma,Eski eşi
+Birgül Örmeci,28,İzmir,04/10/2010,null,Eski kocası
 Halime Oran,32,Kütahya,06/10/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası
 Zübeyde T.,32,Konya,10/10/2010,null,Üvey oğlu
 Pınar Kartal,25,Aydın,12/10/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Sevgilisi
@@ -426,7 +426,7 @@ Kezban Gök,18,İstanbul,18/10/2010,Kadının ayrılma/ boşanma isteği,Kocası
 Hediye Bayar,25,Adana,21/10/2010,Namus/ töre,Erkek kardeşi
 Nejla Yıldız,40,Ankara,21/10/2010,null,Kızının Eski Sevgilisi
 Songül Kılıç,40,İstanbul,22/10/2010,null,null
-Gülhanım Gület,40,İstanbul,22/10/2010,Para,Akraba
+Gülhanım Gület,40,İstanbul,22/10/2010,Hırsızlık,Akrabası
 Ceren Cennet Demirtay,23,Ankara,23/10/2010,Evlilik Teklifini Reddetme,Eski Sevgilisi
 Aynur Güney,null,Sakarya,24/10/2010,Tartışma,Kocası
 Müfide Tamur,23,Hakkâri,25/10/2010,Kıskançlık,Kocası
@@ -454,7 +454,7 @@ Sevgi Taşkın,25,Bursa,15/11/2010,Kadın hayatına dair bir karar vermek istedi
 Çiğdem Ş.,20,İzmir,16/11/2010,null,Nişanlısı
 Sevgi Kılıç,20,Gaziantep,19/11/2010,Namus,Babası
 Nergis Karataş,18,İzmir,22/11/2010,Reddetme,Eski Sevgilisi
-Betül Zıng,32,Mersin,23/11/2010,Erkeğin barışma isteğinin reddedilmesi,Eski kocası
+Betül Zıng,32,Mersin,23/11/2010,Reddetme,Eski Kocası
 Julia C.,35,Aydın,29/11/2010,null,Kocası
 Leyla Algan,28,Bursa,29/11/2010,Tehdit,Eski Sevgilisi
 Emine Ö.,9,İzmir,02/12/2010,Gündelik hayata dair,Babası
@@ -462,7 +462,7 @@ Neriman Seçkin,36,Denizli,03/12/2010,Kadının ayrılma/ boşanma isteği,Erkek
 Fatma Avcı,15,Van,04/12/2010,null,Tanıdığı\xa0Birisi
 Hediye S.,39,Muğla,06/12/2010,Kadının ayrılma/ boşanma isteği,Kocası
 Ayşe Paşalı,42,Ankara,07/12/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Eski Kocası
-Soney Vural,26,İstanbul,13/12/2010,Gündelik hayata dair,Erkek kardeşi
+Soney Vural,26,İstanbul,13/12/2010,Töre Cinayeti,Abisi
 Gülşen Altürk,27,Mersin,15/12/2010,Boşanma,Akraba
 Ayşe Yıldırım,33,Konya,17/12/2010,Namus,Eski imam nikahlı eşi
 Fadime Özer,63,Zonguldak,18/12/2010,null,Kocası
@@ -500,7 +500,7 @@ Dilber K.,29,Antalya,03/02/2011,Kıskançlık,Kocası
 Hatice Fırat,19,Mersin,03/02/2011,Namus,Aile Meclisi - Erkek Kardeşi
 Gülcan Şahin,33,Bursa,04/02/2011,Para,İş Ortağı
 Gülnaz Karaca,66,Nevşehir,04/02/2011,null,Akrabası
-Telli Duvakoğlu,34,Nevşehir,04/02/2011,Diğer,Eski erkek arkadaşı
+Telli Duvakoğlu,34,Nevşehir,04/02/2011,null,Sevgilisi
 Songül Elçi,50,Tekirdağ,05/02/2011,Kıskançlık,Eski Kocası
 Remziye Çakmak,42,Şanlıurfa,05/02/2011,Kriz ve İşsizlik,Kocası
 Münevver Kırmızı,45,Zonguldak,07/02/2011,null,Tanıdığı bir erkek
@@ -528,7 +528,7 @@ Pınar Türkmen,21,Gaziantep,07/03/2011,Reddetme,Eski Sevgilisi
 Ayten Erden,38,Balıkesir,07/03/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Babası
 Zahide Tığlı,55,Giresun,08/03/2011,null,Eski Kocası
 Ünzile Çalışkan,45,Tekirdağ,08/03/2011,Boşanma,Eski Kocası
-Sevgi Sağlam,26,Adana,10/03/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası
+Sevgi Sağlam,26,Adana,10/03/2011,Maddi kaynaklı,Kocası
 Zeliha Bulanık,26,Osmaniye,13/03/2011,Maddi kaynaklı,Kayınpederi
 Behiye Kesik,46,Adana,16/03/2011,Namus/ töre,Oğlu
 Tuğba Korkmaz,21,Tunceli,16/03/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Sevgilisi
@@ -540,7 +540,7 @@ Serpil Kamay,29,İstanbul,18/03/2011,Boşanma,Kocası
 Selime B.,null,Ankara,19/03/2011,Boşanma,Eski Kocası
 Fatma Karataş,30,İstanbul,22/03/2011,Para,Oğlu
 Havva Nur Çartı,19,Konya,23/03/2011,Aldatılma şüphesi,Kocası
-Gamze Gezeroğlı,23,Elazığ,24/03/2011,Aldatılma şüphesi,Kocası
+Gamze Gezeroğlı,23,Elazığ,24/03/2011,Kıskançlık,Kocası
 Gamze Gürgen,20,Aydın,24/03/2011,Reddetme,Tanımadığı Birisi
 Havvanur Çartı,19,Konya,25/03/2011,Kıskançlık,Kocası
 Fatma Kabataş,43,İstanbul,25/03/2011,Maddi kaynaklı,Oğlu
@@ -548,7 +548,7 @@ Gülnur Türker,21,Antalya,27/03/2011,null,Kocası
 Asuman K.,42,Samsun,28/03/2011,Kıskançlık,Eski Kocası
 Şerife K.,19,Balıkesir,28/03/2011,Aldatılma şüphesi,Erkek arkadaşı
 Naciye Kalyoncu,32,İzmir,01/04/2011,Boşanma,Eski Kocası
-Gülnara Unayık,24,İzmir,03/04/2011,null,Kocası
+Gülnara Unayık,24,İzmir,03/04/2011,Kocası,Kocası
 Filiz Akar,40,Adana,06/04/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası
 İrem Okan,null,null,07/04/2011,Nefret Cinayeti,Tanıdığı Birisi
 Fikriye Kul,35,Samsun,11/04/2011,Kıskançlık,Kocası
@@ -612,7 +612,7 @@ Dudu Şimşek,21,Adana,09/07/2011,null,Kocası
 Tuğba Özbek,38,İstanbul,09/07/2011,null,Eski kocası
 Emine Özbay,45,Ordu,12/07/2011,null,Kocası
 Ebru Acay,34,Konya,14/07/2011,Boşanma,Kocası
-Ayten Demirörs,45,İzmir,15/07/2011,Maddi kaynaklı,Kocası
+Ayten Demirörs,45,İzmir,15/07/2011,null,Kocası
 İlknur Büyükyazıcı,36,Kocaeli,16/07/2011,Boşanma,Eski Kocası
 Sıla Sadi,27,Aydın,17/07/2011,Kıskançlık,Sevgilisi - Polis
 Neslihan Adıgüzel,26,İzmir,18/07/2011,Namus,Aile Meclisi - Eşi
@@ -648,7 +648,7 @@ Zahide Goncagül,19,Mersin,03/09/2011,Kıskançlık,Kocası
 Zeynep Gökçe,34,İstanbul,05/09/2011,Kriz ve İşsizlik,Kocası
 Döndü Demirci,49,Ordu,05/09/2011,Diğer,Kocası
 Nesrin Suiçmez,24,Rize,08/09/2011,Boşanma,Erkek Kardeşi
-Züleyha Bildiş,32,Mersin,08/09/2011,Kriz ve İşsizlik,Kocası
+Züleyha Bildiş,32,Mersin,08/09/2011,Kadının ayrılma/ boşanma isteği,Kocası
 Şerife Cantürk,30,null,09/09/2011,Kadın hayatına dair bir karar vermek istediği için,Sevgilisi
 Hayret Çamlı,65,Kars,10/09/2011,Ayrılık,Kocası
 Ferdane Çöl,28,İzmir,13/09/2011,Boşanma,Kocası
@@ -668,7 +668,7 @@ Hülya Güler,39,Adana,25/09/2011,Aldatılma şüphesi,Erkek arkadaşı
 Ayşegül D.,32,Elazığ,26/09/2011,Namus - Tecavüz,Erkek Kardeşi
 İnci Sezer,34,Kocaeli,27/09/2011,Reddetme,Eski Kocası
 Dilek Tuncer,30,Bursa,27/09/2011,Ayrılık,Kocası
-Hayriye Yakıcı,47,Mersin,01/10/2011,Kadının ayrılma/ boşanma isteği,Kocası
+Hayriye Yakıcı,47,Mersin,01/10/2011,Ayrılık,Kocası
 Kezban C.,52,Kütahya,02/10/2011,Aldatılma şüphesi,Kocası
 Sevda K.,20,Tokat,04/10/2011,null,Dini nikahlı kocası
 Şefika Etik,33,null,06/10/2011,Şiddet görüp evden kaçtığı için,Kocası
@@ -1853,7 +1853,7 @@ Diya Hudra,32,Bursa,12/09/2015,Kıskançlık,Sevgilisi
 Bedriye Taşkın,44,Çanakkale,14/09/2015,Boşanma Talebi,Kocası
 Ayşe Yazıcı,38,İstanbul,14/09/2015,null,Eski Kocası
 Leyla Ad,40,İstanbul,14/09/2015,Arkadaşını Korurken,Tanıdığı Birisi
-Derya Erdoğan,25,Adana,14/09/2015,Namus/ töre,Erkek kardeşi
+Derya Erdoğan,25,Adana,14/09/2015,Namus,Abisi
 Aleyna Erbil,14,Adana,16/09/2015,İntikam (yanlış kişiyi vurdu),Tanımadığı Birisi
 Şükran Kılıç,null,Aydın,17/09/2015,Husumet,Tanıdığı Birisi
 Özlem Açıkbaş,22,Hatay,19/09/2015,null,Eski kocası
@@ -1888,7 +1888,7 @@ Hatice Gürsoy,31,Gaziantep,21/10/2015,Cinsel saldırı,Kayınpederi
 Rahime Yaşar,43,Edirne,21/10/2015,Reddetme,Akrabası
 Selma İnam,27,Zonguldak,26/10/2015,Ayrılma Talebi,Kocası
 Gamze Ekşi,19,Afyonkarahisar,27/10/2015,null,Kocası
-Nurcan Gülten,47,İzmir,28/10/2015,Tartışma,Kocası
+Nurcan Gülten,47,İzmir,28/10/2015,null,Kocası
 Ayşe Bilgehan Üney,34,İstanbul,29/10/2015,Tartışma,Kocası
 Ebru Taşdemir,20,Gaziantep,30/10/2015,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı
 Şenay Öz,47,Mersin,30/10/2015,Kıskançlık,Eski Kocası
@@ -1914,10 +1914,10 @@ Leyla Yazgan,30,Gaziantep,16/11/2015,Tartışma,Sevgilisi
 Sultan Kar,40,İstanbul,20/11/2015,Tartışma,Sevgilisi
 Aynur Dağdemir,49,Samsun,20/11/2015,Arkadaşını Korurken,Arkadaşının Kocası
 Ayşe Geze,60,Muğla,22/11/2015,null,Oğlu
-Nilay Özden,33,İstanbul,23/11/2015,Diğer,Saldırgan
+Nilay Özden,33,İstanbul,23/11/2015,Nefret Cinayeti,Tanıdığı Birisi
 Hilal Gülçek,20,İstanbul,24/11/2015,"Reddettme, Kıskançlık",Eski Nişanlısı
 Sanem İpek,50,İstanbul,28/11/2015,Hırsızlık,Saldırgan
-Mükerrem Altındağ,41,Bursa,30/11/2015,Maddi kaynaklı,Erkek arkadaşı
+Mükerrem Altındağ,41,Bursa,30/11/2015,null,null
 Fadime Aytekin Demirkıran,21,Bursa,30/11/2015,null,null
 Huriye Balasar,40,Konya,02/12/2015,Boşanma Talebi,Kocası
 Damla İbru,23,İzmir,02/12/2015,Boşanma Talebi,Kocası
@@ -1934,7 +1934,7 @@ Olesia Kupriyanova,null,null,12/12/2015,null,null
 Elif Kınacı,41,Gaziantep,13/12/2015,Miras,Abileri
 Semra Azgın,42,Gaziantep,13/12/2015,Miras,Abileri
 Zahide Genç,60,Antalya,13/12/2015,Tartışma,Oğlu
-Neslihan Tarlacı,23,Kayseri,14/12/2015,Tartışma,Nişanlısı
+Neslihan Tarlacı,23,Kayseri,14/12/2015,null,Erkek arkadaşı
 Hülya Seyyar,17,Antalya,14/12/2015,null,Tanımadığı Birisi
 Şehriban Tokuştepe,67,Ankara,15/12/2015,null,Tanıdığı bir erkek
 Hüsniye Amar,30,Şanlıurfa,15/12/2015,null,null
@@ -1973,7 +1973,7 @@ Aliye Canal,18,Ankara,26/01/2016,null,Babası
 Pembe Canal,45,Ankara,26/01/2016,null,Kocası
 Edibe Demirbilek,22,Yozgat,28/01/2016,null,Kocası
 Hümeyra Korkmaz,20,Kocaeli,28/01/2016,Kadının ayrılma/ boşanma isteği,Kocası
-Bahar Turhan,34,İstanbul,30/01/2016,Boşanma Talebi,Kocası
+Bahar Turhan,34,İstanbul,30/01/2016,Kadının ayrılma/ boşanma isteği,Kocası
 Nurcan Arslan,40,İstanbul,30/01/2016,Boşanma Talebi,Kocası
 İsmet Çiftçioğlu,22,Kastamonu,01/02/2016,null,Kocası
 Tülin Türe,50,Bursa,03/02/2016,Kıskançlık,Kocası
@@ -1998,7 +1998,7 @@ Yağmur Güneş,null,İstanbul,11/02/2016,null,null
 Tuğba T.,null,Gaziantep,12/02/2016,null,Sevgilisi
 Kübra Acar,52,Denizli,12/02/2016,null,null
 Elif Zelal Yeni,16,İstanbul,12/02/2016,Ayrılma Talebi,Sevgilisi
-Hamiyet Uğur,25,İstanbul,14/02/2016,Kaza,Kocası
+Hamiyet Uğur,25,İstanbul,14/02/2016,Kaza iddiası,Kocası
 Yeliz Tokçak,26,Aydın,15/02/2016,null,Eski Sevgilisi
 M.b.,31,Diyarbakır,15/02/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı
 Tansu Tenay  Çakı,null,Trabzon,15/02/2016,null,Babası
@@ -2012,7 +2012,7 @@ Necla Sağlam,23,Zonguldak,24/02/2016,null,null
 Gülfer Taflan,23,Bartın,24/02/2016,Kıskançlık,Kocası
 Burcu Acar,null,Adana,25/02/2016,Tartışma,Tanımadığı Birisi
 Zeliha Köse,45,İzmir,27/02/2016,Ayrılma Talebi,Sevgilisi
-Emine Başdan/Baştan,66,Kocaeli,01/03/2016,Dolaylı,Damadı
+Emine Başdan/Baştan,66,Kocaeli,01/03/2016,Kızını Korurken,Damadı
 Fatma Karakoyun,47,Kocaeli,01/03/2016,"Tartışma, Boşanma Talebi",Kocası
 Beysun Özkamışlı,null,Kocaeli,02/03/2016,Tartışma,Kocası
 Beysun Özkamışlı Düz,52,Kocaeli,02/03/2016,null,Kocası
@@ -2059,7 +2059,7 @@ Havva Alireisoğlu,null,Giresun,09/04/2016,Tartışma,Abisi
 Serap Demir,33,Mersin,09/04/2016,Tartışma,Eski Sevgilisi
 E.n.a.,6,İstanbul,10/04/2016,Cinsel saldırı,Akrabası
 Hülya Rüya Polat,33,İzmir,11/04/2016,null,Kocası
-Filiz Çoşkun,36,Gaziantep,11/04/2016,null,Kocası
+Filiz Çoşkun,36,Gaziantep,11/04/2016,Boşanma Talebi,Kocası
 Gülcan Demir,30,Elazığ,13/04/2016,Tartışma,Kocası
 Rüya P.,null,İzmir,14/04/2016,null,Kocası
 S.m.a.,25,Gaziantep,14/04/2016,Namus/ töre,Erkek kardeşi
@@ -2073,10 +2073,10 @@ Sultan Zora,22,Denizli,19/04/2016,Tartışma,Sevgilisi
 Yağmur Önüt,null,İstanbul,20/04/2016,null,Sevgilisi
 İrine Karamanyan,null,Antalya,22/04/2016,null,null
 Fatma Kızılçelik,27,Antalya,25/04/2016,Maddi kaynaklı,Kocası
-Simge Alay,23,İzmir,26/04/2016,Kadının ayrılma/ boşanma isteği,Kocası
+Simge Alay,23,İzmir,26/04/2016,Boşanma Talebi,Kocası
 İlknur Keskinsoy,27,Ankara,26/04/2016,null,Eski kocası
 Özgecan Arslan,25,Adana,27/04/2016,Namus/ töre,Erkek kardeşi
-Nuborakhon Usmonova,36,İstanbul,29/04/2016,Tartışma,Sevgilisi
+Nuborakhon Usmonova,36,İstanbul,29/04/2016,null,Erkek arkadaşı
 Zekiye Keskin,null,Samsun,01/05/2016,null,null
 Neşe Adıgüzel,43,İstanbul,04/05/2016,"Tartışma, Namus",Oğlu
 Asmar Guliyeva,33,İstanbul,06/05/2016,Aldatılma şüphesi,Kocası
@@ -2117,7 +2117,7 @@ Maide Çetin,null,Diyarbakır,20/06/2016,null,null
 Özlem Gülyaprak,32,Gaziantep,20/06/2016,Reddedilme,Eski Sevgilisi
 Seda Erol,31,Antalya,21/06/2016,Tartışma,Kocası
 Gülsüm Çınar,>18,Antalya,22/06/2016,null,null
-Fettaha Alahmad,34,Ankara,22/06/2016,null,Kocası
+Fettaha Alahmad,34,Ankara,22/06/2016,Tartışma,Kocası
 Bahar Akbaş,27,Kocaeli,23/06/2016,Boşanma Talebi,Kocası
 Nezahat Durmaz,30,Muğla,23/06/2016,null,Kocası
 İlknur Yüce,null,Ankara,24/06/2016,"Tartışma, Husumet",Tanıdığı Birisi
@@ -2132,7 +2132,7 @@ Nezile Baydemir,null,Ordu,07/07/2016,Tartışma,Eniştesi
 Fatma Baloğlu,45,Giresun,07/07/2016,Kavga,Eski Kocası
 Banu Demirok,24,Konya,07/07/2016,null,Sevgilisi
 Menel İsmail,30,Adana,09/07/2016,Tartışma,Kocası
-Arzu Navruz,31,Kayseri,11/07/2016,null,Kocası
+Arzu Navruz,31,Kayseri,11/07/2016,Tartışma,Kocası
 Zeynep Kader Gülçelik,5,Antalya,11/07/2016,Dolaylı,Akrabası
 Sibel Çelik,25,İzmir,12/07/2016,null,null
 Şükran Gülçelik,45,Antalya,12/07/2016,null,Damadı
@@ -2156,7 +2156,7 @@ Hande Kader,23,İstanbul,01/08/2016,Nefret Cinayeti,null
 Amine Demirtaş,17,Batman,03/08/2016,Gündelik hayata dair,Erkek kardeşi
 Emine Demirtaş,null,Batman,03/08/2016,Namus,"Erkek Kardeşi, Babası"
 Esma Şenek,73,Düzce,03/08/2016,Mal paylaşımı,Oğlu
-Hanife Şener,45,Düzce,03/08/2016,Maddi kaynaklı,Erkek kardeşi
+Hanife Şener,45,Düzce,03/08/2016,Mal Paylaşımı,Erkek Kardeşi
 Ecem Kaymaz,6,Konya,04/08/2016,null,Babası
 Hüsna Kastarlı,null,Diyarbakır,04/08/2016,Tartışma,Tanımadığı Birileri
 Kader Kaya,17,Eskişehir,05/08/2016,Tecavüzü Reddetme,Tanımadığı birisi
@@ -2179,7 +2179,7 @@ Türkan Köse,64,Gaziantep,20/08/2016,Kızını Korurken,Damadı
 Muazzez Türkyılmaz,55,Antalya,20/08/2016,Tartışma,Eski Kocası
 Nazife Ersoy,39,Karaman,26/08/2016,Boşanma Talebi,Kocası
 Nazlı G.,null,Kocaeli,26/08/2016,Silahını Temizlerken,Kocası
-Gizem Şolpal,20,Antalya,27/08/2016,null,Kocası
+Gizem Şolpal,20,Antalya,27/08/2016,Tartışma,Sevgilisi
 Semiha Keyik,26,Denizli,28/08/2016,null,Kocası
 Ümmügülsüm Dursun,39,Kayseri,30/08/2016,Kadının ayrılma/ boşanma isteği,Kocası
 Çiğdem Pala,24,Diyarbakır,30/08/2016,null,Kocası
@@ -2195,13 +2195,13 @@ Dilek Uslu,null,Eskişehir,08/09/2016,null,null
 Esen Yaman,29,İzmir,09/09/2016,Tartışma,Sevgilisi
 Fatma Alp,39,Antalya,14/09/2016,"Reddedilme, Tartışma",Eski Sevgilisi
 Mühtez Acunaş,null,Muğla,15/09/2016,null,Tanıdığı Birisi
-Alev Karaduman,18,Bursa,17/09/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek
+Alev Karaduman,18,Bursa,17/09/2016,Reddetme,Tanıdığı Birisi
 Ebru Kaya,null,Ankara,17/09/2016,Tartışma,Kocası
 Asma Bouchane,null,İstanbul,17/09/2016,Tartışma,Tanıdığı Birisi
 Yeliz Y.,29,Ankara,18/09/2016,"Boşanma Talebi, Tartışma",Kocası
 Semra Ezel,22,Mersin,18/09/2016,Tartışma,Kayınbiraderi
 Türkan Mavi,39,Gaziantep,19/09/2016,null,Eski Kocası
-Ümmihan Kara,62,Çorum,21/09/2016,Tartışma,Kocası
+Ümmihan Kara,62,Çorum,21/09/2016,null,Kocası
 Zekiye Bakırcı,22,Malatya,21/09/2016,Belirtilmemiş,Kocası
 Esma Kamalı,37,Kütahya,22/09/2016,null,Eski Kocası
 Asma Bobdione,35,İstanbul,26/09/2016,null,Erkek arkadaşı
@@ -2211,13 +2211,13 @@ Kadriye Polat,17,Antalya,28/09/2016,Reddedilme,Tanıdığı Birisi
 Özlem Yıldırmaz Kınık,null,İzmir,29/09/2016,Reddedilme,Eski Sevgilisi
 Hamiyet Aslan,70,Bolu,29/09/2016,null,Kocası
 Hayriye Aslan,null,Bolu,30/09/2016,Tartışma,Kocası
-Seycan Birişik,41,Malatya,01/10/2016,null,Tanıdığı Birisi
+Seycan Birişik,41,Malatya,01/10/2016,null,Kocası
 Fatma Metinöz,33,Ankara,02/10/2016,Boşanma Talebi,Kocası
 Elvan Dedeler,30,Eskişehir,04/10/2016,Kıskançlık,Kocası
 Havva Eker,27,Şanlıurfa,05/10/2016,null,Kocası
 Roshan Arab,20,Trabzon,06/10/2016,Tartışma,Sevgilisi
-Müberra Balkuş,38,İstanbul,06/10/2016,Tartışma,Kocası
-Hüsne Kocamanoğlu,82,Osmaniye,07/10/2016,Tartışma,Oğlu
+Müberra Balkuş,38,İstanbul,06/10/2016,Kadının ayrılma/ boşanma isteği,Kocası
+Hüsne Kocamanoğlu,82,Osmaniye,07/10/2016,Diğer,Oğlu
 Hava Eker,null,Adıyaman,07/10/2016,Tartışma,Kocası
 Hasret Akdoğan,44,Muğla,08/10/2016,Reddedilme,Eski Kocası
 Saniye Özdemir,45,Aydın,09/10/2016,Kızını Korurken,Damadı
@@ -2236,14 +2236,14 @@ Sevim Sağdıç,null,Denizli,21/10/2016,null,null
 Mehtap Özkanlı,30,İzmir,24/10/2016,Ayrılma Talebi,Sevgilisi
 Fulya Özdemir,29,Antalya,25/10/2016,null,Arkadaşı
 Derya Demirkan,22,İstanbul,26/10/2016,Kızını Görme Talebi,Eski Kocası
-Raciye Gülbüz,50,Ordu,27/10/2016,null,Damadı
+Raciye Gülbüz,50,Ordu,27/10/2016,Boşanma Talebi,Damadı
 Güler Oğuz,null,Erzincan,28/10/2016,Tartışma,Kocası
 Güler Mete Oğuz,26,Erzincan,28/10/2016,null,Kocası
 Nermin Gezer,null,Muğla,29/10/2016,null,null
 Fatma Karabulut,34,Balıkesir,01/11/2016,null,Kocası
 Bilinmiyor,null,Manisa,02/11/2016,null,null
 Hatice Sökmen,29,Gaziantep,02/11/2016,Tartışma,Kocası
-Merve Çoşkun,20,Gaziantep,02/11/2016,null,Dini nikahlı kocası
+Merve Çoşkun,20,Gaziantep,02/11/2016,Tartışma,Sevgilisi
 Satı Kan,63,Afyonkarahisar,03/11/2016,Hırsızlık,null
 Havin Abir M.,null,Hatay,05/11/2016,null,Sevgilisi
 Songül Elçil,null,Adana,05/11/2016,null,null
@@ -2284,7 +2284,7 @@ L.D.,null,İzmir,11/12/2016,null,null
 Bediha Elmısri,null,Gaziantep,14/12/2016,null,null
 Süheyla Es,null,Hakkari,16/12/2016,null,null
 Amine B.,null,Diyarbakır,16/12/2016,null,Oğlu
-Gamze Tuncel,23,Antalya,17/12/2016,Aldatılma şüphesi,Kocası
+Gamze Tuncel,23,Antalya,17/12/2016,null,Kocası
 Gülnaziye Köseoğlu,45,Bursa,17/12/2016,Boşanma Talebi,Kocası
 Fatma Köse/Kale,null,Bursa,17/12/2016,Kızını\xa0Korurken,Damadı
 Fatma Kale (Köse),68,Yalova,17/12/2016,Dolaylı,Damadı
@@ -2302,12 +2302,12 @@ Elmas Ragıpoğlu,50,Trabzon,04/01/2017,null,Kardeşi
 Asuman Ragıpoğlu,48,Trabzon,04/01/2017,null,Kardeşi
 Zehra Ragıpoğlu,75,Trabzon,04/01/2017,null,Kardeşi
 İlknur Hare,22,İstanbul,05/01/2017,Tartışma,Kocası
-Ronava Kolarx,23,Konya,05/01/2017,null,Tanıdığı bir erkek
+Ronava Kolarx,23,Konya,05/01/2017,Kıskançlık,Tanıdığı Birisi
 Naciye Arı,null,İzmir,05/01/2017,null,null
 Aygün Yönyül,38,Balıkesir,12/01/2017,Boşanma Talebi,Kocası
 Sibel Güler,null,Mersin,12/01/2017,null,null
 Nebahat Uysal,>18,Antalya,13/01/2017,null,Tanıdığı Birileri
-Bediha Uysal,35,Antalya,13/01/2017,null,Tanıdığı bir erkek
+Bediha Uysal,35,Antalya,13/01/2017,null,null
 Şehriban Dinç,24,Van,14/01/2017,"Boşanma Talebi, Şiddet",Kocası
 Mine Cebir,null,Artvin,15/01/2017,null,null
 Fatma Taş,42,Adana,15/01/2017,Ayrılma Talebi,Eski Sevgilisi
@@ -2341,7 +2341,7 @@ Zennure Erdoğan,53,İzmir,08/02/2017,null,Kocası
 Fatoş Mutlu Güneş,>18,İstanbul,08/02/2017,Tartışma,Kocası
 Büşra Uzun,24,Mersin,08/02/2017,Ayrılma Talebi,Eski Sevgilisi
 Fatoş Mutlugüneş,25,İstanbul,09/02/2017,null,Kocası
-Cansu Çartı,17,İstanbul,10/02/2017,Ayrılma Talebi,Eski Sevgilisi
+Cansu Çartı,17,İstanbul,10/02/2017,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı
 Sakine Aykan,37,İzmir,11/02/2017,null,Erkek arkadaşı
 Anna Gün,37,Antalya,14/02/2017,null,Kocası
 Leyla Gün,13,Antalya,14/02/2017,null,Babası
@@ -2381,16 +2381,16 @@ Yeliz Yaprak,39,Tokat,17/03/2017,Ayrılma Talebi,Sevgilisi
 Emine Keleş,38,Gaziantep,18/03/2017,Namus,Abisi
 Sevim Çedik,32,Bursa,19/03/2017,Tartışma,Erkek Kardeşi
 Yasemin Pak,34,Kahramanmaraş,19/03/2017,Tartışma,Sevgilisi
-Musttrarly K.,43,İstanbul,20/03/2017,Tartışma,Tanıdığı Birisi
+Musttrarly K.,43,İstanbul,20/03/2017,null,Tanıdığı bir erkek
 Mine Genç,null,Gaziantep,21/03/2017,null,Eski Kocası
 Fulya Gülmez,null,İzmir,21/03/2017,null,Tanıdığı Birisi
 Hamide Cüneyd,64,Kayseri,21/03/2017,Hırsızlık,Tanıdığı bir erkek
 Emine Genç,60,Gaziantep,21/03/2017,null,Kocası
 Funda Gülmez,28,İzmir,21/03/2017,Aldatılma Şüphesi,Sevgilisi
 Şermin Aslan,null,Ankara,22/03/2017,Tartışma,Eski Kocası
-Ebru Dere/Gürpınar,29,Afyonkarahisar,26/03/2017,Aldatılma şüphesi,Eski kocası
+Ebru Dere/Gürpınar,29,Afyonkarahisar,26/03/2017,Tartışma,Eski Kocası
 Hatice Kemal,null,İstanbul,27/03/2017,null,null
-Gamze Kızılateş,26,Manisa,28/03/2017,Kıskançlık,Tanıdığı Birisi
+Gamze Kızılateş,26,Manisa,28/03/2017,Aldatılma şüphesi,Erkek arkadaşı
 Esra Yalçın,28,Hatay,28/03/2017,Tartışma,Eski Kocası
 Beren Yıldız,5,Hatay,28/03/2017,Dolaylı,Babası
 Amelia B.,null,İstanbul,29/03/2017,null,null
@@ -2426,7 +2426,7 @@ Gülsüm Albayrak,32,Adana,30/04/2017,Maddi kaynaklı,Akrabası
 Teslime Albayrak,35,Adana,30/04/2017,Maddi kaynaklı,Akrabası
 Nurhayat Beytekin,18,Siirt,30/04/2017,Tartışma,Sevgilisi
 Halime D.,30,Yozgat,01/05/2017,Tartışma,Erkek Kardeşi
-Müzeyyen Karagülle,31,İstanbul,03/05/2017,Tartışma,Sevgilisi
+Müzeyyen Karagülle,31,İstanbul,03/05/2017,null,Erkek arkadaşı
 Senem Metin,41,Adana,03/05/2017,Gündelik hayata dair,Akrabası
 Nursen Metin,68,Adana,03/05/2017,Gündelik hayata dair,Akrabası
 Gönül Cengiz,66,Adana,03/05/2017,Gündelik hayata dair,Akrabası
@@ -2438,7 +2438,7 @@ Figen Çakar,19,İstanbul,05/05/2017,Kadının ayrılma/ boşanma isteği,Kocas�
 Üsküdar Sam,40,İzmir,06/05/2017,Tartışma,Eski Kocası
 Türkan Zonturlu,46,Samsun,08/05/2017,Diğer,Damadı
 Fatma B.,79,Kilis,08/05/2017,null,Akrabası
-Safiye Karakoç,28,İzmir,10/05/2017,Namus/ töre,Akrabası
+Safiye Karakoç,28,İzmir,10/05/2017,Tartışma,Akraba
 Yüksel Yavuz,24,Kayseri,10/05/2017,Tartışma,Sevgilisi
 Neşe Karaca,null,İzmir,13/05/2017,Kaza,Tanımadığı Birileri
 Birice Dölek,null,Mardin,15/05/2017,Kaza,Üvey oğlu
@@ -2456,7 +2456,7 @@ Elene Gokadze,null,Ordu,23/05/2017,null,null
 Şemsihan Kavut,30,Diyarbakır,24/05/2017,Aldatılma İddiası,Kocası
 Emine Keskin,null,Bursa,24/05/2017,Tartışma,Kocası
 Fatma Eroğlu,54,Hatay,24/05/2017,null,Oğlu
-Sinem Çelik,18,İstanbul,25/05/2017,"Kendi Hayatına Karar Vermek Istediği İçin, Namus",Abileri
+Sinem Çelik,18,İstanbul,25/05/2017,Namus,"Abisi, Eniştesi"
 Elena Mal,2,Edirne,26/05/2017,Dolaylı,Akrabası
 Hanife Mal,null,Edirne,26/05/2017,Husumet,Tanıdıkları Biri
 Emine Ç.,null,Bartın,26/05/2017,null,null
@@ -2481,7 +2481,7 @@ Hatice Taşkın,16,Afyonkarahisar,04/06/2017,Diğer,Tanıdığı bir erkek
 Birgül Çeçen,35,İstanbul,04/06/2017,Tartışma,Kocası
 Canan Acar,null,Elazığ,10/06/2017,Kaza,Tanımadığı\xa0Birisi
 İpek Kovan,18,Muğla,12/06/2017,Rededilme,Tanımadığı Birisi
-Menekşe Sevgen,36,Konya,13/06/2017,null,Sevgilisi
+Menekşe Sevgen,36,Konya,13/06/2017,null,Erkek arkadaşı
 Dilek Bozal,26,Bursa,13/06/2017,null,null
 Ebru E.K.,null,İzmir,14/06/2017,Ayrılma Talebi,Sevgilisi
 Dilek Mamalı,51,İzmir,15/06/2017,Kıskançlık,Sevgilisi
@@ -2496,11 +2496,11 @@ Emine Acar,null,Mardin,23/06/2017,null,null
 N.M.,null,Tekirdağ,23/06/2017,null,null
 Nazife Y.,24,Ankara,26/06/2017,null,Eski Kocası
 Ayşe Pamuk,null,Konya,28/06/2017,null,null
-Karanfil Dirlik,88,Elazığ,30/06/2017,null,Oğlu
+Karanfil Dirlik,88,Elazığ,30/06/2017,Tartışma,Oğlu
 Güner Şahlan,46,Bursa,30/06/2017,Tartışma,Kocası
 Servet Yılmaz,null,İstanbul,30/06/2017,Tartışma,Oğlu
 Songül Yanil,33,Hatay,01/07/2017,Ayrılma Talebi,Kocası
-Güzide Yıldırım,20,Gaziantep,02/07/2017,Kadının ayrılma/ boşanma isteği,Kocası
+Güzide Yıldırım,20,Gaziantep,02/07/2017,Tartışma,Kocası
 Zahra Sinol,null,Şanlıurfa,04/07/2017,null,Babası
 Hatice Özkara,33,Manisa,05/07/2017,Tartışma,Kocası
 El Bouzekkaouı Ghızlame,null,İstanbul,05/07/2017,null,Tanıdığı Birisi
@@ -2541,7 +2541,7 @@ Döndü Açıkgöz,41,Manisa,14/08/2017,Husumet,Tanıdığı Birisi
 Pınar Kaynak,null,Trabzon,15/08/2017,null,null
 Esma Güler,null,Zonguldak,16/08/2017,null,null
 Yonca Duman,26,İzmir,16/08/2017,null,null
-Sevim Görmek,70,İstanbul,17/08/2017,Para,Torunu
+Sevim Görmek,70,İstanbul,17/08/2017,Maddi kaynaklı,Akrabası
 Zeynep Yörük,37,Antalya,17/08/2017,Tartışma,Kocası
 Pınar Aktaş,24,Trabzon,18/08/2017,Cinsel saldırı,Tanıdığı bir erkek
 Hacer Göral,45,Konya,19/08/2017,Tartışma,Sevgilisi
@@ -2558,7 +2558,7 @@ Güldane Canbaz,24,Balıkesir,31/08/2017,null,Kocası
 Sevda Yetişir,37,Konya,31/08/2017,Boşanma Talebi,Kocası
 Nihal Subakan,36,Aydın,02/09/2017,null,Kocası
 Alime Demirdağ,30,İstanbul,03/09/2017,Ayrılma Talebi,Kocası
-Nahiye Atay,33,Şanlıurfa,04/09/2017,Tartışma,Üvey Oğlu
+Nahiye Atay,33,Şanlıurfa,04/09/2017,null,Üvey oğlu
 Emine Günay,46,Samsun,05/09/2017,Reddedilme,Tanıdığı Birisi
 Fatma Kutal,null,Kocaeli,06/09/2017,null,Akrabası
 Sahar Rahime,5,Nevşehir,07/09/2017,null,Akrabası
@@ -2586,23 +2586,23 @@ Hüsniye Bilgi,62,Bolu,20/09/2017,Tartışma,Kocası
 Emine Zorlu,42,Kilis,21/09/2017,Dolaylı,Damadı
 İpek Karakaya,45,Tekirdağ,21/09/2017,Aldatılma şüphesi,Kocası
 Özay K.,25,Kilis,21/09/2017,Boşanma Talebi,Kocası
-İsmanperi Atasever,35,Bursa,21/09/2017,Tartışma,Kocası
+İsmanperi Atasever,35,Bursa,21/09/2017,null,Kocası
 Orouba Barakat,60,İstanbul,22/09/2017,Tartışma,Tanıdığı Birisi
 Halla Barakat,22,İstanbul,22/09/2017,Tartışma,Tanıdığı Birisi
 Bahriye Üngeç,32,İzmir,23/09/2017,Tartışma,Tanıdığı Birisi
-Sode Çelik,70,Şanlıurfa,26/09/2017,Tartışma,Oğlu
+Sode Çelik,70,Şanlıurfa,26/09/2017,Maddi kaynaklı,Oğlu
 Hanım Birgül,31,Uşak,28/09/2017,Tartışma,Eski Kocası
 Pınar Eliuz,31,Denizli,28/09/2017,Tartışma,Sevgilisi
 Dursuniye Tunç,26,Tokat,30/09/2017,Namus/ töre,Akrabası
 Dilber G.,null,Şanlıurfa,30/09/2017,null,null
 Dursiniye Tunç,null,Tokat,30/09/2017,Namus,Tanıdığı Birisi
 Gökşah Şeylan,null,İzmir,02/10/2017,null,null
-Naime Koçakoğlu,36,Kastamonu,03/10/2017,Kadının ayrılma/ boşanma isteği,Kocası
+Naime Koçakoğlu,36,Kastamonu,03/10/2017,null,Kocası
 Arzu Dikal,42,Tokat,03/10/2017,null,Tanıdığı\xa0Birisi
 Havva P.,null,Isparta,03/10/2017,Tartışma,Kocası
 Gülfidan Gül,null,Kayseri,04/10/2017,Tartışma,Oğlu
 Ganime Gökcen,75,Manisa,05/10/2017,null,Kocası
-Fatma Yumuşak,53,Tekirdağ,05/10/2017,Tartışma,Kocası
+Fatma Yumuşak,53,Tekirdağ,05/10/2017,null,Kocası
 Gonca Yıldız,>18,Bolu,07/10/2017,"Boşanma Talebi, Tartışma",Kocası
 Cennet Akkuş,55,Manisa,08/10/2017,null,Kocası
 Zeynep Özçay,56,Yozgat,08/10/2017,Kızını Korurken,Damadı
@@ -2629,7 +2629,7 @@ Eylem Gülçin Kanık,37,Aydın,25/10/2017,Para,Tanıdığı Birileri
 Nazmiye Yıldız,38,Antalya,28/10/2017,Maddi kaynaklı,Erkek arkadaşı
 Selva Sağlam Yılmaz,62,İstanbul,29/10/2017,Para,Kocası
 Şennur Genişol,null,Denizli,29/10/2017,Tartışma,Oğlu
-Şenay Akdoğan,35,İstanbul,31/10/2017,Boşanma Talebi,Kocası
+Şenay Akdoğan,35,İstanbul,31/10/2017,Kadının ayrılma/ boşanma isteği,Kocası
 Berivan Minaz,21,Adana,01/11/2017,null,Tanıdığı Birisi
 Yasemin Tüğyan,35,Denizli,02/11/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı
 Funda Baykal,>18,Diyarbakır,02/11/2017,null,null
@@ -2638,7 +2638,7 @@ Manolya Sarı,null,Adana,10/11/2017,null,Sevgilisi
 Meryem Rençber,24,Sakarya,11/11/2017,null,Eski kocası
 Merve Rençber,>18,Sakarya,11/11/2017,Boşanmayı Sindirememesi,Eski Kocası
 Rahime Ok,25,Mersin,12/11/2017,null,Erkek arkadaşı
-Selda Karaçelik,>18,İstanbul,14/11/2017,Tartışma,Kocası
+Selda Karaçelik,>18,İstanbul,14/11/2017,Boşanma Talebi,Kocası
 Tuba Çelik,35,Adana,17/11/2017,Maddi kaynaklı,Üvey oğlu
 Habibe Karadavut,28,Yozgat,18/11/2017,Kadının ayrılma/ boşanma isteği,Kocası
 Ümmügül Melek,19,Sakarya,19/11/2017,null,Babası
@@ -2646,20 +2646,20 @@ Habibe Karadavut,28,Yozgat,18/11/2017,Kadının ayrılma/ boşanma isteği,Kocas
 Elmas Karasu,60,Konya,24/11/2017,null,Kocası
 Belkıs Varlık,>18,Şanlıurfa,26/11/2017,Tartışma,Babası
 Asiye Aykan,40,İstanbul,27/11/2017,Aldatılma şüphesi,Kocası
-Dilek İnce,16,İstanbul,27/11/2017,"Tartışma, Ayrılma Talebi",Sevgilisi
+Dilek İnce,16,İstanbul,27/11/2017,Diğer,Erkek arkadaşı
 Üsküdar Kulaksız,null,İzmir,29/11/2017,Tartışma,Eski Kocası
 Sebahat Çataloğlu,>18,Kastamonu,29/11/2017,Para,Tanımadığı Birileri
 Şengül Çataloğlu,>18,Kastamonu,29/11/2017,Para,Tanımadığı Birileri
 Azime Kocaman,40,Düzce,30/11/2017,null,Dini nikahlı kocası
 Gülseven Diken,>18,Diyarbakır,30/11/2017,null,Amcası
-Gülay Gökdemir,>18,Zonguldak,01/12/2017,Tartışma,Kocası
+Gülay Gökdemir,>18,Zonguldak,01/12/2017,Tartışma,Eski Kocası
 Güneş Yıldıztan,>18,Kocaeli,01/12/2017,Namus,Aile Meclisi
 Dilek Diner,>18,Bolu,01/12/2017,Tartışma,Sevgilisi
 Aleyna Can,17,İstanbul,01/12/2017,Ayrılma Talebi,Sevgilisi
 Betül Kaçar,<18,Zonguldak,01/12/2017,Tartışma,Babası
 Sultan Uluışık,27,Antalya,05/12/2017,"Ayrılma Talebi, Kıskançlık",Kocası
 Sevdet Keskin,35,Batman,05/12/2017,null,Akrabası
-Ayşe Zengin,41,Amasya,05/12/2017,Kadının ayrılma/ boşanma isteği,Kocası
+Ayşe Zengin,41,Amasya,05/12/2017,Tartışma,Kocası
 Ayşe Öztürk,19,Tekirdağ,05/12/2017,Reddedilme,Tanıdığı Birileri
 Mercan Karaer,35,İstanbul,09/12/2017,null,"Oğlu, Kardeşi"
 Nafiye Şahin,40,Bursa,10/12/2017,Tartışma,Tanıdığı Birisi
@@ -2688,7 +2688,7 @@ Serap Kocagöz,null,Isparta,24/12/2017,null,null
 Fatma Akyol,null,Zonguldak,24/12/2017,Para,Tanıdığı Birisi
 Şükran Ayrıkısa,38,Muğla,24/12/2017,Tartışma,Sevgilisi
 Dilek Akyol,null,Zonguldak,24/12/2017,Para,Tanıdığı Birisi
-Rojbin İlhan,22,Diyarbakır,25/12/2017,"Tartışma, Aldatma Şüphesi",Kocası
+Rojbin İlhan,22,Diyarbakır,25/12/2017,Aldatılma şüphesi,Kocası
 Gamze İlhan,28,Adana,26/12/2017,Tartışma,Eski Kocası
 Zuhal Doğan,53,Ankara,27/12/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı
 Hatice Yılmaz,null,Çorum,29/12/2017,Boşanma Talebi,Kocası
@@ -2701,11 +2701,11 @@ Havva Baştürk,>18,Kütahya,05/01/2018,null,null
 Ecem Balcı,<18,Kocaeli,05/01/2018,Belirtilmemiş,Tanıdığı Birisi
 Mediha Akdağ,>18,Aksaray,06/01/2018,"Boşanma Talebi, Kendi hayatına karar vermek istemesiReşit",Kocası
 Şükran Orhan,>18,Samsun,06/01/2018,null,null
-Zeynep Fedekar,>18,Bilecik,07/01/2018,Tartışma,Kocası
+Zeynep Fedekar,>18,Bilecik,07/01/2018,null,Kocası
 Fatma Beygözlü/Fatma Baygözlü,>18,Kahramanmaraş,10/01/2018,null,Oğlu
 Fatma Beygözlü,60,Kahramanmaraş,10/01/2018,null,Oğlu
 Gülüşan Güven,>18,Kırıkkale,17/01/2018,null,null
-Halime Sadat,>18,Sivas,21/01/2018,Tartışma,Kocası
+Halime Sadat,>18,Sivas,21/01/2018,null,Kocası
 Fatma Khillo,>18,Bursa,22/01/2018,Para,Tanıdığı\xa0Birisi
 Bibi Halime Sedat,>18,Sivas,23/01/2018,"Reddedilme, Tartışma",Kocası
 Selva Hıdır Ali,>18,Kocaeli,23/01/2018,"Tartışma, Kışkançlık",Kocası
@@ -2722,10 +2722,10 @@ Altyn Demir,>18,İstanbul,31/01/2018,Tartışma,Tanıdığı\xa0Birisi
 Esra Dilgin,null,Tekirdağ,01/02/2018,null,null
 Serpil K.,>18,İzmir,01/02/2018,Tartışma,Akraba
 Melek Ketmen,44,Batman,03/02/2018,null,Kocası
-Şefika Sever,>18,Iğdır,03/02/2018,Tecavüz,Tanıdığı Birisi
+Şefika Sever,>18,Iğdır,03/02/2018,Cinsel saldırı,Saldırgan
 Hanife Turan,>18,Sakarya,05/02/2018,null,null
 Leyla Karal,>18,İstanbul,07/02/2018,Tartışma,Kocası
-Asiye Kılıçer,>18,Konya,09/02/2018,Aldatma,Kocası
+Asiye Kılıçer,>18,Konya,09/02/2018,Aldatılma şüphesi,Kocası
 Ayşe Keltek,>18,İzmir,10/02/2018,null,null
 Hatice Koç,>18,Düzce,10/02/2018,Boşanma Talebi,Kocası
 Fatma P.,>18,Şanlıurfa,10/02/2018,Tartışma,null
@@ -2776,17 +2776,17 @@ Ayten Gülçınar,>18,Ankara,08/03/2018,Miras,Sevgilisinin Oğlu
 Roman,>18,İstanbul,08/03/2018,Nefret Cinayeti,Tanıdığı Biri
 Ceylin Atik,<18,İzmir,09/03/2018,Para,Tanıdığı Birileri
 Nazike B.,>18,Düzce,10/03/2018,null,null
-İlknur Çelik,23,Ankara,11/03/2018,null,Kocası
+İlknur Çelik,23,Ankara,11/03/2018,Tartışma,Kocası
 Zeynep Mahruk,<18,Adana,11/03/2018,null,Tanımadığı Birisi
 Lale Yanık,>18,Ordu,11/03/2018,Tartışma,Eski Kocası
 Zehra Yılmaz,>18,Antalya,12/03/2018,Tartışma,Kocası
 Hatice Başarır,>18,Kırşehir,12/03/2018,null,null
 Feray Şahin,>18,Mersin,13/03/2018,Reddedilme,Tanımadığı Birisi
-Müzeyyen Yalçın,>18,İzmir,13/03/2018,null,Sevgilisi
+Müzeyyen Yalçın,>18,İzmir,13/03/2018,null,null
 Mühibe E.,>18,Yozgat,15/03/2018,null,Kocası
 Kıymet Özkan,>18,Edirne,15/03/2018,Kendi hayatın karar vermek istediği için,Kocası
 Mahive Karaman,>18,Kayseri,16/03/2018,null,null
-Yryskul Zheenbek Kyzy,26,Denizli,20/03/2018,Cinsel saldırı,Saldırgan
+Yryskul Zheenbek Kyzy,26,Denizli,20/03/2018,Tecavüz,Tanımadığı\xa0Birisi
 Hatice Uyar,>18,Manisa,20/03/2018,null,Tanıdığı Birisi
 Filiz Bolkan,49,Edirne,22/03/2018,null,Erkek kardeşi
 Cennet Esen,>18,Sivas,22/03/2018,Kızını Korurken,Tanıdığı\xa0Birisi
@@ -2795,7 +2795,7 @@ Gül Gülizar Ayalp,28,Kahramanmaraş,27/03/2018,null,Kocası
 Bahar Karabağ,>18,Afyonkarahisar,28/03/2018,Husumet,Tanıdıği Birisi
 Gül Gülizar,>18,Kahramanmaraş,28/03/2018,null,Kocası
 Alara Karademir,>18,Ankara,29/03/2018,Tartışma,Tanıdığı Birisi
-Sibel Yıkılmaz,>18,Niğde,02/04/2018,Boşanma Talebi,Kocası
+Sibel Yıkılmaz,>18,Niğde,02/04/2018,Reddedilme,Kocası
 Halime S.,>18,Gaziantep,06/04/2018,Tartışma,Oğlu
 Elif Eşim,>18,Mersin,07/04/2018,İntihar,Kenidisi
 Ömriye Karadeniz,>18,Bursa,08/04/2018,null,null
@@ -2806,7 +2806,7 @@ Kübra Yılmaz,>18,Nevşehir,12/04/2018,Reddedilme,Eski Sevgilisi
 Rezzan Gündoğan,34,Niğde,13/04/2018,Aldatılma şüphesi,Kocası
 Esen Dülger,26,Tekirdağ,13/04/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı
 Derya Çolak,27,İstanbul,16/04/2018,null,Eski kocası
-Türkay İsayova,>18,Denizli,18/04/2018,null,Sevgilisi
+Türkay İsayova,>18,Denizli,18/04/2018,null,Erkek arkadaşı
 Serpil Ertekin,>18,Kocaeli,18/04/2018,Tartışma,Sevgilisi
 Nazan Dedeoğlu,>18,İstanbul,18/04/2018,null,null
 Fatma Yapmaz,>18,Sivas,20/04/2018,Boşanma Talebi,Kocası
@@ -2828,8 +2828,8 @@ Zeynep Çeliksoy,<18,Balıkesir,03/05/2018,Annesinin eski sevgilisini reddetmesi
 Gülhanım Avcı,>18,Artvin,03/05/2018,null,null
 Nurhan Doğan,>18,İstanbul,04/05/2018,Reddedilme,Eski Sevgilisi
 Vicdan Özetçi,>18,İzmir,04/05/2018,Reddedilme,Tanıdığı Birisi
-Çiğdem Alparslan,>18,Bursa,04/05/2018,Tartışma,Kocası
-Satı Fındık,>18,Ankara,08/05/2018,Boşanma Talebi,Kocası
+Çiğdem Alparslan,>18,Bursa,04/05/2018,null,Kocası
+Satı Fındık,>18,Ankara,08/05/2018,Kadının ayrılma/ boşanma isteği,Kocası
 Derya Kuru,>18,Eskişehir,08/05/2018,null,Tanıdığı\xa0Birisi
 Gonca Aksakal,>18,Bursa,09/05/2018,Tartışma,Kocası
 Şeker Köseoğlu,>18,Ordu,10/05/2018,Para,Tanıdığı Birisi
@@ -2860,7 +2860,7 @@ Nilay Güngör,>18,Adana,31/05/2018,Boşanma Talebi,Kocası
 Şule Çet,>18,Ankara,01/06/2018,null,Tanıdığı Birisi
 İpek Yılmazcan,>18,Bursa,01/06/2018,Husumet,Tanıdığı Birisi
 Fatma Fağırci,>18,Antalya,03/06/2018,Kıskançlık,Sevgilisi
-Fadime Yün,52,İzmir,04/06/2018,Dolaylı,Tanıdığı bir erkek
+Fadime Yün,52,İzmir,04/06/2018,Kızını Korurken,Kızının Eski Sevgilisi
 Meftune Oflaz,>18,Osmaniye,05/06/2018,null,null
 Esra Köşker,>18,Nevşehir,05/06/2018,Boşanma Talebi,Kocası
 Neşe Ü.,>18,Kırklareli,05/06/2018,"Boşanma Talebi, Tartışma",Kocası
@@ -2901,7 +2901,7 @@ Stefanie Marianne,>18,Antalya,29/06/2018,null,null
 Emel Zor,>18,Mersin,29/06/2018,Tartışma,Oğlu
 Elif Dayan,>18,Manisa,01/07/2018,null,Oğlu
 Leyla Aldemir,<18,Ağrı,03/07/2018,null,"Amcası, Akrabaları"
-Zemzem Selver,>18,Şanlıurfa,03/07/2018,Tartışma,Kocası
+Zemzem Selver,>18,Şanlıurfa,03/07/2018,null,Kocası
 Hatice Uzun,>18,İstanbul,04/07/2018,Aldatma Şüphesi,Erkek Kardeşi
 Yeşim Sabay,>18,Bursa,09/07/2018,Tartışma,Tanıdığı Birisi
 Zümrethen Kutluay,60,Manisa,11/07/2018,null,Kocası
@@ -2911,13 +2911,13 @@ Zümrüthen Kutluay,>18,Manisa,11/07/2018,Tartışma,Kocası
 Gülşen Narşap,>18,İzmir,11/07/2018,Tartışma,Kocası
 Ayşe Yardımcı,>18,Bolu,13/07/2018,null,null
 Simge Sezer,>18,Samsun,14/07/2018,Tartışma,Sevgilisi
-Süreyya Can,>18,Mersin,17/07/2018,null,Kocasi
+Süreyya Can,>18,Mersin,17/07/2018,null,Kocası
 Türkan Uygun,>18,İstanbul,17/07/2018,null,Oğlu
 Karin Ellen Hitzel,>18,Antalya,18/07/2018,Reddedilme,Tanıdığı Birisi
 Aysel Kurt,>18,Gaziantep,19/07/2018,Tartışma,Sevgilisi
 Emine Özlem Karakılıç,45,Aydın,21/07/2018,Dolaylı,Akrabası
 Filiz Kahya,38,Aydın,21/07/2018,Dolaylı,Tanıdığı bir erkek
-Güneş Karabuçan,31,İstanbul,21/07/2018,Aldatılma şüphesi,Dini nikahlı kocası
+Güneş Karabuçan,31,İstanbul,21/07/2018,Kıskançlık,Kocası
 Saibe Yükselir,50,Konya,24/07/2018,Diğer,Erkek arkadaşı
 Nigar Tevfik Erhalk,>18,Lefkoşa,26/07/2018,Tartışma,Kocası
 Ayşegül Çelik,39,İstanbul,27/07/2018,Aldatılma şüphesi,Kocası
@@ -2955,7 +2955,7 @@ Yıdız Yeşilyurt,>18,Karabük,19/08/2018,null,null
 Gülümser Bulut,>18,İzmir,20/08/2018,null,Tanıdığı Birisi
 Nuriye Cingöz,>18,Adıyaman,20/08/2018,null,null
 Cahide İnan,>18,Batman,21/08/2018,Boşanma Talebi,Kocası
-Nazıra Babajanova,52,İstanbul,24/08/2018,Gündelik hayata dair,Erkek arkadaşı
+Nazıra Babajanova,52,İstanbul,24/08/2018,Reddedilme,Sevgilisi
 Işıl Kaya,>18,Adıyaman,24/08/2018,Tartışma,Babası
 Mine İ.,>18,Gaziantep,24/08/2018,null,Kocası
 Vesile Kaya,>18,Adıyaman,24/08/2018,Tartışma,Babası
@@ -2979,7 +2979,7 @@ Bedirye Kargı,68,Trabzon,04/09/2018,Dolaylı,Damadı
 Makbule Kocaman,>18,Denizli,05/09/2018,Tartışma,Kocası
 Gurbet İ.,>18,Ankara,05/09/2018,null,Tanıdığı Birileri
 Ayşe Karahan,>18,Denizli,07/09/2018,Boşanma Talebi,Kocası
-Jale Çağlar,>18,Ankara,07/09/2018,Tartışma,Kocası
+Jale Çağlar,>18,Ankara,07/09/2018,null,Erkek arkadaşı
 Elif Parlakyıldız,>18,Kocaeli,10/09/2018,Kıskançlık,Kocası
 Tuğba Y.,>18,Kırklareli,10/09/2018,Namus,"Babası, Abisi"
 Rumeys Kantae,>18,Kocaeli,11/09/2018,null,null
@@ -2994,7 +2994,7 @@ Zehra İmisler,>18,Antalya,16/09/2018,null,null
 Sedanur Güzel,<18,Kars,16/09/2018,null,Tanıdığı Birisi
 Güner Çağraş,>18,Iğdır,19/09/2018,Boşanma Talebi,Kocası
 Gönül Demir,>18,Kahramanmaraş,19/09/2018,Tartışma,Kocası
-Esma Aksakal,76,İstanbul,19/09/2018,Aldatılma şüphesi,Kocası
+Esma Aksakal,76,İstanbul,19/09/2018,Kıskançlık,Kocası
 Zeynep Kaygısız,>18,Tokat,20/09/2018,null,null
 Nurten Avar,70,Isparta,20/09/2018,Hırsızlık,Saldırgan
 A.G.,>18,Aksaray,21/09/2018,null,Sevgilisi
@@ -3011,19 +3011,19 @@ Birsen Ş.,>18,İstanbul,28/09/2018,Boşanma Talebi,Kocası
 Sevde Gürler,>18,İstanbul,28/09/2018,Aldatılma Şüphesi,Kocası
 Birgül Taş,39,Konya,28/09/2018,Kıskançlık,Tanıdığı Birisi
 Şengül Vatansever,>18,Bursa,29/09/2018,"Reddedilme, Ayrılma Talebi",Sevgilisi
-Khomedova Mekhriboni,>18,Manisa,30/09/2018,null,Sevgilisi
+Khomedova Mekhriboni,>18,Manisa,30/09/2018,null,Erkek arkadaşı
 Meryem Karaca,>18,Ankara,01/10/2018,Tartışma,Kocası
 Cemile Kızıltaş,>18,Aydın,01/10/2018,Tartışma,Kocası
 Esma Y.,>18,Malatya,01/10/2018,null,null
 Emine Bayraktar,>18,Trabzon,03/10/2018,null,null
 İkram D.,>18,İstanbul,04/10/2018,Kıskançlık,Kocası
 Ayşe Tırpan,>18,Adana,04/10/2018,null,null
-Özlem Uçar,28,Gaziantep,06/10/2018,null,Kocası
+Özlem Uçar,28,Gaziantep,06/10/2018,Tartşma,Kocası
 Filiz Ş.,>18,Iğdır,07/10/2018,Namus,Erkek Kardeşi
 Zülfiye Yıldız,>18,İstanbul,08/10/2018,Boşanma Talebi,Kocası
 Melahat Mersinli,66,İzmir,08/10/2018,Maddi kaynaklı,Akrabası
 Ziynet Terzi,>18,Antalya,09/10/2018,Reddedilme,Sevgilisi
-Şeyda Ayyıldız,33,Tekirdağ,11/10/2018,Kadının ayrılma/ boşanma isteği,Kocası
+Şeyda Ayyıldız,33,Tekirdağ,11/10/2018,Boşanma Talebi,Kocası
 Nihal Ç.,>18,Diyarbakır,11/10/2018,Tartışma,Kocası
 Hamide Çavdar,>18,Denizli,14/10/2018,Tartşma,Tanıdığı Birileri
 Duru Akar,>18,Muğla,18/10/2018,null,null
@@ -3072,24 +3072,24 @@ Emine Çakır,>18,Ankara,29/11/2018,Tartışma,Sevgilisi
 Farnoosh Gheıbı,>18,Ankara,02/12/2018,Tartışma,Kocası
 Merve Özcan,>18,Samsun,02/12/2018,Tartışma,Eski Kocası
 Cemile E.,>18,Mersin,02/12/2018,null,Kocası
-Emine Topluca,25,Ankara,07/12/2018,null,Kocası
-Rojbin Yetiş,19,Diyarbakır,07/12/2018,null,Kocası
+Emine Topluca,25,Ankara,07/12/2018,Boşanma Talebi,Kocası
+Rojbin Yetiş,19,Diyarbakır,07/12/2018,Boşanma Talebi,Kocası
 Özler Yörük,>18,İzmir,08/12/2018,Tartışma,Tanıdığı Birisi
 Şenay Özkan,>18,İzmir,09/12/2018,null,null
 Serpil Yıldız,>18,Kayseri,09/12/2018,null,Sevgilisi
 Fatma Nebahat İyiyol,>18,Antalya,09/12/2018,null,Oğlu
 Muazzez Kınay,>18,Ankara,09/12/2018,Kızını Korurken,Damadı
 Mehtap Er,>18,Ankara,09/12/2018,Boşanma Talebi,Kocası
-Hürü Ergi,>18,Osmaniye,09/12/2018,Tartışma,Kocası
+Hürü Ergi,>18,Osmaniye,09/12/2018,null,Kocası
 Şerife Boztepe,20,Nevşehir,11/12/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı
 Gülten Gülüm Dil,>18,İstanbul,12/12/2018,null,null
 Aynur Top,>18,Elazığ,13/12/2018,null,Eski Kocası
 Melahat Özen,>18,Antalya,14/12/2018,null,null
 Arzı Balaban,>18,Bursa,14/12/2018,null,null
-Gülseren Kartalci,>18,Ankara,14/12/2018,Kıskançlık,Sevgilsi
+Gülseren Kartalci,>18,Ankara,14/12/2018,Kıskançlık,Erkek arkadaşı
 Seda Ulu,>18,Nevşehir,15/12/2018,null,Kocası
 Meral T.,>18,İstanbul,17/12/2018,Boşanma Talebi,Kocası
-Esme El Hüseyin,>18,Konya,18/12/2018,Tartışma,Kocası
+Esme El Hüseyin,>18,Konya,18/12/2018,Aldatılma şüphesi,Kocası
 Nilüfer Danış,>18,Burdur,18/12/2018,Tartışma,Kocası
 Deniz,>18,İzmir,18/12/2018,null,null
 Nursel Doğan,>18,İzmir,18/12/2018,null,null
@@ -3097,20 +3097,20 @@ Gizem Nur Danış,null,Burdur,18/12/2018,Tartışma,Babası
 Gizem Danış,18,Burdur,18/12/2018,null,Babası
 Dilek Dağdelen,>18,Düzce,18/12/2018,null,Sevgilisi
 Simge Yıldız,>18,Antalya,19/12/2018,null,Eski Nişanlısı
-Meral Uzda,29,Hatay,19/12/2018,null,Akrabası
+Meral Uzda,29,Hatay,19/12/2018,Tartışma,Kayınpederi
 Lina Halid,>18,İstanbul,20/12/2018,"Husumet, Tartışma",Akrabası
-Sadiye Andış,>18,Mardin,20/12/2018,null,Damadı
+Sadiye Andış,>18,Mardin,20/12/2018,Tartışma,Damadı
 Amira Alyassouf,>18,Konya,21/12/2018,Tartışma,Kocasının Kardeşi
-Rojda Bulgan,>18,Mardin,21/12/2018,null,Kocası
+Rojda Bulgan,>18,Mardin,21/12/2018,Kadının ayrılma/ boşanma isteği,Kocası
 Hatice Bahçecioğlu,>18,Antalya,22/12/2018,null,Eski Kocası
 Hediye İnanç,>18,Konya,22/12/2018,Tartışma,Eski Kocası
 Nefise Dolapçı,>18,İstanbul,22/12/2018,Tartışma,Tanıdığı Birisi
 Zuhal Kayalp,>18,Bursa,22/12/2018,Tartışma,Kocası
 Zübeyde Demirbozan,>18,Antalya,22/12/2018,Kıskançlık,Kocası
 Feride Kaya,73,Ankara,24/12/2018,null,Kocası
-Sevgi Völler,>18,Tokat,24/12/2018,Reddedilme,Sevgilisi
+Sevgi Völler,>18,Tokat,24/12/2018,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası
 Ayten Adıgüzel Deligözoğlu,>18,İstanbul,25/12/2018,null,Kocası
-Sevda Çopur,>18,Adana,26/12/2018,null,Kocası
+Sevda Çopur,>18,Adana,26/12/2018,Tartışma,Kocası
 Mekiye Kaya,38,Şanlıurfa,26/12/2018,null,Kocası
 Seher Çetintaş,>18,İstanbul,27/12/2018,Reddedilme,Eski Sevgilisi
 Filiz Çayırlı,>18,Çanakkale,28/12/2018,"Tartışma, Kaza",Tanımadığı Birisi
@@ -3129,12 +3129,12 @@ Meşkude Karataş,>18,Ordu,06/01/2019,null,null
 Ayça Songur,>18,Denizli,07/01/2019,null,null
 Sibel Dudaklı,>18,Bursa,07/01/2019,Tartışma,Eski Sevgilisi
 Ismi Bilinmiyor,>18,Eskişehir,07/01/2019,null,null
-Menekşe A.,55,Mersin,07/01/2019,Gündelik hayata dair,Oğlu
+Menekşe A.,55,Mersin,07/01/2019,Tartışma,Oğlu
 Hande Buse Şeker,>18,İzmir,09/01/2019,Tartışma,Tanımadığı Birisi
 Didem Uslu,>18,Edirne,09/01/2019,Tartışma,Babası
 Serpil Erdoğan,>18,Kütahya,10/01/2019,Tartışma,Eski Kocası
 Eşe Fatma Yıldırım,>18,Malatya,11/01/2019,Kızını Korurken,Damadı
-Sibel Gülbaba,>18,Malatya,11/01/2019,Reddedilme,Kocası
+Sibel Gülbaba,>18,Malatya,11/01/2019,null,Kocası
 Suzan Keleş,>18,Kocaeli,14/01/2019,Tartışma,Babası
 R.K.,>18,İstanbul,15/01/2019,null,"Kardeşi, Arkadaşı"
 Rabia Ezer,>18,Hatay,15/01/2019,null,null
@@ -3166,7 +3166,7 @@ Gülseren Ayhan,>18,İstanbul,03/02/2019,null,null
 Dilek Çakmak,>18,Gaziantep,04/02/2019,Miras kavgası,Akrabası
 Özden Şahin,>18,Gaziantep,04/02/2019,Miras kavgası,Damadı
 Sultan Daşdelen,31,Gaziantep,05/02/2019,Maddi kaynaklı,Kocası
-Aynur Canıtez,46,Bursa,05/02/2019,Kadının ayrılma/ boşanma isteği,Kocası
+Aynur Canıtez,46,Bursa,05/02/2019,Boşanma Talebi,Kocası
 Semra Yaprak,27,Gaziantep,05/02/2019,Maddi kaynaklı,Akrabası
 Meryem Bal,23,Balıkesir,06/02/2019,Boşanma Talebi,Kocası
 Aysel Zeren,>18,Malatya,06/02/2019,null,null
@@ -3203,7 +3203,7 @@ Arzu Özkan,>18,İstanbul,06/03/2019,Öfke,Oğlu
 Zehra Demirin,>18,Antalya,06/03/2019,Reddedilme,Sevgilisi
 Rabia Kumaş,56,Trabzon,08/03/2019,Dolaylı,Damadı
 Fikar Talu,>18,Kırşehir,12/03/2019,Para,Oğlu
-Leyla Etiz,48,Mersin,14/03/2019,null,Kocası
+Leyla Etiz,48,Mersin,14/03/2019,Boşanma Talebi,Kocası
 Sibel Bektaş,>18,Tunceli,16/03/2019,null,Kocası
 Akile Nacisoy Akdoğan,>18,Girne,16/03/2019,Kıskançlık,Kocası
 Fatma Erdoğan,>18,İstanbul,17/03/2019,Boşanma Talebi,Kocası
@@ -3212,11 +3212,11 @@ Satı Demirci,>18,Samsun,17/03/2019,Tatışma,Tanıdığı Birisi
 Fatma Yıldız,>18,İzmir,18/03/2019,null,Eniştesi
 Birgül Bilal,>18,İzmir,18/03/2019,Tartışma,Eski Sevgilisi
 Nihal Işıldar,>18,Antalya,19/03/2019,Tartışma,Kocası
-Saadet Kocaoğlan,>18,Gaziantep,19/03/2019,Tartışma,Kocası
+Saadet Kocaoğlan,>18,Gaziantep,19/03/2019,null,Kocası
 Ebru Erdem,>18,İstanbul,20/03/2019,null,null
 Mine Topçu,>18,Tokat,20/03/2019,Tartışma,Sevgilisi
 Ayni D.,>18,Mersin,21/03/2019,Tartışma,Oğlu
-Zeynep Öztürk,45,Aydın,22/03/2019,Maddi kaynaklı,Kocası
+Zeynep Öztürk,45,Aydın,22/03/2019,Tartışma,Kocası
 Seher Polat,>18,Erzurum,26/03/2019,Reddedilme,Kocası
 Müslime B.,>18,Konya,27/03/2019,null,Kocası
 Zeynep Esin,<18,Kırklareli,29/03/2019,null,Kuzeni
@@ -3224,7 +3224,7 @@ Fatma Şengül,>18,İstanbul,30/03/2019,Haset,Tanıdığı Birisi
 Hamide Gezer,>18,Aydın,04/04/2019,Ayrılma Talebi,Sevgilsi
 Emine Yıldız,>18,Kahramanmaraş,04/04/2019,null,Akrabası
 Najia Arabzai,>18,İstanbul,05/04/2019,Reddedilme,Sevgilisi
-Eda Kaymaklı,>18,Mersin,08/04/2019,Kıskançlık,Sevgilisi
+Eda Kaymaklı,>18,Mersin,08/04/2019,null,Sevgilisi
 Nur Muhammet Berzo,>18,Niğde,08/04/2019,null,Abisi
 Ayla Ö.,>18,Adana,08/04/2019,Boşanma Talebi,Kocası
 Reyhan İrketi,>18,Adana,08/04/2019,Kız kardeşini korumaya çalışırken,Kız kardeşinin kocası
@@ -3260,7 +3260,7 @@ Serra Bozbay,<18,Sakarya,28/04/2019,null,Babası
 Hatice Ü.,>18,İzmir,29/04/2019,null,Kocası
 İlkay Sivaslı,>18,İstanbul,30/04/2019,Ölmek istemesi,Kiralık katil
 Dilek Ö.,>18,Kocaeli,30/04/2019,Tartışma,Oğlu
-Ayşe Zeynep Paşaoğlu,48,Iğdır,02/05/2019,null,Kocası
+Ayşe Zeynep Paşaoğlu,48,Iğdır,02/05/2019,Tartışma,Kocası
 Naciye Saygın,>18,Tekirdağ,02/05/2019,null,Tanıdığı Birisi
 Zeynep Paşaoğlu,>18,Iğdır,03/05/2019,Tartışma,Kocası
 Gülhanım Doğu,>18,Antalya,04/05/2019,Kendi hayatına karar vermek istediği için,Eski Kocası
@@ -3272,14 +3272,14 @@ Fatma Kalkan,>18,İzmir,15/05/2019,null,Oğlu
 Gökçe Saygı,>18,Antalya,15/05/2019,KıskançlıK,Tanıdığı Birisi
 Ayşenur Erçin,>18,Samsun,16/05/2019,Boşanma Talebi,Kocası
 Zehra Ç.,38,Kastamonu,17/05/2019,null,Kayınpederi
-Sultan Satılmış,>18,Afyonkarahisar,18/05/2019,Tartışma,Kocası
-Özgü Oturak,32,Kocaeli,18/05/2019,Gündelik hayata dair,Kocası
+Sultan Satılmış,>18,Afyonkarahisar,18/05/2019,Maddi kaynaklı,Kocası
+Özgü Oturak,32,Kocaeli,18/05/2019,Kıskançlık,Kocası
 Gizem Tabak,>18,İzmir,19/05/2019,Tartışma,Sevgilisi
-Nergis Yavaş,45,Aydın,19/05/2019,null,Kocası
+Nergis Yavaş,45,Aydın,19/05/2019,Tartışma,Kocası
 Ulviye Demir,52,Kahramanmaraş,20/05/2019,null,Akrabası
 Feride Genç,>18,İstanbul,20/05/2019,Tartışma,Tanıdığı Birisi
-Müzeyyen Boylu Issı,43,Diyarbakır,20/05/2019,Kadının ayrılma/ boşanma isteği,Kocası
-Fındık Şahin,>18,Niğde,21/05/2019,Tartışma,Kocası
+Müzeyyen Boylu Issı,43,Diyarbakır,20/05/2019,"Boşanma Talebi, Tartışma",Kocası
+Fındık Şahin,>18,Niğde,21/05/2019,null,Kocası
 Sakine Oğuz,>18,Tunceli,21/05/2019,null,Tanımadığı Birisi
 Anneliese Ilse Gansert,>18,Antalya,21/05/2019,null,Tanıdığı Birisi
 Seher Özer,30,Aydın,22/05/2019,Barışma Talebi,Sevgilisi
@@ -3304,7 +3304,7 @@ Fatma Aybar,>18,Malatya,10/06/2019,Husumet,Tanıdığı Birileri
 Perihan Durmuşoğlu,28,İstanbul,11/06/2019,null,Akrabası
 Nada Bandar,17,Çorum,12/06/2019,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı
 Tuğba Ekiz,>18,Karaman,12/06/2019,"Boşanma Talebi, Tartışma",Kocası
-Elif Özden Uzun,>18,İstanbul,13/06/2019,Tartışma,Kocası
+Elif Özden Uzun,>18,İstanbul,13/06/2019,Aldatılma şüphesi,Dini nikahlı kocası
 Vicdan Ürgüp,>18,Yalova,13/06/2019,Tartışma,Kızının kocasının akrabaları
 Melek Yılmaz,>18,Batman,14/06/2019,Tartışma,Kocası
 Melekşah Yılmaz,22,Batman,14/06/2019,null,Kocası
@@ -3312,14 +3312,14 @@ Fatma Akkaya,>18,Manisa,15/06/2019,Hırsızlık,Tanımadığı Birileri
 Münevver Delibaşı,>18,Kahramanmaraş,16/06/2019,null,null
 İnayet Ç.,>18,Tekirdağ,17/06/2019,Tartışma,"Oğlu, Kocası"
 Derya Yörükoğlu,>18,İstanbul,17/06/2019,null,Kocası
-Firdevs Sarıoğlu,>18,İstanbul,17/06/2019,null,Sevgilisi
+Firdevs Sarıoğlu,>18,İstanbul,17/06/2019,null,Erkek arkadaşı
 Dilek Öksüzoğlu,20,Samsun,17/06/2019,null,Eski erkek arkadaşı
 Filiz Sarı,>18,Mersin,18/06/2019,Tartışma,Eski Kocası
 Defne,>18,Afyonkarahisar,19/06/2019,Nefret Cinayeti,Tanımadığı Birisi
 Şener Akyurt,>18,İstanbul,19/06/2019,Aldatma Şüphesi,Kocası
 Fatma Korur,>18,Bursa,19/06/2019,Tartışma,Kocası
 Ayşe Yalçınkaya,null,Tekirdağ,20/06/2019,null,null
-Fatma Akdağ,>18,İzmir,20/06/2019,Kıskançlık,Kız kardeşinin eski kocası
+Fatma Akdağ,>18,İzmir,20/06/2019,Dolaylı,Akrabası
 Gamze Ceylan,>18,İstanbul,20/06/2019,null,Tanıdığı Birisi
 Nazan Kırkgöz,>18,Bursa,20/06/2019,Tartışma,Tanımadığı Birisi
 Ketevan Katamadze Dönmez,>18,Antalya,21/06/2019,Tartışma,Tanıdığı Birisi
@@ -3340,7 +3340,7 @@ Halime Akça,25,Ankara,30/06/2019,Namus/ töre,Erkek kardeşi
 Gökçen Ş.,>18,Çorum,30/06/2019,Boşanma Talebi,Kocası
 Sultan Tat,>18,Antalya,01/07/2019,null,null
 Şükran Cantaş,>18,İstanbul,01/07/2019,Tartışma,Kocası
-Filiz Kurtuluş,>18,Bursa,03/07/2019,Tartışma,Kocası
+Filiz Kurtuluş,>18,Bursa,03/07/2019,Gündelik hayata dair,Kocası
 Meryem Aktan,>18,Mersin,05/07/2019,null,Kardeşi
 Afet Mammadli,>18,Amasya,06/07/2019,null,null
 Haıyun Chen,>18,İstanbul,08/07/2019,null,Tanımadığı Birisi
@@ -3392,7 +3392,7 @@ Emine Şahin,>18,Samsun,15/08/2019,Kıskançlık,Kocası
 Ekim Türkmen,22,Aydın,15/08/2019,Dolaylı,Tanıdığı bir erkek
 Merve Kotan,>18,Aydın,16/08/2019,"Tartışma, Ayrılma Talebi",Eski Sevgilisi
 Zümrüt Er,>18,İzmir,17/08/2019,null,Eski Kocası
-Emrah Konal,>18,Yalova,17/08/2019,null,Sevgilisi
+Emrah Konal,>18,Yalova,17/08/2019,null,Erkek arkadaşı
 Emine Bulut,>18,Kırıkkale,18/08/2019,Tartışma,Eski Kocası
 Burcu B.,31,Kütahya,18/08/2019,null,Kayınpederi
 Sultan Ünlükıraner,52,Adana,19/08/2019,Dolaylı,Damadı
@@ -3404,15 +3404,15 @@ Münevver Narin,>18,Diyarbakır,21/08/2019,Tartışma,Tanıdığı Birileri
 Halise Narin,>18,Diyarbakır,21/08/2019,Tartışma,Tanıdığı Birileri
 Tuba Erkol,>18,Konya,22/08/2019,Tartışma,Kocası
 Emel Hac Hüseyin,>18,Batman,23/08/2019,null,Kocası
-Meryem Beykoz,>18,Samsun,24/08/2019,Tartışma,Kocası
-Emine Beykoz,35,Samsun,24/08/2019,null,Babası
+Meryem Beykoz,>18,Samsun,24/08/2019,null,Kocası
+Emine Beykoz,35,Samsun,24/08/2019,Tartışma,Babası
 İncilay Hayal,>18,İstanbul,25/08/2019,null,Oğlu
 Tuğba Anlak,>18,İstanbul,27/08/2019,Hırsızlık,Tanıdığı Birileri
 Gülsüm Karasu,>18,Konya,27/08/2019,Tartışma,Kocası
 Ayşe Gür,>18,Mersin,27/08/2019,Boşanma Talebi,Kocası
 Kebire Atamaz,48,Elazığ,28/08/2019,null,Tanıdığı bir erkek
-Zeynep Atagül,17,Denizli,29/08/2019,Kaza iddiası,Tanıdığı bir erkek
-Meryem Köken,50,Ordu,29/08/2019,null,Oğlu
+Zeynep Atagül,17,Denizli,29/08/2019,null,Sevgilisi
+Meryem Köken,50,Ordu,29/08/2019,Tartışma,Oğlu
 Melike Baştürk,>18,Tekirdağ,31/08/2019,Boşanm Talebi,Kocası
 Zeynep Yavuz,>18,İstanbul,31/08/2019,Boşanma Talebi,Kocası
 Ebru Tenk,>18,Kocaeli,31/08/2019,Tartışma,Tanıdığı Birisi
@@ -3432,7 +3432,7 @@ Asiye Tatlısoy,>18,Niğde,10/09/2019,Husumet,Tanıdığı Birisi
 Lütfiye Yüksel,>18,Adana,11/09/2019,Tartışma,Eski Kocası
 Sabahat Tekinay,>18,İstanbul,12/09/2019,null,null
 Tülin Beygirci,>18,Bursa,12/09/2019,Tartışma,Oğlu
-Sultan Bilen,>18,Adana,12/09/2019,Tartışma,Kardeşi
+Sultan Bilen,>18,Adana,12/09/2019,Maddi kaynaklı,Erkek kardeşi
 Türkan K.,26,Manisa,13/09/2019,Maddi kaynaklı,Erkek arkadaşı
 Naciye Torunoğlu,>18,İstanbul,13/09/2019,null,Oğlu
 Burcu Özdemir,>18,Kütahya,13/09/2019,null,Kayınpederi
@@ -3441,11 +3441,11 @@ Gamze Kurt,>18,Manisa,14/09/2019,null,Tanıdığı\xa0Birisi
 Zeynep Güngör,>18,İstanbul,15/09/2019,null,Sevgilisi
 Bilem Doğru,>18,Hatay,18/09/2019,Reddedilme,Akrabası
 Nazlıcan Aydın,<18,İstanbul,19/09/2019,null,Abisi
-Meral Güral,28,Ankara,19/09/2019,null,Kocası
+Meral Güral,28,Ankara,19/09/2019,Tartışma,Kocası
 Kader Aydın,>18,İstanbul,19/09/2019,null,Oğlu
 Sultan Biryan,>18,Zonguldak,19/09/2019,null,null
 Kerime Afsal,>18,Hatay,19/09/2019,Tartışma,Tanıdığı Birisi
-Esin Özkaya,>18,Edirne,20/09/2019,Tartışma,Oğlu
+Esin Özkaya,>18,Edirne,20/09/2019,null,Oğlu
 Görgün Baştosun,85,İzmir,20/09/2019,null,Oğlu
 Yeter Baysal,>18,Nevşehir,22/09/2019,Tartışma,Kocası
 Hatice Köse,>18,Bursa,23/09/2019,null,null
@@ -3456,7 +3456,7 @@ Asiye Güzel,>18,Antalya,24/09/2019,null,Eski Kocası
 Melahat Taşkıran,59,Nevşehir,26/09/2019,null,Kocası
 Melehat T.,>18,Nevşehir,26/09/2019,null,Kocası
 Gülseren Yılmaz,>18,Antalya,26/09/2019,Boşanma Talebi,Kocası
-Hülya Sülün,>18,Bursa,26/09/2019,Tartışma,Sevgilisi
+Hülya Sülün,>18,Bursa,26/09/2019,null,Erkek arkadaşı
 Seher E.,30,Yalova,27/09/2019,Kıskançlık,Kocası
 Nadira Kadirova,>18,İstanbul,27/09/2019,null,null
 Melike Demirci,>18,Adana,28/09/2019,Ayrılma Talebi,Sevgilisi
@@ -3499,7 +3499,7 @@ Belma Çınar,>18,Mardin,28/10/2019,Tartışma,Kocası
 Fatma Efe,>18,Adana,30/10/2019,null,Tespit Edilemeyem
 Asena Ercan,>18,Muğla,30/10/2019,Tartışma,Sevgilisi
 Gülperi Onur,>18,Antalya,31/10/2019,null,Sevgilisi
-Muteber Akbulut,49,Diyarbakır,03/11/2019,null,Kocası
+Muteber Akbulut,49,Diyarbakır,03/11/2019,Tartışma,Kocası
 Seda Kurt,>18,İstanbul,04/11/2019,Tartışma,Kocası
 Aysun Yeşil,>18,Konya,05/11/2019,Tartışma,Arkadaşı
 Şafak Bozkurt,>18,Diyarbakır,05/11/2019,null,null
@@ -3508,15 +3508,15 @@ Melisa K.,>18,Bilecik,06/11/2019,null,null
 İrem Bahçe,<18,Mersin,07/11/2019,Namus,Abisi
 Sultan Şimşek,>18,Antalya,09/11/2019,Maddi Sıkıntı,Kocası
 Ceren Şimşek,<18,Antalya,09/11/2019,Maddi Sıkıntı,Babası
-Seda Çelik,>18,İzmir,09/11/2019,Tartışma,Kocası
+Seda Çelik,>18,İzmir,09/11/2019,null,Kocası
 Najiha Arabzai,>18,İstanbul,10/11/2019,Kıskançlık,Sevgilisi
 D.E.,>18,Sivas,10/11/2019,null,null
 Fatma Laçin,>18,Hatay,11/11/2019,null,null
-Döndü Akkeçe,40,İzmir,13/11/2019,Namus/ töre,Kocası
+Döndü Akkeçe,40,İzmir,13/11/2019,Husumet,Akrabası
 Sosin Küçükgüven,>18,Bursa,13/11/2019,Tartışma,Sevgilisi
 Sultan Kütük,>18,Tekirdağ,13/11/2019,Evden Kaçma,Babası
 Nurgül Yılmaz,45,Manisa,15/11/2019,Aldatılma şüphesi,Kocası
-Halidiye El Hamit,20,Konya,15/11/2019,Aldatılma şüphesi,Dini nikahlı kocası
+Halidiye El Hamit,20,Konya,15/11/2019,Tartışma,Kocası
 Zübeyde Delen,>18,İstanbul,16/11/2019,null,Kocası
 Ebrü Öztürk,>18,Isparta,17/11/2019,Tartışma,Kardeşi
 Serpil Sarı,>18,Osmaniye,18/11/2019,null,Kocası
@@ -3524,14 +3524,14 @@ Melisa Kalem,>18,İzmir,18/11/2019,Tartışma,Sevgilisi
 Saliha Büyükkayaoğlu,>18,Kastamonu,19/11/2019,null,null
 Güleda Cankel,>18,Isparta,19/11/2019,Tartışma,Sevgilisi
 Ebru Öztürk,>18,Isparta,19/11/2019,Tartışma,Kardeşi
-Nevin Nilitaş,31,Manisa,20/11/2019,null,Kocası
+Nevin Nilitaş,31,Manisa,20/11/2019,Tartışma,Kocası
 Sibel Kaya,41,Hatay,20/11/2019,Boşanma Talebi,Kocası
 Firdus Aliyeva,51,Antalya,24/11/2019,Tartışma,Tanıdığı Birisi
 Ayşe Tuba Arslan,>18,Eskişehir,24/11/2019,Kıskançlık,Eski Kocası
-Nihal Akar,>18,İstanbul,24/11/2019,Hasta Olduğu İçin,Babası
+Nihal Akar,>18,İstanbul,24/11/2019,Diğer,Babası
 Zeynep Kurt,>18,İstanbul,25/11/2019,Tehdit,"Kocası, Tanıdığı Birisi"
-Sevgi Polat,48,İzmir,26/11/2019,null,Kocası
-Ceylan Ortayayla,>18,İzmir,01/12/2019,Tartışma,Kocası
+Sevgi Polat,48,İzmir,26/11/2019,Tartışma,Kocası
+Ceylan Ortayayla,>18,İzmir,01/12/2019,Boşanma Talebi,Kocası
 Durdu G.,>18,Adana,01/12/2019,Tartışma,Oğlu
 Leyla B.,30,Adana,02/12/2019,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı
 Lisha Yu,>18,İstanbul,02/12/2019,null,Tanımadığı\xa0Birileri
@@ -3818,7 +3818,7 @@ Sibel Şirin,>18,Kütahya,31/08/2020,Alacak Meselesi,Tanıdığı Birisi
 Dilan Toptaş,>18,Van,31/08/2020,Tartışma,Tanıdığı Birisi
 Ceren Duman,<18,İzmir,31/08/2020,null,Tanıdığı\xa0Birileri
 Meliha Kaya,>18,Mardin,31/08/2020,null,Gelininin Babası
-Sevim Sökmensürer,>18,İstanbul,31/08/2020,Tartışma,Sevgilisi
+Sevim Sökmensürer,>18,İstanbul,31/08/2020,Ayrılma Talebi,Sevgilisi
 Handan Doğru,>18,İzmir,03/09/2020,Boşanma Talebi,Kocası
 Ayşe Çağlar,>18,Samsun,03/09/2020,null,null
 Zeynep Sarıaydın,<18,Mersin,03/09/2020,Tartışma,Kocası
@@ -4052,7 +4052,7 @@ Ayşe Ekici,>18,Samsun,25/03/2021,null,null
 Engin Dağlı,>18,Yalova,26/03/2021,Boğularak,null
 Özlem Salkım,>18,Yozgat,26/03/2021,null,null
 Sezen Ünlü,>18,İzmir,27/03/2021,Ayrılma Talebi,Dini Nikahlı Eşi
-Necla Demirtaş,>18,Aydın,28/03/2021,null,Eski Sevgilisi
+Necla Demirtaş,>18,Aydın,28/03/2021,null,null
 Yeter Yılmaz,>18,Tekirdağ,28/03/2021,Tartışma,Sevgilisi
 Rabia Ş.,>18,Samsun,29/03/2021,null,null
 Rümeysa Sena Kara,>18,Gaziantep,30/03/2021,null,null
@@ -4091,7 +4091,7 @@ Tuba Menek,>18,Konya,02/05/2021,Kıskançlık,Kocası
 Pınar Kaban,<18,Erzurum,06/05/2021,null,Tanımadığı Birisi
 Semra Çetin,>18,Mersin,07/05/2021,Tartışma,Kocası
 Ceren Ersoy,<18,Tekirdağ,08/05/2021,null,Babası
-Emel Demirtaş,>18,Niğde,09/05/2021,null,Oğlu
+Emel Demirtaş,>18,Niğde,09/05/2021,Tartışma,Oğlu
 Gurbet Üren,>18,Şırnak,11/05/2021,null,null
 Aysel Atalay,>18,Kastamonu,14/05/2021,Kavgayı Ayırmaya Çalışırken,Eşi ve kayınbiraderi
 Şirvan Dönmez,>18,Diyarbakır,15/05/2021,Tartışma,Dini Nikahlı E\x13şi
@@ -4195,7 +4195,7 @@ Ebru Aslantürk,<18,Samsun,19/08/2021,Reddedilme,Akrabası
 Fatma İnan,>18,İstanbul,19/08/2021,Tartışma,Eski Kocası
 Hacer Aslantürk,>18,Samsun,19/08/2021,Reddedilme,Akrabası
 Gülten Durmaz,>18,Muğla,22/08/2021,Tartışma,Oğlu
-Zekkiye Hossini,>18,Kırşehir,22/08/2021,Reddedilme,Sevgilisi
+Zekkiye Hossini,>18,Kırşehir,22/08/2021,Reddedilme,Tanıdığı Birisi
 Z.H.,>18,Kırşehir,22/08/2021,Tartışma,Tanıdığı Birisi
 Semanur Saraç,>18,Konya,23/08/2021,null,Tanıdığı Birisi
 Azime Özcan,>18,İstanbul,25/08/2021,null,Oğlu
@@ -4499,7 +4499,7 @@ Hatice Çaltı,>18,Denizli,13/05/2022,null,Kocası
 Z.M.,>18,Afyonkarahisar,16/05/2022,Tartışma,Kocası
 Sakine Kültür,>18,Şırnak,16/05/2022,null,Tanıdığı Birisi
 Safiye Mutlu,>18,Afyonkarahisar,17/05/2022,Tartışma,Kocası
-Sinem Sönmez,>18,Mersin,17/05/2022,Reddedilme,Tanıdığı Birisi
+Sinem Sönmez,>18,Mersin,17/05/2022,Reddedilme,Eski Sevgilisi
 Lütfiye Ş.,>18,Elazığ,18/05/2022,null,null
 Nurel Türkmen,>18,İzmir,19/05/2022,Tartışma,Kocası
 Yeliz Kalkan,>18,İstanbul,19/05/2022,null,Eski Kocası
@@ -4525,7 +4525,7 @@ Türkan Demir,>18,Çanakkale,28/05/2022,Tartışma,Tanıdığı Birisi
 Saadet Polat,>18,İstanbul,30/05/2022,null,null
 Sadet Fidan,>18,İstanbul,30/05/2022,null,null
 Güler Karslı,>18,Kocaeli,30/05/2022,"Boşanma Aşaması, Tartışma",Kocası
-Ezgi Taşkıran,>18,Çorum,31/05/2022,Kız kardeşini korurken,Eniştesi
+Ezgi Taşkıran,>18,Çorum,31/05/2022,Kız kardeşini korumaya çalışırken,Baldızı
 Bahtiser Erdoğan,>18,Antalya,03/06/2022,null,null
 Aysel Bozkurt,>18,İstanbul,05/06/2022,Husumet,Tanıdığı Birisi
 Hatice Birsen,>18,Ankara,07/06/2022,"Tartışma,  Boşanma Aşaması",Kocası
@@ -4556,7 +4556,7 @@ Nurten Demirbağ,>18,Zonguldak,20/06/2022,null,Kayınbiraderi
 Yonca Türkman,>18,İstanbul,20/06/2022,null,null
 Keremet Nyshanova,>18,Giresun,21/06/2022,null,Tanıdığı Birisi
 Sevim Özdemir,>18,Balıkesir,22/06/2022,Tartışma,Tanıdığı Birisi
-Rabia Aydınlı,>18,Isparta,22/06/2022,Reddedilme,Kocası
+Rabia Aydınlı,>18,Isparta,22/06/2022,Tartışma,Sevgilisi
 Nazlı Evra Öztürk,<18,Zonguldak,23/06/2022,null,Babası
 Hasbike Güngör,>18,Muş,24/06/2022,Tartışma,Kocası
 Yasemin Öztürk,>18,Zonguldak,24/06/2022,Tartışma,Kocası
@@ -5042,7 +5042,7 @@ Kader Dal,>18,Aydın,12/09/2023,null,null
 Gizem Özdemirci,>18,İstanbul,13/09/2023,null,null
 Ezgi Gülizar,>18,İzmir,14/09/2023,Tartışma,Eski Kocası
 Edanur Çoban,>18,Kayseri,14/09/2023,Ayrılma Talebi,Eski Sevgilisi
-Damla Dakım,>18,Konya,14/09/2023,Aldatma Şüphesi,Kocası
+Damla Dakım,>18,Konya,14/09/2023,Tartışma,Dini Nikahlı Eşi
 Sıddıka Aysay,>18,Afyonkarahisar,14/09/2023,null,Kocası
 Esma Deniz Dellal Erkutlu,>18,Tekirdağ,14/09/2023,null,Kocası
 Safiye Vardar,>18,Bursa,14/09/2023,Harçlık Vermediği İçin,Yeğeni
@@ -5145,7 +5145,7 @@ Burcu Erdanlı,>18,Bursa,20/12/2023,Tartışma,Kocası
 Havva Şenol,>18,Afyonkarahisar,20/12/2023,Tartışma,Eski Kocası
 Emine Tanış,>18,Afyonkarahisar,20/12/2023,Torununu Korumaya Çalışırken,Eski Damadı
 Cemile Şenol,>18,Afyonkarahisar,20/12/2023,Kızını Korumaya Çalışırken,Eski Damadı
-Gözde Karamus,>18,İzmir,21/12/2023,"Tartışma, Boşanma Talebi",Kocası
+Gözde Karamus,>18,İzmir,21/12/2023,"Boşanma Talebi, Tartışma",Kocası
 Zehra Barbak,>18,İzmir,25/12/2023,Tartışma,Kocası
 Sultan Başer,>18,Ankara,25/12/2023,"Tartışma, Kıskançlık",Kocası
 Filiz Çankıroğlu,41,Bayburt,26/12/2023,Tartışma,Eski iş arkadaşı
