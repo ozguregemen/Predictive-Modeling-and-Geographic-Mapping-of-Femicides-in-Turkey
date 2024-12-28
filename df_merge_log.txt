@@ -1,639 +1,472 @@
-Merged: 6 (Serpil Aydoğdu) with 4 (Gülceren Karakaş)
-Merged: 33 (Sultan Hanedar) with 31 (Yuliya Bukreyeva)
-Merged: 44 (Nimet Küçükyılmaz) with 26 (Elmas Yıldız)
-Merged: 45 (Sevilay Taşdemir) with 24 (Sevil Seyan)
-Merged: 68 (Melike Tahnal) with 67 (Meryem Tahnal)
-Merged: 69 (Ayşe Özkaraca) with 0 (Figen İskeçe)
-Merged: 81 (Gamze Özkan) with 71 (Goncagül Köseoğlu)
-Merged: 86 (Nuray Akça) with 72 (Nurgül Akın)
-Merged: 98 (Fatma Köşken) with 83 (Akkadın Baş)
-Merged: 115 (İlyas Çağan) with 99 (Melek K.)
-Merged: 130 (Gülbinşah Yirci) with 124 (Didar Hayta)
-Merged: 131 (Şükran Aydar) with 84 (Hatice Serin)
-Merged: 138 (Zübeyde Yıldız) with 135 (Ayşe Köse)
-Merged: 148 (Ayda Öztel) with 129 (Dilek Daşdanoğlu)
-Merged: 164 (Kübra Kocatürk) with 163 (Ayşe Çal)
-Merged: 180 (Özlem Kukuk) with 151 (Nihal Ak)
-Merged: 183 (Gülseren Serin) with 161 (Zehra Taş)
-Merged: 184 (Mine Elagöz) with 104 (Aysel Gelgör)
-Merged: 185 (Mine Alagöz) with 153 (Esra Karsel)
-Merged: 192 (Derya Boğa) with 191 (Berrin Özçekirdek)
-Merged: 214 (Kadime Şanlı) with 213 (Memnune Özdemir)
+Conflict in Reason: Tespit Edilemeyen vs Seri Cinayet. Keeping Tespit Edilemeyen
+Conflict in Relation with murderer: Bilinmiyor vs Seri Katil - 3 Kadın ölümü. Keeping Bilinmiyor
+Conflict in NumericAge: 41.0 vs 40.0. Keeping 41.0
+Merged: 185 (Mine Alagöz) with 184 (Mine Elagöz)
+Conflict in Reason: Kriz ve İşsizlik vs Bilinmiyor. Keeping Kriz ve İşsizlik
 Merged: 218 (Atike Cağnan Özçağatay) with 217 (Atike Canan Özçağatay)
-Merged: 225 (Hediye B.) with 201 (Ebru Şahin)
-Merged: 228 (Müzeyyen Neşeli) with 187 (Mürüvvet Yaradılmış)
+Conflict in Reason: Bilinmiyor vs Cinnet. Keeping Bilinmiyor
+Conflict in NumericAge: 17.0 vs 15.0. Keeping 17.0
 Merged: 235 (Ceyda Şekerci) with 234 (Ceyda Şeker)
+Conflict in Reason: Bilinmiyor vs Cinnet. Keeping Bilinmiyor
 Merged: 239 (Hatice Şekerci) with 237 (Hatice Şeker)
+Conflict in Reason: Diğer vs Polis Çağırma. Keeping Diğer
+Conflict in Relation with murderer: Akrabası vs Eski Damadı. Keeping Akrabası
 Merged: 240 (Gülten Sansür) with 233 (Gülten Sansur)
-Merged: 255 (Lütfiye Dümen) with 244 (Öznur Kılınç)
-Merged: 259 (Songül Selen) with 256 (Songül Selen Elönü)
-Merged: 263 (Aysun Uslu) with 260 (Hafize Topluca)
-Merged: 265 (Gülistan Kaya) with 257 (Gülistan K.)
-Merged: 270 (Oya Karginer) with 269 (Meral Kaz)
-Merged: 273 (Nilüfer Sevil Gökmen) with 251 (Dilek Alır)
-Merged: 301 (Ayşe Türkoğlu) with 222 (Suzan Yılmaz)
-Merged: 304 (Burcu Soylu) with 302 (Burcu Yanaray Soylu)
-Merged: 305 (Ümran Bağcı) with 277 (Hatice Akkaya)
-Merged: 322 (Hilal Demir) with 226 (Derya Çakır)
+Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Kriz ve İşsizlik. Keeping Kadının ayrılma/ boşanma isteği
 Merged: 328 (Derya Fakir) with 327 (Derya F.)
-Merged: 329 (Özlem E.) with 287 (Sevgi Aslan)
+Conflict in Reason: Kredi Kartı Borcu vs Maddi kaynaklı. Keeping Kredi Kartı Borcu
+Conflict in NumericAge: 34.0 vs 40.0. Keeping 34.0
+Merged: 332 (Özlem Ergün) with 329 (Özlem E.)
+Conflict in Reason: Kredi Kartı Borcu vs Maddi kaynaklı. Keeping Kredi Kartı Borcu
+Conflict in NumericAge: 53.0 vs 57.0. Keeping 53.0
 Merged: 333 (Gülser Ergün) with 330 (Gülfer E.)
-Merged: 335 (Aslı Kaya) with 314 (Ebru Karagöz)
-Merged: 345 (Çilem Kolbaşı) with 248 (Gülümser Dane)
-Merged: 351 (Nevriye Ertürk) with 216 (Nuray Balaban)
-Merged: 357 (Dilek Gülüç) with 331 (Makbule Aksoy)
-Merged: 364 (Neşide Dırmıkçı) with 363 (Naşide Dırmıkçı)
-Merged: 374 (Nekana Yusubova) with 209 (Yasemin Keleş)
-Merged: 376 (Gülcan Bahçeci) with 206 (Emel Ekin)
-Merged: 377 (Zeynep Toprak) with 354 (Nevin Ertürk)
-Merged: 378 (Gülbeyaz Arslan) with 306 (Hüsne Coşaran)
-Merged: 380 (Mukaddes Topval) with 295 (Kezban Ülger)
-Merged: 389 (Leyla Kasa) with 280 (Serdar Şeran)
-Merged: 390 (Meryem Oktay) with 247 (Sevim Fil)
-Merged: 393 (Perihan B.) with 223 (Saadet Şen)
-Merged: 403 (Tülay Mayuncur) with 338 (Akılcan Cumaniyazova)
-Merged: 404 (Gülbeyaz İpek) with 298 (Derya Demiral)
-Merged: 413 (Oya Kargıner) with 198 (Emine Arslan)
+Conflict in Reason: Bilinmiyor vs Boşanma. Keeping Bilinmiyor
+Conflict in Relation with murderer: Eski kocası vs Eski eşi. Keeping Eski kocası
 Merged: 419 (Birgül Örmeci) with 418 (Birgül Ö.)
-Merged: 429 (Fatma Adıyaman) with 428 (Bahar Adıyaman)
-Merged: 433 (Nejla Yıldız) with 425 (Sevilay Kaman)
-Merged: 434 (Hediye Bayar) with 426 (Hediye Pamuk)
-Merged: 435 (Gülhanım Gülep) with 432 (Fatma Öztürk)
-Merged: 437 (Songül Kılıç) with 436 (Gülhanım Gület)
-Merged: 440 (Havva E.) with 106 (Havva Erdoğan)
+Conflict in Reason: Hırsızlık vs Para. Keeping Hırsızlık
+Conflict in Relation with murderer: Akrabası vs Akraba. Keeping Akrabası
+Merged: 436 (Gülhanım Gület) with 435 (Gülhanım Gülep)
+Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
 Merged: 447 (Tülay C.) with 446 (Tülay Coşar)
-Merged: 463 (Çiğdem Ş.) with 457 (Çiğdem Şahin)
-Merged: 467 (Betül Zınk) with 417 (Duygu Yerci)
+Conflict in Reason: Erkeğin barışma isteğinin reddedilmesi vs Reddetme. Keeping Erkeğin barışma isteğinin reddedilmesi
+Conflict in Relation with murderer: Eski kocası vs Eski Kocası. Keeping Eski kocası
+Merged: 467 (Betül Zınk) with 466 (Betül Zıng)
+Conflict in Reason: Gündelik hayata dair vs Töre Cinayeti. Keeping Gündelik hayata dair
+Conflict in Relation with murderer: Erkek kardeşi vs Abisi. Keeping Erkek kardeşi
 Merged: 476 (Soney Öğmen) with 475 (Soney Vural)
-Merged: 478 (Ayşe Yıldırım) with 421 (Zübeyde T.)
-Merged: 483 (Hale Kocakırbaş) with 444 (Semra Yaşar)
-Merged: 485 (Sevda B.) with 438 (Ceren Cennet Demirtay)
-Merged: 504 (İpek Tekin) with 196 (Z.u.)
-Merged: 507 (Hatice Alan) with 500 (Hacer Alan)
-Merged: 508 (Adile Erzurumlu) with 303 (Nuray Etoğlangil)
+Conflict in Reason: Diğer vs Tespit Edilemeyen. Keeping Diğer
+Conflict in Relation with murderer: Eski erkek arkadaşı vs Sevgilisi. Keeping Eski erkek arkadaşı
 Merged: 515 (Telli Divanoğlu) with 512 (Telli Duvakoğlu)
-Merged: 519 (Gülhan Kırmızı) with 518 (Münevver Kırmızı)
-Merged: 530 (Nadile Akpolat) with 516 (Remziye Çakmak)
-Merged: 535 (Şehri Filiz) with 521 (Arzu Yıldırım)
-Merged: 538 (Ayşe Gökçe) with 514 (Gülcan Şahin)
+Conflict in Reason: Maddi kaynaklı vs Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle. Keeping Maddi kaynaklı
 Merged: 544 (Sevgi Sağlam) with 543 (Sevgi S.)
-Merged: 551 (Fatma Tohumcu) with 297 (Filiz Peker)
-Merged: 554 (Fatma Karataş) with 552 (Serpil Kamay)
+Conflict in Reason: Aldatılma şüphesi vs Kıskançlık. Keeping Aldatılma şüphesi
 Merged: 558 (Gamze Gezeroğlu) with 557 (Gamze Gezeroğlı)
-Merged: 559 (Fatma Kabataş) with 533 (Arzu Odabaşı)
-Merged: 560 (Havvanur Çartı) with 555 (Havva Nur Çartı)
+Conflict in Reason: Bilinmiyor vs Kocası. Keeping Bilinmiyor
 Merged: 566 (Gülnara Unayık) with 565 (Gülnara U.)
-Merged: 573 (Aysel Taş) with 528 (Emine Ertaş Erdem)
-Merged: 576 (Şahnur Akay) with 505 (Selma Civek)
-Merged: 581 (Kader Aksoy) with 579 (Melike Aksoy)
-Merged: 586 (Alis Valishayeva) with 585 (Yeşim Erdoğan)
-Merged: 594 (Fatime Kundakçıoğlu) with 593 (Habibe Kundakçıoğlu)
-Merged: 598 (Sofia) with 199 (Ece Arslan)
-Merged: 604 (Fatma Yüksel) with 588 (Aliye Heyeva)
-Merged: 611 (Rengiye Mersinli) with 609 (Şehri Özdemir)
+Conflict in Reason: Maddi kaynaklı vs Tespit Edilemeyen. Keeping Maddi kaynaklı
 Merged: 631 (Ayten Demirörs) with 630 (Ayten D.)
-Merged: 636 (Gamze Dikgöz) with 605 (Elif Yüksel)
-Merged: 639 (Naile Ekinci) with 623 (Birsen Kandemir)
-Merged: 643 (Müzeyyen Yanıkbaş) with 590 (Hülya Tazegül)
-Merged: 647 (Didem Soral) with 391 (Merve Çardak)
-Merged: 663 (Zahide Goncagül) with 511 (Hatice Fırat)
+Conflict in Reason: Kriz ve İşsizlik vs Kadının ayrılma/ boşanma isteği. Keeping Kriz ve İşsizlik
 Merged: 667 (Züleyha B.) with 666 (Züleyha Bildiş)
-Merged: 671 (Ferdane Çöl) with 634 (Neslihan Adıgüzel)
-Merged: 672 (Mürvet Acar) with 606 (Halime Taşkıran)
+Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Ayrılık. Keeping Kadının ayrılma/ boşanma isteği
+Conflict in NumericAge: 47.0 vs 51.0. Keeping 47.0
 Merged: 689 (Hayriye Yakıcı) with 688 (Hayriye Y.)
-Merged: 698 (Gülbeyaz Işık) with 423 (Gülay Kaman)
-Merged: 701 (Nurhan Çadırcı) with 422 (Pınar Kartal)
-Merged: 703 (Gülten Kıvanç) with 424 (Meryem Deliahmet)
-Merged: 711 (Gülay Armağan) with 451 (İlona Tcaciuc)
-Merged: 719 (Kifayet Alan) with 499 (Ayşe Çakır)
-Merged: 720 (Tülay Erdivan Çaylak) with 702 (Songül Karakoç)
-Merged: 721 (Halime Ceviz) with 430 (Hanife Z.)
-Merged: 725 (Reyhan Aykurt) with 471 (Neriman Seçkin)
-Merged: 737 (Viktoria Sarı) with 536 (Tuğba Dilek)
-Merged: 745 (Emine Yergelen) with 310 (Jale Sürer)
-Merged: 762 (Havin Besta Sert) with 761 (Helin Şayan Sert)
-Merged: 770 (Serap Gördebil) with 211 (Gültekin Akkaya)
-Merged: 773 (Melda Yüksel) with 16 (Ayşegül Serin)
-Merged: 780 (Fatmanur Gedik) with 779 (Fatmagül Yalçın)
-Merged: 786 (Tülin Kaplan) with 767 (Ayşe Demir)
-Merged: 790 (Diyar Japarzade Bengitay) with 625 (Tuğba Özbek)
-Merged: 792 (Kamile Özbek) with 249 (Fatma Köfte)
-Merged: 798 (Demet Filcan) with 785 (Feride Canıbol)
-Merged: 802 (Yasemin Bayram) with 620 (Sakine Akkuş)
-Merged: 823 (Şakire Maviş) with 812 (Ayşe İnce)
-Merged: 832 (Ayşegül Biçer) with 772 (Ayşegül Bal)
-Merged: 834 (Esra Bilen) with 821 (Elif Güleç)
-Merged: 837 (Demet Üçer) with 381 (Ayşegül Kaplan)
-Merged: 839 (Saliha Karakaya) with 300 (Fatma Özalp)
-Merged: 841 (Birsen Pehlivan) with 784 (İnci Önal)
-Merged: 865 (Neşe Sidar) with 748 (Öznur Delibaş)
-Merged: 871 (Gülşah Karakafa) with 844 (Sibel Akgül)
-Merged: 876 (Zahide Feyzioğlu) with 828 (Özlem Padak)
-Merged: 877 (Melike Demirel) with 799 (Tuğçe Şahingün)
-Merged: 881 (Derya Akar) with 868 (Neriman Acır)
-Merged: 883 (Mine Sezer) with 863 (Zeynep Ece Sevim)
-Merged: 889 (Feride Aydın) with 654 (Cathy Dinsmore)
-Merged: 894 (Menice Kutlucan) with 787 (Sebahat Gezer)
-Merged: 899 (Emrah Dil) with 373 (Nazlı Umakoğlu)
-Merged: 900 (Hatice Çetin) with 797 (Fatma Gezen)
-Merged: 903 (Hayriye Çal) with 807 (Özlem Dağlıoğlu)
-Merged: 907 (Sevilay Tuzluca) with 904 (Nilüfer Aygüler)
-Merged: 910 (Fatma Bilgin) with 810 (Özlem Üstün)
-Merged: 914 (Zülfiye Öztürk) with 769 (Sevda Sonay)
-Merged: 918 (Hülya Işık) with 684 (Hülya Güler)
-Merged: 927 (Fatma Nur Çelik) with 431 (Kezban Gök)
-Merged: 941 (Sevda Sargık) with 939 (Suzan Sargık)
-Merged: 956 (Pınar Ünlüer) with 43 (Pınar Özdemir)
-Merged: 994 (Mehtap Civelek) with 987 (Aysel Geniş)
-Merged: 1000 (Fatma Aykanlı) with 202 (Esra Yaşar)
-Merged: 1014 (Fatma Mercan) with 20 (Hatice Ekti)
-Merged: 1030 (Gülşen Yavuz) with 985 (Gönül Cihangir)
-Merged: 1043 (Atiye Özkan) with 804 (Hülya Gümüş)
-Merged: 1062 (Perihan Deler) with 1012 (Perihan İsaoğlu)
-Merged: 1076 (Zübeyde Ediz) with 1040 (Hürrem Babaoğlu)
-Merged: 1088 (Şükran Karakuş) with 405 (Nadide Şahin)
-Merged: 1106 (Gülşah Özdemiroğlu) with 633 (Sıla Sadi)
-Merged: 1113 (Nurgül Erbaş) with 341 (Songül Acar)
-Merged: 1115 (Sevgi Arslan) with 137 (Ferfure Akbaş)
-Merged: 1124 (Yasemin Yüksel) with 649 (Büşra Koç)
-Merged: 1126 (Nevin Aksoy) with 1122 (Hediye Atay)
-Merged: 1128 (Zeliha Çıkmaz) with 892 (Hediye Gülfidan Kara)
-Merged: 1134 (Songül Polat) with 1057 (Hatice Çıvkınoğlu)
-Merged: 1139 (Nilüfer Türkoğlu) with 1133 (Özlem Akdağ)
-Merged: 1143 (Karin Sucu) with 976 (Gülşan Sarcan)
-Merged: 1146 (Zerrin Canol) with 1061 (Nebahat Özyağan)
-Merged: 1151 (Ayşe Dal) with 996 (Selvinaz Şahin)
-Merged: 1160 (Sedef Berberoğlu) with 774 (Yağmur Çırpan)
-Merged: 1168 (Elif Muhammet) with 1065 (Sibel Özkişi)
-Merged: 1170 (Emine Yazar) with 1022 (Elena Suruç)
-Merged: 1180 (Ayfer Güleçoğlu) with 700 (Fatma Erek)
-Merged: 1203 (Gülbeyaz Şentürk) with 705 (Faize İlban)
-Merged: 1206 (Emine Biçer) with 1198 (Nimet Gözübüyük)
-Merged: 1211 (Rojda Özbir) with 1210 (Dilen Özbir)
-Merged: 1231 (Nesrin Dayangençsevim) with 452 (Nurgül Doğan)
-Merged: 1240 (Hanife Aktaş) with 1063 (Sevtap Elmas)
-Merged: 1265 (Ebru Erenler) with 1235 (Ebru Torun Bilik)
-Merged: 1268 (Yeşim Yalçıntaş) with 709 (Songül Solak)
-Merged: 1289 (Şenay Gedik) with 411 (Şahide Nargis)
-Merged: 1301 (Çiçek Mayalı) with 1279 (Şengül Ünlüyayla)
-Merged: 1302 (Sultan Gezici) with 477 (Gülşen Altürk)
-Merged: 1311 (Gönül Seferbay) with 1293 (Levin Çekirge)
-Merged: 1312 (Yankı Özkan Yıldırır) with 997 (İrem Kahya)
-Merged: 1318 (Firdevs Yılmaz) with 326 (Leyla Oğuz)
-Merged: 1319 (Özlem Duran) with 230 (Özlem Ada)
-Merged: 1325 (Özge Gündoğan) with 1321 (Zarsangh Faizi)
-Merged: 1328 (Zehra Aydın) with 1026 (Sunay Özcan)
-Merged: 1331 (Ayten Demir) with 1175 (Ayten Sönmez)
-Merged: 1332 (Hanime Arslan) with 91 (Oya Ertaş)
-Merged: 1334 (Aysel Filizfidanoğlu) with 676 (İpek Akkoyun)
-Merged: 1338 (Züleyha Kurt) with 347 (Simhan Dernek)
-Merged: 1350 (Sabiha İvenç) with 580 (Gül Aksoy)
-Merged: 1368 (Ebru Duman) with 194 (Pervin T.)
-Merged: 1371 (Duygu Karaca) with 1053 (Pınar Yolver)
-Merged: 1378 (Nazan Şimşek) with 1354 (Sevgi Dinçer)
-Merged: 1382 (Fulya Bahçıvanoğlu Güney) with 840 (Gönül Kargılı)
-Merged: 1391 (Hanife Filiz) with 1390 (Rukiye Özkaraalp)
-Merged: 1397 (Dilek Aypar) with 1064 (Esra Karaman)
-Merged: 1402 (Seda Çapan) with 1285 (K.t.)
-Merged: 1404 (Dilber Kılıç) with 1389 (Remziye Eripek)
-Merged: 1412 (Meryem Döş) with 128 (Meryem Kaçan)
-Merged: 1423 (Zeynep Eraslan) with 1369 (Betül Yıldız)
-Merged: 1431 (Hülya İbrendi) with 1403 (Eda Çapan)
-Merged: 1446 (Hatice D.) with 1297 (Hatice Göv)
-Merged: 1450 (Derya Çetin) with 1444 (Şadiye Aslan)
-Merged: 1453 (Ayfer S.) with 231 (Zübeyde Yorulmaz)
-Merged: 1458 (Mehtap Ay) with 908 (Esra Adile Seyfi)
-Merged: 1464 (Fatma Ünal) with 655 (Ezgi Köseoğlu)
-Merged: 1468 (Mediha Aksu) with 1443 (Sibel Kazankaya)
-Merged: 1470 (Hediye Öztürk) with 1376 (Çağla Joker)
-Merged: 1472 (Selime G.) with 1117 (Ruzkat Alkan)
-Merged: 1491 (Hülya Çelik) with 660 (Mediha Taner)
-Merged: 1500 (Sevim Anarat) with 884 (Şerife Yarar)
-Merged: 1514 (Halime Yelmez) with 397 (Rubaşa Demir)
-Merged: 1515 (Sultan Kaymaz) with 1178 (Zeynep Ertürk)
-Merged: 1516 (Fatma Şerban) with 1121 (Beyaz Bal)
-Merged: 1522 (Zahide Akgül) with 352 (Zahide Polat)
-Merged: 1528 (Nermin Tabak) with 1401 (Melek Çapan)
-Merged: 1555 (Melek Karataş) with 1200 (Sinem Çalışkan)
-Merged: 1556 (Hülya Çadırcı) with 1543 (Bahar Topal)
-Merged: 1569 (Firdevs Vanlı) with 1208 (Leyla Berk)
-Merged: 1576 (Fadime Ser) with 1222 (Hayriye Tan)
-Merged: 1577 (İnci Ateş) with 1538 (Kader Bingöl)
-Merged: 1605 (Alev Güven) with 1589 (Zehra Demir)
-Merged: 1618 (Sinem Ögelge) with 1616 (Simge Ögelge)
-Merged: 1624 (Meltem K.) with 1615 (Yüksel Ela D.)
-Merged: 1644 (Müslüme Ertek) with 1275 (Hatice Dost)
-Merged: 1653 (Kezban Hacıoğlu) with 274 (Ayşe Selen Ayla)
-Merged: 1657 (Songül A.) with 1629 (Öznur Bozan)
-Merged: 1667 (Şule Tirimoğulları) with 291 (Gülayşe Bilgi)
-Merged: 1668 (Nesrin Özdemir) with 1659 (Özlem Çingil)
-Merged: 1671 (Dursun Teker) with 629 (Ebru Acay)
-Merged: 1674 (Hüsne Aslan) with 1635 (Bircan Toptaş)
-Merged: 1696 (Gülistan Çelik) with 1669 (Mekkiye Özdemir)
-Merged: 1697 (Ayşe Işık) with 547 (Fatma Taşkıran)
-Merged: 1699 (Semire Balık) with 550 (Behiye Kesik)
-Merged: 1709 (Fatma Coşkun) with 995 (Medine Özkan)
-Merged: 1713 (Bağdat Böğür) with 1707 (Susen Terzi)
-Merged: 1723 (Güllü Hassan) with 1691 (Yasemin Çakar)
-Merged: 1725 (İlkay Altmışkara) with 564 (Naciye Kalyoncu)
-Merged: 1729 (Yurdagül Altınel) with 1675 (Leyla Şahin)
-Merged: 1730 (Ümmühan Kara) with 1636 (Nurcan Bıyıklı)
-Merged: 1735 (Yaşare K.) with 1673 (Kübra Kart)
-Merged: 1745 (Esra Gülyol) with 272 (Elif Bakantepe)
-Merged: 1753 (Değer Deniz) with 1642 (Zübeyde O.)
-Merged: 1757 (Güller Durmuş) with 1755 (Güler Dursun)
-Merged: 1764 (Rukiye Akbulut) with 1162 (Elena Radchikova)
-Merged: 1768 (Hacer Aladağ) with 1132 (Özlem Görükmez)
-Merged: 1770 (Behiye Güçlü) with 811 (Nurcan Özcan)
-Merged: 1774 (Demet Demirel) with 1711 (Özden K.)
-Merged: 1776 (Elif Duran) with 680 (Bircan Arslan)
-Merged: 1778 (Neslihan Gönültaş) with 1651 (Nuran Dutlu)
-Merged: 1786 (Ole Mahmut) with 1689 (Deniz Aktaş)
-Merged: 1817 (Çiğdem Cin) with 627 (Feride Şen)
-Merged: 1823 (Gonca Özbulduk) with 1822 (Filiz Yazgı)
-Merged: 1849 (Şeyma Şahin) with 1811 (Şerife Şahin)
-Merged: 1864 (Nuriye Altıparmak) with 395 (Tevrat Kıncak)
-Merged: 1865 (Gülizar Borak) with 1856 (Sedef Tuncay)
-Merged: 1869 (Ayşe Teke) with 1867 (Nezahat Teke)
-Merged: 1872 (Leyla Ad) with 1760 (Ömür Alarçin)
+Conflict in Reason: Namus/ töre vs Namus. Keeping Namus/ töre
+Conflict in Relation with murderer: Erkek kardeşi vs Abisi. Keeping Erkek kardeşi
 Merged: 1876 (Derya Erdoğan) with 1875 (Derya E.)
-Merged: 1877 (Aleyna Erbil) with 549 (Hülya Kılıç)
-Merged: 1879 (Odıkhon Mamadalieva) with 1639 (Hatice Topçu)
-Merged: 1881 (Özlem Açıkbaş) with 635 (Ceylan Soysal)
-Merged: 1889 (Emine Tektaş) with 1333 (Emine C.)
-Merged: 1891 (Leyla Cengiz) with 1862 (Leyla C.)
-Merged: 1895 (Nuriye K.) with 1179 (Emeti Eski)
-Merged: 1909 (Selma İnam) with 1194 (Sanem Kulan)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in NumericAge: 47.0 vs 48.0. Keeping 47.0
 Merged: 1912 (Nurcan G.) with 1911 (Nurcan Gülten)
-Merged: 1917 (Zübeyde Yüksel) with 971 (Sema Danyıldız)
-Merged: 1935 (Sultan Kar) with 1933 (Arzu Çelik)
-Merged: 1937 (Ayşe Geze) with 1925 (Nazike Kara)
-Merged: 1939 (Nilay Özden) with 1913 (Ayşe Bilgehan Üney)
-Merged: 1940 (Hilal Gülçek) with 1223 (Ayfer Adıyeke)
+Conflict in Reason: Diğer vs Nefret Cinayeti. Keeping Diğer
+Conflict in Relation with murderer: Saldırgan vs Tanıdığı Birisi. Keeping Saldırgan
+Conflict in AgeCategory: None vs nan. Keeping None
+Merged: 1939 (Nilay Özden) with 1938 (Nilay)
+Conflict in Reason: Maddi kaynaklı vs Tespit Edilemeyen. Keeping Maddi kaynaklı
+Conflict in Relation with murderer: Erkek arkadaşı vs Tespit Edilemeyen. Keeping Erkek arkadaşı
 Merged: 1944 (Mükerrem Altındağ) with 1942 (Mükerrem Alemdağ)
-Merged: 1946 (Damla İbru) with 826 (Damla Şenler)
-Merged: 1953 (Damla İ.) with 693 (Filiz Aktaş)
-Merged: 1959 (Semra Azgın) with 1958 (Elif Kınacı)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in Relation with murderer: Nişanlısı vs Erkek arkadaşı. Keeping Nişanlısı
 Merged: 1962 (Neslihan T.) with 1960 (Neslihan Tarlacı)
-Merged: 1983 (Nafiye Kirişçiler) with 988 (Şerife Uysal)
-Merged: 1992 (Serap Çınar) with 1706 (Eylem Mecit)
+Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 1998 (Pembe Canal) with 1996 (Pembe C.)
+Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 1999 (Aliye Canal) with 1997 (Aliye C.)
+Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Boşanma Talebi. Keeping Kadının ayrılma/ boşanma isteği
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2004 (Bahar Turhan) with 2003 (Bahar Turan)
-Merged: 2013 (Gül Taş) with 582 (Melisa Aksoy)
-Merged: 2014 (Şenel Çakmak) with 1298 (Rahşan Çetin)
-Merged: 2018 (Tuğba Taş) with 2015 (Tuba Taş)
-Merged: 2019 (A.k.) with 665 (Zeynep Gökçe)
+Conflict in Reason: Kaza vs Kaza iddiası. Keeping Kaza
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2029 (Hamiyet U.) with 2028 (Hamiyet Uğur)
-Merged: 2037 (Zeynep Çelebi) with 783 (Yıldız Yardım)
+Conflict in Reason: Dolaylı vs Kızını Korurken. Keeping Dolaylı
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2045 (Emine Baştan) with 2044 (Emine Başdan/Baştan)
-Merged: 2047 (Beysun Özkamışlı Düz) with 2046 (Beysun Özkamışlı)
-Merged: 2053 (Demet Karakaş) with 2051 (Yasemin Altun)
-Merged: 2057 (Hediye Durmaz) with 2056 (Şükran Durmaz)
-Merged: 2058 (Selma Kiraz) with 1692 (Ceylan Korkmaz)
-Merged: 2060 (Nermin Akçay) with 227 (Halime C.)
-Merged: 2063 (Tansu Tenay Çakı) with 2031 (Tansu Tenay  Çakı)
-Merged: 2070 (F.A.) with 2069 (F.a.)
+Conflict in NumericAge: nan vs nan. Keeping nan
+Conflict in AgeCategory: nan vs nan. Keeping nan
 Merged: 2075 (Aynur Kanbur) with 2074 (Aynur Kambur)
-Merged: 2077 (Neslihan Kızılkaya) with 1409 (Ferinaz Polat)
+Conflict in Reason: Bilinmiyor vs Boşanma Talebi. Keeping Bilinmiyor
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2092 (Filiz Coşkun) with 2091 (Filiz Çoşkun)
-Merged: 2098 (Rita Darı Winkler) with 268 (Gülşen U.)
-Merged: 2100 (Güllü Çelik) with 2099 (Güllü\xa0Çelik)
-Merged: 2107 (İlknur Keskinsoy) with 1749 (Meral Duran)
-Merged: 2109 (Özgecan Arslan) with 1743 (Ayça Tekin)
+Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Boşanma Talebi. Keeping Kadının ayrılma/ boşanma isteği
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2110 (Simge Alay) with 2108 (Simge A.)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2112 (Nuborakhon Usmanova) with 2111 (Nuborakhon Usmonova)
-Merged: 2115 (Asmar Guliyeva) with 2049 (Şeker Buse)
-Merged: 2121 (Dilek İnanç Adıgüzel) with 2118 (Dilek İnanç)
-Merged: 2126 (Elmas Başdüzen) with 1782 (Ayfer Gökmen)
-Merged: 2133 (Fatma Kayıkçı) with 2002 (Nurcan Arslan)
-Merged: 2140 (Damla Kozak) with 854 (Esin Tavaslı)
-Merged: 2144 (Abide Demirli) with 607 (Emine Sibel Özbabacan)
-Merged: 2146 (Esra Adıgüzel) with 1488 (Sultan Karaoğlan)
-Merged: 2147 (Zeynep Nalbant) with 1426 (Sevil Özden)
-Merged: 2148 (Cansel Bağlı) with 372 (Emine Çetin)
-Merged: 2149 (Özlem Gülyaprak) with 2061 (Ayşe Şöhmelioğlu)
-Merged: 2151 (Seda Erol) with 862 (Nilgün Çay)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2154 (Fettaha Alahmad) with 2153 (Fettaha A.)
-Merged: 2155 (Nezahat Durmaz) with 2129 (Ayşegül Aslan)
-Merged: 2164 (Yıldız Çakır) with 2043 (Fatma Karakoyun)
-Merged: 2168 (Menel İsmail) with 669 (Şerife Cantürk)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2171 (Arzu Navruz) with 2169 (Arzu N.)
-Merged: 2173 (Güleser Şimşek) with 332 (Özlem Ergün)
-Merged: 2175 (Sibel Çelik) with 1824 (Yeşim Korkmaz)
-Merged: 2190 (Gülizar Turan) with 742 (Sultan Bakır)
+Conflict in Reason: Maddi kaynaklı vs Mal Paylaşımı. Keeping Maddi kaynaklı
+Conflict in Relation with murderer: Erkek kardeşi vs Erkek Kardeşi. Keeping Erkek kardeşi
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2192 (Hanife Şeker) with 2191 (Hanife Şener)
-Merged: 2195 (Amine Demirtaş) with 1477 (Sultan Efe)
-Merged: 2198 (Kader Kaya) with 356 (Mediha Baştürk)
-Merged: 2205 (Merve Ece) with 2204 (Meltem Ece)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
+Conflict in Relation with murderer: Kocası vs Sevgilisi. Keeping Kocası
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2220 (Gizem Şolpal) with 2218 (Gizem Şopal)
-Merged: 2225 (Suphiye Avşar) with 2089 (Serap Demir)
-Merged: 2232 (Esen Yaman) with 1868 (Gülden Çobanoğlu)
+Conflict in Reason: Erkeğin reddedilmesi vs Reddetme. Keeping Erkeğin reddedilmesi
+Conflict in Relation with murderer: Tanıdığı bir erkek vs Tanıdığı Birisi. Keeping Tanıdığı bir erkek
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2239 (Alev K.) with 2236 (Alev Karaduman)
-Merged: 2240 (Semra Ezel) with 1512 (Yankı Duygu Bayrak)
-Merged: 2242 (Zekiye Bakırcı) with 410 (Aygün Kıranşan)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2245 (Ümmihan Kara) with 2243 (Ümmihan K.)
-Merged: 2246 (Asma Bobdione) with 2237 (Asma Bouchane)
-Merged: 2250 (Özlem Yıldırmaz Kınık) with 2249 (Özlem Yıldırmaz)
-Merged: 2252 (Hayriye Aslan) with 2251 (Hamiyet Aslan)
+Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
+Conflict in Relation with murderer: Tanıdığı Birisi vs Kocası. Keeping Tanıdığı Birisi
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2254 (Seycan B.) with 2253 (Seycan Birişik)
-Merged: 2255 (Fatma Metinöz) with 1539 (Songül Kılıçaslan)
+Conflict in Reason: Diğer vs Tartışma. Keeping Diğer
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2262 (Hüsne Kocamanoğlu) with 2260 (Hüsne K.)
+Conflict in Reason: Tartışma vs Kadının ayrılma/ boşanma isteği. Keeping Tartışma
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2263 (Müberra B.) with 2259 (Müberra Balkuş)
-Merged: 2265 (Saniye Özdemir) with 1897 (Yasemin Gölgesiz Özdemir)
-Merged: 2271 (Arife Çolak) with 691 (Sevda K.)
-Merged: 2279 (Fulya Özdemir) with 932 (Serap)
+Conflict in Reason: Boşanma Talebi vs Bilinmiyor. Keeping Boşanma Talebi
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2282 (Raciye G.) with 2281 (Raciye Gülbüz)
-Merged: 2284 (Güler Mete Oğuz) with 2283 (Güler Oğuz)
-Merged: 2291 (Merve Coşkun) with 708 (Sevim Toktaş)
-Merged: 2300 (Nargül Ölmez) with 2299 (Nurgül Ölmez)
-Merged: 2302 (Havva Er) with 716 (Atiye Yazıcıoğlu)
-Merged: 2308 (Müjgan Abacı) with 1902 (Dilek Doğan)
-Merged: 2309 (Sibel Keklik) with 1233 (Semra Ok)
-Merged: 2313 (Hafize Müjde Özer) with 2307 (Hafize Müjde Özere)
-Merged: 2321 (Songül Erçil) with 2021 (Türkan Sarıkaya)
-Merged: 2323 (Nisa Özlem İnçke) with 2322 (Nisa Ece İnçke)
-Merged: 2324 (Şehriban Elmas) with 1256 (Halime Özdoğan)
-Merged: 2332 (Gamze Tuncel) with 1606 (Canan Göktaş)
-Merged: 2341 (Sevgi T.) with 2042 (Zeliha Köse)
-Merged: 2347 (Elmas Ragıpoğlu) with 2346 (Asuman Ragıpoğlu)
-Merged: 2350 (İlknur Hare) with 63 (İlknur İslam)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
+Conflict in Relation with murderer: Dini nikahlı kocası vs Sevgilisi. Keeping Dini nikahlı kocası
+Conflict in AgeCategory: None vs nan. Keeping None
+Merged: 2291 (Merve Coşkun) with 2289 (Merve Çoşkun)
+Conflict in Reason: Aldatılma şüphesi vs Tespit Edilemeyen. Keeping Aldatılma şüphesi
+Conflict in AgeCategory: None vs nan. Keeping None
+Merged: 2332 (Gamze Tuncel) with 2331 (Gamze T.)
+Conflict in Reason: Bilinmiyor vs Kıskançlık. Keeping Bilinmiyor
+Conflict in Relation with murderer: Tanıdığı bir erkek vs Tanıdığı Birisi. Keeping Tanıdığı bir erkek
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2352 (Ronava Kalorx) with 2349 (Ronava Kolarx)
-Merged: 2356 (Bediha Uysal) with 751 (Ayşegül Demirkan)
-Merged: 2363 (Fadime Tiryaki) with 1304 (Perihan Kostak)
-Merged: 2367 (Aysun Bozcan) with 1984 (Hülya Okatan)
+Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
+Conflict in Relation with murderer: Tanıdığı bir erkek vs Tespit Edilemeyen. Keeping Tanıdığı bir erkek
+Conflict in AgeCategory: None vs nan. Keeping None
+Merged: 2356 (Bediha Uysal) with 2355 (Bediha U.)
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2371 (Sultan E.) with 2368 (Sultan Eren)
-Merged: 2372 (İntizar Mustafa) with 1650 (Medine Taşkın)
-Merged: 2382 (Hanım Hamidiye) with 1655 (Senem Yücel)
-Merged: 2391 (Fatoş Mutlugüneş) with 2384 (Sinem Metin Şahin)
-Merged: 2392 (Cansu Çartı) with 2026 (Elif Zelal Yeni)
-Merged: 2393 (Sakine Aykan) with 2361 (Miray Şirin)
-Merged: 2395 (Anna Gün) with 2233 (Fatma Alp)
-Merged: 2399 (Fatma El Muhammed) with 776 (Nadiyne Yıldız)
-Merged: 2402 (Nilüfer Şenkaya) with 2343 (Ülfet Şenkaya)
-Merged: 2408 (Kadriye Güçlü) with 212 (Ferda Gökdemir)
-Merged: 2409 (Ceylan Timuroğlu) with 2189 (Hande Kader)
-Merged: 2417 (Gizem Olgun) with 2201 (Gizem Günay)
-Merged: 2427 (Mavizer Sandık) with 2366 (Gülizar D.)
-Merged: 2428 (Hayriye Özbek) with 2353 (Aygün Yönyül)
-Merged: 2434 (Musttrarly K.) with 2078 (Elena Carnelia)
-Merged: 2438 (Funda Gülmez) with 2436 (Fulya Gülmez)
-Merged: 2439 (Emine Genç) with 2430 (Emine Keleş)
+Conflict in Reason: Ayrılma Talebi vs Erkeğin barışma isteğinin reddedilmesi. Keeping Ayrılma Talebi
+Conflict in Relation with murderer: Eski Sevgilisi vs Eski erkek arkadaşı. Keeping Eski Sevgilisi
+Conflict in AgeCategory: nan vs None. Keeping nan
+Merged: 2394 (Cansu Ç.) with 2392 (Cansu Çartı)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
+Conflict in Relation with murderer: Tanıdığı bir erkek vs Tanıdığı Birisi. Keeping Tanıdığı bir erkek
+Conflict in AgeCategory: None vs nan. Keeping None
+Merged: 2434 (Musttrarly K.) with 2433 (Musttrariy K.)
+Conflict in Reason: Aldatılma şüphesi vs Tartışma. Keeping Aldatılma şüphesi
+Conflict in Relation with murderer: Eski kocası vs Eski Kocası. Keeping Eski kocası
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2442 (Ebru Gürpınar) with 2441 (Ebru Dere/Gürpınar)
-Merged: 2444 (Esra Yalçın) with 197 (Elif Şişman)
-Merged: 2446 (Gamze Kızılateş) with 2403 (Suriye Kupal)
-Merged: 2448 (Hatice K.) with 640 (Hatice Bülbül)
-Merged: 2461 (Zeliha Sevgilibaş) with 1518 (Burcu Çiftçi)
-Merged: 2464 (Pınar Çiçek) with 571 (Gamze Tanırkut)
-Merged: 2481 (Gülsüm Albayrak) with 645 (Elem Ünal)
-Merged: 2482 (Halime D.) with 887 (Gürcü İlbay)
-Merged: 2484 (Gönül Cengiz) with 2483 (Nursen Metin)
-Merged: 2485 (Senem Metin) with 2473 (Saadet Sezgin)
+Conflict in Reason: Aldatılma şüphesi vs Kıskançlık. Keeping Aldatılma şüphesi
+Conflict in Relation with murderer: Erkek arkadaşı vs Tanıdığı Birisi. Keeping Erkek arkadaşı
+Conflict in AgeCategory: None vs nan. Keeping None
+Merged: 2446 (Gamze Kızılateş) with 2445 (Gamze K.)
+Conflict in NumericAge: nan vs nan. Keeping nan
+Conflict in AgeCategory: nan vs nan. Keeping nan
+Merged: 2448 (Hatice K.) with 2443 (Hatice Kemal)
+Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
+Conflict in NumericAge: 22.0 vs 35.0. Keeping 22.0
+Merged: 2464 (Pınar Çiçek) with 2463 (Pınar Ç.)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2487 (Müzeyyen K.) with 2486 (Müzeyyen Karagülle)
-Merged: 2493 (Üsküdar Sam) with 820 (Zeynep Köksal)
+Conflict in Reason: Tartışma vs Namus/ töre. Keeping Tartışma
+Conflict in Relation with murderer: Akraba vs Akrabası. Keeping Akraba
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2498 (Safiye K.) with 2497 (Safiye Karakoç)
-Merged: 2504 (Nurcan Demiröz) with 2470 (Nuran Soydinç)
+Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2514 (Fatma E.) with 2513 (Fatma Eroğlu)
-Merged: 2516 (Sinem Çelik) with 782 (Beyza Yılmaz)
-Merged: 2527 (Serap Ergu) with 2501 (Işık İkizoğlu)
-Merged: 2535 (Bilem İçoğlu) with 510 (Dilber K.)
-Merged: 2541 (İpek Kovan) with 1801 (Cansu Kaya)
+Conflict in Reason: Kendi Hayatına Karar Vermek Istediği İçin, Namus vs Namus. Keeping Kendi Hayatına Karar Vermek Istediği İçin, Namus
+Conflict in Relation with murderer: Abileri vs Abisi, Eniştesi. Keeping Abileri
+Conflict in AgeCategory: nan vs None. Keeping nan
+Merged: 2520 (Sinem Ç.) with 2516 (Sinem Çelik)
+Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
+Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2545 (Menekşe S.) with 2542 (Menekşe Sevgen)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2561 (Karanfil D.) with 2558 (Karanfil Dirlik)
+Conflict in Reason: Tartışma vs Kadının ayrılma/ boşanma isteği. Keeping Tartışma
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2564 (Güzide Y.) with 2563 (Güzide Yıldırım)
-Merged: 2570 (Mefta Emani Al Rahmun) with 1451 (Nuriye Tabanca)
-Merged: 2573 (Fadime Tavan) with 1442 (Dilek Balsak)
-Merged: 2574 (Arzu Zorba) with 2566 (Hatice Özkara)
-Merged: 2598 (Gülsime Öziş) with 370 (Selma T.)
-Merged: 2604 (Yonca Duman) with 369 (Esra Küşioğlu)
-Merged: 2605 (Sevim Görmek) with 2203 (Sevim Çakır)
-Merged: 2608 (Pınar Aktaş) with 2602 (Pınar Kaynak)
-Merged: 2610 (Emine Ayaz) with 2376 (Emine Özkan)
-Merged: 2614 (Ayşa Cuma) with 2613 (Ayşe Cuma)
+Conflict in Reason: Para vs Maddi kaynaklı. Keeping Para
+Conflict in Relation with murderer: Torunu vs Akrabası. Keeping Torunu
+Conflict in AgeCategory: nan vs None. Keeping nan
+Merged: 2607 (Sevim Görmez) with 2605 (Sevim Görmek)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in Relation with murderer: Üvey Oğlu vs Üvey oğlu. Keeping Üvey Oğlu
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2624 (Nahiye A.) with 2623 (Nahiye Atay)
-Merged: 2625 (Emine Günay) with 2494 (Türkan Zonturlu)
-Merged: 2638 (Deniz Güneş Adıyaman) with 2420 (Deniz Adıyaman)
-Merged: 2642 (Betül Demir) with 2622 (Alime Demirdağ)
-Merged: 2644 (Zerrin Demir Güvener) with 1490 (Nihal Karadağ)
-Merged: 2645 (Seda Kuzucu) with 1153 (Gamze Kaya)
-Merged: 2646 (Zarifa Shokirova) with 2468 (Duygu Kadakal)
-Merged: 2652 (İsmanperi Atasever) with 2450 (Ruşen Güngör)
-Merged: 2653 (Halla Barakat) with 1883 (Dilara Minel Demir)
-Merged: 2656 (Bahriye Üngeç) with 2632 (Nil Kayar)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in AgeCategory: nan vs None. Keeping nan
+Merged: 2654 (İsmanperi A.) with 2652 (İsmanperi Atasever)
+Conflict in Reason: Tartışma vs Maddi kaynaklı. Keeping Tartışma
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2658 (Sode Çelik) with 2657 (Sode Ç.)
-Merged: 2663 (Dursuniye Tunç) with 2661 (Dursiniye Tunç)
+Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Tespit Edilemeyen. Keeping Kadının ayrılma/ boşanma isteği
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2669 (Naime Koçakoğlu) with 2667 (Naime K.)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2672 (Fatma Y.) with 2670 (Fatma Yumuşak)
-Merged: 2679 (Selma Aslan) with 2268 (Çiğdem Koç)
-Merged: 2681 (Lina Hamit) with 1552 (Mahmure Karakule)
+Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2685 (Hilal B.) with 2684 (Hilal Baş)
-Merged: 2692 (Elif Arslan) with 2690 (Pınar Saygılı)
-Merged: 2696 (Eylem Gülçin Kanık) with 1205 (Raziye Buruk)
+Conflict in Reason: Boşanma Talebi vs Kadının ayrılma/ boşanma isteği. Keeping Boşanma Talebi
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2701 (Şenay A.) with 2700 (Şenay Akdoğan)
-Merged: 2708 (Merve Rençber) with 2707 (Meryem Rençber)
+Conflict in Reason: Tartışma vs Boşanma Talebi. Keeping Tartışma
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 2711 (Selda Çelik) with 2710 (Selda Karaçelik)
-Merged: 2715 (Ümmügül M.) with 2714 (Ümmügül Melek)
+Conflict in Reason: Tartışma, Ayrılma Talebi vs Diğer. Keeping Tartışma, Ayrılma Talebi
+Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 2719 (Dilek İ.) with 2718 (Dilek İnce)
-Merged: 2720 (Asiye Aykan) with 2476 (İlknur Memik)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 2731 (Betül Kaçar) with 2729 (Betül K.)
+Conflict in Relation with murderer: Kocası vs Eski Kocası. Keeping Kocası
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 2732 (Gülay Gökdemir) with 2727 (Gülay G.)
+Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Tartışma. Keeping Kadının ayrılma/ boşanma isteği
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2737 (Ayşe Zengin) with 2735 (Ayşe Z.)
-Merged: 2746 (Tuğba Çelik) with 2712 (Tuba Çelik)
-Merged: 2752 (Selenay Adıyaman) with 2750 (Safiye Adıyaman)
-Merged: 2755 (Zülal Tütüncü) with 2336 (Kader Korkmaz)
-Merged: 2756 (Funda Turan) with 1245 (Serpil Erfındık)
-Merged: 2758 (Neslihan Apa) with 2757 (Sibel Kılıçlı)
+Conflict in Reason: Aldatılma şüphesi vs Tartışma, Aldatma Şüphesi. Keeping Aldatılma şüphesi
+Conflict in AgeCategory: None vs nan. Keeping None
 Merged: 2766 (Rojbin İ.) with 2765 (Rojbin İlhan)
-Merged: 2770 (Buket Şişek) with 2726 (Aleyna Can)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 2780 (Zeynep Fedekar) with 2779 (Zeynep Fedakar)
-Merged: 2782 (Fatma Beygözlü/Fatma Baygözlü) with 2781 (Fatma Beygözlü)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 2785 (Halime Sadad) with 2784 (Halime Sadat)
-Merged: 2797 (Semye Beyoğlu) with 2796 (Semre Beyoğlu)
-Merged: 2802 (Melek Ketmen) with 1299 (Güle Algan)
+Conflict in Reason: Tecavüz vs Cinsel saldırı. Keeping Tecavüz
+Conflict in Relation with murderer: Tanıdığı Birisi vs Saldırgan. Keeping Tanıdığı Birisi
 Merged: 2803 (Şefika S.) with 2801 (Şefika Sever)
+Conflict in Reason: Aldatma vs Aldatılma şüphesi. Keeping Aldatma
 Merged: 2807 (Asiye Kılıçel) with 2806 (Asiye Kılıçer)
-Merged: 2817 (Zühal Kırlangıç) with 2816 (Zuhal Kırlangıç)
-Merged: 2834 (Hatice Yolcu) with 2338 (Meltem Karaaslan)
 Merged: 2848 (Hatice Öztürk) with 2847 (Hatice Ö.)
-Merged: 2854 (S.d.) with 1322 (Olga Vornikova)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 2862 (İlknur Çelik) with 2861 (İlknur Ç.)
+Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
+Conflict in Relation with murderer: Sevgilisi vs Tespit Edilemeyen. Keeping Sevgilisi
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 2867 (Müzeyyen Laçin) with 2865 (Müzeyyen Yalçın)
+Conflict in Reason: Cinsel saldırı vs Tecavüz. Keeping Cinsel saldırı
+Conflict in Relation with murderer: Saldırgan vs Tanımadığı\xa0Birisi. Keeping Saldırgan
 Merged: 2873 (Yrskul Zheenbek Kyzy) with 2872 (Yryskul Zheenbek Kyzy)
-Merged: 2877 (Gül Gülizar Ayalp) with 2852 (Gülgülizar Ayalp)
+Conflict in Reason: Boşanma Talebi vs Reddedilme. Keeping Boşanma Talebi
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 2882 (Sibel Y.) with 2881 (Sibel Yıkılmaz)
-Merged: 2889 (Kübra Yılmaz) with 2888 (Kübra Nur Yılmaz)
+Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
 Merged: 2894 (Türkay İseyeva) with 2893 (Türkay İsayova)
-Merged: 2903 (İmran Kandemir) with 2892 (Derya Çolak)
-Merged: 2907 (Zübeyde Kamay) with 1098 (Muhterem Göçmen)
+Merged: 2907 (Zübeyde Kamay) with 2905 (Zübeyde K.)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 2918 (Çiğdem Alpaslan) with 2915 (Çiğdem Alparslan)
+Conflict in Reason: Boşanma Talebi vs Kadının ayrılma/ boşanma isteği. Keeping Boşanma Talebi
 Merged: 2921 (Satı F.) with 2919 (Satı Fındık)
-Merged: 2953 (Fadime Yün) with 600 (Nurten Eren)
-Merged: 2979 (Yüksel Meydan) with 2960 (Yüksel Nur Şen)
+Conflict in Reason: Dolaylı vs Kızını Korurken. Keeping Dolaylı
+Conflict in Relation with murderer: Tanıdığı bir erkek vs Kızının Eski Sevgilisi. Keeping Tanıdığı bir erkek
+Merged: 2953 (Fadime Yün) with 2951 (Fadime Y.)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 2994 (Zemzem Server) with 2992 (Zemzem Selver)
-Merged: 3001 (Zümrethen Kutluay) with 2999 (Zümrüthen Kutluay)
-Merged: 3004 (Süreyya Can) with 1052 (Kıymet Demir)
-Merged: 3009 (Güneş Karaçuban) with 2986 (Oya Öztürk)
-Merged: 3013 (Saibe Yükselir) with 1091 (Dudu Bayar)
-Merged: 3016 (Kader Key) with 3015 (Ayşegül Çelik)
-Merged: 3025 (Melek Akta) with 3020 (Melak Akta)
+Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
+Conflict in Relation with murderer: Kocasi vs Kocası. Keeping Kocasi
+Merged: 3006 (Süreyya C.) with 3004 (Süreyya Can)
+Conflict in Reason: Kıskançlık vs Aldatılma şüphesi. Keeping Kıskançlık
+Conflict in Relation with murderer: Kocası vs Dini nikahlı kocası. Keeping Kocası
+Merged: 3010 (Güneş Karabuçan) with 3009 (Güneş Karaçuban)
+Conflict in Reason: Reddedilme vs Gündelik hayata dair. Keeping Reddedilme
+Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
 Merged: 3051 (Nazıra Babajanova) with 3050 (Nazıra Babajonava)
-Merged: 3061 (Gülşen Bulut) with 3057 (Gülşen Eken Bulut)
-Merged: 3069 (Bedriye Kargı) with 3068 (Bedirye Kargı)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
+Conflict in Relation with murderer: Erkek arkadaşı vs Kocası. Keeping Erkek arkadaşı
 Merged: 3076 (Jale Çağlar) with 3075 (Jale Ç.)
+Conflict in Reason: Kıskançlık vs Aldatılma şüphesi. Keeping Kıskançlık
 Merged: 3091 (Esma A.) with 3090 (Esma Aksakal)
-Merged: 3098 (Hanım İzollu) with 3097 (Hatun İzollu)
+Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
+Conflict in Relation with murderer: Erkek arkadaşı vs Sevgilisi. Keeping Erkek arkadaşı
 Merged: 3110 (Khomedova Mekhriboni) with 3109 (Khomedova Mekhrİbonİ)
+Conflict in Reason: Bilinmiyor vs Tartşma. Keeping Bilinmiyor
 Merged: 3119 (Özlem Uçar) with 3117 (Özlem U.)
+Conflict in Reason: Boşanma Talebi vs Kadının ayrılma/ boşanma isteği. Keeping Boşanma Talebi
 Merged: 3125 (Şeyda A.) with 3123 (Şeyda Ayyıldız)
-Merged: 3157 (Sebiha Sepil) with 464 (Sevgi Kılıç)
-Merged: 3166 (Emine Dikbaş) with 1574 (Duygu Karadağ)
+Conflict in Reason: Boşanma Talebi vs Bilinmiyor. Keeping Boşanma Talebi
 Merged: 3175 (Rojbin Yetiş) with 3174 (Rojin Yetiş)
+Conflict in Reason: Bilinmiyor vs Boşanma Talebi. Keeping Bilinmiyor
 Merged: 3176 (Emine Topluca) with 3173 (Emine T.)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 3181 (Hürü Ergi) with 3179 (Hürü E.)
-Merged: 3189 (Gülseren Kartalci) with 1602 (Ayfer Şahin)
+Conflict in Relation with murderer: Sevgilsi vs Erkek arkadaşı. Keeping Sevgilsi
+Merged: 3190 (Gülseren K.) with 3189 (Gülseren Kartalci)
+Conflict in Reason: Aldatılma şüphesi vs Tartışma. Keeping Aldatılma şüphesi
 Merged: 3195 (Esme El Hüseyin) with 3194 (Esme El H.)
-Merged: 3201 (Gizem Nur Danış) with 3198 (Gizem Danış)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
+Conflict in Relation with murderer: Akrabası vs Kayınpederi. Keeping Akrabası
 Merged: 3206 (Meral Uzda) with 3202 (Meral U.)
+Conflict in Reason: Tespit Edilemeyen vs Tartışma. Keeping Tespit Edilemeyen
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3207 (Sadiye Andiç) with 3204 (Sadiye Andış)
-Merged: 3210 (Rojda Bulgan) with 66 (Medine Kızmaz)
+Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Tespit Edilemeyen. Keeping Kadının ayrılma/ boşanma isteği
+Merged: 3210 (Rojda Bulgan) with 3208 (Rojda Bulga)
+Conflict in Reason: Reddedilme vs Kadının ayrılma/ boşanma isteği. Keeping Reddedilme
+Conflict in Relation with murderer: Sevgilisi vs Dini nikahlı kocası. Keeping Sevgilisi
 Merged: 3218 (Sevgi V.) with 3216 (Sevgi Völler)
+Conflict in Reason: Tartışma vs Tespit Edilemeyen. Keeping Tartışma
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3221 (Sevda Çopur) with 3220 (Sevda Ç.)
-Merged: 3236 (Meşkude Karataş) with 3233 (Mevşude Karataş)
+Conflict in Reason: Tartışma vs Gündelik hayata dair. Keeping Tartışma
 Merged: 3240 (Menekşe A.) with 3239 (Menekşe Ay)
+Conflict in Reason: Bilinmiyor vs Reddedilme. Keeping Bilinmiyor
 Merged: 3247 (Sibel Gülbaba) with 3246 (Sibel G.)
-Merged: 3266 (Perwin Mohammadi) with 3259 (Perwin Mohammadı)
-Merged: 3278 (Sultan Daşdelen) with 763 (Neslihan Polatbilek)
-Merged: 3282 (Meryem Bal) with 497 (Funda Akbaş)
+Conflict in Reason: Kadının ayrılma/ boşanma isteği vs Boşanma Talebi. Keeping Kadının ayrılma/ boşanma isteği
 Merged: 3284 (Aynur Canıtez) with 3280 (Aynur C.)
-Merged: 3293 (Fatma Dibes Sezgin) with 3291 (Fatma Sezgin)
+Conflict in Reason: Bilinmiyor vs Boşanma Talebi. Keeping Bilinmiyor
 Merged: 3318 (Leyla Etiz) with 3317 (Leyli E.)
-Merged: 3328 (Saadet K.) with 756 (İraz Göğebakan)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
+Merged: 3328 (Saadet K.) with 3326 (Saadet Kocaoğlan)
+Conflict in Reason: Tartışma vs Maddi kaynaklı. Keeping Tartışma
 Merged: 3333 (Zeynep Ö.) with 3332 (Zeynep Öztürk)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3335 (Seher P.) with 3334 (Seher Polat)
+Conflict in Reason: Kıskançlık vs Tespit Edilemeyen. Keeping Kıskançlık
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3350 (Eda Kaymaklı) with 3344 (Eda K.)
-Merged: 3359 (Ayla Öneker) with 3343 (Ayla Ö.)
-Merged: 3362 (Şeynur A.) with 74 (Özgür Karaağaç)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 3382 (Ayşe Zeynep Paşaoğlu) with 3379 (Ayşe Zeynep P.)
+Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
 Merged: 3387 (Songül Dinler) with 3386 (Songül D.)
-Merged: 3389 (Fatma Kalkan) with 822 (Fatma Tanrıkulu)
+Conflict in Reason: Kıskançlık vs Gündelik hayata dair. Keeping Kıskançlık
 Merged: 3394 (Özgü O.) with 3393 (Özgü Oturak)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3398 (Nergis Y.) with 3397 (Nergis Yavaş)
+Conflict in Reason: Boşanma Talebi, Tartışma vs Kadının ayrılma/ boşanma isteği. Keeping Boşanma Talebi, Tartışma
 Merged: 3401 (Müzeyyen Boylu Issı) with 3400 (Müzeyyen Boylu İssi)
+Conflict in Reason: Tartışma vs Maddi kaynaklı. Keeping Tartışma
 Merged: 3403 (Sultan S.) with 3395 (Sultan Satılmış)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3407 (Fındık Ş.) with 3405 (Fındık Şahin)
-Merged: 3423 (Sarantuya Tsendsuren) with 2538 (Birgül Çeçen)
-Merged: 3428 (Perihan Durmuşoğlu) with 90 (Dilan Pirinç)
-Merged: 3431 (Elif Özde Uzun) with 570 (Fatma Etişgen)
-Merged: 3435 (Melek Yılmaz) with 3434 (Melekşah Yılmaz)
-Merged: 3436 (Fatma Akkaya) with 3360 (Fatma Bayram)
+Merged: 3423 (Sarantuya Tsendsuren) with 3422 (Sarantunya Tsendsuren)
+Conflict in Reason: Tartışma vs Aldatılma şüphesi. Keeping Tartışma
+Conflict in Relation with murderer: Kocası vs Dini nikahlı kocası. Keeping Kocası
+Merged: 3432 (Elif Özden Uzun) with 3431 (Elif Özde Uzun)
+Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
+Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
 Merged: 3440 (Firdevs S.) with 3439 (Firdevs Sarıoğlu)
+Conflict in Reason: Kıskançlık vs Dolaylı. Keeping Kıskançlık
+Conflict in Relation with murderer: Kız kardeşinin eski kocası vs Akrabası. Keeping Kız kardeşinin eski kocası
 Merged: 3454 (Fatma Akdağ) with 3448 (Fatma Akta)
-Merged: 3462 (Firuza Akhmedova) with 3458 (Fıruza Akhmedova)
-Merged: 3464 (Tuğba Sarı) with 1092 (Tuğba Aydın)
-Merged: 3471 (Filiz Kurtuluş) with 2006 (Tülin Türe)
-Merged: 3481 (Chen Haiyun) with 1462 (Çiğdem Ç.)
-Merged: 3482 (Nimet Yurday) with 2575 (Saniye Demir)
-Merged: 3483 (Seher O.) with 3353 (Mehtap Çoban)
-Merged: 3499 (Ayşe Karaman) with 819 (Ayşe Karabatak)
-Merged: 3503 (Ulviye İnce) with 3501 (Ülviye İnce)
-Merged: 3509 (Zühre Sevinç) with 3505 (Zöhre Sevinç)
-Merged: 3515 (Kader Kübra Çiko) with 195 (Burcu Çağlayan)
-Merged: 3522 (Emrah K.) with 3043 (Emrah Koral)
-Merged: 3528 (Sultan Ünlükıraner) with 1705 (Leyla Avcı)
+Conflict in Reason: Gündelik hayata dair vs Tartışma. Keeping Gündelik hayata dair
+Merged: 3471 (Filiz Kurtuluş) with 3470 (Filiz K.)
+Conflict in Reason: Tespit Edilemeyen vs Bilinmiyor. Keeping Tespit Edilemeyen
+Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
+Merged: 3523 (Emrah Konal) with 3522 (Emrah K.)
+Conflict in Reason: Bilinmiyor vs Tespit Edilemeyen. Keeping Bilinmiyor
 Merged: 3532 (Emine Nuyan) with 3531 (Emine N.)
-Merged: 3538 (Emine B.) with 2380 (Emine Çatal)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
+Merged: 3538 (Emine B.) with 3537 (Emine Beykoz)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 3540 (Meryem B.) with 3539 (Meryem Beykoz)
-Merged: 3545 (Kebire Atamaz) with 3529 (Kebire Atanmaz)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Merged: 3548 (Meryem K.) with 3547 (Meryem Köken)
+Conflict in Reason: Kaza iddiası vs Tespit Edilemeyen. Keeping Kaza iddiası
+Conflict in Relation with murderer: Tanıdığı bir erkek vs Sevgilisi. Keeping Tanıdığı bir erkek
 Merged: 3549 (Zeynep Atagün) with 3546 (Zeynep Atagül)
-Merged: 3565 (Ayşen A.) with 3564 (Ayten A.)
+Conflict in NumericAge: nan vs nan. Keeping nan
+Merged: 3554 (Sibel Çetinel) with 3553 (Sibel Ç.)
+Conflict in Reason: Tartışma vs Maddi kaynaklı. Keeping Tartışma
+Conflict in Relation with murderer: Kardeşi vs Erkek kardeşi. Keeping Kardeşi
 Merged: 3571 (Sultan B.) with 3570 (Sultan Bilen)
-Merged: 3574 (Türkan K.) with 1884 (Betül Erkenci)
-Merged: 3581 (Meral Güral) with 1532 (Yazgülü Sarı)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Merged: 3582 (Meral G.) with 3581 (Meral Güral)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3587 (Esin Ö.) with 3586 (Esin Özkaya)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3588 (Nazlıcan Aydın) with 3583 (Nazlıcan A.)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3589 (Kader Aydın) with 3579 (Kader A.)
-Merged: 3599 (Hülya Sülün) with 2185 (Nurcan Efe)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
+Conflict in Relation with murderer: Sevgilisi vs Erkek arkadaşı. Keeping Sevgilisi
+Merged: 3600 (Hülya Üstün) with 3599 (Hülya Sülün)
+Conflict in Reason: Bilinmiyor vs Tartışma. Keeping Bilinmiyor
 Merged: 3645 (Muteber Akbulut) with 3643 (Mutebar A.)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3654 (Seda Ç.) with 3651 (Seda Çelik)
-Merged: 3661 (Döndü A.) with 1920 (Serap Çiçek)
+Conflict in Reason: Namus/ töre vs Husumet. Keeping Namus/ töre
+Conflict in Relation with murderer: Kocası vs Akrabası. Keeping Kocası
+Merged: 3661 (Döndü A.) with 3660 (Döndü Akkeçe)
+Conflict in Reason: Tartışma vs Aldatılma şüphesi. Keeping Tartışma
+Conflict in Relation with murderer: Kocası vs Dini nikahlı kocası. Keeping Kocası
+Conflict in AgeCategory: nan vs None. Keeping nan
 Merged: 3664 (Halidiye El Hamit) with 3663 (Halidiye El Hamid)
-Merged: 3669 (Ebru Öztürk) with 3666 (Ebrü Öztürk)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3673 (Nevin Nilitaş) with 3672 (Nevin N.)
-Merged: 3678 (Nihal A.) with 943 (Sacide Sargık)
+Conflict in Reason: Diğer vs Hasta Olduğu İçin. Keeping Diğer
+Merged: 3678 (Nihal A.) with 3676 (Nihal Akar)
+Conflict in Reason: Tartışma vs Bilinmiyor. Keeping Tartışma
 Merged: 3681 (Sevgi Polat) with 3680 (Sevgi P.)
+Conflict in Reason: Boşanma Talebi vs Tartışma. Keeping Boşanma Talebi
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3683 (Ceylan Ortayayla) with 3682 (Ceylan O.)
-Merged: 3690 (Gül Efe) with 1601 (Pınar Duru)
-Merged: 3699 (Mazouzi Fatiha) with 181 (Gülfem Kukuk)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3717 (Melike Demirok) with 3716 (Melike D.)
-Merged: 3738 (Emine Yıldırım) with 3737 (Pervin Yıldırım)
-Merged: 3764 (Pınar Aykıran) with 3760 (Pınar Umay Baykan)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3819 (Selda B.) with 3818 (Selda Başaran)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3825 (Fatma Kökoğlu) with 3821 (Fatma K.)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3826 (Gül K.) with 3823 (Gül Karadağ)
-Merged: 3862 (Güler A.) with 3859 (Gülnur A.)
-Merged: 3919 (Bahar Özcan) with 3911 (Sonbahar Özcan)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3923 (Sümeyya A.) with 3922 (Sümeyye Ateş)
-Merged: 3935 (Emine Yanıkoğlu) with 353 (Sevda Gül Erkuş)
+Conflict in Reason: Tartışma vs Ayrılma Talebi. Keeping Tartışma
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 3972 (Sevim Sökmensuer) with 3970 (Sevim Sökmensürer)
-Merged: 4005 (Arzu Gül Komekova) with 3969 (Aynur Gül Komekova)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4034 (Nuray Altınay) with 4030 (Nuray Altunay)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4038 (Nefik Ö.) with 4037 (Nefik Öztürk)
-Merged: 4047 (Çilem Kılıç) with 4043 (Çisem Kılıç)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4066 (Yurdagül Özkan) with 4064 (Yurdagül Ö)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4091 (Seher Ç.) with 4088 (Seher Çatalca)
-Merged: 4094 (Sadife Yüzer) with 4092 (Sadife Y.)
-Merged: 4100 (Esma Nur Karadayı) with 4096 (Esma Nur K.)
-Merged: 4182 (Miraş Güneş) with 4180 (Mira Güneş)
-Merged: 4201 (Hatice Yıldız) with 4123 (Hatice Bodur)
+Conflict in Relation with murderer: Tespit Edilemeyen vs Eski Sevgilisi. Keeping Tespit Edilemeyen
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4216 (Necla Demirtaş) with 4215 (Necla Demirbaş)
-Merged: 4245 (Ayşe Cenikli) with 4209 (Ayşe Ekici)
+Conflict in Reason: Tespit Edilemeyen vs Tartışma. Keeping Tespit Edilemeyen
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4255 (Emel Demirtaş) with 4254 (Emel D.)
-Merged: 4269 (Aslı Öztürk) with 4263 (Aslıhan Öztürk)
-Merged: 4327 (Fatma Keke) with 621 (Fatma Koç)
-Merged: 4328 (Zeynep Üzbaş) with 4241 (Zeynep Yılmaz)
-Merged: 4341 (Gülcan Kılınç) with 4340 (Gülizar Kılınç)
-Merged: 4344 (Baran Hesen Rasho) with 4339 (Baran Hasan Rasho)
-Merged: 4354 (İkra Nur Gürsoy) with 4352 (İkranur Türksoy)
+Conflict in Relation with murderer: Tanıdığı Birisi vs Sevgilisi. Keeping Tanıdığı Birisi
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4361 (Zekiye Hossini) with 4359 (Zekkiye Hossini)
-Merged: 4366 (Bahar T.) with 4227 (Bahar B.)
-Merged: 4389 (Fatıma Ayderi) with 4314 (Fatma Akdeniz)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4400 (Tuğba Dursun) with 4399 (Tuğba D.)
-Merged: 4407 (Aleyna Mert) with 4406 (Aynur Mert)
-Merged: 4593 (Fatma Çetin) with 4178 (Fatma Kovan)
-Merged: 4599 (Kader Aktaş) with 4596 (Kader Gökçe)
-Merged: 4656 (Selma Kılıç) with 4629 (Ceylan Kılıç)
+Conflict in Relation with murderer: Eski Sevgilisi vs Tanıdığı Birisi. Keeping Eski Sevgilisi
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4665 (Sinem Sönmez) with 4664 (Sinem Sökmen)
-Merged: 4683 (Meryem Sultanı) with 4680 (Merveh Sultanı)
+Conflict in Reason: Kız kardeşini korurken vs Kız kardeşini korumaya çalışırken. Keeping Kız kardeşini korurken
+Conflict in Relation with murderer: Eniştesi vs Baldızı. Keeping Eniştesi
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4693 (Ezgi Taşıran) with 4692 (Ezgi Taşkıran)
-Merged: 4725 (Rabia Yılmaz) with 4678 (Rabia Yaman)
+Conflict in Reason: Reddedilme vs Tartışma. Keeping Reddedilme
+Conflict in Relation with murderer: Kocası vs Sevgilisi. Keeping Kocası
+Conflict in NumericAge: nan vs nan. Keeping nan
+Merged: 4725 (Rabia Yılmaz) with 4723 (Rabia Aydınlı)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 4727 (Nazlı Erva Öztürk) with 4726 (Nazlı Evra Öztürk)
-Merged: 4744 (Nurten Orak) with 4742 (Nuray Orak)
-Merged: 4781 (Ezgi Zerkin) with 4780 (Ezgi Özarslan Zerkin)
-Merged: 4807 (Arzı Elen) with 4805 (Arzu Elen)
-Merged: 4830 (Hava Sayan) with 4828 (Havva Sayan)
-Merged: 4846 (Zuhal Uğur) with 4845 (Zulal Uğur)
-Merged: 4890 (Müzeyyen T.) with 4864 (Müzeyyen Tekayak)
-Merged: 4920 (Kevser El Ahmed) with 4915 (Merve El Ahmed)
-Merged: 5029 (Edanur Aslan) with 5028 (Adanur Arslan)
-Merged: 5033 (Fatma Sevinç) with 5023 (Fatma S.)
-Merged: 5036 (Saiba Akdağ) with 5035 (Saibe Akdağ)
-Merged: 5051 (Nisa Nur Ö.) with 5047 (Nisanur Ö.)
-Merged: 5090 (Bilge Kaya) with 5082 (Bilge Köse)
-Merged: 5099 (Sultan Erdoğan) with 4992 (Sultan Sarıboğa)
-Merged: 5102 (Şengül Keleş) with 4734 (Şengül Kaya)
+Conflict in NumericAge: nan vs nan. Keeping nan
+Merged: 5038 (Saiba Akbağ) with 5036 (Saiba Akdağ)
+Conflict in NumericAge: nan vs nan. Keeping nan
+Merged: 5073 (Semiha Karaman) with 5072 (Semiha K.)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 5104 (Zeliha Y.) with 5103 (Zeliha Yağmur)
-Merged: 5122 (Nazlı Şahin) with 5060 (Nazlı A.)
-Merged: 5165 (Fatma Duygu Özkan) with 4356 (Fatma İnan)
+Conflict in Reason: Aldatma Şüphesi vs Tartışma. Keeping Aldatma Şüphesi
+Conflict in Relation with murderer: Kocası vs Dini Nikahlı Eşi. Keeping Kocası
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 5220 (Damla Dakın) with 5215 (Damla Dakım)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 5229 (Sehliye Özel) with 5227 (Sehliye Ö.)
-Merged: 5260 (Beyzanur Kaya) with 5258 (Beyza Nur Kaya)
-Merged: 5319 (Burcu Erdanlı) with 5315 (Burcu Ayda)
+Conflict in Reason: Tartışma, Boşanma Talebi vs Boşanma Talebi, Tartışma. Keeping Tartışma, Boşanma Talebi
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 5321 (Gözde Karamuş) with 5320 (Gözde Karamus)
-Merged: 5342 (Melek Nur Özgener) with 5335 (Meleknur Özgener)
+Conflict in NumericAge: nan vs nan. Keeping nan
 Merged: 5450 (Asya Can) with 5449 (Asya C.)
-Merged: 5487 (İptihel Baba) with 5024 (İptahal Baba)
-Merged: 5489 (İnaye Hellak) with 5025 (İnayet Hellah)
-Merged: 5512 (Ceylan Demir) with 5052 (Ceylan Sümer)
-Merged: 5616 (Maıa A.) with 5614 (Maia A)
-Merged: 5689 (Gaye Gerçek) with 5686 (Güldane Gerçek)
-Merged: 5693 (Hatice Tosun) with 5692 (Hasibe Tosun)
