@@ -170,6 +170,15 @@ def extract_name_parts(name):
         last_name = ""  # Soyisim yok
     return first_name.strip(), last_name.strip()
 
+def split_name_column(df):
+    """
+    Name sütununu First Name ve Last Name sütunlarına ayırır.
+    """
+    df[['Name', 'Surname']] = df['Name'].apply(
+        lambda x: pd.Series(extract_name_parts(x))
+    )
+    return df
+
 def resolve_last_name(row1, row2):
     """
     Daha uzun karaktere sahip soyisim bilgisini seçer.
@@ -177,16 +186,22 @@ def resolve_last_name(row1, row2):
     _, last_name1 = extract_name_parts(row1["Name"])
     _, last_name2 = extract_name_parts(row2["Name"])
 
-    # Boş olanları göz ardı et
-    if not last_name1:
+    if not last_name1:  # Eğer row1'de soyisim eksikse
         return last_name2
-    if not last_name2:
+    if not last_name2:  # Eğer row2'de soyisim eksikse
         return last_name1
 
     # Daha uzun olanı tercih et
     if len(last_name1) >= len(last_name2):
         return last_name1
     return last_name2
+
+def reorder_columns(df):
+    """
+    DataFrame sütunlarını yeniden sıralar.
+    """
+    columns = ['Name', 'Surname', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer', 'Method of killing', 'Murderer status']
+    return df[columns]
 
 # Dosya yolları
 csv_input_file_1 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\listedeneme_3.csv"
@@ -198,7 +213,27 @@ csv_output_file_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\update
 try:
     anitsayaci_data_kesit = pd.read_csv(csv_input_file_1, encoding='utf-8')
     print("Successfully loaded femicide data from listedeneme_3.csv")
+
+    # Satırlardaki süslü parantez, kesme işareti vb. bilgileri kaldırma.
     anitsayaci_data_kesit = clean_columns(anitsayaci_data_kesit)
+
+    # Name ve Surname sütunlarını ayırma.
+    anitsayaci_data_kesit = split_name_column(anitsayaci_data_kesit)
+
+    # Şehir isimlerini normalize etme.
+    anitsayaci_data_kesit = apply_normalization(anitsayaci_data_kesit, 'City')
+
+    # İstenmeyen sütunları kaldırma.
+    anitsayaci_data_kesit.drop(anitsayaci_data_kesit.columns[[6]], axis=1, inplace=True)
+
+    # Tarihe göre sıralama
+    anitsayaci_data_kesit = sort_by_date(anitsayaci_data_kesit, 'Date')
+
+    # Sütunları sıralama.
+    anitsayaci_data_kesit = reorder_columns(anitsayaci_data_kesit)
+
+    # Dosyayı kaydetme.
+    save_to_csv(anitsayaci_data_kesit, csv_output_file_1, "Updated data has been saved to updated_listedeneme_3.csv.")
 except Exception as e:
     print(f"Error loading femicide data from listedeneme_3.csv: {e}")
     sys.exit(1)
@@ -208,42 +243,39 @@ try:
     kadincinayetleri_data_kesit = pd.read_csv(csv_input_file_2, encoding='utf-8')
     print("Successfully loaded femicide data from listedeneme_4.csv")
     kadincinayetleri_data_kesit = clean_columns(kadincinayetleri_data_kesit)
+    
+    # Sütun isimlerini doğru bir şekilde ayarlıyoruz
+    kadincinayetleri_data_kesit = kadincinayetleri_data_kesit.rename(columns={
+        kadincinayetleri_data_kesit.columns[1]: 'Name',
+        kadincinayetleri_data_kesit.columns[2]: 'Age',
+        kadincinayetleri_data_kesit.columns[3]: 'Date',
+        kadincinayetleri_data_kesit.columns[4]: 'District',
+        kadincinayetleri_data_kesit.columns[5]: 'City',
+        kadincinayetleri_data_kesit.columns[6]: 'Relation with murderer',
+        kadincinayetleri_data_kesit.columns[7]: 'Reason'
+    })
+    
+    # Gereksiz sütunları kaldırma
+    kadincinayetleri_data_kesit.drop(kadincinayetleri_data_kesit.columns[[0, 4]], axis=1, inplace=True)
+
+    # Yeni sütunlar ekleme
+    kadincinayetleri_data_kesit['Method of killing'] = 'Unknown' 
+    kadincinayetleri_data_kesit['Murderer status'] = 'Unknown'
+
+    # Tarihe göre sıralama
+    kadincinayetleri_data_kesit = sort_by_date(kadincinayetleri_data_kesit, 'Date')
+
+    # Name ve Surname sütunlarını ayırma
+    kadincinayetleri_data_kesit = split_name_column(kadincinayetleri_data_kesit)
+    
+    # Şehir isimlerini normalize etme
+    kadincinayetleri_data_kesit = apply_normalization(kadincinayetleri_data_kesit, 'City')
+    
+    # Sütunları sıralama
+    kadincinayetleri_data_kesit = reorder_columns(kadincinayetleri_data_kesit)
+    
+    # Dosyayı kaydetme
+    save_to_csv(kadincinayetleri_data_kesit, csv_output_file_2, "Updated data has been saved to updated_listedeneme_4.csv.")
 except Exception as e:
     print(f"Error loading femicide data from listedeneme_4.csv: {e}")
     sys.exit(1)
-
-# Sütun isimlerini düzenle ve sıralama
-kadincinayetleri_data_kesit = kadincinayetleri_data_kesit.rename(columns={
-    kadincinayetleri_data_kesit.columns[1]: 'Name', 
-    kadincinayetleri_data_kesit.columns[2]: 'Age',
-    kadincinayetleri_data_kesit.columns[3]: 'Date',
-    kadincinayetleri_data_kesit.columns[4]: 'District',
-    kadincinayetleri_data_kesit.columns[5]: 'City',
-    kadincinayetleri_data_kesit.columns[6]: 'Relation with murderer',
-    kadincinayetleri_data_kesit.columns[7]: 'Reason'
-})
-
-kadincinayetleri_data_kesit.drop(kadincinayetleri_data_kesit.columns[[0, 4]], axis=1, inplace=True)
-
-desired_column_order = ['Name', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer']
-kadincinayetleri_data_kesit = kadincinayetleri_data_kesit[desired_column_order]
-
-# Yeni sütunlar ekleme
-kadincinayetleri_data_kesit['Method of killing'] = 'Unknown' 
-kadincinayetleri_data_kesit['Murderer status'] = 'Unknown'    
-
-# Şehir isimlerini normalize etme
-kadincinayetleri_data_kesit = apply_normalization(kadincinayetleri_data_kesit, 'City')
-anitsayaci_data_kesit = apply_normalization(anitsayaci_data_kesit, 'City')
-
-# Tarihe göre sıralama
-kadincinayetleri_data_kesit = sort_by_date(kadincinayetleri_data_kesit, 'Date')
-anitsayaci_data_kesit = sort_by_date(anitsayaci_data_kesit, 'Date')
-
-# Kaydetme
-save_to_csv(kadincinayetleri_data_kesit, csv_output_file_2, "Updated data has been saved to updated_listedeneme_4.csv.")
-anitsayaci_data_kesit.drop(anitsayaci_data_kesit.columns[[6]], axis=1, inplace=True)
-save_to_csv(anitsayaci_data_kesit, csv_output_file_1, "Updated data has been saved to updated_listedeneme_3.csv.")
-
-
-
