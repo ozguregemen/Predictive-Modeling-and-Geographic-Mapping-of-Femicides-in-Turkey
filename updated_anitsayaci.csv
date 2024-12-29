@@ -4448,7 +4448,7 @@ Damla,Evren,Reşit,İzmir,13/08/2023,Tespit Edilemeyen,Tespit Edilemeyen,Tespit 
 Gülfidan,Öztürk,Reşit,Zonguldak,15/08/2023,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Fatma Duygu,Özkan,Reşit,İstanbul,15/08/2023,Tespit Edilemeyen,Tanıdığı Birisi,Yüksekten Düşme,Tutuklu
 Züleyha,Adıgüzel,Reşit,Tekirdağ,16/08/2023,Ayrılma Talebi,Sevgilisi,Boğularak,Tutuklu
-Melek,Yavuz,Reşit,Kastamonu,18/08/2023,"Boşanma Talebi, Reddedilme",Kocası,Kesici Alet,İntihar
+Melek,Yavuz,34,Kastamonu,18/08/2023,Boşanma Talebi,Kocası,Kesici Alet,İntihar
 Fouza,Lounici,Reşit,İstanbul,18/08/2023,Tartışma,Tanıdığı Birisi,Yüksekten Düşme,Tutuklu
 Gizem,Kılınç,Reşit,Zonguldak,18/08/2023,Tespit Edilemeyen,Tespit Edilemeyen,Yüksekten Düşme,Soruşturma Sürüyor
 Havva,Altınöz,Reşit,Balıkesir,18/08/2023,Boşanma Talebi,Kocası,Ateşli Slah,Tutuklu
@@ -4803,7 +4803,7 @@ Zahra,Nojioua,Reşit,İstanbul,28/05/2024,Tartışma,Kocası,Kesici Alet,Aranıy
 Ceylan,Demir,Reşit,Antalya,29/05/2024,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Sevilay,Yılmaz,Reşit,İzmir,30/05/2024,Tartışma,Oğlu,Ateşli Silah,İntihara Teşebbüs
 İsmi,Bilinmiyor,Reşit,İstanbul,30/05/2024,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,İntihara Teşebbüs
-Başak,Tekin,Reşit,İstanbul,30/05/2024,"Reddedilme, Saplantı",Eski Sevgilisi,Ateşli Silah,İntihar
+Başak,Tekin,Reşit,İstanbul,30/05/2024,Reddedilme/Saplantı,Eski Sevgilisi,Ateşli Silah,İntihar
 Serap,Doğan,Reşit,Ankara,01/06/2024,Reddedilme,Eskİ Sevgilisi,Ateşli Silah,İntihar
 Aslı,Kılıç,Reşit Değil,Bursa,01/06/2024,Eşinin tedbir kararı çıkartması üzerine,Babası,Kesici Alet,Tutuklu
 Zeynep,Kılıç,Reşit Değil,Bursa,01/06/2024,Eşinin tedbir kararı çıkartması üzerine,Babası,Kesici Alet,Tutuklu
@@ -5006,10 +5006,10 @@ Sudenaz,U.,Reşit,Diyarbakır,08/11/2024,Nefret Suçu,Tanımadığı Birileri,Ke
 Esma,Söğütçü,Reşit,Kocaeli,10/11/2024,Tespit Edilemeyen,Kocası,Boğularak,Tutuklu
 Reyhan,Sağ,Reşit,Şanlıurfa,11/11/2024,Maganda Kurşunu,Tanımadığı Birisi,Ateşli Silah,Tutuklu
 Nilay,Ç.,Reşit Değil,Tekirdağ,11/11/2024,Tespit Edilemeyen,Oğlu,Kesici Alet,Tutuklu
-Elif,Bal,Reşit,Gaziantep,12/11/2024,"Boşanma Talebi, Tartışma",Kocası,Ateşli Silah,İntihar
+Elif,Bal,25,Gaziantep,12/11/2024,Boşanma Talebi/Tartışma,Kocası,Ateşli Silah,İntihar
 Aysel,Çetin,Reşit,Kırklareli,14/11/2024,Tespit Edilemeyen,Kocası,Kesici Alet,Tutuklu
 İnci,Başaran,Reşit Değil,İstanbul,14/11/2024,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
-Özlem,Bayrak,Reşit,Bursa,14/11/2024,"Boşanma Talebi, Tartışma",Kocası,Boğularak,Tutuklu
+Özlem,Bayrak,Reşit,Bursa,14/11/2024,Boşanma Talebi/Tartışma,Kocası,Boğularak,Tutuklu
 Aslıhan,Göktaş,Reşit,İzmir,15/11/2024,Boşanma Talebi,Kocası,Ateşli Silah,İntihar
 Şükriye,Karadeniz,Reşit,Ankara,15/11/2024,Tartışma,Kocası,Ateşli Silah,İntihar
 Hülya,Ulumaskan,Reşit,Antalya,16/11/2024,Tartışma,Kocası,Ateşli Silah,İntihar
