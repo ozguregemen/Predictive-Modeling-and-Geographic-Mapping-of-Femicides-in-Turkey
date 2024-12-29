@@ -211,7 +211,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Aslı Kılıç'},{'Reşit Değil'},{'Bursa'},{'01/06/2024'},{'Eşinin tedbir kararı çıkartması üzerine'},{'Babası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Sevilay Yılmaz'},{'Reşit'},{'İzmir'},{'30/05/2024'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Ateşli Silah'},{'İntihara Teşebbüs'}
 {'İsmi Bilinmiyor'},{'Reşit'},{'İstanbul'},{'30/05/2024'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{'İntihara Teşebbüs'}
-{'Başak Tekin'},{'Reşit'},{'İstanbul'},{'30/05/2024'},"{'Reddedilme, Saplantı'}",{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Başak Tekin'},{'Reşit'},{'İstanbul'},{'30/05/2024'},{'Reddedilme/Saplantı'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Ceylan Demir'},{'Reşit'},{'Antalya'},{'29/05/2024'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Zahra Nojioua'},{'Reşit'},{'İstanbul'},{'28/05/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Aranıyor'}
 {'Nagihan Can'},{'Reşit'},{'Manisa'},{'27/05/2024'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
