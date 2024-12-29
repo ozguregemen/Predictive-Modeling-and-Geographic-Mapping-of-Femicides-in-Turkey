@@ -1687,7 +1687,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Yasemin Aydın'},{'Reşit'},{'Ankara'},{'05/12/2020'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Nuray E.'},{'Reşit'},{'Bursa'},{'01/12/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
 {'Lale Bayram'},{'Reşit'},{'İstanbul'},{'30/11/2020'},{'Tespit Edilemeyen'},"{'Eski Kocası, Eski Kocasının Arkadaşı'}",{'Yok'},{'Boğularak'},{'Tutuklu'}
-{'N.K.'},{'Reşit'},{'Edirne'},{'30/11/2020'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Nilay Karaaslan'},{'Reşit'},{'Edirne'},{'30/11/2020'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Cemile Nur Acar'},{'Reşit'},{'Bilecik'},{'28/11/2020'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Fatma Uluğ'},{'Reşit'},{'Uşak'},{'27/11/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
