@@ -5,7 +5,7 @@ import unicodedata
 from datetime import timedelta
 import time
 from difflib import SequenceMatcher
-import numpy as np
+
 
 # UTF-8 standardını ayarladık
 try:
