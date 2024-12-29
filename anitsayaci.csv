@@ -6,7 +6,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Özlem Bayrak'},{'Reşit'},{'Bursa'},{'14/11/2024'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'İnci Başaran'},{'Reşit Değil'},{'İstanbul'},{'14/11/2024'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Aysel Çetin'},{'Reşit'},{'Kırklareli'},{'14/11/2024'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Elif Bal'},{'Reşit'},{'Gaziantep'},{'12/11/2024'},{'Boşanma Talebi/Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Elif Bal'},{'25'},{'Gaziantep'},{'12/11/2024'},{'Boşanma Talebi/Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Nilay Ç.'},{'Reşit Değil'},{'Tekirdağ'},{'11/11/2024'},{'Tespit Edilemeyen'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Reyhan Sağ'},{'Reşit'},{'Şanlıurfa'},{'11/11/2024'},{'Maganda Kurşunu'},{'Tanımadığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Esma Söğütçü'},{'Reşit'},{'Kocaeli'},{'10/11/2024'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
