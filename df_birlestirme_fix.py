@@ -289,6 +289,19 @@ def resolve_age(age1, age2):
     except ValueError:
         return age1  # Sayıya çevrilemeyen varsa age1'i döndür
 
+def resolve_city(city1, city2):
+    """
+    Şehirleri birleştirirken daha doğru olanı seçer.
+    """
+    # Eğer city1 geçersizse, city2'yi döndür
+    if pd.isna(city1) or city1 in ["Unknown", "", None]:
+        return city2
+    # Eğer city2 geçersizse, city1'i döndür
+    if pd.isna(city2) or city2 in ["Unknown", "", None]:
+        return city1
+    # Her iki şehir de geçerliyse, daha anlamlı olanı döndür
+    return city1 if city1 != "Unknown" else city2
+
 def merge_records_vectorized(df1, df2, date_column="Date"):
     """Optimize edilmiş birleştirme işlemi."""
     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
@@ -310,6 +323,9 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
                     # Yaş karşılaştırma ve doğru değeri seçme
                     merged_row["Age"] = resolve_age(merged_row["Age"], row2["Age"])
 
+                    # City sütununu güncelle
+                    merged_row["City"] = resolve_city(df1.iloc[idx1]["City"], row2["City"])
+
                     merged_records.append(merged_row)
                     matched_indices.add(idx2)
                     break
@@ -323,6 +339,11 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
 
     return pd.DataFrame(merged_records)
 
+def fill_missing_values(df):
+    """
+    DataFrame'deki tüm eksik veya boş değerleri 'Unknown' ile doldurur.
+    """
+    return df.fillna("Unknown").replace(["", "None"], "Unknown")
 
 # Dosya yolları
 csv_input_file_1 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\listedeneme_3.csv"
@@ -511,11 +532,18 @@ csv_file_kadincinayetleriorg = "updated_kadincinayetleriorg.csv"
 df_anitsayac = pd.read_csv(csv_file_anitsayac)
 df_kadincinayetleriorg = pd.read_csv(csv_file_kadincinayetleriorg)
 
+# Eksik değerleri doldurma
+df_anitsayac = fill_missing_values(df_anitsayac)
+df_kadincinayetleriorg = fill_missing_values(df_kadincinayetleriorg)
+
 # Birleştirme işlemi
 merged_df_total = merge_records_vectorized(df_anitsayac, df_kadincinayetleriorg)
 
 # Tarihe göre sıralama
 merged_df_total = sort_by_date(merged_df_total, 'Date')
+
+# Tüm sütunları boş olan satırı kaldırma
+merged_df_total = merged_df_total.dropna(how="all")  # Tüm sütunları boş olan satırları kaldır
 
 # Birleştirilen veriyi kaydet ve ne kadar sürdüğünü ekrana yazdır.
 output_file_total = "merged_femicide_df_deneme.csv"
