@@ -4,7 +4,7 @@ import plotly.express as px
 from dash import Dash, dcc, html, Input, Output
 
 # Veriyi yükleyin
-df = pd.read_csv(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femicide_df.csv')
+df = pd.read_csv(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femicide_df_fixed_turkish.csv')
 
 # Şehir bazında toplam cinayet sayılarını hesaplayın ve detayları ekleyin
 city_counts = df.groupby('City').agg(
