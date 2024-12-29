@@ -3447,7 +3447,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Yağmur Önüt'},{None},{'İstanbul'},{'20/04/2016'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Sultan Zora'},{None},{'Denizli'},{'19/04/2016'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Aynur Bıkmaz'},{None},{'Ankara'},{'18/04/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Güllü\xa0Çelik'},{None},{'Bursa'},{'16/04/2016'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Güllü Çelik'},{None},{'Bursa'},{'16/04/2016'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Rita Darı Winkler'},{None},{'Kocaeli'},{'15/04/2016'},{'Tespit Edilemeyen'},{'Tanıdığı Birileri'},{'Yok'},{'Darp'},"{'Tutuklu, Aranıyor'}"
 {'Hatice Öztürk'},{None},{'Karamürsel'},{'14/04/2016'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Rüya P.'},{None},{'İzmir'},{'14/04/2016'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
@@ -3456,8 +3456,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Filiz Çoşkun'},{None},{'Gaziantep'},{'11/04/2016'},{'Boşanma Talebi'},{'Kocası'},{'Var'},{'Kesici Alet'},{'Tutuklu'}
 {'E.A.'},{None},{'İstanbul'},{'09/04/2016'},{'İntikam'},{'Akrabası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Havva Alireisoğlu'},{None},{'Giresun'},{'09/04/2016'},{'Tartışma'},{'Abisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Serap Demir'},{None},{'Mersin'},{'09/04/2016'},{'Tartışma'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Serap Demir'},{None},{'Mersin'},{'09/04/2016'},{'Tartışma'},{'Eski Sevgilisi'},{'Var'},{'Ateşli Silah'},{'İntihar'}
+{'Serap Demir'},{33},{'Mersin'},{'09/04/2016'},{'Tartışma'},{'Eski Sevgilisi'},{'Var'},{'Ateşli Silah'},{'İntihar'}
 {'Melek Şengönül'},{None},{'Tekirdağ'},{'06/04/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
 {'Gönül Gürbüz'},{None},{'Kayseri'},{'04/04/2016'},{'Tartışma'},{'Kocası'},{'Yok'},"{'Darp, Vurucu Alet'}",{'Tutuklu'}
 {'Gülay Öztürk'},{None},{'Ankara'},{'03/04/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tespit Edilemeyen'}
@@ -3744,7 +3743,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'İlkay Atmışkara'},{None},{None},{'10/04/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{None}
 {'Sonçiçek Karacaağa'},{None},{None},{'09/04/2015'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
 {'Nevin Kılıç'},{None},{None},{'06/04/2015'},{'Reddetme'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{None}
-{'Güllü\xa0Hassan'},{None},{None},{'06/04/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Darp'},{None}
+{'Güllü Hassan'},{None},{None},{'06/04/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Darp'},{None}
 {'Gülhanım Özyer'},{None},{None},{'05/04/2015'},{'Tespit Edilemeyen'},{'Damadı'},{'Yok'},{'Kesici Alet'},{None}
 {'Ülker Demirayak'},{None},{None},{'02/04/2015'},{'Aldatma Şüphesi'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
 {'Fatma Düz'},{None},{None},{'01/04/2015'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
