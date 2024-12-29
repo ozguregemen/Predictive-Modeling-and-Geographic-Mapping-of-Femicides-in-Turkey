@@ -2093,7 +2093,7 @@
  -> Result: {'Name': 'Luma', 'Surname': 'Ahmed', 'Age': 18, 'City': 'Şanlıurfa', 'Date': Timestamp('2014-08-09 00:00:00'), 'Reason': 'Namus', 'Relation with murderer': 'Aile Meclisi', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
 
 [MATCHED] Source: {'Name': 'D.', 'Surname': 'Ö.', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2014-08-15 00:00:00'), 'Reason': 'Reddetme', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
- | Target: {'Name': 'D.', 'Surname': 'ö.', 'Age': 55, 'City': 'Ankara', 'Date': Timestamp('2014-08-15 00:00:00'), 'Reason': 'Gündelik hayata dair', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+ | Target: {'Name': 'D.', 'Surname': 'Ö.', 'Age': 55, 'City': 'Ankara', 'Date': Timestamp('2014-08-15 00:00:00'), 'Reason': 'Gündelik hayata dair', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'D.', 'Surname': 'Ö.', 'Age': 55, 'City': 'Ankara', 'Date': Timestamp('2014-08-15 00:00:00'), 'Reason': 'Reddetme', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
 
 [MATCHED] Source: {'Name': 'Gülnar', 'Surname': 'Maldakhanova', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2014-08-15 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Tanıdığı Birisi', 'Method of killing': 'Boğularak', 'Murderer status': 'Unknown'}
