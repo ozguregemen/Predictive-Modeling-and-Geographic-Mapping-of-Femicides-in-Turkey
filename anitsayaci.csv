@@ -3751,7 +3751,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Nurgül Er'},{None},{None},{'25/03/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklandı'}
 {'Özden K.'},{None},{None},{'25/03/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Darp'},{None}
 {'Fidan Kaya'},{None},{None},{'23/03/2015'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'Fatma Çoşkun'},{None},{None},{'23/03/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Fatma Coşkun'},{None},{None},{'23/03/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
 {'Susen Terzi'},{None},{None},{'21/03/2015'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Eylem Mecit'},{None},{None},{'20/03/2015'},{'Reddedilme'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Ateşli Silah'},{None}
 {'Leyla Avcı'},{None},{None},{'19/03/2015'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
