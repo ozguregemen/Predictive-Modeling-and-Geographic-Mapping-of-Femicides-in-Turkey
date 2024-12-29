@@ -2720,7 +2720,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'İsmi Bilinmiyor'},{'Reşit'},{'Çanakkale'},{'09/06/2018'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Meftune Oflaz'},{'Reşit'},{'Osmaniye'},{'05/06/2018'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Esra Köşker'},{'Reşit'},{'Nevşehir'},{'05/06/2018'},{'Boşanma Talebi'},{'Kocası'},{'Var'},{'Ateşli Silah'},{'Tutuklu'}
-{'Neşe Ü.'},{'Reşit'},{'Kırklareli'},{'05/06/2018'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
+{'Zerrin Neşe Ü.'},{'Reşit'},{'Kırklareli'},{'05/06/2018'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Fadime Y.'},{'Reşit'},{'İzmir'},{'04/06/2018'},{'Kızını Korurken'},{'Kızının Eski Sevgilisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Fatma Fağırci'},{'Reşit'},{'Antalya'},{'03/06/2018'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Boğulma'},{'Tutuklu'}
 {'İpek Yılmazcan'},{'Reşit'},{'Bursa'},{'01/06/2018'},{'Husumet'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
