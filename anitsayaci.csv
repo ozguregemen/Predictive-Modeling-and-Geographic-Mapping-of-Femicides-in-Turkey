@@ -2794,7 +2794,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Mahive Karaman'},{'Reşit'},{'Kayseri'},{'16/03/2018'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
 {'İsmi Bilinmiyor'},{'Reşit'},{'Samsun'},{'16/03/2018'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
 {'Mühibe E.'},{'Reşit'},{'Yozgat'},{'15/03/2018'},{'Bilinmiyor'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Kıymet Özkan'},{'Reşit'},{'Edirne'},{'15/03/2018'},{'Kendi hayatın karar vermek istediği için'},{'Kocası'},{'Yok'},"{'Kesici Alet, Darp'}",{'Tutuklu'}
+{'Kıymet Özkan'},{'Reşit'},{'Edirne'},{'15/05/2018'},{'Kendi hayatın karar vermek istediği için'},{'Kocası'},{'Yok'},"{'Kesici Alet, Darp'}",{'Tutuklu'}
 {'Müzeyyen Laçin'},{'Reşit'},{'İzmir'},{'14/03/2018'},{'Bilinmiyor'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Müzeyyen Yalçın'},{'Reşit'},{'İzmir'},{'13/03/2018'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Soruşturma Sürüyor'}
 {'Feray Şahin'},{'Reşit'},{'Mersin'},{'13/03/2018'},{'Reddedilme'},{'Tanımadığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Serbest'}
@@ -4777,7 +4777,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Lütfiye Dümen'},{41},{Tekirdağ},{'31/03/2010'},{'Cinnet'},{'Tespit Edilemeyen'},{'Tespit EdilemeyenBilinmiyor'},{'Ateşli Silah'},{None}
 {'Gülistan K.'},{28},{Diyarbakır},{'01/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Dövülme'},{None}
 {'Dilek Alır'},{42},{Adana},{'27/03/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
-{'Gözde Çakır'},{'Reşit Değil'},{Edirne},{'01/04/2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Gözde Çakır'},{'Reşit Değil'},{Edirne},{'16/03/2010'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
 {'Hicran U.'},{None},{Konya},{'01/04/2010'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Bıçaklama'},{None}
 {'Songül Selen'},{18},{İstanbul},{'01/04/2010'},{'Hırsızlık'},{'Tanımadığı Birisi'},{'Yok'},{'Belirtilmemiş'},{None}
 {'Dilşah Yelboğa'},{45},{Batman},{'31/03/2010'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Kesici alet'},{None}
