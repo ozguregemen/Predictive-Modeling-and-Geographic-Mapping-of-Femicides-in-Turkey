@@ -7,10 +7,13 @@ from dash import Dash, dcc, html, Input, Output
 df = pd.read_csv(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_femicide_df_fixed_turkish.csv')
 
 # Şehir bazında toplam cinayet sayılarını hesaplayın ve detayları ekleyin
+df['Full_Name'] = df['Name'] + ' ' + df['Surname']
+
 city_counts = df.groupby('City').agg(
-    Victim_List=('Name', list),  # Ölen kadınların isimlerini listele
-    Cause_List=('Reason', list),  # Öldürülme şekillerini listele
-    Femicide_Count=('Name', 'count')  # Öldürülen kişi sayısı
+    Victim_List=('Full_Name', list),  # Ölen kadınların tam isimlerini listele
+    Cause_List=('Reason', list),      # Öldürülme şekillerini listele
+    Date_List=('Date',list),          # Cinayet tarihlerini listele
+    Femicide_Count=('Full_Name', 'count')  # Öldürülen kişi sayısı
 ).reset_index()
 
 # GeoJSON dosyasını yükleyin
@@ -29,7 +32,7 @@ fig = px.choropleth(
     featureidkey='properties.name',
     color='Femicide_Count',
     color_continuous_scale='Reds',
-    custom_data=['Femicide_Count', 'Victim_List', 'Cause_List']  # Özel veriler olarak isimleri ve öldürülme şekillerini ekle
+    custom_data=['Femicide_Count', 'Victim_List', 'Cause_List', 'Date_List']  # Özel veriler olarak isimleri ve öldürülme şekillerini ekle
 )
 
 # Hover özelliğini iyileştirin
@@ -74,13 +77,14 @@ app.layout = html.Div([
 ])
 
 
-def format_details(victim_list, cause_list):
+def format_details(victim_list, cause_list, date_list):
     details = "**Details**\n\n"
-    details += "| Victim        |  Cause       |\n"
-    details += "|---------------|--------------|\n"
-    for victim, cause in zip(victim_list, cause_list):
-        details += f"| {victim} | {cause} |\n"
+    details += "| Victim       | Cause       | Date       |\n"
+    details += "|--------------|-------------|------------|\n"
+    for victim, cause, date in zip(victim_list, cause_list, date_list):
+        details += f"| {victim} | {cause} | {date} |\n"
     return details
+
 
 
 @app.callback(
@@ -98,7 +102,7 @@ def display_details(click_data):
         return "**No details available for this city.**"
 
     selected = selected.iloc[0]
-    return f"**City: {city}**\n\n" + format_details(selected['Victim_List'], selected['Cause_List'])
+    return f"**City: {city}**\n\n" + format_details(selected['Victim_List'], selected['Cause_List'], selected['Date_List'])
 
 if __name__ == '__main__':
     app.run_server(debug=True)
