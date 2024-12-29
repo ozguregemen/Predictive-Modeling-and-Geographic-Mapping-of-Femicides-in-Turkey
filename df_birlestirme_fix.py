@@ -542,8 +542,8 @@ merged_df_total = merge_records_vectorized(df_anitsayac, df_kadincinayetleriorg)
 # Tarihe göre sıralama
 merged_df_total = sort_by_date(merged_df_total, 'Date')
 
-# Tüm sütunları boş olan satırı kaldırma
-merged_df_total = merged_df_total.dropna(how="all")  # Tüm sütunları boş olan satırları kaldır
+# Tüm sütunları "Unknown" olan satırları kaldır
+merged_df_total = merged_df_total[~(merged_df_total.eq("Unknown").all(axis=1))]
 
 # Birleştirilen veriyi kaydet ve ne kadar sürdüğünü ekrana yazdır.
 output_file_total = "merged_femicide_df_deneme.csv"
