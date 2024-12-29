@@ -3,7 +3,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Hülya Ulumaskan'},{'Reşit'},{'Antalya'},{'16/11/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Şükriye Karadeniz'},{'Reşit'},{'Ankara'},{'15/11/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Aslıhan Göktaş'},{'Reşit'},{'İzmir'},{'15/11/2024'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Özlem Bayrak'},{'Reşit'},{'Bursa'},{'14/11/2024'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
+{'Özlem Bayrak'},{'Reşit'},{'Bursa'},{'14/11/2024'},{'Boşanma Talebi/Tartışma'},{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'İnci Başaran'},{'Reşit Değil'},{'İstanbul'},{'14/11/2024'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Aysel Çetin'},{'Reşit'},{'Kırklareli'},{'14/11/2024'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Elif Bal'},{'25'},{'Gaziantep'},{'12/11/2024'},{'Boşanma Talebi/Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
