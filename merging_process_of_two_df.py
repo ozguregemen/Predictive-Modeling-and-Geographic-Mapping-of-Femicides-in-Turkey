@@ -145,7 +145,7 @@ def should_merge_records(row1, row2, age_tolerance=3, date_tolerance=2):
         city1 = normalize_city_name(row1["City"]) if row1["City"] else None
         city2 = normalize_city_name(row2["City"]) if row2["City"] else None
         if city1 and city2:
-            if city1 != city2 and city1 != "Unknown" and city2 != "Unknown":
+            if city1 != city2 and city1 != "None" and city2 != "None":
                 return False  # İki dolu ama farklı şehir varsa eşleşme yapılmaz
 
     except Exception:
