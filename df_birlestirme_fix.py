@@ -318,10 +318,10 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
                 if idx2 not in matched_indices:
                     merged_row = df1.iloc[idx1].combine_first(row2)
 
-                    # Age değerini dolu olanı seçerek güncelle
-                    if pd.isna(merged_row["Age"]) or merged_row["Age"] in ["Unknown", "", None]:
+                    # Age değerini karşılaştır ve en dolu olanı seç
+                    if pd.isna(merged_row["Age"]) or merged_row["Age"] in ["Unknown", ""]:
                         merged_row["Age"] = row2["Age"]
-                    elif pd.isna(row2["Age"]) or row2["Age"] in ["Unknown", "", None]:
+                    elif pd.isna(row2["Age"]) or row2["Age"] in ["Unknown", ""]:
                         merged_row["Age"] = df1.iloc[idx1]["Age"]
 
                     merged_records.append(merged_row)
@@ -332,9 +332,11 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
 
     for idx2, row2 in df2.iterrows():
         if idx2 not in matched_indices:
+            row2["Age"] = "Unknown" if pd.isna(row2["Age"]) else row2["Age"]
             merged_records.append(row2)
 
     return pd.DataFrame(merged_records)
+
 
 
 # Dosya yolları
