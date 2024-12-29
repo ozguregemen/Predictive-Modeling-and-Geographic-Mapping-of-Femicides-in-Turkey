@@ -3494,7 +3494,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Yasemin Altun'},{None},{'İstanbul'},{'06/03/2016'},{'Reddedilme'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Buse'},{None},{'İstanbul'},{'04/03/2016'},{'Nefret Cinayeti'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
 {'Bilinmiyor'},{None},{'Gaziantep'},{'04/03/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yakılarak'},{'Tespit Edilemeyen'}
-{'Beysun Özkamışlı'},{None},{'Kocaeli'},{'02/03/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Beysun Özkamışlı Düz'},{None},{'Kocaeli'},{'02/03/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Fatma Karakoyun'},{None},{'Kocaeli'},{'01/03/2016'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Emine Başdan/Baştan'},{None},{'Kocaeli'},{'01/03/2016'},{'Kızını Korurken'},{'Damadı'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Zeliha Köse'},{None},{'İzmir'},{'27/02/2016'},{'Ayrılma Talebi'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
