@@ -3856,7 +3856,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Yasemin Çetiner'},{None},{None},{'10/12/2014'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{None}
 {'Büşra Çiftçi'},{None},{None},{'10/12/2014'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{None}
 {'Aysun Açıkgöz'},{None},{None},{'09/12/2014'},{'Tespit Edilemeyen'},{'Annesi'},{'Yok'},{'Ateşli Silah'},{None}
-{'T.E.'},{None},{None},{'08/12/2014'},{'Tespit Edilemeyen'},{'Arkadaşı'},{'Yok'},{'Belirtilmemiş'},{None}
+{'T.E.'},{None},{Rize},{'08/12/2014'},{'Tespit Edilemeyen'},{'Arkadaşı'},{'Yok'},{'Belirtilmemiş'},{None}
 {'Zehra Demir'},{None},{None},{'07/12/2014'},{'Tartışma'},{'Abisi'},{'Yok'},{'Kesici Alet'},{None}
 {'Ayşe Hakan'},{None},{None},{'02/12/2014'},{'Kıskançlık'},{'Kocası'},{'Yok'},"{'Vurucu, Kesici Alet'}",{None}
 {'Eda Okutgen'},{None},{None},{'01/12/2014'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{None}
