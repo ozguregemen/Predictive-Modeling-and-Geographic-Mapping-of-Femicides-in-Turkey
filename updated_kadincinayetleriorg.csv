@@ -103,9 +103,9 @@ Hülya,Yolcubal,36,Muğla,19/06/2010,Erkeğin reddedilmesi,Eski erkek arkadaşı
 Faike,Yılmaz,50,Adana,22/06/2010,Gündelik hayata dair,Kocası,Unknown,Unknown
 Mürüvvet,Yaradılmış,55,İzmir,23/06/2010,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
 Hilal,Demir,24,İstanbul,25/06/2010,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Nurhayat,Ferimaz,45,Tekirdağ,27/06/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
 Yüksel,Köse,50,Ankara,28/06/2010,Bilinmiyor,Kocası,Unknown,Unknown
 Çilem,Kolbastı,19,İzmir,01/07/2010,Diğer,Akrabası,Unknown,Unknown
-Nurhayat,Ferimaz,45,Tekirdağ,01/07/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
 Leyla,Oğuz,57,Bursa,03/07/2010,Hırsızlık,Saldırgan,Unknown,Unknown
 Derya,Fakir,24,Karaman,06/07/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Makbule,Aksoy,30,Bursa,09/07/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
@@ -1324,6 +1324,7 @@ Dilay,Gül,21,Bolu,15/10/2015,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unkno
 Fatma,Karacayaka,51,Eskişehir,16/10/2015,Diğer,Kocası,Unknown,Unknown
 Nur,Ayyıldız,22,Ardahan,20/10/2015,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
 Zeynep,Tekinarslan,29,Ardahan,20/10/2015,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Rahime,Yaşar,43,Edirne,21/10/2015,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
 Firdevs,Gürsoy,51,Gaziantep,21/10/2015,Dolaylı,Kocası,Unknown,Unknown
 Hatice,Gürsoy,31,Gaziantep,21/10/2015,Cinsel saldırı,Kayınpederi,Unknown,Unknown
 Zeliha,Aksoy,72,Kırıkkale,21/10/2015,Bilinmiyor,Kocası,Unknown,Unknown
@@ -1332,9 +1333,8 @@ Selma,İnam,27,Zonguldak,25/10/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
 Gamze,Ekşi,19,Afyonkarahisar,27/10/2015,Bilinmiyor,Kocası,Unknown,Unknown
 Nurcan,Gülten,48,İzmir,28/10/2015,Bilinmiyor,Kocası,Unknown,Unknown
 Ayşe Bilgehan,Üney,34,İstanbul,29/10/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
-Ebru,Taşdemir,20,Gaziantep,30/10/2015,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
-Rahime,Yaşar,43,Edirne,30/10/2015,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
 Zübeyde,Yüksel,34,İstanbul,30/10/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Ebru,Taşdemir,20,Gaziantep,30/10/2015,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
 Fatma,Ç.,18,Gaziantep,01/11/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
 Fatma,Yılmaz,83,Balıkesir,02/11/2015,Dolaylı,Damadı,Unknown,Unknown
 Fatma,Şenses,57,Balıkesir,02/11/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
@@ -1350,8 +1350,8 @@ Sonay,Demir,32,Bursa,11/11/2015,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
 Hazal Atmaca,Çakır,25,Kocaeli,11/11/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Derya,Ülker,38,Manisa,12/11/2015,Bilinmiyor,Eski kocası,Unknown,Unknown
 Nurten,Ayar,43,Trabzon,13/11/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
-Leyla,Yazgan,30,Gaziantep,15/11/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
 Arzu,Çelik,40,İstanbul,15/11/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Leyla,Yazgan,30,Gaziantep,15/11/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
 Aynur,Dağdemir,49,Samsun,19/11/2015,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
 Sultan,Kar,40,İstanbul,20/11/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
 Ayşe,Geze,60,Muğla,22/11/2015,Bilinmiyor,Oğlu,Unknown,Unknown
@@ -1482,9 +1482,9 @@ Fazile,Özmen,19,Iğdır,01/05/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
 Neşe,Adıgüzel,43,İstanbul,04/05/2016,Namus/ töre,Oğlu,Unknown,Unknown
 Asmar,Guliyeva,33,İstanbul,06/05/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
 Güner,Günal,33,Iğdır,08/05/2016,Gündelik hayata dair,Kocası,Unknown,Unknown
+Dilek İnanç,Adıgüzel,30,Edirne,10/05/2016,Maddi kaynaklı,Eski kocası,Unknown,Unknown
 Necmiye Ceren,Baran,20,Ankara,11/05/2016,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
 Rukiye,Sezer,67,İzmir,11/05/2016,Bilinmiyor,Akrabası,Unknown,Unknown
-Dilek İnanç,Adıgüzel,30,Edirne,11/05/2016,Maddi kaynaklı,Eski kocası,Unknown,Unknown
 Elmas,Başdüzen,41,Muğla,14/05/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
 Zeliha,Uygur,35,Trabzon,21/05/2016,Kıskançlık,Dini nikahlı kocası,Unknown,Unknown
 Zübeyde,Ünlü,41,Adana,27/05/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
@@ -2380,8 +2380,8 @@ Güllü,Yılmaz,30,Diyarbakır,17/10/2019,Kıskançlık,Kocası,Unknown,Unknown
 Birgül,Bilal,32,İzmir,17/10/2019,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
 Özden,Durak,38,İstanbul,21/10/2019,Bilinmiyor,Kocası,Unknown,Unknown
 Fatima,Karaközgil,80,İstanbul,23/10/2019,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Nuran,Gökalp,39,Tekirdağ,24/10/2019,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
 Sude Naz,Atalay,12,Afyonkarahisar,26/10/2019,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
-Nuran,Gökalp,39,Tekirdağ,28/10/2019,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
 Asena,Ercan,27,Muğla,30/10/2019,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
 Çiğdem,Tokgöz,28,Kayseri,30/10/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
 Seda,Kurt,40,İstanbul,04/11/2019,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
