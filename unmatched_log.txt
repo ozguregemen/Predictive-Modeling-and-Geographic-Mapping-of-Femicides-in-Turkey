@@ -458,8 +458,6 @@ Details: {'Name': 'Ebru', 'Surname': 'Karagöz', 'Age': '24', 'City': 'İstanbul
 
 Details: {'Name': 'Aysel', 'Surname': 'Çalışır', 'Age': '29', 'City': 'Bursa', 'Date': Timestamp('2010-06-17 00:00:00'), 'Reason': 'Reddetme', 'Relation with murderer': 'Eski Kocası', 'Method of killing': 'Bıçaklama', 'Murderer status': 'Unknown'}
 
-Details: {'Name': 'Nurhayat', 'Surname': 'Ferimaz', 'Age': '45', 'City': 'Tekirdağ', 'Date': Timestamp('2010-06-27 00:00:00'), 'Reason': 'Kıskançlık', 'Relation with murderer': 'Kocası', 'Method of killing': 'Boğma', 'Murderer status': 'Unknown'}
-
 Details: {'Name': 'Gülşen', 'Surname': 'Ateş', 'Age': 'Unknown', 'City': 'İstanbul', 'Date': Timestamp('2010-07-18 00:00:00'), 'Reason': 'Miras', 'Relation with murderer': 'Eşinin abisi', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Kardelen', 'Surname': 'Ateş', 'Age': '10', 'City': 'İstanbul', 'Date': Timestamp('2010-07-18 00:00:00'), 'Reason': 'Miras', 'Relation with murderer': 'Amcası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
@@ -573,8 +571,6 @@ Details: {'Name': 'Sema', 'Surname': 'Karakoca', 'Age': '19', 'City': 'Bursa', '
 Details: {'Name': 'Ayşe', 'Surname': 'Gökçe', 'Age': '35', 'City': 'Bursa', 'Date': Timestamp('2011-03-06 00:00:00'), 'Reason': 'Namus', 'Relation with murderer': 'Damadı', 'Method of killing': 'Vurucu Alet', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Pınar', 'Surname': 'Türkmen', 'Age': '21', 'City': 'Gaziantep', 'Date': Timestamp('2011-03-07 00:00:00'), 'Reason': 'Reddetme', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
-
-Details: {'Name': 'Ünzile', 'Surname': 'Çalışkan', 'Age': '45', 'City': 'Tekirdağ', 'Date': Timestamp('2011-03-08 00:00:00'), 'Reason': 'Boşanma', 'Relation with murderer': 'Eski Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Zahide', 'Surname': 'Tığlı', 'Age': '55', 'City': 'Giresun', 'Date': Timestamp('2011-03-08 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Eski Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
 
@@ -1274,8 +1270,6 @@ Details: {'Name': 'Dilek', 'Surname': 'Doğan', 'Age': '24', 'City': 'İstanbul'
 
 Details: {'Name': 'Selda', 'Surname': 'Akalın', 'Age': 'Unknown', 'City': 'Elazığ', 'Date': Timestamp('2015-10-20 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Sevgilisi', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'İntihar'}
 
-Details: {'Name': 'Rahime', 'Surname': 'Yaşar', 'Age': '43', 'City': 'Edirne', 'Date': Timestamp('2015-10-21 00:00:00'), 'Reason': 'Reddetme', 'Relation with murderer': 'Akrabası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
-
 Details: {'Name': 'Şengül', 'Surname': 'Suvay', 'Age': '45', 'City': 'Antalya', 'Date': Timestamp('2015-10-30 00:00:00'), 'Reason': 'Ayrılma Talebi', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Şenay', 'Surname': 'Öz', 'Age': '47', 'City': 'Mersin', 'Date': Timestamp('2015-10-30 00:00:00'), 'Reason': 'Kıskançlık', 'Relation with murderer': 'Eski Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
@@ -1389,8 +1383,6 @@ Details: {'Name': 'Yağmur', 'Surname': 'Önüt', 'Age': 'Unknown', 'City': 'İs
 Details: {'Name': 'İrine', 'Surname': 'Karamanyan', 'Age': 'Unknown', 'City': 'Antalya', 'Date': Timestamp('2016-04-22 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Method of killing': 'Tespit Edilemeyen', 'Murderer status': 'Tespit Edilemeyen'}
 
 Details: {'Name': 'Zekiye', 'Surname': 'Keskin', 'Age': 'Unknown', 'City': 'Samsun', 'Date': Timestamp('2016-05-01 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Soruşturma Sürüyor'}
-
-Details: {'Name': 'Dilek', 'Surname': 'İnanç', 'Age': 'Unknown', 'City': 'Edirne', 'Date': Timestamp('2016-05-10 00:00:00'), 'Reason': 'Mal Tartışması', 'Relation with murderer': 'Babası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Tutuklu'}
 
 Details: {'Name': 'Gülten', 'Surname': 'K.', 'Age': 'Unknown', 'City': 'Antalya', 'Date': Timestamp('2016-05-14 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Akrabası', 'Method of killing': 'Kesici Alet', 'Murderer status': 'İntihar'}
 
@@ -2585,8 +2577,6 @@ Details: {'Name': 'G.', 'Surname': 'K.', 'Age': 'Reşit', 'City': 'Erzurum', 'Da
 Details: {'Name': 'Fatma Birgül', 'Surname': 'Yalçınkaya', 'Age': 'Reşit', 'City': 'Kayseri', 'Date': Timestamp('2019-10-24 00:00:00'), 'Reason': 'Alzheimar Hastası Olduğu İçin', 'Relation with murderer': 'Kocası', 'Method of killing': 'Boğularak', 'Murderer status': 'Tutuklu'}
 
 Details: {'Name': 'Serap', 'Surname': 'Turhan', 'Age': 'Reşit', 'City': 'İzmir', 'Date': Timestamp('2019-10-24 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Soruşturma Sürüyor'}
-
-Details: {'Name': 'Nuran', 'Surname': 'Gökalp', 'Age': 'Reşit', 'City': 'Tekirdağ', 'Date': Timestamp('2019-10-24 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Sevgilisi', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Tutuklu'}
 
 Details: {'Name': 'Cansu', 'Surname': 'Güven', 'Age': 'Reşit', 'City': 'Adıyaman', 'Date': Timestamp('2019-10-26 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Tespit Edilemeyen'}
 
@@ -6894,8 +6884,6 @@ Details: {'Name': 'Yüksel', 'Surname': 'Köse', 'Age': 50, 'City': 'Ankara', 'D
 
 Details: {'Name': 'Çilem', 'Surname': 'Kolbastı', 'Age': 19, 'City': 'İzmir', 'Date': Timestamp('2010-07-01 00:00:00'), 'Reason': 'Diğer', 'Relation with murderer': 'Akrabası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
-Details: {'Name': 'Nurhayat', 'Surname': 'Ferimaz', 'Age': 45, 'City': 'Tekirdağ', 'Date': Timestamp('2010-07-01 00:00:00'), 'Reason': 'Aldatılma şüphesi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
-
 Details: {'Name': 'Leyla', 'Surname': 'Oğuz', 'Age': 57, 'City': 'Bursa', 'Date': Timestamp('2010-07-03 00:00:00'), 'Reason': 'Hırsızlık', 'Relation with murderer': 'Saldırgan', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Makbule', 'Surname': 'Aksoy', 'Age': 30, 'City': 'Bursa', 'Date': Timestamp('2010-07-09 00:00:00'), 'Reason': 'Kadının ayrılma/ boşanma isteği', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
@@ -7091,8 +7079,6 @@ Details: {'Name': 'Tuğba', 'Surname': 'Dilek', 'Age': 34, 'City': 'Antalya', 'D
 Details: {'Name': 'Hatice', 'Surname': 'Fırat', 'Age': 19, 'City': 'Mersin', 'Date': Timestamp('2011-03-01 00:00:00'), 'Reason': 'Namus/ töre', 'Relation with murderer': 'Erkek kardeşi', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Nilgün', 'Surname': 'Usta', 'Age': 19, 'City': 'Bartın', 'Date': Timestamp('2011-03-03 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
-
-Details: {'Name': 'Ünzile', 'Surname': 'Çalışkan', 'Age': 42, 'City': 'Tekirdağ', 'Date': Timestamp('2011-03-05 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Eski kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Zeliha', 'Surname': 'Bulanık', 'Age': 26, 'City': 'Osmaniye', 'Date': Timestamp('2011-03-13 00:00:00'), 'Reason': 'Maddi kaynaklı', 'Relation with murderer': 'Kayınpederi', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
@@ -7908,8 +7894,6 @@ Details: {'Name': 'Gamze', 'Surname': 'Ekşi', 'Age': 19, 'City': 'Afyonkarahisa
 
 Details: {'Name': 'Ebru', 'Surname': 'Taşdemir', 'Age': 20, 'City': 'Gaziantep', 'Date': Timestamp('2015-10-30 00:00:00'), 'Reason': 'Kadının ayrılma/ boşanma isteği', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
-Details: {'Name': 'Rahime', 'Surname': 'Yaşar', 'Age': 43, 'City': 'Edirne', 'Date': Timestamp('2015-10-30 00:00:00'), 'Reason': 'Erkeğin reddedilmesi', 'Relation with murderer': 'Tanıdığı bir erkek', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
-
 Details: {'Name': 'Fatma', 'Surname': 'Ç.', 'Age': 18, 'City': 'Gaziantep', 'Date': Timestamp('2015-11-01 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Nazike', 'Surname': 'Kara', 'Age': 60, 'City': 'Muğla', 'Date': Timestamp('2015-11-08 00:00:00'), 'Reason': 'Dolaylı', 'Relation with murderer': 'Tanıdığı bir erkek', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
@@ -8023,8 +8007,6 @@ Details: {'Name': 'Şerife', 'Surname': 'Yıldız', 'Age': 49, 'City': 'Karabük
 Details: {'Name': 'Fazile', 'Surname': 'Özmen', 'Age': 19, 'City': 'Iğdır', 'Date': Timestamp('2016-05-01 00:00:00'), 'Reason': 'Aldatılma şüphesi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Rukiye', 'Surname': 'Sezer', 'Age': 67, 'City': 'İzmir', 'Date': Timestamp('2016-05-11 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Akrabası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
-
-Details: {'Name': 'Dilek İnanç', 'Surname': 'Adıgüzel', 'Age': 30, 'City': 'Edirne', 'Date': Timestamp('2016-05-11 00:00:00'), 'Reason': 'Maddi kaynaklı', 'Relation with murderer': 'Eski kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Elmas', 'Surname': 'Başdüzen', 'Age': 41, 'City': 'Muğla', 'Date': Timestamp('2016-05-14 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
@@ -8495,8 +8477,6 @@ Details: {'Name': 'Gülören', 'Surname': 'Ay', 'Age': 83, 'City': 'Samsun', 'Da
 Details: {'Name': 'Güllü', 'Surname': 'Yılmaz', 'Age': 30, 'City': 'Diyarbakır', 'Date': Timestamp('2019-10-17 00:00:00'), 'Reason': 'Kıskançlık', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Birgül', 'Surname': 'Bilal', 'Age': 32, 'City': 'İzmir', 'Date': Timestamp('2019-10-17 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Eski erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
-
-Details: {'Name': 'Nuran', 'Surname': 'Gökalp', 'Age': 39, 'City': 'Tekirdağ', 'Date': Timestamp('2019-10-28 00:00:00'), 'Reason': 'Aldatılma şüphesi', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Zübeyde', 'Surname': 'Delen', 'Age': 38, 'City': 'İstanbul', 'Date': Timestamp('2019-11-21 00:00:00'), 'Reason': 'Maddi kaynaklı', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
