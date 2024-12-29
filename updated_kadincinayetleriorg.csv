@@ -1,0 +1,2427 @@
+Name,Surname,Age,City,Date,Reason,Relation with murderer,Method of killing,Murderer status
+Miyesser,Keklik,nan,Bitlis,03/01/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Berrin,Özçekirdek,34.0,Adana,11/01/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Derya,Boğa,34.0,Adana,12/01/2010,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Alime,İşlek,57.0,Kütahya,12/01/2010,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Pervin,T.,24.0,Ankara,14/01/2010,Diğer,Akrabası,Unknown,Unknown
+Z.u.,,20.0,Diyarbakır,17/01/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Emine,Arslan,34.0,Gaziantep,28/01/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Elif,Şişman,29.0,Kocaeli,28/01/2010,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Aliye Sultan,Şen,4.0,Gaziantep,03/02/2010,Diğer,Akrabası,Unknown,Unknown
+Ebru,Şahin,23.0,Adana,06/02/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+İnci,Bilici,44.0,Yalova,07/02/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Dursun,Çetinkaya,46.0,Bolu,11/02/2010,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Fatma,D.,50.0,Eskişehir,12/02/2010,Bilinmiyor,Oğlu,Unknown,Unknown
+Emel,Ekin,35.0,Adana,13/02/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Serpil,Çakıroğlu,35.0,Sakarya,15/02/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Emriye,Çuhadar,28.0,Düzce,17/02/2010,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Yasemin,Keleş,29.0,İstanbul,18/02/2010,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Gültekin,Akkaya,35.0,İstanbul,19/02/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Memnune,Özdemir,40.0,Malatya,20/02/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Ferda,Gökdemir,30.0,Diyarbakır,20/02/2010,Bilinmiyor,Üvey babası,Unknown,Unknown
+Kadime,Şanlı,42.0,Malatya,21/02/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Melike,Balaban,18.0,Eskişehir,22/02/2010,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Nuray,Balaban,44.0,Eskişehir,22/02/2010,Bilinmiyor,Oğlu,Unknown,Unknown
+Durdunaz,Hakverdi,20.0,Mersin,23/02/2010,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Cansu,Özçağatay,14.0,Çanakkale,23/02/2010,Bilinmiyor,Babası,Unknown,Unknown
+Melis,Özçağatay,10.0,Çanakkale,23/02/2010,Bilinmiyor,Babası,Unknown,Unknown
+Atike Canan,Özçağatay,44.0,Çanakkale,23/02/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Aygün,Kıranşan,24.0,Malatya,27/02/2010,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Saadet,Şen,63.0,Samsun,01/03/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Suzan,Yılmaz,35.0,İstanbul,01/03/2010,Erkeğin reddedilmesi,Akrabası,Unknown,Unknown
+Derya,Çakır,25.0,İstanbul,04/03/2010,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Halime,C.,47.0,İzmir,05/03/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Hanife,Ertaş,40.0,Samsun,05/03/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Medine,Kılıç,0.0,Malatya,08/03/2010,Bilinmiyor,Babası,Unknown,Unknown
+Nahide,A.,50.0,Edirne,11/03/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Kardelen,Kurtoğlu,9.0,Ankara,12/03/2010,Bilinmiyor,Saldırgan,Unknown,Unknown
+Gülten,Sansür,43.0,Adana,12/03/2010,Diğer,Akrabası,Unknown,Unknown
+Ceyda,Şekerci,17.0,Bursa,12/03/2010,Bilinmiyor,Babası,Unknown,Unknown
+Hatice,Şekerci,37.0,Bursa,12/03/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Saadet,Ulus,24.0,Ardahan,12/03/2010,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Cemile,Karataş,39.0,Gaziantep,17/03/2010,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Gözde,Çakır,16.0,Edirne,18/03/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Sevim,Fil,50.0,İstanbul,18/03/2010,Dolaylı,Akrabası,Unknown,Unknown
+Öznur,Kılınç,39.0,Tekirdağ,18/03/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Hacer,Balsak,51.0,Diyarbakır,18/03/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Gülümser,Dane,19.0,İzmir,20/03/2010,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Fatma,Köfte,47.0,Kahramanmaraş,22/03/2010,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Hatun,Gözmen,27.0,Erzincan,22/03/2010,Namus/ töre,Kocası,Unknown,Unknown
+Hamide,Tatlı,56.0,İstanbul,28/03/2010,Gündelik hayata dair,Kocası,Unknown,Unknown
+Firdevs,Aydoğdu,30.0,Çankırı,30/03/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Lütfiye,Dümen,41.0,Tekirdağ,01/04/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Songül Selen,Elönü,18.0,İstanbul,01/04/2010,Hırsızlık,Saldırgan,Unknown,Unknown
+Hafize,Topluca,33.0,Aydın,03/04/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Aysel,Uslu,50.0,Aydın,06/04/2010,Dolaylı,Akrabası,Unknown,Unknown
+Aysun,Uslu,25.0,Aydın,06/04/2010,Diğer,Eski kocası,Unknown,Unknown
+Sedanur,Akbaşak,6.0,İzmir,07/04/2010,Maddi kaynaklı,Babası,Unknown,Unknown
+Gülistan,Kaya,28.0,Diyarbakır,08/04/2010,Gündelik hayata dair,Kocası,Unknown,Unknown
+Nazire,Ekberova,38.0,Iğdır,08/04/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Güler,Koca,32.0,Muğla,09/04/2010,Diğer,Kocası,Unknown,Unknown
+Gülşen,U.,37.0,Kocaeli,12/04/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Meral,Kaz,36.0,Gaziantep,15/04/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Aysel,Çalışır,29.0,Bursa,17/04/2010,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Aynur,Kaçar,51.0,İstanbul,21/04/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Esra,Kaya,22.0,Ağrı,23/04/2010,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Elif,Bakantepe,22.0,Bursa,24/04/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Ayşe Selen,Ayla,22.0,İzmir,26/04/2010,Bilinmiyor,Saldırgan,Unknown,Unknown
+Esra,Yaşar,27.0,İzmir,26/04/2010,Bilinmiyor,Saldırgan,Unknown,Unknown
+Nilüfer Sevil,Gökmen,41.0,Adana,26/04/2010,Erkeğin reddedilmesi,Akrabası,Unknown,Unknown
+Hatice,Akkaya,35.0,Antalya,28/04/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Leyla,Bakan,39.0,Manisa,28/04/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Funda,T.,20.0,Kars,29/04/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Sevcihan,Çiftçi,42.0,Muğla,29/04/2010,Bilinmiyor,Akrabası,Unknown,Unknown
+Altun,Çağlayan,42.0,Ordu,30/04/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Nilgün,Erkmen,16.0,Çorum,04/05/2010,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Tuğba,Yıldırım,25.0,İstanbul,05/05/2010,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Gülayşe,Bilgi,45.0,Muğla,06/05/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Vesile,T.,32.0,Ankara,07/05/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Fatma,Darendeli,26.0,Kahramanmaraş,08/05/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Betül,Çelik,18.0,Ankara,08/05/2010,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Edibe,Göçer,39.0,Mersin,14/05/2010,Gündelik hayata dair,Kocası,Unknown,Unknown
+Kezban,Ülger,22.0,Adana,14/05/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Filiz,Peker,26.0,Antalya,17/05/2010,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Reyhan,Arıdağ,24.0,Mersin,19/05/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Derya,Demiral,21.0,İstanbul,20/05/2010,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Fatma,Özalp,38.0,Denizli,21/05/2010,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Ayşe,Türkoğlu,36.0,İstanbul,24/05/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Burcu Yanaray,Soylu,21.0,Hatay,26/05/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nuray,Etoğlangil,38.0,Gaziantep,26/05/2010,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Ümran,Bağcı,35.0,Antalya,27/05/2010,Bilinmiyor,Saldırgan,Unknown,Unknown
+Umahan,Kalkan,77.0,Kütahya,28/05/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Hüsne,Coşaran,45.0,İstanbul,28/05/2010,Bilinmiyor,Kocası,Unknown,Unknown
+İkramiye,Köse,50.0,Kayseri,29/05/2010,Bilinmiyor,Oğlu,Unknown,Unknown
+Nazlı,Umakoğlu,42.0,Adana,02/06/2010,Gündelik hayata dair,Kocası,Unknown,Unknown
+Terfe,Karaca,48.0,Şanlıurfa,04/06/2010,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Senem,Yıldırım,70.0,Ankara,07/06/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Gülay,Gündoğdu,36.0,Çorum,10/06/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Birsen,İçli,31.0,Diyarbakır,12/06/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Nasibe,Işık,62.0,Ankara,12/06/2010,Kıskançlık,Kocası,Unknown,Unknown
+Filiz,Güneş,26.0,Denizli,15/06/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+K.y.,,53.0,Balıkesir,15/06/2010,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Hülya,Yolcubal,36.0,Muğla,19/06/2010,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Faike,Yılmaz,50.0,Adana,22/06/2010,Gündelik hayata dair,Kocası,Unknown,Unknown
+Mürüvvet,Yaradılmış,55.0,İzmir,23/06/2010,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Hilal,Demir,24.0,İstanbul,25/06/2010,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Yüksel,Köse,50.0,Ankara,28/06/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Çilem,Kolbastı,19.0,İzmir,01/07/2010,Diğer,Akrabası,Unknown,Unknown
+Nurhayat,Ferimaz,45.0,Tekirdağ,01/07/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Leyla,Oğuz,57.0,Bursa,03/07/2010,Hırsızlık,Saldırgan,Unknown,Unknown
+Derya,Fakir,24.0,Karaman,06/07/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Makbule,Aksoy,30.0,Bursa,09/07/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Özlem,E.,40.0,Ankara,09/07/2010,Maddi kaynaklı,Babası,Unknown,Unknown
+Gülfer,E.,57.0,Ankara,09/07/2010,Maddi kaynaklı,Kocası,Unknown,Unknown
+Özlem,Özden,24.0,Karaman,11/07/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Ayten,Kıvılcım,17.0,Muğla,13/07/2010,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+E.f.,,2.0,Amasya,13/07/2010,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Aslı,Kaya,24.0,İstanbul,13/07/2010,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Şenay,Gör,43.0,Ankara,14/07/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hacer,Gündoğdu,48.0,İstanbul,16/07/2010,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Akılcan,Cumaniyazova,35.0,İstanbul,17/07/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Emine,Ş.,22.0,Antalya,20/07/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Songül,Acar,44.0,İzmir,20/07/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nurdan,A.,39.0,İzmir,21/07/2010,Diğer,Erkek arkadaşı,Unknown,Unknown
+Selma,A.,41.0,Kastamonu,22/07/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Burcu,Çağlayan,22.0,Antalya,23/07/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Sinem,Yurdanur,19.0,Bursa,26/07/2010,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Gülbahar,Sağlam,20.0,Adana,26/07/2010,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Şahide,Aykutlu,27.0,Adana,26/07/2010,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Vahide,Erdem,40.0,Uşak,28/07/2010,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Sevgi,Taşkın,25.0,Bursa,29/07/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Nevriye,Ertürk,46.0,Eskişehir,29/07/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zahide,Polat,20.0,Şanlıurfa,30/07/2010,Dolaylı,Akrabası,Unknown,Unknown
+Mediha,Baştürk,19.0,Eskişehir,01/08/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Sevgi,Arslan,22.0,İstanbul,01/08/2010,Bilinmiyor,Babası,Unknown,Unknown
+Ruzkat,Alkan,48.0,İstanbul,01/08/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Dilek,Gülüç,30.0,Bursa,04/08/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Tülin,Kök,42.0,Aydın,04/08/2010,Bilinmiyor,Saldırgan,Unknown,Unknown
+Sevda Gül,Erkuş,22.0,Ankara,04/08/2010,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Makbule,Seyfi,41.0,Ankara,04/08/2010,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Perihan,Bayıroğlu,50.0,Antalya,05/08/2010,Bilinmiyor,Kayınpederi,Unknown,Unknown
+İlona,Tcaciuc,37.0,İstanbul,10/08/2010,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Neşide,Dırmıkçı,61.0,İstanbul,11/08/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Nuray,Yaraş,41.0,Mersin,11/08/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Altun,Akırmak,29.0,Van,12/08/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Ayşe,K.,42.0,Ankara,13/08/2010,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Neriman,Türker,46.0,Osmaniye,13/08/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Okçu,52.0,Gaziantep,13/08/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Sevilay,D.,21.0,Kayseri,13/08/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Esra,Küşioğlu,27.0,İzmir,14/08/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gülay,Kaman,33.0,Ankara,15/08/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Sevilay,Kaman,38.0,Ankara,15/08/2010,Dolaylı,Akrabası,Unknown,Unknown
+Şengül,Yalçıner,53.0,Bursa,16/08/2010,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+Selma,T.,50.0,Kocaeli,16/08/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Çetin,17.0,Manisa,17/08/2010,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Nekana,Yusubova,27.0,İstanbul,19/08/2010,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Gülcan,Bahçeci,35.0,Adana,23/08/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Mukaddes,Topval,24.0,Adana,24/08/2010,Gündelik hayata dair,Dini nikahlı kocası,Unknown,Unknown
+Ayşegül,Kaplan,27.0,Kayseri,24/08/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Esin,Güneş,25.0,Siirt,24/08/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Meliha,Doğan,43.0,Diyarbakır,26/08/2010,Gündelik hayata dair,Kocası,Unknown,Unknown
+Server,Güven,33.0,Trabzon,27/08/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Cihan,Akpulat,24.0,Batman,27/08/2010,Kaza iddiası,Kocası,Unknown,Unknown
+Ceylan,Yıldırım,16.0,Kilis,27/08/2010,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Gülbeyaz,Aslan,44.0,İstanbul,28/08/2010,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Leyla,Kasa,30.0,İstanbul,28/08/2010,Bilinmiyor,Üvey babası,Unknown,Unknown
+Meryem,Oktay,48.0,İstanbul,28/08/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Rahime,Peker,57.0,Muğla,29/08/2010,Bilinmiyor,Akrabası,Unknown,Unknown
+Nuray,A.,12.0,Erzurum,02/09/2010,Cinsel saldırı,Akrabası,Unknown,Unknown
+Tevrat,Kıncak,38.0,Mersin,06/09/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Özgür,Yaman,33.0,Kastamonu,06/09/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Hatice,Anuf,48.0,Aksaray,08/09/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Rubaşa,Demir,43.0,Adana,09/09/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Müzeyyen,Ayık,29.0,Gaziantep,13/09/2010,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Esra,Çakmak,20.0,Şanlıurfa,13/09/2010,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Öznur,Uluişden,11.0,Eskişehir,14/09/2010,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Tülay,Mayuncur,34.0,İstanbul,14/09/2010,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Gülbeyaz,İpek,23.0,İstanbul,14/09/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nadide,Şahin,31.0,Gaziantep,15/09/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Bozdağ,42.0,Eskişehir,18/09/2010,Kıskançlık,Kocası,Unknown,Unknown
+Zeycan,Aydoğdu,20.0,Kocaeli,18/09/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Songül,Durmaz,55.0,Düzce,22/09/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Şahide,Nargis,55.0,Hatay,24/09/2010,Bilinmiyor,Üvey oğlu,Unknown,Unknown
+Oya,Kargıner,35.0,Gaziantep,27/09/2010,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Sevil,B.,36.0,İzmir,27/09/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülten,Yıldız,72.0,Bursa,28/09/2010,Maddi kaynaklı,Kocası,Unknown,Unknown
+İpek,Şardağ,83.0,Sakarya,28/09/2010,Cinsel saldırı,Akrabası,Unknown,Unknown
+İsmihan,Yeşeri,58.0,Konya,30/09/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Atike,Ceylan,71.0,Mersin,01/10/2010,Bilinmiyor,Saldırgan,Unknown,Unknown
+Duygu,Yerci,30.0,Mersin,04/10/2010,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Birgül,Örmeci,28.0,İzmir,04/10/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Halime,Oran,32.0,Kütahya,06/10/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zübeyde,T.,32.0,Konya,10/10/2010,Bilinmiyor,Üvey oğlu,Unknown,Unknown
+Sevgi,Erciyas,44.0,Konya,11/10/2010,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Pınar,Kartal,25.0,Aydın,12/10/2010,Diğer,Erkek arkadaşı,Unknown,Unknown
+Meryem,Deliahmet,51.0,Ankara,15/10/2010,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Hanife,Z.,32.0,Adana,16/10/2010,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Bahar,Adıyaman,18.0,Adana,16/10/2010,Dolaylı,Erkek kardeşi,Unknown,Unknown
+Fatma,Adıyaman,55.0,Adana,16/10/2010,Dolaylı,Oğlu,Unknown,Unknown
+Kezban,Gök,18.0,İstanbul,18/10/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Öztürk,38.0,İstanbul,18/10/2010,Dolaylı,Damadı,Unknown,Unknown
+Nejla,Yıldız,40.0,Ankara,21/10/2010,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Hediye,Bayar,25.0,Adana,21/10/2010,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Gülhanım,Gület,40.0,İstanbul,22/10/2010,Hırsızlık,Akrabası,Unknown,Unknown
+Müfide,Tamur,23.0,Hakkâri,25/10/2010,Kıskançlık,Kocası,Unknown,Unknown
+Havva,E.,15.0,Diyarbakır,25/10/2010,Cinsel saldırı,Akrabası,Unknown,Unknown
+Ayten,Alptekin,44.0,İstanbul,27/10/2010,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Semra,Yaşar,35.0,İstanbul,28/10/2010,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Ayşe,Doğan,41.0,Muğla,29/10/2010,Gündelik hayata dair,Kocası,Unknown,Unknown
+Tülay,Coşar,36.0,Mersin,29/10/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Feride,Sadak,27.0,Malatya,04/11/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Yeliz,Karahasanoğlu,28.0,İstanbul,04/11/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Songül,Budak,30.0,Muğla,09/11/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Nurgül,Doğan,38.0,Gaziantep,09/11/2010,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown
+Saide,Aslan,43.0,Van,10/11/2010,Bilinmiyor,Saldırgan,Unknown,Unknown
+Fatma,Aslan,7.0,Van,10/11/2010,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Pınar,Aslan,15.0,Van,10/11/2010,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Çiğdem,Şahin,20.0,İzmir,12/11/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Saniye,Tekdemir,73.0,Kayseri,13/11/2010,Hırsızlık,Akrabası,Unknown,Unknown
+Leyla,Algan,28.0,Bursa,15/11/2010,Diğer,Erkek arkadaşı,Unknown,Unknown
+Emine,Antep,39.0,Sakarya,15/11/2010,Kıskançlık,Kocası,Unknown,Unknown
+Ayşe,Kılıç,21.0,Gaziantep,18/11/2010,Namus/ töre,Babası,Unknown,Unknown
+Sevgi,Kılıç,20.0,Gaziantep,18/11/2010,Namus/ töre,Babası,Unknown,Unknown
+Nergis,Karataş,18.0,İzmir,22/11/2010,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Betül,Zınk,32.0,Mersin,24/11/2010,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Julia,C.,35.0,Aydın,29/11/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Ö.,9.0,İzmir,02/12/2010,Gündelik hayata dair,Babası,Unknown,Unknown
+Neriman,Seçkin,36.0,Denizli,03/12/2010,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Hediye,S.,39.0,Muğla,06/12/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ayşe,Paşalı,42.0,Ankara,07/12/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
+Gülşen,Altürk,27.0,Mersin,12/12/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Soney,Öğmen,26.0,İstanbul,14/12/2010,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Fadime,Özer,63.0,Zonguldak,18/12/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Ayşe,Yıldırım,33.0,Konya,21/12/2010,Namus/ töre,Eski kocası,Unknown,Unknown
+Meryem,Caner,50.0,İzmir,21/12/2010,Maddi kaynaklı,Kocası,Unknown,Unknown
+Lütfiye,Bakaçhan,22.0,Şanlıurfa,22/12/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Tanır,18.0,Şanlıurfa,23/12/2010,Kaza iddiası,Akrabası,Unknown,Unknown
+Hale,Kocakırbaş,35.0,İstanbul,23/12/2010,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+Sevda,B.,23.0,Ankara,23/12/2010,Bilinmiyor,Kocası,Unknown,Unknown
+Ayışığı,Kocakırbaş,15.0,İstanbul,23/12/2010,Dolaylı,Üvey babası,Unknown,Unknown
+Fatma,Yazan,37.0,Konya,25/12/2010,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Nazmiye,Dündar,52.0,Niğde,28/12/2010,Dolaylı,Damadı,Unknown,Unknown
+Ayşe,Uçar,32.0,Niğde,28/12/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatima,Yıldız,55.0,İstanbul,01/01/2011,Hırsızlık,Saldırgan,Unknown,Unknown
+Zelal,Ş.,16.0,Iğdır,04/01/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Sedef,Çetinkaya,37.0,Manisa,05/01/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Funda,Akbaş,24.0,Balıkesir,08/01/2011,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Yeliz,Gümüş,29.0,İzmir,09/01/2011,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Ayşe,Çakır,38.0,Kahramanmaraş,10/01/2011,Gündelik hayata dair,Kocası,Unknown,Unknown
+Gülnaz,Topçu,44.0,Isparta,12/01/2011,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Gülüzar,Bulut,57.0,Iğdır,14/01/2011,Diğer,Akrabası,Unknown,Unknown
+Pınar Dilek,Demirci,29.0,Adana,16/01/2011,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+İpek,Tekin,19.0,Diyarbakır,17/01/2011,Namus/ töre,Kocası,Unknown,Unknown
+Aleyna,Seçkin,12.0,Ankara,20/01/2011,Bilinmiyor,Babası,Unknown,Unknown
+Selma,Civek,38.0,İzmir,20/01/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Medine,Taşkın,28.0,Şanlıurfa,21/01/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Hatice,Alan,20.0,Yozgat,25/01/2011,Namus/ töre,Babası,Unknown,Unknown
+Adile,Erzurumlu,41.0,Gaziantep,26/01/2011,Namus/ töre,Babası,Unknown,Unknown
+Seval,Turan,42.0,Mersin,27/01/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Şahin,59.0,Gaziantep,01/02/2011,Namus/ töre,Oğlu,Unknown,Unknown
+Dilber,K.,29.0,Antalya,03/02/2011,Kıskançlık,Kocası,Unknown,Unknown
+Gülnaz,Karaca,66.0,Nevşehir,04/02/2011,Bilinmiyor,Akrabası,Unknown,Unknown
+Telli,Divanoğlu,34.0,Nevşehir,04/02/2011,Diğer,Eski erkek arkadaşı,Unknown,Unknown
+Remziye,Çakmak,42.0,Şanlıurfa,05/02/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülhan,Kırmızı,43.0,Zonguldak,07/02/2011,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Songül,Elçi,50.0,Tekirdağ,07/02/2011,Kıskançlık,Eski kocası,Unknown,Unknown
+Münevver,Kırmızı,45.0,Zonguldak,07/02/2011,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Sebahat,Uçak,50.0,Bartın,08/02/2011,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Sakine,Akkuş,25.0,İstanbul,08/02/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Arzu,Yıldırım,33.0,İstanbul,10/02/2011,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Ayla,Yıldırım,21.0,Kayseri,12/02/2011,Kıskançlık,Kocası,Unknown,Unknown
+Gülhan,Alkan,18.0,Elazığ,14/02/2011,Gündelik hayata dair,Babası,Unknown,Unknown
+Saliha,Erdem,59.0,İstanbul,15/02/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Seniha,Yokuş,60.0,Edirne,16/02/2011,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Pınar,Türkmen,21.0,Gaziantep,19/02/2011,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Emine Ertaş,Erdem,37.0,Mersin,19/02/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Nadile,Akpolat,43.0,Şanlıurfa,20/02/2011,Kaza iddiası,Akrabası,Unknown,Unknown
+Asuman,Yörük,34.0,Karaman,20/02/2011,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Münise,Sever,28.0,Eskişehir,21/02/2011,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Arzu,Odabaşı,43.0,İstanbul,23/02/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Semiha,Karadağlı,51.0,Adana,23/02/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Saime,Bolat,48.0,Mersin,23/02/2011,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Şehri,Filiz,31.0,İstanbul,26/02/2011,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Tuğba,Dilek,34.0,Antalya,28/02/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hatice,Fırat,19.0,Mersin,01/03/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Nilgün,Usta,19.0,Bartın,03/03/2011,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Ünzile,Çalışkan,42.0,Tekirdağ,05/03/2011,Bilinmiyor,Eski kocası,Unknown,Unknown
+Ayten,Erden,38.0,Balıkesir,07/03/2011,Gündelik hayata dair,Babası,Unknown,Unknown
+Sevgi,Sağlam,26.0,Adana,10/03/2011,Maddi kaynaklı,Kocası,Unknown,Unknown
+Zeliha,Bulanık,26.0,Osmaniye,13/03/2011,Maddi kaynaklı,Kayınpederi,Unknown,Unknown
+Hülya,Kılıç,15.0,Adana,16/03/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Fatma,Taşkıran,22.0,Adana,16/03/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Behiye,Kesik,46.0,Adana,16/03/2011,Namus/ töre,Oğlu,Unknown,Unknown
+Serpil,Kamay,33.0,İstanbul,17/03/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Tohumcu,24.0,Antalya,19/03/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayşe,Gökçe,35.0,Bursa,22/03/2011,Maddi kaynaklı,Damadı,Unknown,Unknown
+Havva Nur,Çartı,19.0,Konya,23/03/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Fatma,Kabataş,43.0,İstanbul,25/03/2011,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Gamze,Gezeroğlu,23.0,Elazığ,25/03/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gamze,Gürgen,20.0,Aydın,26/03/2011,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Gülnur,Türker,21.0,Antalya,27/03/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Asuman,K.,42.0,Samsun,28/03/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Şerife,K.,19.0,Balıkesir,28/03/2011,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Ayşe,Demir,33.0,Konya,31/03/2011,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Özlem,Padak,31.0,İstanbul,01/04/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Zeynep,Salbaş,25.0,Kırşehir,01/04/2011,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Gülnara,Unayık,24.0,İzmir,04/04/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Fikriye,Kul,38.0,Samsun,11/04/2011,Kıskançlık,Kocası,Unknown,Unknown
+Naciye,Kalyoncu,32.0,İzmir,12/04/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Etişgen,31.0,İstanbul,13/04/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gamze,Tanırkut,21.0,Balıkesir,14/04/2011,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Filiz,Akar,40.0,Adana,15/04/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hatice,S.,67.0,Denizli,18/04/2011,Gündelik hayata dair,Kocası,Unknown,Unknown
+Aysel,Taş,35.0,Mersin,19/04/2011,Gündelik hayata dair,Kocası,Unknown,Unknown
+Rabia,Üzümovalı,19.0,İzmir,21/04/2011,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Türkan,Bacanak,52.0,Muğla,24/04/2011,Namus/ töre,Eski kocası,Unknown,Unknown
+Şahnur,Akay,36.0,İzmir,24/04/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayfer,Yeni,39.0,Antalya,25/04/2011,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Zeynep,Yılmaz,31.0,İstanbul,27/04/2011,Diğer,Eski erkek arkadaşı,Unknown,Unknown
+Vesile,Tekin,39.0,Aydın,04/05/2011,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Kader,Aksoy,8.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Melike,Aksoy,8.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Melisa,Aksoy,14.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Gül,Aksoy,34.0,Gaziantep,05/05/2011,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Nebahat,Karakaya,15.0,Elazığ,07/05/2011,Erkeğin reddedilmesi,Akrabası,Unknown,Unknown
+Pelda,Ekenek,22.0,Mardin,09/05/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Yeşim,Erdoğan,38.0,İstanbul,11/05/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Büşra,Ceylan,21.0,Kırklareli,13/05/2011,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Aliye,Heyeva,37.0,İstanbul,14/05/2011,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,D.,5.0,Gaziantep,17/05/2011,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Yeter,Özdemir,56.0,Balıkesir,18/05/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Ayşe,Baydemir,73.0,Konya,19/05/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Hülya,Tazegül,42.0,İstanbul,20/05/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Emine,Malkoç,52.0,İstanbul,26/05/2011,Maddi kaynaklı,Damadı,Unknown,Unknown
+Saliha,Karakaya,39.0,Denizli,26/05/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Hülya,Kalkan,24.0,Kayseri,28/05/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Birsen,Pehlivan,26.0,Antalya,29/05/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Gönül,Kargılı,35.0,İstanbul,29/05/2011,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Gülhan,Acar,19.0,Hakkâri,31/05/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Serpil,Pektaş,32.0,Kayseri,31/05/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Nurten,Eren,50.0,İzmir,06/06/2011,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Gülhan,Özdemir,17.0,Giresun,10/06/2011,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Emine,Ulu,60.0,Tokat,10/06/2011,Bilinmiyor,Damadı,Unknown,Unknown
+Remziye,Filiz,80.0,Balıkesir,11/06/2011,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Elif,Yüksel,13.0,İstanbul,11/06/2011,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Yüksel,38.0,İstanbul,11/06/2011,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Halime,Taşkıran,21.0,Diyarbakır,14/06/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Emine Sibel,Özbabacan,60.0,İzmir,14/06/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Bağcı,50.0,Denizli,19/06/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Şehri,Özdemir,44.0,Zonguldak,20/06/2011,Kaza iddiası,Kocası,Unknown,Unknown
+Rahime Yıldız,Uçar,21.0,Ankara,22/06/2011,Kıskançlık,Kocası,Unknown,Unknown
+Rengiye,Mersinli,45.0,Bartın,22/06/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Derya,Türk,18.0,Düzce,23/06/2011,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+M.G.,,25.0,Bitlis,23/06/2011,Tartışma,Eski kocası,Unknown,Unknown
+Özlem,İlpars,24.0,İzmir,25/06/2011,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Birgül,Akgül,45.0,Muğla,25/06/2011,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Nurgül,Kaya,37.0,Malatya,27/06/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Hatice,Tekdemir,31.0,Kayseri,29/06/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hacer,Yavuz,61.0,Bursa,30/06/2011,Bilinmiyor,Akrabası,Unknown,Unknown
+Elmas,Karaaslan,73.0,Kırşehir,01/07/2011,Cinsel saldırı,Akrabası,Unknown,Unknown
+Kübra Nur,Şahin,18.0,Kahramanmaraş,08/07/2011,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Birsen,Kandemir,33.0,Ankara,08/07/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Feride,Şen,33.0,Samsun,09/07/2011,Maddi kaynaklı,Kocası,Unknown,Unknown
+Dudu,Şimşek,21.0,Adana,09/07/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Adalet,T.,20.0,Van,09/07/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Tuğba,Özbek,38.0,İstanbul,09/07/2011,Bilinmiyor,Eski kocası,Unknown,Unknown
+Emine,Özbay,45.0,Ordu,12/07/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Gamze,Dikgöz,16.0,İstanbul,14/07/2011,Bilinmiyor,Saldırgan,Unknown,Unknown
+Ebru,Acay,24.0,Konya,14/07/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Ayten,Demirörs,45.0,İzmir,15/07/2011,Maddi kaynaklı,Kocası,Unknown,Unknown
+İlknur,Büyükyazıcı,36.0,Kocaeli,17/07/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Neslihan,Adıgüzel,26.0,İzmir,19/07/2011,Namus/ töre,Kocası,Unknown,Unknown
+Ceylan,Soysal,21.0,Hatay,20/07/2011,Namus/ töre,Akrabası,Unknown,Unknown
+Semra,Aras,30.0,Kars,22/07/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Naile,Ekinci,34.0,Ankara,24/07/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Meliha,Karaduman,37.0,Mersin,28/07/2011,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Gülsüm,Korkmaz,53.0,Burdur,29/07/2011,Gündelik hayata dair,Damadı,Unknown,Unknown
+Müzeyyen,Yanıkbaş,41.0,İstanbul,29/07/2011,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+Gülnaz,Erol,28.0,Van,30/07/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Derya,Genç,23.0,Eskişehir,31/07/2011,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Elem,Ünal,30.0,Adana,01/08/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Didem,Soral,24.0,İstanbul,01/08/2011,Diğer,Saldırgan,Unknown,Unknown
+Merve,Koçer,17.0,Kayseri,03/08/2011,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Sevinç,Döger,38.0,Van,03/08/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Merve,Öztürk,24.0,Giresun,04/08/2011,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Büşra,Koç,20.0,İzmir,04/08/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Yeşim,Özdiken,27.0,Uşak,09/08/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Kezban,İncebacak,63.0,İstanbul,17/08/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Cathy,Dinsmore,50.0,İzmir,19/08/2011,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Marion Elizabeth,Graham,54.0,İzmir,19/08/2011,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Ezgi,Köseoğlu,22.0,Adana,22/08/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Yeşim,Baytar,35.0,İzmir,24/08/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Seyhan,Temür,21.0,Çorum,24/08/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Semiha,Çobanoğlu,58.0,Kastamonu,25/08/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Armağan,Altay,33.0,Zonguldak,25/08/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Asiye,Özcan,39.0,Sakarya,30/08/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Kader,Demiroğlu,14.0,Zonguldak,01/09/2011,Kıskançlık,Tanıdığı bir erkek,Unknown,Unknown
+Döndü,Arıkan,51.0,Ankara,01/09/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Zahide,Goncagül,19.0,Mersin,02/09/2011,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Zeynep,Gökçe,34.0,İstanbul,03/09/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Döndü,Demirci,49.0,Ordu,05/09/2011,Diğer,Kocası,Unknown,Unknown
+Züleyha,Bildiş,32.0,Mersin,08/09/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nesrin,Suiçmez,24.0,Rize,08/09/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Hayret,Çamlı,65.0,Kars,09/09/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Şerife,Cantürk,30.0,Adana,09/09/2011,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Kamile,Özbek,48.0,Kahramanmaraş,14/09/2011,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Mürvet,Acar,22.0,Diyarbakır,15/09/2011,Kaza iddiası,Erkek kardeşi,Unknown,Unknown
+Bahar,Aydoğmuş,29.0,İzmir,16/09/2011,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Aynur,Çeçen,31.0,Kayseri,17/09/2011,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+İpek,Akkoyun,32.0,Sakarya,19/09/2011,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Seher,Kocaman,22.0,Bolu,21/09/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Dürdane,Duran,23.0,Konya,22/09/2011,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Fatma,Aslan,80.0,Mersin,24/09/2011,Hırsızlık,Saldırgan,Unknown,Unknown
+Meva,Yayla,33.0,Yalova,24/09/2011,Kıskançlık,Eski kocası,Unknown,Unknown
+Bircan,Arslan,35.0,Denizli,24/09/2011,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Hülya,Güler,39.0,Adana,25/09/2011,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Eylem,Güneş,34.0,Kırıkkale,25/09/2011,Bilinmiyor,Kocası,Unknown,Unknown
+İnci,Sezer,34.0,Kocaeli,26/09/2011,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Ayşegül,D.,32.0,Elazığ,27/09/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Hayriye,Yakıcı,47.0,Mersin,01/10/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Kezban,C.,52.0,Kütahya,02/10/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Sevda,K.,20.0,Tokat,04/10/2011,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Filiz,Aktaş,25.0,İzmir,06/10/2011,Bilinmiyor,Eski kocası,Unknown,Unknown
+Ramazan,Çetin,24.0,Gaziantep,07/10/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Güneş,Koca,30.0,Osmaniye,08/10/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Şefika,Etik,33.0,Manisa,08/10/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nebiye,Özdemir,34.0,Çankırı,10/10/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Figen,Köçer,32.0,Balıkesir,12/10/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülbeyaz,Işık,35.0,Ankara,12/10/2011,Namus/ töre,Oğlu,Unknown,Unknown
+Yıldız,Yasavul,15.0,Kahramanmaraş,13/10/2011,Namus/ töre,Babası,Unknown,Unknown
+Ferdane,Çöl,28.0,İzmir,14/10/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Erek,20.0,Gaziantep,14/10/2011,Diğer,Dini nikahlı kocası,Unknown,Unknown
+Songül,Karakoç,31.0,İstanbul,19/10/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nurhan,Çadırcı,24.0,Aydın,21/10/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Faize,İlban,30.0,Gaziantep,26/10/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Dilek,Tuncer,30.0,Bursa,27/10/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Özge,Barışkan,18.0,Ankara,29/10/2011,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Yasemin,Özdemir,36.0,Bursa,31/10/2011,Diğer,Saldırgan,Unknown,Unknown
+Sevim,Toktaş,19.0,Gaziantep,01/11/2011,Gündelik hayata dair,Babası,Unknown,Unknown
+Songül,Solak,28.0,Adana,02/11/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Gülşen,Duman,42.0,İzmir,06/11/2011,Gündelik hayata dair,Kocası,Unknown,Unknown
+Damla,Arkalı,16.0,İzmir,06/11/2011,Gündelik hayata dair,Üvey babası,Unknown,Unknown
+Ayşe,Cömert,55.0,Ankara,12/11/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Necla,Kaplan,42.0,Tekirdağ,12/11/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Atiye,Yazıcıoğlu,37.0,Konya,13/11/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ebru,Ağca,40.0,Adana,14/11/2011,Bilinmiyor,Oğlu,Unknown,Unknown
+Songül,Gökdel,22.0,Denizli,15/11/2011,Namus/ töre,Kayınpederi,Unknown,Unknown
+Kifayet,Alan,40.0,Kahramanmaraş,15/11/2011,Namus/ töre,Akrabası,Unknown,Unknown
+Halime,Ceviz,30.0,Adana,17/11/2011,Kadının ayrılma/ boşanma isteği,Eski erkek arkadaşı,Unknown,Unknown
+Tülay Erdivan,Çaylak,31.0,İstanbul,17/11/2011,Kıskançlık,Kocası,Unknown,Unknown
+Adile,Kırıkkale,57.0,Antalya,20/11/2011,Namus/ töre,Dini nikahlı kocası,Unknown,Unknown
+Semra,Çetin,21.0,Bursa,23/11/2011,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Aliye,Özdemir,66.0,Antalya,26/11/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Gülay,Armağan,36.0,İstanbul,03/12/2011,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Reyhan,Aykurt,34.0,Denizli,05/12/2011,Maddi kaynaklı,Eski kocası,Unknown,Unknown
+Sati,S.,45.0,Tokat,09/12/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Sibel,Yılmaz,24.0,Zonguldak,14/12/2011,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Sündüs,Keleş,33.0,Konya,14/12/2011,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Hacer,Türüt,30.0,Trabzon,14/12/2011,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Nazgül,Erdem,45.0,Kocaeli,15/12/2011,Maddi kaynaklı,Kocası,Unknown,Unknown
+Birsen,Güneren,65.0,Nevşehir,16/12/2011,Hırsızlık,Saldırgan,Unknown,Unknown
+Esengül,Köse,16.0,Amasya,19/12/2011,Bilinmiyor,Akrabası,Unknown,Unknown
+Şemsiye,Süslü,36.0,Amasya,19/12/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Meltem,Çeviker,19.0,Nevşehir,20/12/2011,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Havva,Akyıldız,22.0,Malatya,20/12/2011,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Ayşe,Silinmez,58.0,Sakarya,23/12/2011,Bilinmiyor,Kocası,Unknown,Unknown
+Bediha,Yavuz,32.0,Kocaeli,23/12/2011,Hırsızlık,Saldırgan,Unknown,Unknown
+Ş.d.,,12.0,Kahramanmaraş,24/12/2011,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Viktoria,Sarı,33.0,Antalya,24/12/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hacer,A.,21.0,Adıyaman,28/12/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Sultan,Bakır,23.0,Antalya,01/01/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Şefika,Şalka,48.0,Şanlıurfa,02/01/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Pınar,Karik,27.0,Kocaeli,03/01/2012,Kaza iddiası,Kocası,Unknown,Unknown
+Emine,Yergelen,22.0,Adana,04/01/2012,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Hatice,Alkan,25.0,Tekirdağ,05/01/2012,Bilinmiyor,Akrabası,Unknown,Unknown
+Selda,Akgüneş,38.0,Ankara,07/01/2012,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Nuriye,Akkoyun,60.0,İstanbul,12/01/2012,Bilinmiyor,Oğlu,Unknown,Unknown
+İrem,Demirkan,7.0,Antalya,15/01/2012,Bilinmiyor,Babası,Unknown,Unknown
+Ayşegül,Demirkan,35.0,Antalya,15/01/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Zeynep,Yüksel,47.0,Konya,17/01/2012,Namus/ töre,Oğlu,Unknown,Unknown
+Mihrican,Göğebakan,17.0,Gaziantep,19/01/2012,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+İraz,Göğebakan,43.0,Gaziantep,19/01/2012,Bilinmiyor,Damadı,Unknown,Unknown
+Türkan,Sevinç,33.0,Çanakkale,21/01/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Öznur,Delibaş,23.0,İstanbul,28/01/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Neslihan,Polatbilek,29.0,Gaziantep,03/02/2012,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Helin Şayan,Sert,2.0,Diyarbakır,03/02/2012,Bilinmiyor,Babası,Unknown,Unknown
+Havin Besta,Sert,2.0,Diyarbakır,03/02/2012,Bilinmiyor,Babası,Unknown,Unknown
+Songül,Sert,33.0,Diyarbakır,03/02/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Özge,Tingir,18.0,Aydın,05/02/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hatice,Karaca,25.0,Uşak,05/02/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Yılmaz,40.0,Ankara,09/02/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Vezne,Yalçınkaya,46.0,Manisa,10/02/2012,Kaza iddiası,Kocası,Unknown,Unknown
+Naile,Çatak,19.0,Şanlıurfa,10/02/2012,Diğer,Erkek arkadaşı,Unknown,Unknown
+Sevda,Sonay,35.0,Ankara,11/02/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayşe,Demir,30.0,Ankara,11/02/2012,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Ayşegül,Bal,52.0,Balıkesir,13/02/2012,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Serap,Gördebil,38.0,İstanbul,13/02/2012,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Necla,Tanrıverdi,42.0,Kahramanmaraş,13/02/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayşe,Hanay,23.0,Van,14/02/2012,Namus/ töre,Kocası,Unknown,Unknown
+Melda,Yüksel,26.0,Kocaeli,14/02/2012,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Yağmur,Çırpan,24.0,Muğla,15/02/2012,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Nadiyne,Yıldız,26.0,Kayseri,19/02/2012,Kıskançlık,Kocası,Unknown,Unknown
+Nilüfer,Aygüler,25.0,İstanbul,21/02/2012,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Dudu,Çıklaşahin,80.0,Kayseri,21/02/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Ferhat,Hızarcı,29.0,Kastamonu,22/02/2012,Bilinmiyor,Eski kocası,Unknown,Unknown
+Fatmagül,Yalçın,16.0,Osmaniye,23/02/2012,Dolaylı,Saldırgan,Unknown,Unknown
+Fatmanur,Gedik,16.0,Osmaniye,23/02/2012,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Çetin,22.0,Niğde,24/02/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Beyza,Yılmaz,19.0,İstanbul,24/02/2012,Gündelik hayata dair,Kocası,Unknown,Unknown
+Eda,Küçük,22.0,Ankara,24/02/2012,Kaza iddiası,Babası,Unknown,Unknown
+Yıldız,Yardım,26.0,İstanbul,26/02/2012,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+İnci,Önal,28.0,Antalya,27/02/2012,Kıskançlık,Kocası,Unknown,Unknown
+Feride,Canıbol,31.0,İstanbul,28/02/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Sebahat,Gezer,33.0,İzmir,29/02/2012,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+Tülin,Kaplan,32.0,Ankara,29/02/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Diyar Japarzade,Bengitay,40.0,İstanbul,09/03/2012,Bilinmiyor,Akrabası,Unknown,Unknown
+Funda,Yıldırım,28.0,Ankara,11/03/2012,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Naime,Solmaz,74.0,Şanlıurfa,23/03/2012,Hırsızlık,Saldırgan,Unknown,Unknown
+Yasemin,Bayram,27.0,İstanbul,25/03/2012,Kıskançlık,Eski kocası,Unknown,Unknown
+Esme,Türk,48.0,Ordu,26/03/2012,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Suzan,Yıldırım,28.0,Bursa,26/03/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Gezen,18.0,İzmir,27/03/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Demet,Filcan,30.0,İstanbul,28/03/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Şükran,Bacak,25.0,Manisa,28/03/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Tuğçe,Şahingün,23.0,İzmir,30/03/2012,Bilinmiyor,Saldırgan,Unknown,Unknown
+Hülya,Gümüş,50.0,Konya,05/04/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nükhet,Kızılkaya,23.0,Aydın,06/04/2012,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Özlem,Dağlıoğlu,26.0,Adana,12/04/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülcan,Sütçü,21.0,Van,14/04/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Özlem,Üstün,35.0,Tekirdağ,17/04/2012,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Birsen,Candan,44.0,Samsun,17/04/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nurcan,Özcan,43.0,Bursa,22/04/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Alev,Karakavuk,30.0,Mersin,25/04/2012,Kıskançlık,Eski kocası,Unknown,Unknown
+Ayşe,İnce,34.0,İstanbul,25/04/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Elif,Karanlıkbulut,20.0,Erzurum,26/04/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Bediha,Oral,21.0,Elazığ,29/04/2012,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Tuğba,Genç,17.0,Adana,01/05/2012,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Ayşe,Karabatak,55.0,Ankara,03/05/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Zeynep,Köksal,40.0,İzmir,09/05/2012,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Elif,Güleç,26.0,Aksaray,10/05/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Fatma,Tanrıkulu,56.0,İzmir,10/05/2012,Diğer,Kocası,Unknown,Unknown
+Şakire,Maviş,36.0,İstanbul,12/05/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Nuriye,Yaşar,30.0,Sinop,14/05/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Leyla,Aydın,23.0,Tekirdağ,16/05/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Medine,Bakırcı,67.0,İzmir,20/05/2012,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Dilber,Yılmaz,29.0,Konya,21/05/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Saime,Y.,49.0,Balıkesir,23/05/2012,Dolaylı,Oğlu,Unknown,Unknown
+Ayşegül,Biçer,25.0,Balıkesir,23/05/2012,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Melek,Gedik,35.0,Bursa,23/05/2012,Diğer,Kocası,Unknown,Unknown
+Esra,Bilen,25.0,Aksaray,23/05/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Demet,Üçer,25.0,Kayseri,24/05/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Damla,Şenler,24.0,İzmir,27/05/2012,Gündelik hayata dair,Dini nikahlı kocası,Unknown,Unknown
+Pınar,Altun,19.0,Hatay,31/05/2012,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Sibel,Akgül,23.0,Ankara,03/06/2012,Dolaylı,Babası,Unknown,Unknown
+Gülsüm,Ata,48.0,Ankara,03/06/2012,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Havvanur,Kaya,41.0,Kars,07/06/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Türkan Fatma,Barış,22.0,Elazığ,14/06/2012,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+İpek,Çınar,18.0,Adana,19/06/2012,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Aysel,Çınar,32.0,Adana,19/06/2012,Dolaylı,Damadı,Unknown,Unknown
+Esin,Tavaslı,32.0,Muğla,23/06/2012,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fatma,Keskin,83.0,Çorum,24/06/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Nazmiye,Cece,48.0,Bursa,26/06/2012,Dolaylı,Damadı,Unknown,Unknown
+Büşra,Özer,25.0,Bursa,26/06/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hülya,Ç.,30.0,Diyarbakır,27/06/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Nilgün,Çay,33.0,Antalya,28/06/2012,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Zekiye,D.,13.0,Gaziantep,28/06/2012,Namus/ töre,Babası,Unknown,Unknown
+Zeynep Ece,Sevim,31.0,Ankara,29/06/2012,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Neşe,Sidar,24.0,İstanbul,01/07/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Sündüs,Şen,36.0,Tekirdağ,02/07/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Neriman,Acır,29.0,İstanbul,04/07/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Asiye,Alabay,46.0,Çankırı,07/07/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülşah,Karakafa,25.0,Ankara,07/07/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülay,Çatuk,37.0,İstanbul,12/07/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Mahmure,Karakule,19.0,İstanbul,18/07/2012,Gündelik hayata dair,Dini nikahlı kocası,Unknown,Unknown
+Zahide,Feyzioğlu,33.0,İstanbul,19/07/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Melike,Demirel,25.0,İzmir,20/07/2012,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Nezihe,Yavuz,31.0,Kahramanmaraş,23/07/2012,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Gülnara,Bak,43.0,Samsun,24/07/2012,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Melek,Karaaslan,24.0,Ağrı,25/07/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Cemre,Nur,2.0,Kocaeli,27/07/2012,Diğer,Babası,Unknown,Unknown
+Derya,Akar,30.0,İstanbul,27/07/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Derya,Dağı,24.0,Bolu,28/07/2012,Kaza iddiası,Kocası,Unknown,Unknown
+Mine,Sezer,32.0,Ankara,29/07/2012,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Şerife,Yarar,37.0,İzmir,30/07/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayten,Taşdelen,55.0,İstanbul,31/07/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Gürcü,İlbay,28.0,Yozgat,01/08/2012,Gündelik hayata dair,Kocası,Unknown,Unknown
+Sadiye,Döner,51.0,Hatay,05/08/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Hülya,Gençoğlu,27.0,Çorum,05/08/2012,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Kamer,Ünel,58.0,Mersin,11/08/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Feride,Aydın,50.0,İzmir,11/08/2012,Maddi kaynaklı,Eski kocası,Unknown,Unknown
+Hediye Gülfidan,Kara,35.0,İzmir,17/08/2012,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Arzu,Korkmaz,25.0,Bursa,18/08/2012,Bilinmiyor,Eski kocası,Unknown,Unknown
+Sema,Çelikoğlu,25.0,Bartın,19/08/2012,Bilinmiyor,Eski kocası,Unknown,Unknown
+Menice,Kutlucan,32.0,İzmir,20/08/2012,Dolaylı,Akrabası,Unknown,Unknown
+Mediha,Altan,45.0,Çanakkale,22/08/2012,Dolaylı,Akrabası,Unknown,Unknown
+Emine,Tuna,75.0,Aydın,23/08/2012,Diğer,Oğlu,Unknown,Unknown
+Emrah,Dil,41.0,Adana,23/08/2012,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Zuhal,İbşanoğlu,24.0,Şanlıurfa,23/08/2012,Bilinmiyor,Eski kocası,Unknown,Unknown
+Nebahat,Özyağan,49.0,İzmir,24/08/2012,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Songül,Yılmaz,19.0,Samsun,24/08/2012,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Hatice,Çetin,20.0,İzmir,28/08/2012,Diğer,Akrabası,Unknown,Unknown
+Dilber,Elgin,53.0,Ankara,29/08/2012,Bilinmiyor,Eski kocası,Unknown,Unknown
+Hayriye,Çal,27.0,Adana,02/09/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Necla,Yaprak,19.0,Mardin,04/09/2012,Bilinmiyor,Akrabası,Unknown,Unknown
+Sultan,Solmaz,43.0,Afyonkarahisar,11/09/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Cafiye,Kaya,52.0,Kayseri,11/09/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Esra Adile,Seyfi,23.0,İstanbul,13/09/2012,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Sevilay,Tuzluca,26.0,İstanbul,14/09/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hatice,Şahin,31.0,Samsun,15/09/2012,Diğer,Akrabası,Unknown,Unknown
+Fatma,Bilgin,37.0,Tekirdağ,16/09/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Asuman,Uz,41.0,Aksaray,17/09/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Selda,Duman,34.0,Kırklareli,18/09/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Iraz,Ekinci,28.0,Eskişehir,18/09/2012,Bilinmiyor,Eski kocası,Unknown,Unknown
+Zülfiye,Öztürk,36.0,Ankara,21/09/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hacer,Girgin,38.0,Adıyaman,25/09/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Hülya,Işık,38.0,Adana,29/09/2012,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Ümraniye,Kaya,55.0,Çanakkale,14/10/2012,Bilinmiyor,Damadı,Unknown,Unknown
+Yeliz,Özer,31.0,Giresun,15/10/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma Nur,Çelik,20.0,İstanbul,15/10/2012,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Hatice,Ç.,75.0,Kastamonu,17/10/2012,Kaza iddiası,Kocası,Unknown,Unknown
+Serpil,Kömürcü,25.0,Kocaeli,21/10/2012,Bilinmiyor,Saldırgan,Unknown,Unknown
+Serap,,29.0,Antalya,24/10/2012,Bilinmiyor,Saldırgan,Unknown,Unknown
+Beyza,Ziyan,17.0,Osmaniye,27/10/2012,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Leyla,Kalkan,32.0,Malatya,28/10/2012,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Nuran,K.,43.0,Yozgat,03/11/2012,Diğer,Babası,Unknown,Unknown
+Gülcan,Sargık,14.0,İstanbul,04/11/2012,Bilinmiyor,Babası,Unknown,Unknown
+Sevda,Sargık,15.0,İstanbul,04/11/2012,Bilinmiyor,Babası,Unknown,Unknown
+Suzan,Sargık,18.0,İstanbul,04/11/2012,Bilinmiyor,Babası,Unknown,Unknown
+Sacide,Sargık,38.0,İstanbul,04/11/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Aslıhan,Sekendiz,31.0,İstanbul,06/11/2012,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Aslı,Yıldırım,34.0,Mersin,10/11/2012,Bilinmiyor,Eski kocası,Unknown,Unknown
+Emine,Yayla,17.0,Sakarya,13/11/2012,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Türkan,Yılmaz,35.0,Aydın,13/11/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Zuhal,Yaman,39.0,Diyarbakır,17/11/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hülya,Kapıcı,41.0,Erzincan,25/11/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Emine,Çağlar,50.0,Diyarbakır,26/11/2012,Dolaylı,Damadı,Unknown,Unknown
+Yeter,Bilgen,42.0,Eskişehir,29/11/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Pınar,Ünlüer,29.0,İzmir,03/12/2012,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Emine,Yılmaz,37.0,Mardin,04/12/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Dilek,Sökmen,51.0,İstanbul,05/12/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Kadriye,Menkeş,50.0,Bursa,06/12/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Gülşah,Aktürk,27.0,Konya,08/12/2012,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Cennet,Özkaya,22.0,Adana,14/12/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Emel,Sayın,33.0,Konya,14/12/2012,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Günce,Hatun,19.0,İstanbul,17/12/2012,Bilinmiyor,Saldırgan,Unknown,Unknown
+Meliha,Topçu,57.0,Kayseri,18/12/2012,Bilinmiyor,Kocası,Unknown,Unknown
+Zeynep,Ağamolla,33.0,Ardahan,23/12/2012,Diğer,Kocası,Unknown,Unknown
+Hasret,Daşlı,15.0,Batman,28/12/2012,Cinsel saldırı,Akrabası,Unknown,Unknown
+Gülcan,Kodaş,17.0,Diyarbakır,29/12/2012,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Sema,Danyıldız,33.0,İstanbul,31/12/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gülşan,Sarcan,25.0,İstanbul,02/01/2013,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Gülay,Irmak,28.0,Malatya,07/01/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Havva,Dönertaş,56.0,Konya,13/01/2013,Diğer,Oğlu,Unknown,Unknown
+Emire,Şendir,54.0,Gaziantep,15/01/2013,Dolaylı,Damadı,Unknown,Unknown
+Gönül,Cihangir,34.0,Ankara,15/01/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Adeviye,Genç,25.0,Gaziantep,15/01/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Aysel,Geniş,25.0,Kocaeli,16/01/2013,Maddi kaynaklı,Kocası,Unknown,Unknown
+Şerife,Uysal,32.0,İzmir,17/01/2013,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fevziye Melek,Duman,36.0,Van,17/01/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Tamuna,Dundua,31.0,Samsun,19/01/2013,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Sarai,Sierra,33.0,İstanbul,21/01/2013,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Hanife,Telli,36.0,Kocaeli,22/01/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Mehtap,Civelek,25.0,Kocaeli,22/01/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zahide,Çarıklı,32.0,Denizli,22/01/2013,Namus/ töre,Oğlu,Unknown,Unknown
+Medine,Özkan,28.0,Konya,22/01/2013,Namus/ töre,Kocası,Unknown,Unknown
+Nermin,Şen,48.0,Uşak,30/01/2013,Bilinmiyor,Eski kocası,Unknown,Unknown
+Ayşe,Şahin,31.0,Adana,30/01/2013,Bilinmiyor,Babası,Unknown,Unknown
+Selvinaz,Şahin,60.0,Adana,30/01/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Damla,Ay,21.0,Samsun,03/02/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Aykanlı,28.0,İzmir,04/02/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+İrem,Kahya,44.0,İstanbul,04/02/2013,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Aynur Zeliha,Çakılkaya,19.0,Adıyaman,05/02/2013,Diğer,Erkek arkadaşı,Unknown,Unknown
+Ayşe,Acar,25.0,İzmir,25/02/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Top,57.0,İstanbul,27/02/2013,Bilinmiyor,Akrabası,Unknown,Unknown
+Nazlı,Mercan,0.0,Hatay,01/03/2013,Bilinmiyor,Üvey babası,Unknown,Unknown
+Fatma,Mercan,31.0,Hatay,01/03/2013,Bilinmiyor,Eski kocası,Unknown,Unknown
+Perihan,İsaoğlu,60.0,Gaziantep,01/03/2013,Dolaylı,Damadı,Unknown,Unknown
+Didare,Özel,64.0,İzmir,04/03/2013,Kaza iddiası,Kocası,Unknown,Unknown
+Hatice,Meral,41.0,Kocaeli,05/03/2013,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Gülcan,Çelen,38.0,Manisa,08/03/2013,Kıskançlık,Kocası,Unknown,Unknown
+Sebahat,Sebetçi,39.0,Muğla,10/03/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Elena,Suruç,39.0,Antalya,15/03/2013,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fatma Birgül,Baykara,48.0,İstanbul,17/03/2013,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Sunay,Özcan,30.0,İstanbul,17/03/2013,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Gülşen,Yavuz,34.0,Ankara,26/03/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nurcan,Dönmez,38.0,Edirne,28/03/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Münire,Balı,49.0,Denizli,02/04/2013,Dolaylı,Damadı,Unknown,Unknown
+Hülya,Aydın,36.0,İzmir,08/04/2013,Kıskançlık,Eski kocası,Unknown,Unknown
+Hürrem,Babaoğlu,33.0,Antalya,08/04/2013,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Şule Seçil,Tengir,37.0,Antalya,08/04/2013,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Gülcan,Zengin,33.0,Mardin,09/04/2013,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Atiye,Özkan,48.0,Konya,09/04/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Selma,Alasırt,29.0,Osmaniye,10/04/2013,Kaza iddiası,Kocası,Unknown,Unknown
+Meryem,Köseci,68.0,Ankara,11/04/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Fethiye,Gökçen,32.0,Manisa,13/04/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Kıymet,Demir,26.0,Mersin,17/04/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Pınar,Yolver,19.0,İzmir,19/04/2013,Gündelik hayata dair,Kocası,Unknown,Unknown
+Hatice,Sarıkaya,35.0,Nevşehir,27/04/2013,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Fatma,Topak,47.0,Bursa,27/04/2013,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Hatice,Çıvkınoğlu,39.0,İstanbul,30/04/2013,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Gülşen,Ertuğrul,19.0,Batman,30/04/2013,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Gülistan,Askay,16.0,Mersin,03/05/2013,Namus/ töre,Akrabası,Unknown,Unknown
+Perihan,Deler,19.0,Gaziantep,08/05/2013,Diğer,Erkek arkadaşı,Unknown,Unknown
+Sevtap,Elmas,24.0,Çorum,10/05/2013,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Esra,Karaman,24.0,İstanbul,15/05/2013,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Sibel,Özkişi,37.0,İzmir,20/05/2013,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Figen,Özaslan,38.0,Ankara,22/05/2013,Diğer,Kocası,Unknown,Unknown
+Emine,Demirci,41.0,İzmir,23/05/2013,Kaza iddiası,Kocası,Unknown,Unknown
+Sevim,Kahyaoğlu,18.0,Sakarya,26/05/2013,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Yasemin,Kahyaoğlu,35.0,Sakarya,26/05/2013,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Mevzüne,Can,39.0,Aydın,28/05/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Nazmiye,Sönmez,22.0,Denizli,30/05/2013,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Katibe,Koşal,68.0,Tekirdağ,31/05/2013,Hırsızlık,Saldırgan,Unknown,Unknown
+Elif,Çakmak,25.0,Düzce,02/06/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Havva,Kabak,14.0,Erzurum,03/06/2013,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Meliha,Sert,37.0,Uşak,04/06/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Doğar,39.0,Iğdır,05/06/2013,Namus/ töre,Kocası,Unknown,Unknown
+Seda,Cevap,21.0,Diyarbakır,06/06/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Şengül,Yarar,39.0,Aydın,11/06/2013,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Şükran,Karakuş,32.0,Gaziantep,16/06/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Gönül,Aksu,53.0,İstanbul,18/06/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Dudu,Bayar,49.0,Konya,24/06/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Tuğba,Aydın,15.0,Konya,25/06/2013,Maddi kaynaklı,Babası,Unknown,Unknown
+Emine,Aydın,36.0,Konya,25/06/2013,Maddi kaynaklı,Kocası,Unknown,Unknown
+Sabiha,Uğuz,54.0,Kocaeli,25/06/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Dilan,Doğan,18.0,Ağrı,26/06/2013,Namus/ töre,Kocası,Unknown,Unknown
+Muhterem,Göçmen,31.0,İstanbul,28/06/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zübeyde,Ediz,35.0,Antalya,02/07/2013,Kıskançlık,Dini nikahlı kocası,Unknown,Unknown
+Ayşe,Ç.,39.0,Afyonkarahisar,09/07/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Dora,Özer,24.0,Aydın,11/07/2013,Diğer,Saldırgan,Unknown,Unknown
+Muazzez,Mutlu,32.0,Muğla,11/07/2013,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+F.a.,,23.0,Batman,15/07/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Gülşah,Özdemiroğlu,27.0,Aydın,16/07/2013,Bilinmiyor,Eski kocası,Unknown,Unknown
+Hatice,Palta,25.0,Uşak,17/07/2013,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Cüziyete,Dünen,47.0,Kocaeli,17/07/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Songül,Yılmaz,27.0,Adana,21/07/2013,Diğer,Kocası,Unknown,Unknown
+Nurgül,Erbaş,44.0,İzmir,29/07/2013,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Tülin,Şenyıldızoğlu,44.0,İzmir,01/08/2013,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Serap,Fırat,41.0,Erzincan,02/08/2013,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Masire,K.,56.0,Iğdır,05/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Seher,Çelik,26.0,Antalya,07/08/2013,Bilinmiyor,Eski kocası,Unknown,Unknown
+Aslı,Demir,22.0,Ağrı,08/08/2013,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Beyaz,Bal,36.0,İstanbul,10/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Cemile,Zengin,47.0,Samsun,11/08/2013,Bilinmiyor,Damadı,Unknown,Unknown
+Hediye,Atay,73.0,İstanbul,12/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Ayten,Öcel,44.0,Ordu,13/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Eda,Aydın,33.0,Erzincan,14/08/2013,Gündelik hayata dair,Kocası,Unknown,Unknown
+Yasemin,Demir,41.0,İstanbul,14/08/2013,Dolaylı,Damadı,Unknown,Unknown
+Kübra,Kalaycı,17.0,İstanbul,14/08/2013,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Yasemin,Yüksel,22.0,İzmir,14/08/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nevin,Aksoy,74.0,İstanbul,15/08/2013,Hırsızlık,Saldırgan,Unknown,Unknown
+Zeliha,Çıkmaz,37.0,İzmir,16/08/2013,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Sebahat,E.,8.0,Afyonkarahisar,17/08/2013,Bilinmiyor,Saldırgan,Unknown,Unknown
+Songül,Polat,37.0,İstanbul,21/08/2013,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Özlem,Akdağ,37.0,Diyarbakır,21/08/2013,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Özlem,Görükmez,30.0,Diyarbakır,21/08/2013,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Hadice,Bozan,67.0,Adıyaman,24/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Esra,Yalçın,31.0,Kocaeli,25/08/2013,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Çilem Hülya,Berkil,30.0,Antalya,26/08/2013,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+M.k.,,36.0,Çankırı,26/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Kader,Adak,19.0,Aksaray,27/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Nilüfer,Türkoğlu,36.0,Diyarbakır,28/08/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zeliha,Şen,63.0,Mersin,29/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Büyükertaş,25.0,Şanlıurfa,01/09/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Karin,Sucu,25.0,İstanbul,01/09/2013,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Rojda,Büyükertaş,3.0,Şanlıurfa,01/09/2013,Bilinmiyor,Babası,Unknown,Unknown
+Nazliye,Sincar,64.0,İstanbul,01/09/2013,Maddi kaynaklı,Eski kocası,Unknown,Unknown
+Zerrin,Canol,50.0,İzmir,02/09/2013,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Gizem,Tunç,21.0,Zonguldak,07/09/2013,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Durdane,Acun,69.0,Aksaray,08/09/2013,Diğer,Oğlu,Unknown,Unknown
+Özlem,Taşoğlu,16.0,Bursa,09/09/2013,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Caterina Anna,Bury,56.0,Muğla,09/09/2013,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Ayşe,Dal,61.0,Adana,10/09/2013,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Dudu,Erez,40.0,Burdur,10/09/2013,Dolaylı,Akrabası,Unknown,Unknown
+Gamze,Kaya,20.0,Burdur,10/09/2013,Bilinmiyor,Eski kocası,Unknown,Unknown
+Mai,Kurkiharac,22.0,Nevşehir,13/09/2013,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Funda,Ercan,16.0,Zonguldak,14/09/2013,Diğer,Babası,Unknown,Unknown
+Sedef,Berberoğlu,26.0,Muğla,15/09/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Elena,Radchikova,26.0,Ankara,16/09/2013,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Canan,Tanış,36.0,Diyarbakır,19/09/2013,Namus/ töre,Kocası,Unknown,Unknown
+Ayfer,Önen,46.0,Gaziantep,19/09/2013,Bilinmiyor,Babası,Unknown,Unknown
+Ayşe,Sürer,38.0,Mardin,20/09/2013,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Narin,İpek,11.0,Mardin,20/09/2013,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Emine,İpek,27.0,Mardin,20/09/2013,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Elif,Muhammet,35.0,İzmir,23/09/2013,Maddi kaynaklı,Kocası,Unknown,Unknown
+Emine,Fırat,20.0,Osmaniye,25/09/2013,Namus/ töre,Babası,Unknown,Unknown
+Emine,Yazar,39.0,Antalya,25/09/2013,Bilinmiyor,Akrabası,Unknown,Unknown
+Aysel,Erol,32.0,Samsun,27/09/2013,Hırsızlık,Akrabası,Unknown,Unknown
+Zeliha,Meral,23.0,Elazığ,28/09/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Ayten,Sönmez,42.0,Elazığ,28/09/2013,Bilinmiyor,Damadı,Unknown,Unknown
+Zeynep,Ertürk,44.0,İstanbul,30/09/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Emeti,Eski,36.0,Sivas,03/10/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayfer,Güleçoğlu,18.0,Gaziantep,04/10/2013,Namus/ töre,Babası,Unknown,Unknown
+Gülşen,Oran,59.0,Batman,07/10/2013,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Sanem,Kulan,27.0,Zonguldak,12/10/2013,Bilinmiyor,Akrabası,Unknown,Unknown
+Bedia,Ateşal,60.0,Diyarbakır,13/10/2013,Namus/ töre,Oğlu,Unknown,Unknown
+Tevrat,Ateşal,26.0,Diyarbakır,13/10/2013,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Sevda,Yılmaz,19.0,Denizli,13/10/2013,Gündelik hayata dair,Kocası,Unknown,Unknown
+Yüksel,Erdoğan,46.0,Kayseri,14/10/2013,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Gülbeyaz,Özcan,33.0,Batman,15/10/2013,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Emine,İnceyol,45.0,Ordu,16/10/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ayşe,Acar,22.0,Konya,18/10/2013,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Meltem,Akış,20.0,Iğdır,21/10/2013,Namus/ töre,Babası,Unknown,Unknown
+Elanur,Akış,4.0,Iğdır,21/10/2013,Namus/ töre,Akrabası,Unknown,Unknown
+Güvercin,Alcan,50.0,Iğdır,21/10/2013,Namus/ töre,Akrabası,Unknown,Unknown
+Sevim,Gündoğdu,39.0,Uşak,23/10/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Emina,Üçkaç,21.0,Şırnak,23/10/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nimet,Gözübüyük,40.0,Ankara,24/10/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Neslihan,Kutlu,23.0,Mersin,26/10/2013,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Sinem,Çalışkan,31.0,Bursa,26/10/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nuray,Çelik,23.0,İzmir,27/10/2013,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Gülbeyaz,Şentürk,32.0,Gaziantep,27/10/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Raziye,Buruk,37.0,Aydın,28/10/2013,Maddi kaynaklı,Kocası,Unknown,Unknown
+Emine,Biçer,39.0,Ankara,31/10/2013,Kaza iddiası,Erkek arkadaşı,Unknown,Unknown
+Dürdane,Ergül,46.0,Ankara,04/11/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Leyla,Berk,39.0,Kayseri,05/11/2013,Bilinmiyor,Eski kocası,Unknown,Unknown
+Rojda,Özbir,18.0,İstanbul,06/11/2013,Diğer,Babası,Unknown,Unknown
+Dilen,Özbir,20.0,İstanbul,06/11/2013,Diğer,Babası,Unknown,Unknown
+Gülizar,Özbir,54.0,İstanbul,06/11/2013,Diğer,Dini nikahlı kocası,Unknown,Unknown
+Zeynep,Taş,25.0,Diyarbakır,06/11/2013,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Metanet,Bağoğlu,45.0,Kırıkkale,12/11/2013,Maddi kaynaklı,Kocası,Unknown,Unknown
+Fatma,Demir,28.0,Elazığ,14/11/2013,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Taman,Arayıcı,37.0,Malatya,17/11/2013,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Fadime,Çalışkan,52.0,Malatya,17/11/2013,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Hayriye,Tan,33.0,Kocaeli,18/11/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayfer,Adıyeke,19.0,İstanbul,20/11/2013,Namus/ töre,Kayınpederi,Unknown,Unknown
+Sevtap,Pala,25.0,Adana,24/11/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Nurgül,Engin,46.0,Balıkesir,25/11/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Songül,Malkoç,17.0,Diyarbakır,25/11/2013,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Zühre,Aktaş,80.0,Kütahya,27/11/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Nesrin,Dayangençsevim,36.0,Gaziantep,29/11/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zeynep,Dikal,35.0,Balıkesir,29/11/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Semra,Ok,35.0,Adana,30/11/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ebru Torun,Bilik,26.0,İstanbul,01/12/2013,Bilinmiyor,Akrabası,Unknown,Unknown
+Nimet,Çağan,39.0,İstanbul,06/12/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Emine,Karataş,33.0,Erzurum,07/12/2013,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Hanife,Aktaş,23.0,Çorum,10/12/2013,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Revzen,Andaç,58.0,İstanbul,11/12/2013,Gündelik hayata dair,Kocası,Unknown,Unknown
+Şeyma,Şentürk,20.0,Antalya,15/12/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Cemile,Torbalı,51.0,Antalya,15/12/2013,Dolaylı,Damadı,Unknown,Unknown
+Necla,Arslan,28.0,Yalova,16/12/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Melek,Yalçın,42.0,Çorum,16/12/2013,Diğer,Kocası,Unknown,Unknown
+Serpil,Erfındık,38.0,İzmir,16/12/2013,Bilinmiyor,Eski kocası,Unknown,Unknown
+Burçin,Süsen,15.0,Konya,19/12/2013,Namus/ töre,Babası,Unknown,Unknown
+Yüksel,Nohut,35.0,Bursa,22/12/2013,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Ayşe,Bulut,27.0,Uşak,23/12/2013,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Aslı,Çelik,19.0,Mersin,26/12/2013,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Esma,Ekinci,37.0,Antalya,26/12/2013,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Evrim,Aktuğ,31.0,İstanbul,27/12/2013,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Acar,39.0,Sakarya,29/12/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Halime,Özdoğan,21.0,Adana,29/12/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hatun,Aydın,41.0,Kırşehir,30/12/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Nebiye,Katırcı,29.0,Kastamonu,30/12/2013,Bilinmiyor,Kocası,Unknown,Unknown
+Ayşe,Güzel,67.0,Isparta,31/12/2013,Maddi kaynaklı,Kocası,Unknown,Unknown
+Hanife,Doğramacı,76.0,Edirne,31/12/2013,Bilinmiyor,Oğlu,Unknown,Unknown
+Ayşe,Bodur,51.0,Konya,02/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Yeşim,Yalçıntaş,30.0,Adana,02/01/2014,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Ebru,Erenler,28.0,İstanbul,02/01/2014,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Sebha,Yücedağ,45.0,Şanlıurfa,08/01/2014,Diğer,Kocası,Unknown,Unknown
+Yonca,Bayburan,24.0,Diyarbakır,11/01/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Zehra,Alkan,32.0,Şanlıurfa,11/01/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Hatice,Dost,33.0,Mersin,13/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Pervil,Çetin,42.0,Balıkesir,13/01/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Keziban,Aydoğdu,28.0,Aydın,13/01/2014,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Gülsenem,Yuca,36.0,Kars,15/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Şengül,Ünlüyayla,42.0,İstanbul,15/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Elmas,Öztürk,37.0,Kırşehir,16/01/2014,Bilinmiyor,Eski kocası,Unknown,Unknown
+Mukaddes,Tüfekçi,47.0,Manisa,18/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+K.t.,,17.0,İstanbul,22/01/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Servet,Değirmenci,48.0,Aydın,22/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Mübarek,Turan,33.0,Diyarbakır,24/01/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
+Şenay,Gedik,54.0,Hatay,24/01/2014,Diğer,Damadı,Unknown,Unknown
+Yadigar,Taşdelen,34.0,Konya,27/01/2014,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Levin,Çekirge,74.0,İzmir,28/01/2014,Bilinmiyor,Akrabası,Unknown,Unknown
+Ümmühan,Yılmaz,43.0,Antalya,29/01/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Hatice,Göv,19.0,Şanlıurfa,31/01/2014,Namus/ töre,Akrabası,Unknown,Unknown
+Rahşan,Çetin,34.0,Gaziantep,04/02/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Güle,Algan,42.0,Batman,04/02/2014,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Haskız,Elik,25.0,Tokat,06/02/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Çiçek,Mayalı,40.0,İstanbul,11/02/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Sultan,Gezici,26.0,Mersin,15/02/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Perihan,Kostak,24.0,İzmir,17/02/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Sevda,Başar,28.0,Gaziantep,18/02/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fatime,Kayabaşlık,59.0,Zonguldak,22/02/2014,Gündelik hayata dair,Damadı,Unknown,Unknown
+Gülay,Güçlücan,39.0,Zonguldak,22/02/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Kadife,Kurt,70.0,Mersin,22/02/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Gönül,Seferbay,75.0,İzmir,23/02/2014,Hırsızlık,Saldırgan,Unknown,Unknown
+Züleyha,Kurt,33.0,Antalya,25/02/2014,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Hazal,Şimşek,18.0,Yozgat,25/02/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Yankı Özkan,Yıldırır,42.0,İstanbul,25/02/2014,Gündelik hayata dair,Kayınpederi,Unknown,Unknown
+Gönül,Çiçek,33.0,Konya,02/03/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Firdevs,Yılmaz,58.0,Bursa,04/03/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
+Rüya,Duran,1.0,Kayseri,04/03/2014,Bilinmiyor,Babası,Unknown,Unknown
+Özlem,Duran,30.0,Kayseri,04/03/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Ayşe,Atıcı,34.0,Hatay,05/03/2014,Maddi kaynaklı,Kocası,Unknown,Unknown
+Zarsangh,Faizi,21.0,İstanbul,05/03/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Olga,Vornikova,42.0,İstanbul,05/03/2014,Bilinmiyor,Oğlu,Unknown,Unknown
+Aysel,Aydemir,34.0,Mersin,06/03/2014,Bilinmiyor,Akrabası,Unknown,Unknown
+Özge,Gündoğan,21.0,İstanbul,07/03/2014,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Elif Beyza,Ergen,0.0,Muğla,10/03/2014,Diğer,Babası,Unknown,Unknown
+Birgül,Ergen,35.0,Muğla,10/03/2014,Diğer,Kocası,Unknown,Unknown
+Ayten,Demir,41.0,Elazığ,11/03/2014,Diğer,Akrabası,Unknown,Unknown
+Hanime,Arslan,43.0,İstanbul,12/03/2014,Namus/ töre,Oğlu,Unknown,Unknown
+Emine,C.,32.0,Antalya,15/03/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Aysel,Filizfidanoğlu,33.0,Sakarya,17/03/2014,Bilinmiyor,Akrabası,Unknown,Unknown
+Semam,Şimşek,15.0,Afyonkarahisar,19/03/2014,Dolaylı,Akrabası,Unknown,Unknown
+Dudu,Babayiğit,18.0,Afyonkarahisar,19/03/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zehra,Tezcan,40.0,Konya,24/03/2014,Bilinmiyor,Akrabası,Unknown,Unknown
+Sevda,Salyak,22.0,Kahramanmaraş,25/03/2014,Diğer,Erkek arkadaşı,Unknown,Unknown
+Hatice,Otur,30.0,Ordu,26/03/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Tülay,Erdoğan,48.0,Gaziantep,28/03/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Meyaser,Can,61.0,Batman,29/03/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Ay,33.0,Bursa,31/03/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Selcan,Milaslıoğlu,30.0,Muğla,31/03/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
+Özge,B.,21.0,Edirne,01/04/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Mercan,Şahan,52.0,Çorum,04/04/2014,Bilinmiyor,Damadı,Unknown,Unknown
+Keziban,Akbalık,47.0,Mersin,05/04/2014,Diğer,Dini nikahlı kocası,Unknown,Unknown
+Asiye Ülkü,Korkmaz,23.0,Kayseri,05/04/2014,Diğer,Kocası,Unknown,Unknown
+Sabiha,İvenç,35.0,Gaziantep,05/04/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Sevgi,Dinçer,46.0,Adana,06/04/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Esther Giovanna Parker,Sengir,39.0,Muğla,07/04/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Naime,Yılmaz,34.0,Balıkesir,08/04/2014,Maddi kaynaklı,Kocası,Unknown,Unknown
+Nurcan,Açıkgöz,49.0,Zonguldak,08/04/2014,Bilinmiyor,Damadı,Unknown,Unknown
+Elif,Akcan,28.0,Zonguldak,08/04/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Çalışkan,53.0,Malatya,08/04/2014,Namus/ töre,Kocası,Unknown,Unknown
+Emine,Ebren,28.0,Bursa,09/04/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Zeynep,Baysal,42.0,Denizli,12/04/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ebru,Duman,25.0,Ankara,14/04/2014,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Betül,Yıldız,35.0,İstanbul,16/04/2014,Hırsızlık,Saldırgan,Unknown,Unknown
+Firuze,Yıldız,58.0,İstanbul,16/04/2014,Hırsızlık,Saldırgan,Unknown,Unknown
+Duygu,Karaca,20.0,İzmir,17/04/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Sevgi,Zağlı,42.0,Kocaeli,20/04/2014,Bilinmiyor,Eski kocası,Unknown,Unknown
+Nahiye,Kirmit,41.0,Hatay,20/04/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Çağla,Joker,25.0,İstanbul,21/04/2014,Diğer,Saldırgan,Unknown,Unknown
+Nuray,Yıldız,41.0,Eskişehir,22/04/2014,Kadının ayrılma/ boşanma isteği,Eski erkek arkadaşı,Unknown,Unknown
+Şerife,Şen,18.0,Tokat,22/04/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Ladin,Şimşek,15.0,Adana,23/04/2014,Maddi kaynaklı,Babası,Unknown,Unknown
+Nazan,Şimşek,44.0,Adana,23/04/2014,Maddi kaynaklı,Kocası,Unknown,Unknown
+Özlem,Işık,31.0,Konya,26/04/2014,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Semiha,K.,28.0,Gaziantep,26/04/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Fulya Bahçıvanoğlu,Güney,33.0,İstanbul,29/04/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülden,K.,33.0,Yozgat,02/05/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Remziye,Eripek,37.0,İstanbul,03/05/2014,Maddi kaynaklı,Kocası,Unknown,Unknown
+Özlem,Aktepe,37.0,Erzurum,04/05/2014,Bilinmiyor,Kayınpederi,Unknown,Unknown
+Şeyda,Şengül,27.0,Amasya,04/05/2014,Diğer,Kocası,Unknown,Unknown
+Banu,Kesler,26.0,Muğla,06/05/2014,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Hanife,Filiz,21.0,Konya,08/05/2014,Dolaylı,Akrabası,Unknown,Unknown
+Rukiye,Özkaraalp,19.0,Konya,08/05/2014,Bilinmiyor,Kocası,Unknown,Unknown
+İrem Sultan,Köroğlu,8.0,Hatay,10/05/2014,Diğer,Babası,Unknown,Unknown
+Fevziye,Saklar,43.0,Hatay,10/05/2014,Dolaylı,Erkek arkadaşı,Unknown,Unknown
+Feride,Köroğlu,28.0,Hatay,10/05/2014,Diğer,Kocası,Unknown,Unknown
+Dilek,Aypar,23.0,İstanbul,13/05/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Sumru,Müftüoğlu,63.0,Osmaniye,17/05/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Cennet,Günana,24.0,Çorum,20/05/2014,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Melek,Çapan,45.0,İstanbul,22/05/2014,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Eda,Çapan,17.0,İstanbul,22/05/2014,Bilinmiyor,Üvey babası,Unknown,Unknown
+Seda,Çapan,17.0,İstanbul,22/05/2014,Bilinmiyor,Üvey babası,Unknown,Unknown
+Dilber,Kılıç,37.0,İstanbul,24/05/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Burcu Akyol,Çapar,22.0,Manisa,27/05/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Ferinaz,Polat,30.0,Erzurum,28/05/2014,Diğer,Kocası,Unknown,Unknown
+Yıldız,Etiket,33.0,Gaziantep,30/05/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Meryem,Döş,25.0,Gaziantep,30/05/2014,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Banu,Yaprak,23.0,Gaziantep,30/05/2014,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Öznur,Kömür,33.0,Karaman,30/05/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Tijen,Demirlap,34.0,Adana,31/05/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Meliha,Yiğitoğlu,84.0,Eskişehir,04/06/2014,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Melek,Ören,22.0,Burdur,06/06/2014,Bilinmiyor,Akrabası,Unknown,Unknown
+Musaybe,Almousa,24.0,İstanbul,07/06/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Gönül,Aras,24.0,Ağrı,08/06/2014,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Rabia,Benek,30.0,Şırnak,09/06/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Zeynep,Eraslan,37.0,İstanbul,13/06/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Tayyibe,Genç,48.0,İstanbul,16/06/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Sevil,Özden,29.0,İstanbul,16/06/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Büşra,Genç,14.0,İstanbul,16/06/2014,Bilinmiyor,Babası,Unknown,Unknown
+Fatma,Balaban,40.0,İzmir,18/06/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Senem,Tolgay,38.0,Tekirdağ,19/06/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Yasemin,Yalçın,54.0,Eskişehir,24/06/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Muteber,Polat,74.0,Sivas,26/06/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Nalan Emine,Sıddık,50.0,Muğla,01/07/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Emine,Baş,31.0,Bilecik,01/07/2014,Bilinmiyor,Eski kocası,Unknown,Unknown
+Hülya,Tosun,33.0,Samsun,01/07/2014,Kıskançlık,Kocası,Unknown,Unknown
+Hülya,İbrendi,18.0,İstanbul,02/07/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Adalet,Kahraman,74.0,Erzurum,02/07/2014,Kıskançlık,Kocası,Unknown,Unknown
+Şadiye,Aslan,27.0,İzmir,03/07/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Dilek,Balsak,34.0,Adana,03/07/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Sibel,Kazankaya,36.0,İstanbul,03/07/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hatice,D.,20.0,Şanlıurfa,04/07/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Şükriye,Yılmaz,56.0,Bursa,06/07/2014,Bilinmiyor,Oğlu,Unknown,Unknown
+Dilek,G.,29.0,Ankara,06/07/2014,Namus/ töre,Babası,Unknown,Unknown
+Şefika,Söylemez,21.0,Çanakkale,08/07/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Derya,Çetin,25.0,İzmir,08/07/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Nuriye,Tabanca,19.0,Sakarya,09/07/2014,Namus/ töre,Erkek arkadaşı,Unknown,Unknown
+Ayfer,S.,20.0,İstanbul,10/07/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Svetlana,Sherwaz,38.0,Antalya,13/07/2014,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Mehtap,Ay,24.0,İstanbul,14/07/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Meryem,Kaplan,63.0,Kırıkkale,15/07/2014,Kıskançlık,Kocası,Unknown,Unknown
+Çiğdem,Ç.,40.0,İstanbul,19/07/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Rabia,Doğan,50.0,Antalya,22/07/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Ünal,24.0,Adana,22/07/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Füsun,Tosunoğlu,34.0,Kocaeli,23/07/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Mediha,Aksu,37.0,İstanbul,24/07/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Nadia,Aljendi,49.0,Adana,25/07/2014,Bilinmiyor,Damadı,Unknown,Unknown
+Aylin,Yayla,37.0,Denizli,26/07/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hediye,Öztürk,26.0,İstanbul,28/07/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gülşah,Gülcan,27.0,İzmir,01/08/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Selime,G.,47.0,İstanbul,02/08/2014,Diğer,Kocası,Unknown,Unknown
+Sadiye,Tunla,50.0,Batman,08/08/2014,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Sultan,Efe,18.0,Batman,08/08/2014,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Selime,Efe,30.0,Batman,08/08/2014,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Luma,Ahmed,18.0,Şanlıurfa,08/08/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Leyla,Güneş,15.0,Batman,08/08/2014,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Ebru,Berçin,26.0,İstanbul,10/08/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Safiye,Coşkun,56.0,Trabzon,12/08/2014,Diğer,Damadı,Unknown,Unknown
+Gülnar,Maldakhanova,36.0,Uşak,13/08/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Bahtışen,Gürel,69.0,Giresun,14/08/2014,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Netice,Oral,74.0,Giresun,14/08/2014,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Sultan,Karaoğlan,19.0,İstanbul,15/08/2014,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+D.ö.,,55.0,Ankara,15/08/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
+Nihal,Karadağ,23.0,İstanbul,15/08/2014,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Hülya,Çelik,40.0,Ankara,17/08/2014,Bilinmiyor,Eski kocası,Unknown,Unknown
+Özlem,Yıldırım,43.0,Bursa,20/08/2014,Gündelik hayata dair,Üvey oğlu,Unknown,Unknown
+Meral,Timdik,37.0,Tunceli,24/08/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Zehra,Şimşek,29.0,Malatya,24/08/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Miyase,Şahin,45.0,Gaziantep,25/08/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Dila Furaz,Aşuraliyeva,14.0,Antalya,26/08/2014,Bilinmiyor,Üvey babası,Unknown,Unknown
+Ebru,Demir,17.0,Kahramanmaraş,30/08/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Sevim,Anarat,39.0,İzmir,30/08/2014,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Ceyda,Kayalar,27.0,Denizli,01/09/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Nazlı,Ş.,20.0,Gümüşhane,02/09/2014,Erkeğin reddedilmesi,Akrabası,Unknown,Unknown
+Gülay,H.,26.0,Gaziantep,03/09/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Zeliha Şule,Demiray,42.0,İzmir,03/09/2014,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Halime,Yelmez,44.0,Adana,07/09/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Yankı Duygu,Bayrak,20.0,Mersin,08/09/2014,Kaza iddiası,Erkek arkadaşı,Unknown,Unknown
+Nazmiye,Çam,55.0,Manisa,09/09/2014,Bilinmiyor,Akrabası,Unknown,Unknown
+Sultan,Kaymaz,45.0,İstanbul,09/09/2014,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Burcu,Çiftçi,19.0,Adana,11/09/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Şerban,34.0,İstanbul,13/09/2014,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Şeker,Dikbıyık,38.0,Eskişehir,15/09/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Jesica,Nankabirwa,39.0,İstanbul,17/09/2014,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Zahide,Akgül,18.0,Şanlıurfa,18/09/2014,Namus/ töre,Babası,Unknown,Unknown
+Hatice,Kaçmaz,33.0,Ankara,19/09/2014,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Leyla,Kavak,35.0,Antalya,23/09/2014,Gündelik hayata dair,Eski kocası,Unknown,Unknown
+Gülten,A.,35.0,Ordu,23/09/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Nermin,Tabak,44.0,İstanbul,24/09/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ayşe,Tuna,31.0,Gaziantep,26/09/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Mihriban,Işıklı,16.0,Diyarbakır,27/09/2014,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Yazgülü,Sarı,28.0,Ankara,29/09/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Seliha,Tokat,33.0,Edirne,01/10/2014,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Elif,Köse,40.0,Gaziantep,01/10/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Kader,Bingöl,20.0,Kocaeli,06/10/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Songül,Kılıçaslan,35.0,Ankara,07/10/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ayşe,Güneş,39.0,Zonguldak,07/10/2014,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Saadet,Hayırlı,31.0,Şanlıurfa,08/10/2014,Hırsızlık,Akrabası,Unknown,Unknown
+Seda,Taşman,31.0,Mersin,09/10/2014,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Ayşe,Zorlu,42.0,Kocaeli,09/10/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Karaca,27.0,Hatay,11/10/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
+Bahar,Topal,30.0,İstanbul,11/10/2014,Bilinmiyor,Oğlu,Unknown,Unknown
+Hülya,Kaytan,32.0,Aydın,11/10/2014,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Eda,Şahin,18.0,Adana,13/10/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Emine,Bekar,50.0,Düzce,16/10/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Huriye,Kaya,40.0,Eskişehir,18/10/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Melek,Karataş,31.0,Bursa,19/10/2014,Bilinmiyor,Akrabası,Unknown,Unknown
+Hülya,Çadırcı,28.0,İstanbul,23/10/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+İnci,Avcı,39.0,Iğdır,25/10/2014,Gündelik hayata dair,Damadı,Unknown,Unknown
+Dilber,Kalaz,42.0,Hatay,25/10/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Lorita,Yıldız,52.0,Giresun,28/10/2014,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Tuğba,Demir,23.0,Ankara,28/10/2014,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Ayşe,Uysal,29.0,Karaman,01/11/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Kuru,57.0,Bursa,02/11/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
+Hatice,Uysal,42.0,Mersin,03/11/2014,Kıskançlık,Eski kocası,Unknown,Unknown
+Ceylan,Kahraman,15.0,Ağrı,04/11/2014,Bilinmiyor,Akrabası,Unknown,Unknown
+Yasemin,Örs,31.0,Konya,06/11/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Firdevs,Vanlı,37.0,Kayseri,06/11/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Makbule,Cengiz,27.0,Bolu,11/11/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Uğuz,26.0,Uşak,12/11/2014,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Fatma,Zaim,21.0,Trabzon,12/11/2014,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Tuğba,Arık,28.0,Kütahya,13/11/2014,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Duygu,Karadağ,21.0,Hatay,13/11/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Dilara Münevver,Yeşiltepe,17.0,İzmir,14/11/2014,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+İnci,Ateş,20.0,Kocaeli,17/11/2014,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Fadime,Ser,33.0,Kocaeli,17/11/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Melek,B.,17.0,Kastamonu,18/11/2014,Kaza iddiası,Babası,Unknown,Unknown
+Serra,Yalnız,33.0,Çorum,19/11/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Tuğba,Garan,17.0,Kayseri,20/11/2014,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Erguvan,Karaoğlu,29.0,Edirne,24/11/2014,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Kadriye,Karaca,49.0,Antalya,26/11/2014,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown
+Emine,Börü,35.0,Diyarbakır,01/12/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Eda,Okutgen,41.0,İzmir,01/12/2014,Bilinmiyor,Eski kocası,Unknown,Unknown
+Ayşe,Hakan,27.0,Kocaeli,02/12/2014,Kıskançlık,Kocası,Unknown,Unknown
+Zehra,Demir,33.0,İzmir,07/12/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+T.e.,,33.0,Rize,08/12/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Aysun,Açıkgöz,59.0,Ankara,08/12/2014,Bilinmiyor,Oğlu,Unknown,Unknown
+Yasemin,Çetiner,42.0,Mersin,10/12/2014,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Büşra,Çiftçi,20.0,Van,10/12/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Ayşegül,Kurtuluş,46.0,Aydın,11/12/2014,Diğer,Kocası,Unknown,Unknown
+Nursel,Ateş,38.0,Kütahya,11/12/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Pınar,Duru,36.0,Burdur,12/12/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Merve,Ciblavi,22.0,Karaman,12/12/2014,Namus/ töre,Kocası,Unknown,Unknown
+Betül,Geçitli,10.0,Konya,14/12/2014,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Geçitli,40.0,Konya,14/12/2014,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Ayfer,Şahin,28.0,Ankara,14/12/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Alev,Güven,33.0,İzmir,16/12/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Canan,Göktaş,25.0,Antalya,17/12/2014,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Nazmiye,Akyol,35.0,Bursa,19/12/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gönül,Yardım,63.0,İstanbul,20/12/2014,Bilinmiyor,Oğlu,Unknown,Unknown
+Yüksel Ela,D.,23.0,İstanbul,23/12/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Hatice Alper,Kavalcı,38.0,Aydın,23/12/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
+Simge,Ögelge,0.0,Adana,24/12/2014,Bilinmiyor,Babası,Unknown,Unknown
+Senem,Ögelge,3.0,Adana,24/12/2014,Bilinmiyor,Babası,Unknown,Unknown
+Sinem,Ögelge,30.0,Adana,24/12/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Feride,Usta,63.0,Düzce,25/12/2014,Bilinmiyor,Kocası,Unknown,Unknown
+Dilek,Ö.,32.0,Van,29/12/2014,Bilinmiyor,Eski kocası,Unknown,Unknown
+Meltem,K.,25.0,İstanbul,31/12/2014,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hediye,Dinler,45.0,Ankara,31/12/2014,Bilinmiyor,Oğlu,Unknown,Unknown
+Gamze,Ergüneş,39.0,Kırklareli,02/01/2015,Bilinmiyor,Eski kocası,Unknown,Unknown
+Neriman,Aktarmacı,54.0,Aydın,03/01/2015,Hırsızlık,Saldırgan,Unknown,Unknown
+Öznur,Bozan,20.0,İstanbul,09/01/2015,Maddi kaynaklı,Kocası,Unknown,Unknown
+Dudu,Çapar,59.0,Balıkesir,10/01/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Serap,Atak,42.0,Kocaeli,10/01/2015,Dolaylı,Akrabası,Unknown,Unknown
+Hatice,Vanlı,17.0,Kocaeli,10/01/2015,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Nurcan,Bıyıklı,51.0,Mersin,12/01/2015,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Bircan,Toptaş,25.0,Antalya,12/01/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Leyla,Salman,21.0,Aksaray,13/01/2015,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Narin Gül,Yorgancıoğlu,71.0,Ankara,14/01/2015,Cinsel saldırı,Akrabası,Unknown,Unknown
+Hatice,Topçu,28.0,İstanbul,14/01/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zübeyde,O.,39.0,İstanbul,16/01/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Pınar,Güreş,29.0,Mersin,16/01/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Müslüme,Ertek,35.0,Mersin,17/01/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Nurten,Çelikbaş,31.0,Bolu,18/01/2015,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Çiğdem,Çelendir,29.0,Eskişehir,20/01/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nuran,Dutlu,21.0,Kocaeli,22/01/2015,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Kezban,Hacıoğlu,21.0,İzmir,26/01/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Senem,Yücel,17.0,Şanlıurfa,29/01/2015,Bilinmiyor,Babası,Unknown,Unknown
+Songül,A.,20.0,İstanbul,29/01/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Özlem,Çingil,37.0,İzmir,30/01/2015,Bilinmiyor,Saldırgan,Unknown,Unknown
+Leyla,Sabuncu,19.0,Adana,30/01/2015,Kaza iddiası,Dini nikahlı kocası,Unknown,Unknown
+Azime,Erdoğmuş,22.0,Kütahya,04/02/2015,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Nazife,Karlılar,52.0,Adana,05/02/2015,Maddi kaynaklı,Kocası,Unknown,Unknown
+Özlem,Durmuş,23.0,Kars,07/02/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Hanife,Durmuş,1.0,Kars,07/02/2015,Bilinmiyor,Babası,Unknown,Unknown
+Öznur,Ocaklı,30.0,İstanbul,07/02/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Hatice,Aksoy,81.0,Karaman,08/02/2015,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Şule,Tirimoğulları,45.0,Muğla,09/02/2015,Dolaylı,Akrabası,Unknown,Unknown
+Mekkiye,Özdemir,59.0,İzmir,10/02/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Duygu,Özdemir,32.0,İzmir,10/02/2015,Bilinmiyor,Babası,Unknown,Unknown
+Nesrin,Özdemir,35.0,İzmir,10/02/2015,Bilinmiyor,Babası,Unknown,Unknown
+Özgecan,Aslan,20.0,Mersin,11/02/2015,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Meryem,Yılmaz,27.0,Diyarbakır,14/02/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Gülşen,Süzen,45.0,İzmir,17/02/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Kübra,Kart,42.0,İstanbul,19/02/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Hüsne,Aslan,23.0,Antalya,20/02/2015,Erkeğin reddedilmesi,Erkek arkadaşı,Unknown,Unknown
+Leyla,Şahin,38.0,Ankara,21/02/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Yeliz,Özcan,5.0,Kahramanmaraş,22/02/2015,Bilinmiyor,Babası,Unknown,Unknown
+Mehtap,Özcan,28.0,Kahramanmaraş,22/02/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Nuriye,S.,36.0,Denizli,23/02/2015,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Sabiha,Teskiricioğlu,32.0,Kırıkkale,24/02/2015,Bilinmiyor,Üvey oğlu,Unknown,Unknown
+Merve,Dağlı,18.0,Manisa,24/02/2015,Maddi kaynaklı,Kocası,Unknown,Unknown
+Türkan,Alkaya,56.0,Kahramanmaraş,25/02/2015,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Deniz,Aktaş,20.0,Antalya,04/03/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Emine,Ünsal,30.0,Adana,04/03/2015,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Rabia,Akpınar,59.0,Erzurum,04/03/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülcan,Oğuz,38.0,İzmir,05/03/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Zehra,Aydın,32.0,İstanbul,07/03/2015,Namus/ töre,Kocası,Unknown,Unknown
+Ceylan,Korkmaz,35.0,Şanlıurfa,07/03/2015,Namus/ töre,Kocası,Unknown,Unknown
+Yasemin,Çakar,32.0,Gaziantep,07/03/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Aynur,Özilban,27.0,İzmir,13/03/2015,Kıskançlık,Akrabası,Unknown,Unknown
+Aslıhan Zeynep,Tahtacı,0.0,İstanbul,17/03/2015,Gündelik hayata dair,Babası,Unknown,Unknown
+Ayşe,Işık,23.0,Adana,17/03/2015,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Semire,Balık,47.0,Adana,17/03/2015,Maddi kaynaklı,Kocası,Unknown,Unknown
+Kıymet,H.,62.0,Diyarbakır,17/03/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gülistan,Çelik,58.0,İzmir,17/03/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Eylem,Mecit,35.0,Antalya,18/03/2015,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Hanım,Çakmak,32.0,Erzurum,18/03/2015,Namus/ töre,Erkek arkadaşı,Unknown,Unknown
+Ayşegül,Bülbül,28.0,Gaziantep,19/03/2015,Cinsel saldırı,Akrabası,Unknown,Unknown
+Leyla,Avcı,29.0,Sivas,20/03/2015,Namus/ töre,Kocası,Unknown,Unknown
+Susen,Terzi,21.0,İstanbul,21/03/2015,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Fatma,Coşkun,30.0,Konya,23/03/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nurgül,Er,43.0,Yalova,23/03/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Özden,K.,32.0,Ankara,26/03/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Bağdat,Böğür,20.0,İstanbul,26/03/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Yıldız,Nazlı,44.0,İzmir,27/03/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Pakize,Açıkgöz,77.0,Kocaeli,30/03/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Fidan,Kaya,34.0,Malatya,31/03/2015,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Fatma,Düz,28.0,Mersin,01/04/2015,Diğer,Kocası,Unknown,Unknown
+Ülker,Demirayak,28.0,Uşak,02/04/2015,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Nuray,Korhan,34.0,Samsun,03/04/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Gülhanım,Özyer,43.0,Kırıkkale,06/04/2015,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Güllü,Hassan,32.0,Gaziantep,06/04/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Nevin,Kılıç,38.0,Uşak,07/04/2015,Erkeğin reddedilmesi,Erkek arkadaşı,Unknown,Unknown
+Mehtap,Dağ,29.0,Osmaniye,07/04/2015,Bilinmiyor,Kocası,Unknown,Unknown
+İlkay,Altmışkara,34.0,İzmir,09/04/2015,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Yurdagül,Altınel,40.0,Ankara,11/04/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Sinem,Şahin,21.0,İstanbul,16/04/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fatma,Ciniviz,57.0,Adana,17/04/2015,Gündelik hayata dair,Damadı,Unknown,Unknown
+Ahin,Özkan,23.0,Mardin,17/04/2015,Cinsel saldırı,Akrabası,Unknown,Unknown
+Yaşare,K.,42.0,İstanbul,17/04/2015,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+İpek,Bakımcı,27.0,Hatay,18/04/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Özlem,Yener,21.0,Manisa,20/04/2015,Erkeğin reddedilmesi,Erkek arkadaşı,Unknown,Unknown
+Şuca,Gennem,39.0,Kahramanmaraş,21/04/2015,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Güneş,Kaval,36.0,Adana,22/04/2015,Dolaylı,Akrabası,Unknown,Unknown
+Esra,Gülyol,24.0,Bursa,23/04/2015,Kaza iddiası,Erkek arkadaşı,Unknown,Unknown
+Ayça,Tekin,27.0,Adana,25/04/2015,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Meral,Duran,27.0,Ankara,28/04/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Perihan,Kara,63.0,Kahramanmaraş,30/04/2015,Bilinmiyor,Saldırgan,Unknown,Unknown
+Ersel,Gül,27.0,Edirne,03/05/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Dursun,Teker,32.0,Konya,06/05/2015,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Seda,Camgöz,31.0,Yalova,07/05/2015,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Hatice,B.,75.0,Balıkesir,09/05/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Değer,Deniz,39.0,İstanbul,09/05/2015,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Güller,Durmuş,47.0,Giresun,09/05/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Sonçiçek,Kocaağa,30.0,Siirt,11/05/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Berrin,Karaca,55.0,İstanbul,12/05/2015,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Ömür,Alarçin,41.0,İstanbul,14/05/2015,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Angelika Hannelore,Kruger,59.0,Antalya,15/05/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fatma,Duhan,44.0,Kastamonu,16/05/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Ümmü,Erdoğan,53.0,Ankara,16/05/2015,Bilinmiyor,Damadı,Unknown,Unknown
+Rukiye,Akbulut,26.0,Ankara,16/05/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Filiz,Kaymaz,40.0,Kırklareli,18/05/2015,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Behiye,Güçlü,43.0,Bursa,21/05/2015,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Ayşe,Pınar,19.0,Nevşehir,22/05/2015,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Hacer,Aladağ,28.0,Diyarbakır,22/05/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Demet,Demirel,32.0,Ankara,23/05/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Kabak,54.0,Iğdır,23/05/2015,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Dürdane,Yüksel,39.0,Çorum,23/05/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Zeynep,Demirel,11.0,Ankara,23/05/2015,Bilinmiyor,Babası,Unknown,Unknown
+Elif,Duran,33.0,Denizli,25/05/2015,Gündelik hayata dair,Kocası,Unknown,Unknown
+Ayfer,Gökmen,39.0,Muğla,27/05/2015,Kadının ayrılma/ boşanma isteği,Eski kocası,Unknown,Unknown
+Neslihan,Gönültaş,19.0,Kocaeli,27/05/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Güler,Yıldırım,63.0,Elazığ,27/05/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Perihan,Geniş,33.0,Manisa,01/06/2015,Bilinmiyor,Akrabası,Unknown,Unknown
+Funda,Altınbezer,23.0,Muğla,01/06/2015,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Menekşe,Yerlikaya,26.0,Muğla,01/06/2015,Gündelik hayata dair,Kocası,Unknown,Unknown
+Perihan,Topçu,65.0,Hatay,02/06/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Ole,Mahmut,18.0,Antalya,02/06/2015,Kıskançlık,Kocası,Unknown,Unknown
+Nafiye,Öztürk,55.0,Bolu,07/06/2015,Gündelik hayata dair,Damadı,Unknown,Unknown
+Serpil,Eroğlu,43.0,Kocaeli,09/06/2015,Bilinmiyor,Oğlu,Unknown,Unknown
+Rebiha,Bükçüoğlu,47.0,Balıkesir,10/06/2015,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Berrak,Güneş,5.0,Malatya,10/06/2015,Bilinmiyor,Babası,Unknown,Unknown
+Ayşe,Güneş,35.0,Malatya,10/06/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Canan,Koçoğlu,19.0,Malatya,13/06/2015,Bilinmiyor,Akrabası,Unknown,Unknown
+Özlem,Aydın,24.0,Çorum,15/06/2015,Namus/ töre,Kocası,Unknown,Unknown
+Merve,Kundakçı,42.0,Antalya,16/06/2015,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Fatma Nur,Kundakçı,6.0,Antalya,16/06/2015,Bilinmiyor,Akrabası,Unknown,Unknown
+Songül,Albayrak,39.0,Ankara,18/06/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Arzu,Köse,25.0,Gaziantep,18/06/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Ayşe,Şahin,75.0,Bursa,18/06/2015,Bilinmiyor,Akrabası,Unknown,Unknown
+Sevda,Uysal,42.0,Bursa,18/06/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Cansu,Kaya,18.0,Muğla,18/06/2015,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Ayşe,Atasayar,35.0,Ankara,20/06/2015,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Saadet,Dündar,41.0,Adana,25/06/2015,Diğer,Dini nikahlı kocası,Unknown,Unknown
+Ayşe,Şahin,43.0,Karaman,27/06/2015,Diğer,Akrabası,Unknown,Unknown
+Şeyma,Şahin,13.0,Karaman,27/06/2015,Diğer,Akrabası,Unknown,Unknown
+Şeyda,Şahin,12.0,Karaman,27/06/2015,Diğer,Akrabası,Unknown,Unknown
+Şerife,Şahin,20.0,Karaman,27/06/2015,Diğer,Eski kocası,Unknown,Unknown
+Sevgi,Pektaş,41.0,Adıyaman,28/06/2015,Bilinmiyor,Eski kocası,Unknown,Unknown
+Aysel,Korkmaz,32.0,Tokat,02/07/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Aysel,Demirci,73.0,Konya,03/07/2015,Diğer,Oğlu,Unknown,Unknown
+Çiğdem,Cin,38.0,Samsun,03/07/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Yasemin,Örencik,36.0,Bilecik,06/07/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Melisa,Kolpar,17.0,Kocaeli,08/07/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Rasime,Koçbay,60.0,İstanbul,10/07/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Sevda,Yazgı,60.0,Aksaray,13/07/2015,Dolaylı,Damadı,Unknown,Unknown
+Filiz,Yazgı,32.0,Aksaray,13/07/2015,Dolaylı,Akrabası,Unknown,Unknown
+Gonca,Özbulduk,31.0,Aksaray,13/07/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Yeşim,Korkmaz,24.0,İzmir,14/07/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Feride,Uslu,15.0,Manisa,15/07/2015,Bilinmiyor,Babası,Unknown,Unknown
+Havva,Altıntaş,26.0,Afyonkarahisar,17/07/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Elif,K.,20.0,İzmir,22/07/2015,Diğer,Kocası,Unknown,Unknown
+Nesibe,Temizel,67.0,Mersin,24/07/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Şükran,Aylar,17.0,İzmir,28/07/2015,Gündelik hayata dair,Babası,Unknown,Unknown
+Güler,K.,42.0,Ankara,30/07/2015,Dolaylı,Damadı,Unknown,Unknown
+Gülcan,Damcı,21.0,Giresun,31/07/2015,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Leyla,Damcı,48.0,Giresun,31/07/2015,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Songül,Kayhan,35.0,Kırşehir,05/08/2015,Gündelik hayata dair,Kayınpederi,Unknown,Unknown
+Zeliha,Güvendik,30.0,Diyarbakır,08/08/2015,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Rabia,Aydın,25.0,Balıkesir,08/08/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Leyla,Keklik,32.0,Sivas,09/08/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Güneş,Kanak,35.0,İstanbul,11/08/2015,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Semiha,Karakuş,64.0,Samsun,12/08/2015,Kaza iddiası,Kocası,Unknown,Unknown
+Remziye,Tüdeş,45.0,Adana,12/08/2015,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Elif,Çam,29.0,Eskişehir,13/08/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Burcu Merve,Şengel,18.0,Erzurum,14/08/2015,Erkeğin reddedilmesi,Erkek arkadaşı,Unknown,Unknown
+Şeyma,Şahin,18.0,Ankara,16/08/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ayşe,Güloğlu,65.0,İzmir,16/08/2015,Bilinmiyor,Damadı,Unknown,Unknown
+Suzan,Çağlayan,36.0,Kocaeli,16/08/2015,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Nuray,Paylan,42.0,Muğla,17/08/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Ümmühan,Kara,52.0,Mersin,19/08/2015,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown
+Satı,Karamete,77.0,Ankara,19/08/2015,Bilinmiyor,Oğlu,Unknown,Unknown
+Sedef,Tuncay,23.0,Mersin,26/08/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Nuray,Çakmak,35.0,Giresun,27/08/2015,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Songül,Ateş,43.0,Antalya,27/08/2015,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Nezahat,Çetin,32.0,Aydın,28/08/2015,Cinsel saldırı,Akrabası,Unknown,Unknown
+Gülay,Memiş,38.0,Manisa,29/08/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Leyla,Cengiz,18.0,Ankara,01/09/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülşah,Akdağ,32.0,Diyarbakır,03/09/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülizar,Borak,24.0,Mersin,04/09/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Nuriye,Altıparmak,37.0,Sivas,06/09/2015,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Bahar,Bakırcı,17.0,Samsun,06/09/2015,Kaza iddiası,Dini nikahlı kocası,Unknown,Unknown
+Birgül,Taş,39.0,Konya,07/09/2015,Diğer,Üvey oğlu,Unknown,Unknown
+Safiye,Demir,33.0,Antalya,07/09/2015,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Gülden,Çobanoğlu,31.0,İzmir,08/09/2015,Erkeğin reddedilmesi,Eski kocası,Unknown,Unknown
+Ayşe,Teke,52.0,Düzce,08/09/2015,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Nezahat,Teke,51.0,Düzce,08/09/2015,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Diya,Hudra,32.0,Bursa,11/09/2015,Kıskançlık,Dini nikahlı kocası,Unknown,Unknown
+Leyla,Ad,40.0,İstanbul,14/09/2015,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Ayşe,Yazıcı,37.0,İstanbul,14/09/2015,Erkeğin reddedilmesi,Eski kocası,Unknown,Unknown
+Derya,Erdoğan,25.0,Adana,14/09/2015,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Bedriye,Taşkın,44.0,Çanakkale,14/09/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Aleyna,Erbil,14.0,Adana,16/09/2015,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unknown
+Özlem,Açıkbaş,22.0,Hatay,19/09/2015,Bilinmiyor,Eski kocası,Unknown,Unknown
+Nebahat,Akbaş,47.0,Sakarya,19/09/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Teslime,Güler,53.0,Manisa,19/09/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Odıkhon,Mamadalieva,28.0,İstanbul,19/09/2015,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Betül,Erkenci,24.0,Manisa,23/09/2015,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unknown
+Dilara Minel,Demir,20.0,İstanbul,24/09/2015,Kaza iddiası,Erkek arkadaşı,Unknown,Unknown
+Neziha,Sağlam,45.0,Bursa,25/09/2015,Diğer,Damadı,Unknown,Unknown
+Semira,Halili,23.0,Trabzon,28/09/2015,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Emine,Tektaş,32.0,Antalya,29/09/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Dikmen,18.0,Kocaeli,03/10/2015,Namus/ töre,Babası,Unknown,Unknown
+Hacer,Çetindağ,33.0,Kocaeli,04/10/2015,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Fazilet,Deniz,60.0,Gaziantep,06/10/2015,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Yasemin Gölgesiz,Özdemir,45.0,Aydın,08/10/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Melahat,Memiş,51.0,Giresun,09/10/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Dilay,Gül,21.0,Bolu,15/10/2015,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Karacayaka,51.0,Eskişehir,16/10/2015,Diğer,Kocası,Unknown,Unknown
+Nur,Ayyıldız,22.0,Ardahan,20/10/2015,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Zeynep,Tekinarslan,29.0,Ardahan,20/10/2015,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Firdevs,Gürsoy,51.0,Gaziantep,21/10/2015,Dolaylı,Kocası,Unknown,Unknown
+Hatice,Gürsoy,31.0,Gaziantep,21/10/2015,Cinsel saldırı,Kayınpederi,Unknown,Unknown
+Zeliha,Aksoy,72.0,Kırıkkale,21/10/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Selma,İnam,27.0,Zonguldak,25/10/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Şenay,Öz,57.0,Mersin,26/10/2015,Namus/ töre,Eski kocası,Unknown,Unknown
+Gamze,Ekşi,19.0,Afyonkarahisar,27/10/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Nurcan,Gülten,48.0,İzmir,28/10/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Ayşe Bilgehan,Üney,34.0,İstanbul,29/10/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ebru,Taşdemir,20.0,Gaziantep,30/10/2015,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Rahime,Yaşar,43.0,Edirne,30/10/2015,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Zübeyde,Yüksel,34.0,İstanbul,30/10/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fatma,Ç.,18.0,Gaziantep,01/11/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fatma,Yılmaz,83.0,Balıkesir,02/11/2015,Dolaylı,Damadı,Unknown,Unknown
+Fatma,Şenses,57.0,Balıkesir,02/11/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nil,Turan,30.0,Kütahya,02/11/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Serap,Ünal,46.0,Hatay,03/11/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Figen,Arıkan,31.0,İstanbul,03/11/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Dilber,Akkuş,26.0,Iğdır,04/11/2015,Diğer,Kocası,Unknown,Unknown
+Gülten,Foçadan,45.0,İzmir,07/11/2015,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Nazike,Kara,60.0,Muğla,08/11/2015,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Eda,Şen,10.0,Bursa,09/11/2015,Diğer,Babası,Unknown,Unknown
+Seçil,Şen,37.0,Bursa,09/11/2015,Diğer,Kocası,Unknown,Unknown
+Sonay,Demir,32.0,Bursa,11/11/2015,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Hazal Atmaca,Çakır,25.0,Kocaeli,11/11/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Derya,Ülker,38.0,Manisa,12/11/2015,Bilinmiyor,Eski kocası,Unknown,Unknown
+Nurten,Ayar,43.0,Trabzon,13/11/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Leyla,Yazgan,30.0,Gaziantep,15/11/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Arzu,Çelik,40.0,İstanbul,15/11/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Aynur,Dağdemir,49.0,Samsun,19/11/2015,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Sultan,Kar,40.0,İstanbul,20/11/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Ayşe,Geze,60.0,Muğla,22/11/2015,Bilinmiyor,Oğlu,Unknown,Unknown
+Hilal,Gülçek,20.0,İstanbul,23/11/2015,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Nilay,Özden,33.0,İstanbul,24/11/2015,Diğer,Saldırgan,Unknown,Unknown
+Sanem,İpek,50.0,İstanbul,28/11/2015,Hırsızlık,Saldırgan,Unknown,Unknown
+Huriye,Balasar,40.0,Konya,29/11/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fadime Aytekin,Demirkıran,21.0,Bursa,01/12/2015,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Mükerrem,Altındağ,41.0,Bursa,01/12/2015,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Damla,İbru,23.0,İzmir,03/12/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nevriye,Altun,52.0,Aydın,03/12/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Beyza,Türkoğlu,16.0,Kırıkkale,03/12/2015,Namus/ töre,Babası,Unknown,Unknown
+Halime,Yavuz,20.0,Aydın,06/12/2015,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gülfer,Yavuz,3.0,Aydın,06/12/2015,Bilinmiyor,Babası,Unknown,Unknown
+Fazilet,Akyüz,30.0,Antalya,07/12/2015,Diğer,Erkek arkadaşı,Unknown,Unknown
+Ayşe,B.,50.0,Bingöl,08/12/2015,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Zübeyde,A.,26.0,Kars,12/12/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Semra,Azgın,42.0,Gaziantep,13/12/2015,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Şenay,Akdemir,35.0,Erzincan,13/12/2015,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Elif,Kınacı,41.0,Gaziantep,13/12/2015,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Neslihan,Tarlacı,23.0,Kayseri,14/12/2015,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Şehriban,Tokuştepe,67.0,Ankara,15/12/2015,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Gizem,Şen,24.0,Kırklareli,19/12/2015,Erkeğin reddedilmesi,Eski kocası,Unknown,Unknown
+Nuray,Berber,43.0,Trabzon,22/12/2015,Gündelik hayata dair,Eski kocası,Unknown,Unknown
+Melike,Yılmaz,36.0,Samsun,25/12/2015,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Habba Yeşim,Horoz,20.0,Gaziantep,26/12/2015,Bilinmiyor,Saldırgan,Unknown,Unknown
+Yasemin,Doğan,30.0,Tokat,28/12/2015,Bilinmiyor,Kocası,Unknown,Unknown
+Şükran,Akçakoca,28.0,Osmaniye,01/01/2016,Gündelik hayata dair,Babası,Unknown,Unknown
+Sultan,Sarı,40.0,Aydın,01/01/2016,Diğer,Eski kocası,Unknown,Unknown
+Songül,Demir,23.0,Batman,03/01/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Duygu,Şen,26.0,İzmir,04/01/2016,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Ayşe,Kandemir,35.0,Rize,06/01/2016,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Zeliha,Kara,26.0,Bursa,07/01/2016,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Hediye,Yolcuoğlu,27.0,Zonguldak,07/01/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Rabia,Kızılkaya,19.0,Adana,08/01/2016,Kaza iddiası,Babası,Unknown,Unknown
+Nesibe,S.,49.0,Çorum,09/01/2016,Bilinmiyor,Oğlu,Unknown,Unknown
+Nafiye,Kirişçiler,31.0,İzmir,14/01/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Yeliz,Tokçak,26.0,Aydın,15/01/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Leyla,Yaman,37.0,Düzce,15/01/2016,Diğer,Oğlu,Unknown,Unknown
+Hülya,Okatan,30.0,Kocaeli,15/01/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Leyla,Kuruçay,60.0,Gaziantep,18/01/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Dervişe,Kara,84.0,Konya,19/01/2016,Hırsızlık,Saldırgan,Unknown,Unknown
+Güler,Subaşı,46.0,Artvin,19/01/2016,Maddi kaynaklı,Kocası,Unknown,Unknown
+Fahriye,Halil,63.0,Batman,20/01/2016,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Türkan,Akal,53.0,Isparta,20/01/2016,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Nurhan,Eriş,67.0,Samsun,20/01/2016,Bilinmiyor,Oğlu,Unknown,Unknown
+Serap,Çınar,33.0,Antalya,20/01/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hasret,Kımna,15.0,Balıkesir,20/01/2016,Namus/ töre,Erkek arkadaşı,Unknown,Unknown
+Hacer,Kara,16.0,Elazığ,24/01/2016,Diğer,Akrabası,Unknown,Unknown
+Aliye,Canal,18.0,Ankara,27/01/2016,Bilinmiyor,Babası,Unknown,Unknown
+Pembe,Canal,45.0,Ankara,27/01/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Hümeyra,Korkmaz,20.0,Kocaeli,28/01/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Edibe,Demirbilek,22.0,Yozgat,28/01/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Nurcan,Arslan,40.0,İstanbul,30/01/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Bahar,Turhan,34.0,İstanbul,30/01/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+İsmet,Çiftçioğlu,22.0,Kastamonu,01/02/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Tülin,Türe,50.0,Bursa,03/02/2016,Kıskançlık,Kocası,Unknown,Unknown
+Yıldız,Tongul,31.0,Adana,03/02/2016,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Şerife,Butgül,48.0,Antalya,04/02/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Tuba,Taş,21.0,Gaziantep,05/02/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Türkan,Demir,22.0,Gaziantep,05/02/2016,Dolaylı,Akrabası,Unknown,Unknown
+Şenel,Çakmak,36.0,Gaziantep,05/02/2016,Dolaylı,Akrabası,Unknown,Unknown
+A.k.,,35.0,İstanbul,05/02/2016,Diğer,Kocası,Unknown,Unknown
+Nesrin,Aksoy,20.0,Ankara,05/02/2016,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Nurhayat,Aksoy,40.0,Ankara,05/02/2016,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Gül,Taş,13.0,Gaziantep,05/02/2016,Dolaylı,Akrabası,Unknown,Unknown
+Gülay,Taş,48.0,Gaziantep,05/02/2016,Dolaylı,Akrabası,Unknown,Unknown
+Selma,Kiraz,33.0,Şanlıurfa,09/02/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Elif Zelal,Yeni,16.0,Aksaray,11/02/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Kübra,Acar,52.0,Denizli,12/02/2016,Bilinmiyor,Saldırgan,Unknown,Unknown
+Hamiyet,Uğur,25.0,İstanbul,14/02/2016,Kaza iddiası,Kocası,Unknown,Unknown
+Türkan,Sarıkaya,25.0,Adana,15/02/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+M.b.,,31.0,Diyarbakır,15/02/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Burcu Akkuş,Kaya,29.0,Amasya,16/02/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Zeynep,Çelebi,24.0,İstanbul,22/02/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülfer,Taflan,23.0,Bartın,23/02/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Necla,Sağlam,23.0,Zonguldak,24/02/2016,Bilinmiyor,Saldırgan,Unknown,Unknown
+Hülya,Aydın,47.0,Tokat,25/02/2016,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Zeliha,Köse,45.0,İzmir,26/02/2016,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Emine,Baştan,66.0,Kocaeli,01/03/2016,Dolaylı,Damadı,Unknown,Unknown
+Fatma,Karakoyun,47.0,Kocaeli,01/03/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Beysun Özkamışlı,Düz,52.0,Kocaeli,02/03/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Hilal,Özcan,20.0,Adana,05/03/2016,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Şeker,Buse,31.0,İstanbul,06/03/2016,Bilinmiyor,Saldırgan,Unknown,Unknown
+Hilmiye,Demirtürk,57.0,Zonguldak,06/03/2016,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Safiye,Geyik,39.0,Zonguldak,06/03/2016,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Yasemin,Altun,28.0,İstanbul,06/03/2016,Erkeğin reddedilmesi,Kocası,Unknown,Unknown
+Demet,Karakaş,27.0,İstanbul,07/03/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Müzeyyen,Neşeli,55.0,İzmir,07/03/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nermin,Akçay,47.0,İzmir,08/03/2016,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Şükran,Durmaz,18.0,Hakkâri,08/03/2016,Dolaylı,Akrabası,Unknown,Unknown
+Arjin,Kızıltaş,5.0,Hakkâri,08/03/2016,Dolaylı,Babası,Unknown,Unknown
+Fatma,Karaciğa,31.0,Şanlıurfa,08/03/2016,Bilinmiyor,Üvey oğlu,Unknown,Unknown
+Hediye,Durmaz,16.0,Hakkâri,08/03/2016,Dolaylı,Akrabası,Unknown,Unknown
+Ayşe,Şöhmelioğlu,31.0,Gaziantep,09/03/2016,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Sebahat,Özdemir,21.0,Uşak,12/03/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Gönül,Çakı,51.0,Trabzon,15/03/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Tansu Tenay,Çakı,18.0,Trabzon,15/03/2016,Bilinmiyor,Babası,Unknown,Unknown
+Sueda,Üçoğlu,17.0,İzmir,17/03/2016,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+F.a.,,35.0,Tekirdağ,20/03/2016,Bilinmiyor,Saldırgan,Unknown,Unknown
+Latife,Çetinkaya,76.0,İstanbul,23/03/2016,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Aynur,Gökhan,52.0,Aydın,23/03/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Neslihan,Kızılkaya,31.0,Erzurum,28/03/2016,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Ayşegül,Şimşek,45.0,Manisa,29/03/2016,Kaza iddiası,Kocası,Unknown,Unknown
+Elena,Carnelia,41.0,İstanbul,29/03/2016,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Sibel,Çadırcı,37.0,Şanlıurfa,30/03/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Elveda,Battal,33.0,Konya,31/03/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Emine,Aydın,52.0,İstanbul,02/04/2016,Diğer,Erkek kardeşi,Unknown,Unknown
+Gönül,Gürbüz,43.0,Kayseri,04/04/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Serap,Demir,33.0,Mersin,09/04/2016,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+E.n.a.,,6.0,İstanbul,10/04/2016,Cinsel saldırı,Akrabası,Unknown,Unknown
+Filiz,Coşkun,36.0,Gaziantep,11/04/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Hülya Rüya,Polat,33.0,İzmir,11/04/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Rita Darı,Winkler,39.0,Kocaeli,13/04/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Gülcan,Demir,30.0,Elazığ,13/04/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hatice,Öztürk,75.0,Kocaeli,14/04/2016,Bilinmiyor,Oğlu,Unknown,Unknown
+S.m.a.,,25.0,Gaziantep,14/04/2016,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Güllü,Çelik,66.0,Bursa,17/04/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Uysal,55.0,İzmir,18/04/2016,Bilinmiyor,Akrabası,Unknown,Unknown
+Sultan,Zora,22.0,Denizli,19/04/2016,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Fatma,Kızılçelik,27.0,Antalya,25/04/2016,Maddi kaynaklı,Kocası,Unknown,Unknown
+İlknur,Keskinsoy,27.0,Ankara,26/04/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Özgecan,Arslan,25.0,Adana,27/04/2016,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Simge,Alay,23.0,İzmir,28/04/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Şerife,Yıldız,49.0,Karabük,29/04/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nuborakhon,Usmonova,36.0,İstanbul,29/04/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fazile,Özmen,19.0,Iğdır,01/05/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Neşe,Adıgüzel,43.0,İstanbul,04/05/2016,Namus/ töre,Oğlu,Unknown,Unknown
+Asmar,Guliyeva,33.0,İstanbul,06/05/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Güner,Günal,33.0,Iğdır,08/05/2016,Gündelik hayata dair,Kocası,Unknown,Unknown
+Necmiye Ceren,Baran,20.0,Ankara,11/05/2016,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Rukiye,Sezer,67.0,İzmir,11/05/2016,Bilinmiyor,Akrabası,Unknown,Unknown
+Dilek İnanç,Adıgüzel,30.0,Edirne,11/05/2016,Maddi kaynaklı,Eski kocası,Unknown,Unknown
+Elmas,Başdüzen,41.0,Muğla,14/05/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Zeliha,Uygur,35.0,Trabzon,21/05/2016,Kıskançlık,Dini nikahlı kocası,Unknown,Unknown
+Zübeyde,Ünlü,41.0,Adana,27/05/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Ayşegül,Aslan,29.0,Muğla,28/05/2016,Namus/ töre,Eski kocası,Unknown,Unknown
+Fatma,Kayıkçı,40.0,İstanbul,28/05/2016,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Esra,Gövem,24.0,Balıkesir,29/05/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Gizem,Bulut,20.0,Eskişehir,30/05/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Sibelcan,Çobandede,22.0,Van,31/05/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ceren,Demirkan,26.0,Ankara,31/05/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Meryem Özcan,Şanlı,54.0,Antalya,02/06/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Türken,26.0,Sakarya,07/06/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zeynep,Bayram,3.0,Mersin,08/06/2016,Bilinmiyor,Babası,Unknown,Unknown
+Sultan,Bayram,30.0,Mersin,08/06/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Damla,Kozak,30.0,Muğla,12/06/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Afife,Barsal,61.0,İstanbul,13/06/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Ayla,Coşkunlar,68.0,İzmir,13/06/2016,Hırsızlık,Saldırgan,Unknown,Unknown
+Yıldız,Eryılmaz,23.0,Iğdır,14/06/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Abide,Demirli,60.0,İzmir,15/06/2016,Maddi kaynaklı,Eski kocası,Unknown,Unknown
+Esra,Adıgüzel,21.0,İstanbul,15/06/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Serpil,Sağır,35.0,Elazığ,15/06/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Zeynep,Nalbant,29.0,İstanbul,16/06/2016,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Cansel,Bağlı,17.0,Manisa,17/06/2016,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Özlem,Gülyaprak,32.0,Gaziantep,19/06/2016,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Seda,Erol,31.0,Antalya,20/06/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Fettaha,Alahmad,34.0,Ankara,22/06/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Selma,Güngör,33.0,Gaziantep,23/06/2016,Diğer,Akrabası,Unknown,Unknown
+Nezahat,Durmaz,30.0,Muğla,23/06/2016,Gündelik hayata dair,Kocası,Unknown,Unknown
+Bahar,Akbaş,27.0,Kocaeli,23/06/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gizem,Ekici,12.0,Yalova,25/06/2016,Cinsel saldırı,Akrabası,Unknown,Unknown
+Asiye,Özbay,57.0,Kocaeli,27/06/2016,Diğer,Kocası,Unknown,Unknown
+Özlem,Sarıkurtbay,42.0,Antalya,02/07/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Banu,Demirok,24.0,Konya,04/07/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Yıldız,Çakır,49.0,Kocaeli,05/07/2016,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Baloğlu,45.0,Giresun,07/07/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Fatma,Şengül,47.0,Mersin,07/07/2016,Gündelik hayata dair,Kocası,Unknown,Unknown
+Menel,İsmail,30.0,Adana,09/07/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Nurcan,Efe,39.0,Bursa,10/07/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Şükran,Gülçelik,45.0,Antalya,11/07/2016,Diğer,Damadı,Unknown,Unknown
+Zeynep Kader,Gülçelik,5.0,Antalya,11/07/2016,Dolaylı,Akrabası,Unknown,Unknown
+Arzu,Navruz,31.0,Kayseri,11/07/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Medine,Özata,50.0,Kırıkkale,12/07/2016,Maddi kaynaklı,Kocası,Unknown,Unknown
+Sibel,Çelik,25.0,İzmir,12/07/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Güleser,Şimşek,32.0,Ankara,12/07/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Anakız,Dorum,41.0,Karaman,13/07/2016,Diğer,Kocası,Unknown,Unknown
+Güler,Dursun,54.0,Bayburt,14/07/2016,Tartışma,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Kente,88.0,Şanlıurfa,17/07/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Aysun,Ural,45.0,Burdur,23/07/2016,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Berivan,Bayram,35.0,Van,23/07/2016,Gündelik hayata dair,Kocası,Unknown,Unknown
+Amine,Demirtaş,17.0,Batman,03/08/2016,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Hanife,Şeker,45.0,Düzce,03/08/2016,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Esma,Şenek,73.0,Düzce,03/08/2016,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Ecem,Kaymaz,6.0,Konya,04/08/2016,Bilinmiyor,Babası,Unknown,Unknown
+Neslihan,Kaymaz,42.0,Konya,04/08/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Kader,Kaya,17.0,Eskişehir,05/08/2016,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Gizem,Günay,26.0,Muğla,07/08/2016,Kıskançlık,Kocası,Unknown,Unknown
+Meltem,Ece,25.0,Manisa,11/08/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hande,Kader,23.0,İstanbul,12/08/2016,Diğer,Saldırgan,Unknown,Unknown
+Şeyda,Bak,30.0,Konya,13/08/2016,Bilinmiyor,Babası,Unknown,Unknown
+Neşadiye,Gökmen,46.0,Manisa,15/08/2016,Bilinmiyor,Kocası,Unknown,Unknown
+K.Ç.,,26.0,Bitlis,16/08/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Gülizar,Turan,22.0,Antalya,16/08/2016,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Gülhanım,Ekber,33.0,Trabzon,17/08/2016,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Türkan,Köse,64.0,Gaziantep,17/08/2016,Bilinmiyor,Damadı,Unknown,Unknown
+Naime,Öztemurcu,66.0,Çorum,18/08/2016,Bilinmiyor,Damadı,Unknown,Unknown
+Muazzez,Türkyılmaz,55.0,Antalya,20/08/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Nazife,Ersoy,39.0,Karaman,25/08/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Semiha,Keyik,26.0,Denizli,28/08/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Gizem,Şolpal,20.0,Antalya,28/08/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Ümmügülsüm,Dursun,39.0,Kayseri,30/08/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Çiğdem,Pala,24.0,Diyarbakır,30/08/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Fatmagül,Karakaş,60.0,Edirne,02/09/2016,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Suphiye,Avşar,34.0,Mersin,04/09/2016,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Esen,Yaman,29.0,İzmir,09/09/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Sema,Acar,30.0,Şanlıurfa,12/09/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Alp,39.0,Antalya,14/09/2016,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Ebru,K.,27.0,Ankara,17/09/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Alev,K.,18.0,Bursa,18/09/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Türkan,Mavi,39.0,Gaziantep,19/09/2016,Namus/ töre,Eski kocası,Unknown,Unknown
+Semra,Ezel,22.0,Mersin,19/09/2016,Bilinmiyor,Akrabası,Unknown,Unknown
+Yeliz,Y.,29.0,Ankara,20/09/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ümmihan,K.,62.0,Çorum,21/09/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Esma,Kamalı,37.0,Kütahya,21/09/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Zekiye,Bakırcı,22.0,Malatya,21/09/2016,Namus/ töre,Kocası,Unknown,Unknown
+Asma,Bobdione,35.0,İstanbul,26/09/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Kadriye,Polat,17.0,Antalya,27/09/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Özlem,Yıldırmaz,18.0,İzmir,28/09/2016,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Hamiyet,Aslan,70.0,Bolu,29/09/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Metinöz,33.0,Ankara,30/09/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Seycan,Birişik,41.0,Malatya,01/10/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Elvan,Dedeler,30.0,Eskişehir,04/10/2016,Diğer,Kocası,Unknown,Unknown
+Havva,Eker,27.0,Şanlıurfa,05/10/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Roshan,Arab,20.0,Trabzon,06/10/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Müberra,Balkuş,38.0,İstanbul,06/10/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hüsne,Kocamanoğlu,82.0,Osmaniye,07/10/2016,Diğer,Oğlu,Unknown,Unknown
+Hasret,Akdoğan,44.0,Muğla,08/10/2016,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Figen,Titiz,36.0,Mersin,08/10/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Saniye,Özdemir,45.0,Aydın,09/10/2016,Dolaylı,Damadı,Unknown,Unknown
+Senem,Zeybek,22.0,Aydın,09/10/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Çiğdem,Koç,35.0,İstanbul,11/10/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Emine,Kuru,44.0,Balıkesir,11/10/2016,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Zeynep,Aksoylar,17.0,Şanlıurfa,11/10/2016,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Arife,Çolak,20.0,Tokat,14/10/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Irmak,Kupal,4.0,Manisa,14/10/2016,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Samaya,K.,66.0,Balıkesir,17/10/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+M.a.,,29.0,Van,17/10/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Mehtap,Özkanlı,30.0,İzmir,23/10/2016,Namus/ töre,Eski kocası,Unknown,Unknown
+Fulya,Özdemir,29.0,Antalya,25/10/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Derya,Demirkan,22.0,İstanbul,26/10/2016,Diğer,Eski kocası,Unknown,Unknown
+Raciye,Gülbüz,50.0,Ordu,27/10/2016,Bilinmiyor,Damadı,Unknown,Unknown
+Güler Mete,Oğuz,26.0,Erzincan,28/10/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Hatice,Sökmen,29.0,Gaziantep,02/11/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Satı,Kan,63.0,Afyonkarahisar,03/11/2016,Hırsızlık,Saldırgan,Unknown,Unknown
+Merve,Coşkun,20.0,Gaziantep,03/11/2016,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Amina,Almouna,24.0,Kayseri,06/11/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+İmhan,Kılıç,45.0,Adana,07/11/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nargül,Ölmez,43.0,Ordu,10/11/2016,Bilinmiyor,Üvey oğlu,Unknown,Unknown
+Kübra,Karğın,31.0,İstanbul,10/11/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Nursen,Şengül,38.0,Antalya,12/11/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Havva,Er,36.0,Konya,13/11/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Fatma Elif,Uysal,37.0,İzmir,17/11/2016,Bilinmiyor,Eski kocası,Unknown,Unknown
+Gülşan,Yurdabak,71.0,Konya,17/11/2016,Dolaylı,Akrabası,Unknown,Unknown
+Filiz,Yurdabak,32.0,Konya,17/11/2016,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+İlknur,Y.,24.0,Elazığ,18/11/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Müjgan,Abacı,22.0,İstanbul,19/11/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Sibel,Keklik,37.0,Adana,20/11/2016,Maddi kaynaklı,Kocası,Unknown,Unknown
+Selime,Ateş,49.0,Eskişehir,24/11/2016,Kıskançlık,Kocası,Unknown,Unknown
+Hafize Müjde,Özer,48.0,Muğla,25/11/2016,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Fatma,Karabulut,34.0,Balıkesir,27/11/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Vildan,Kandemir,28.0,Kütahya,03/12/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Tuğçe,Uludağ,25.0,Bursa,03/12/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Şehriban,Elmas,21.0,Adana,07/12/2016,Gündelik hayata dair,Kocası,Unknown,Unknown
+Songül,Erçil,27.0,Adana,07/12/2016,Bilinmiyor,Saldırgan,Unknown,Unknown
+Nisa Ece,İnçke,25.0,İstanbul,07/12/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nisa Özlem,İnçke,22.0,İstanbul,09/12/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Berfin,Yıldız,18.0,Bolu,10/12/2016,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Gamze,Tuncel,23.0,Antalya,17/12/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Fatma Kale,(Köse),68.0,Yalova,17/12/2016,Dolaylı,Damadı,Unknown,Unknown
+Gülnaziye,Köseoğlu,45.0,Yalova,17/12/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Kader,Korkmaz,22.0,İzmir,18/12/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Sevinç,Aktaş,35.0,Mersin,22/12/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Meltem,Karaaslan,38.0,Kayseri,23/12/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Sinem,Kır,25.0,Kırklareli,27/12/2016,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Şehriban,Dinç,24.0,Van,27/12/2016,Bilinmiyor,Kocası,Unknown,Unknown
+Ülfet,Şenkaya,86.0,Eskişehir,28/12/2016,Hırsızlık,Saldırgan,Unknown,Unknown
+Sevgi,T.,46.0,İzmir,29/12/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Neriman,Yıldız,47.0,Balıkesir,03/01/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Zehra,Ragıpoğlu,75.0,Trabzon,05/01/2017,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Elmas,Ragıpoğlu,50.0,Trabzon,05/01/2017,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Asuman,Ragıpoğlu,48.0,Trabzon,05/01/2017,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+İlknur,Hare,22.0,İstanbul,05/01/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Ronava,Kalorx,23.0,Konya,05/01/2017,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Aygün,Yönyül,38.0,Balıkesir,12/01/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Bediha,Uysal,35.0,Antalya,13/01/2017,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Aysun,Bozcan,32.0,Kocaeli,16/01/2017,Dolaylı,Akrabası,Unknown,Unknown
+Nurhan,Yaktı,51.0,Kocaeli,16/01/2017,Dolaylı,Damadı,Unknown,Unknown
+Fadime,Yılmaz,29.0,Sivas,16/01/2017,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Taş,42.0,Adana,16/01/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Miray,Şirin,36.0,İzmir,17/01/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gülizar,D.,43.0,İstanbul,17/01/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Behiye,Aslan,20.0,İzmir,18/01/2017,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Aysel,Aslan,47.0,İzmir,18/01/2017,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Fadime,Tiryaki,23.0,İzmir,18/01/2017,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Neriman,Taş,42.0,Giresun,20/01/2017,Dolaylı,Damadı,Unknown,Unknown
+Ayşe,Kuru,18.0,Giresun,20/01/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Sultan,Eren,22.0,İstanbul,21/01/2017,Bilinmiyor,Kocası,Unknown,Unknown
+İntizar,Mustafa,27.0,Şanlıurfa,21/01/2017,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Şeyma,Soyuipek,23.0,İzmir,25/01/2017,Bilinmiyor,Akrabası,Unknown,Unknown
+Şükran,Turan,46.0,Yozgat,27/01/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Kader,Özdemir,20.0,Van,28/01/2017,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Emine,Çatal,35.0,Samsun,28/01/2017,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Hanım,Hamidiye,19.0,Şanlıurfa,28/01/2017,Namus/ töre,Dini nikahlı kocası,Unknown,Unknown
+Fatma,Temuçin,30.0,Şanlıurfa,30/01/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Sinem Metin,Şahin,26.0,İstanbul,01/02/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Açıkgöz,35.0,Bursa,03/02/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Raziye,Ö.,62.0,Yozgat,05/02/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Büşra,Uzun,24.0,Mersin,08/02/2017,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Zennure,Erdoğan,53.0,İzmir,08/02/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Fatoş,Mutlugüneş,25.0,İstanbul,09/02/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Cansu,Çartı,17.0,İstanbul,10/02/2017,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Sakine,Aykan,37.0,İzmir,11/02/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Leyla,Gün,13.0,Antalya,14/02/2017,Bilinmiyor,Babası,Unknown,Unknown
+Anna,Gün,37.0,Antalya,14/02/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Hatice,U.,83.0,Bolu,15/02/2017,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Seher,Yaşar,26.0,Aksaray,16/02/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Fatma El,Muhammed,25.0,Kayseri,18/02/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Cemile,Şentürk,29.0,Antalya,19/02/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ayşe,Kupal,10.0,Manisa,21/02/2017,Dolaylı,Babası,Unknown,Unknown
+Suriye,Kupal,27.0,Manisa,21/02/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nilüfer,Şenkaya,64.0,Eskişehir,22/02/2017,Hırsızlık,Saldırgan,Unknown,Unknown
+F.ç.,,25.0,Ağrı,25/02/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Kadriye,Güçlü,29.0,Diyarbakır,27/02/2017,Dolaylı,Akrabası,Unknown,Unknown
+Elif,Isparta,50.0,Balıkesir,28/02/2017,Bilinmiyor,Saldırgan,Unknown,Unknown
+Ceylan,Timuroğlu,24.0,İstanbul,01/03/2017,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Nazife,B.,62.0,Kastamonu,02/03/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Makbule,Öntaş,79.0,İzmir,06/03/2017,Bilinmiyor,Akrabası,Unknown,Unknown
+Aynur,Özallı,42.0,Antalya,07/03/2017,Gündelik hayata dair,Eski kocası,Unknown,Unknown
+Zekiye,Toğluk,59.0,Bursa,09/03/2017,Bilinmiyor,Oğlu,Unknown,Unknown
+Gizem,Olgun,25.0,Muğla,09/03/2017,Kıskançlık,Eski kocası,Unknown,Unknown
+Deniz Güneş,Adıyaman,20.0,Bursa,10/03/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Mina,Yürek,3.0,Gaziantep,11/03/2017,Kıskançlık,Üvey babası,Unknown,Unknown
+Elif,Yürek,23.0,Gaziantep,11/03/2017,Kıskançlık,Kocası,Unknown,Unknown
+Sevim,B.,68.0,Muğla,11/03/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Derya,Gündüz,48.0,Denizli,14/03/2017,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Hayriye,Özbek,38.0,Balıkesir,16/03/2017,Gündelik hayata dair,Kocası,Unknown,Unknown
+Mavizer,Sandık,45.0,İstanbul,16/03/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Yeliz,Yaprak,39.0,Tokat,17/03/2017,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Emine,Keleş,38.0,Gaziantep,18/03/2017,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Sevim,Çedik,32.0,Bursa,19/03/2017,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Yasemin,Pak,34.0,Kahramanmaraş,19/03/2017,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Musttrarly,K.,43.0,İstanbul,20/03/2017,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Emine,Genç,60.0,Gaziantep,21/03/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Hamide,Cüneyd,64.0,Kayseri,21/03/2017,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown
+Funda,Gülmez,28.0,İzmir,21/03/2017,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Ebru,Gürpınar,29.0,Afyonkarahisar,27/03/2017,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+Beren,Yıldız,5.0,Hatay,28/03/2017,Dolaylı,Babası,Unknown,Unknown
+Gamze,Kızılateş,26.0,Manisa,28/03/2017,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Esra,Yalçın,28.0,Hatay,28/03/2017,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Ruşen,Güngör,37.0,Bursa,31/03/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Yaşariye,Gerçik,26.0,Tekirdağ,03/04/2017,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Gönül,Eryeğen,35.0,Afyonkarahisar,08/04/2017,Bilinmiyor,Akrabası,Unknown,Unknown
+Ayşe Melek,Öztürk,55.0,İstanbul,10/04/2017,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Senem,Barık,31.0,Adana,11/04/2017,Namus/ töre,Akrabası,Unknown,Unknown
+Zeliha,Sevgilibaş,21.0,Adana,11/04/2017,Namus/ töre,Akrabası,Unknown,Unknown
+Özlem,Aykutluğ,35.0,Ankara,13/04/2017,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Pınar,Çiçek,22.0,Balıkesir,13/04/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Elif Simgenur,Uysal,20.0,Aydın,14/04/2017,Gündelik hayata dair,Babası,Unknown,Unknown
+Duygu,Kadakal,27.0,İstanbul,16/04/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gevez,Sanlav,51.0,Van,19/04/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Nuran,Soydinç,45.0,Antalya,19/04/2017,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Hatice,Acar,63.0,Bursa,23/04/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Saadet,Sezgin,40.0,Adana,23/04/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Necmiye,Gürses,60.0,Şanlıurfa,25/04/2017,Bilinmiyor,Kocası,Unknown,Unknown
+İlknur,Memik,39.0,İstanbul,27/04/2017,Bilinmiyor,Eski kocası,Unknown,Unknown
+Nevin,Sevinç,55.0,Bursa,28/04/2017,Gündelik hayata dair,Oğlu,Unknown,Unknown
+Nurhayat,Beytekin,18.0,Siirt,30/04/2017,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Halime,D.,30.0,Yozgat,30/04/2017,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Gülsüm,Albayrak,32.0,Adana,30/04/2017,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Teslime,Albayrak,35.0,Adana,30/04/2017,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Gönül,Cengiz,66.0,Adana,03/05/2017,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Senem,Metin,41.0,Adana,03/05/2017,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Nursen,Metin,68.0,Adana,03/05/2017,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Müzeyyen,Karagülle,31.0,İstanbul,03/05/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Figen,Çakar,19.0,İstanbul,05/05/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nilüfer,Acar,16.0,Bursa,05/05/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Üsküdar,Sam,40.0,İzmir,06/05/2017,Bilinmiyor,Eski kocası,Unknown,Unknown
+Türkan,Zonturlu,46.0,Samsun,08/05/2017,Diğer,Damadı,Unknown,Unknown
+Fatma,B.,79.0,Kilis,08/05/2017,Bilinmiyor,Akrabası,Unknown,Unknown
+Safiye,Karakoç,28.0,İzmir,10/05/2017,Namus/ töre,Akrabası,Unknown,Unknown
+Yüksel,Yavuz,24.0,Kayseri,10/05/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+İpek,Kovan,18.0,Muğla,12/05/2017,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Işık,İkizoğlu,32.0,İzmir,16/05/2017,Bilinmiyor,Eski kocası,Unknown,Unknown
+Pınar,Ç.,35.0,Ankara,16/05/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Yasemin,Yıldız,41.0,Konya,17/05/2017,Diğer,Eski kocası,Unknown,Unknown
+Fatma,Yıldız,59.0,Konya,17/05/2017,Dolaylı,Akrabası,Unknown,Unknown
+Nurcan,Demiröz,44.0,Antalya,18/05/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Ayşe,Çelebi,55.0,Aydın,21/05/2017,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Hatice,Eren,23.0,Bursa,21/05/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,K.,37.0,Bursa,23/05/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Eroğlu,54.0,Hatay,24/05/2017,Bilinmiyor,Oğlu,Unknown,Unknown
+Şemsihan,Kavut,30.0,Diyarbakır,24/05/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Elena,Mal,2.0,Edirne,26/05/2017,Dolaylı,Akrabası,Unknown,Unknown
+Sinem,Çelik,18.0,İstanbul,27/05/2017,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Fatma,Öztürkmen,28.0,Gaziantep,28/05/2017,Maddi kaynaklı,Kocası,Unknown,Unknown
+Kübra,Karasu,21.0,Hatay,28/05/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Mervenur,Öztürkmen,1.0,Gaziantep,28/05/2017,Maddi kaynaklı,Babası,Unknown,Unknown
+İlknur,Öztürkmen,6.0,Gaziantep,28/05/2017,Maddi kaynaklı,Babası,Unknown,Unknown
+Sena,Ergu,5.0,İzmir,30/05/2017,Bilinmiyor,Babası,Unknown,Unknown
+Serap,Ergu,34.0,İzmir,30/05/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Birgül,Çeçen,35.0,İstanbul,02/06/2017,Gündelik hayata dair,Kocası,Unknown,Unknown
+Filiz,Akbaş,45.0,İzmir,02/06/2017,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Eylül,Umutlu,6.0,Yalova,02/06/2017,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Selma Maden,Avcu,50.0,Denizli,03/06/2017,Dolaylı,Akrabası,Unknown,Unknown
+Şengül,Sezgince,55.0,Denizli,03/06/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Bilem,İçoğlu,31.0,Antalya,03/06/2017,Dolaylı,Akrabası,Unknown,Unknown
+Dilem İçoğlu,Öz,30.0,Antalya,03/06/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hatice,Taşkın,16.0,Afyonkarahisar,04/06/2017,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Menekşe,Sevgen,36.0,Konya,13/06/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Dilek,Bozal,26.0,Bursa,13/06/2017,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unknown
+Dilek,Mamalı,51.0,İzmir,15/06/2017,Kıskançlık,Dini nikahlı kocası,Unknown,Unknown
+Melike,Kartal,29.0,Bilecik,17/06/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Aynur,Karademir,26.0,Adana,18/06/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Rana,Günlü,17.0,Kocaeli,20/06/2017,Gündelik hayata dair,Babası,Unknown,Unknown
+Nazife,Y.,24.0,Ankara,26/06/2017,Bilinmiyor,Eski kocası,Unknown,Unknown
+Güner,Şahlan,46.0,Bursa,29/06/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Karanfil,Dirlik,88.0,Elazığ,30/06/2017,Bilinmiyor,Oğlu,Unknown,Unknown
+Songül,Yanil,33.0,Hatay,01/07/2017,Gündelik hayata dair,Kocası,Unknown,Unknown
+Güzide,Yıldırım,20.0,Gaziantep,02/07/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hatice,Özkara,33.0,Manisa,05/07/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Teslime,Türkmen,65.0,Mersin,06/07/2017,Bilinmiyor,Akrabası,Unknown,Unknown
+Mefta Emani Al,Rahmun,20.0,Sakarya,06/07/2017,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Azize,Sabuncu,63.0,Adana,09/07/2017,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Fadime,Tavan,34.0,Adana,09/07/2017,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Canan,Güler,24.0,Çorum,09/07/2017,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Saniye,Demir,34.0,Kütahya,11/07/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Arzu,Zorba,35.0,Manisa,11/07/2017,Kıskançlık,Eski kocası,Unknown,Unknown
+Meral,Polat,33.0,Kayseri,13/07/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Özkale,47.0,Adana,20/07/2017,Maddi kaynaklı,Eski kocası,Unknown,Unknown
+Dudu,Çelik,70.0,Sinop,21/07/2017,Maddi kaynaklı,Kocası,Unknown,Unknown
+Pelda,Karaduman,18.0,Diyarbakır,23/07/2017,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Elif,Çevik,27.0,Konya,27/07/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Ayşe,Meşe,17.0,Tokat,30/07/2017,Erkeğin reddedilmesi,Erkek arkadaşı,Unknown,Unknown
+Nilgün,Ertan,20.0,Şanlıurfa,30/07/2017,Maddi kaynaklı,Babası,Unknown,Unknown
+Hanife,Azarak,40.0,Şanlıurfa,30/07/2017,Maddi kaynaklı,Eski kocası,Unknown,Unknown
+Nadime,Narin,21.0,Ağrı,31/07/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Gülsime,Öziş,51.0,Kocaeli,10/08/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Arzum,Özbey,25.0,Kocaeli,11/08/2017,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Döndü,Açıkgöz,41.0,Manisa,14/08/2017,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Yonca,Duman,26.0,İzmir,16/08/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Zeynep,Yörük,37.0,Antalya,17/08/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Sevim,Görmek,70.0,İstanbul,17/08/2017,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Pınar,Aktaş,24.0,Trabzon,18/08/2017,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Hacer,Göral,45.0,Konya,19/08/2017,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Uvfa,Naasan,19.0,Mersin,29/08/2017,Diğer,Erkek arkadaşı,Unknown,Unknown
+Ayşa,Cuma,42.0,Mersin,29/08/2017,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Güldane,Canbaz,24.0,Balıkesir,31/08/2017,Kaza iddiası,Kocası,Unknown,Unknown
+Sevda,Yetişir,37.0,Konya,31/08/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nihal,Subakan,36.0,Aydın,01/09/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Alime,Demirdağ,30.0,İstanbul,02/09/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hacer,Çetin,36.0,İzmir,02/09/2017,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Nahiye,Atay,33.0,Şanlıurfa,04/09/2017,Bilinmiyor,Üvey oğlu,Unknown,Unknown
+Emine,Günay,46.0,Samsun,04/09/2017,Erkeğin reddedilmesi,Akrabası,Unknown,Unknown
+Sahar,Rahime,5.0,Nevşehir,07/09/2017,Bilinmiyor,Akrabası,Unknown,Unknown
+Nil,Kayar,31.0,İzmir,08/09/2017,Dolaylı,Saldırgan,Unknown,Unknown
+Adile,Deniz,42.0,Gaziantep,09/09/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Sultan,Aykan,36.0,Muş,09/09/2017,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Anna,Safaryan,51.0,Antalya,11/09/2017,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Sanaa Mımı Abdelrahman,Mkboul,35.0,Konya,14/09/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Zerrin Demir,Güvener,22.0,İstanbul,14/09/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Betül,Demir,30.0,İstanbul,14/09/2017,Dolaylı,Akrabası,Unknown,Unknown
+Fatıma,Boumendıl,55.0,Konya,14/09/2017,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Feray,Şahin,23.0,Mersin,19/09/2017,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unknown
+Zarifa,Shokirova,26.0,İstanbul,19/09/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hüsniye,Bilgi,62.0,Bolu,20/09/2017,Maddi kaynaklı,Kocası,Unknown,Unknown
+Seda,Kuzucu,20.0,Burdur,20/09/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+İsmanperi,Atasever,35.0,Bursa,21/09/2017,Bilinmiyor,Kocası,Unknown,Unknown
+İpek,Karakaya,45.0,Tekirdağ,21/09/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Emine,Zorlu,42.0,Kilis,21/09/2017,Dolaylı,Damadı,Unknown,Unknown
+Özay,K.,25.0,Kilis,21/09/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Orouba,Barakat,60.0,İstanbul,22/09/2017,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Halla,Barakat,22.0,İstanbul,22/09/2017,Dolaylı,Akrabası,Unknown,Unknown
+Bahriye,Üngeç,32.0,İzmir,23/09/2017,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Sode,Ç.,70.0,Şanlıurfa,26/09/2017,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Zeynep,Çeliksoy,6.0,Balıkesir,26/09/2017,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Pınar,Eliuz,31.0,Denizli,27/09/2017,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Hanım,Birgül,31.0,Uşak,28/09/2017,Bilinmiyor,Eski kocası,Unknown,Unknown
+Dursuniye,Tunç,26.0,Tokat,30/09/2017,Namus/ töre,Akrabası,Unknown,Unknown
+Arzu,Dikal,42.0,Tokat,04/10/2017,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Naime,Koçakoğlu,36.0,Kastamonu,04/10/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ganime,Gökcen,75.0,Manisa,05/10/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Yumuşak,53.0,Tekirdağ,05/10/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Eylem Gülçin,Kanık,37.0,Aydın,07/10/2017,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Gonca,Yıldız,35.0,Bolu,07/10/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Zeynep,Özçay,56.0,Yozgat,07/10/2017,Bilinmiyor,Damadı,Unknown,Unknown
+Özlem,Gököz,23.0,Yozgat,07/10/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Cennet,Akkuş,55.0,Manisa,08/10/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Kevser,Esmeray,25.0,Kars,08/10/2017,Kaza iddiası,Kocası,Unknown,Unknown
+Ayfer,Gürbulak,47.0,Tekirdağ,09/10/2017,Kıskançlık,Kocası,Unknown,Unknown
+Lina,Hamit,20.0,İstanbul,10/10/2017,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Nazlı,Uyanık,44.0,Zonguldak,10/10/2017,Namus/ töre,Oğlu,Unknown,Unknown
+Selma,Aslan,36.0,İstanbul,11/10/2017,Kadının ayrılma/ boşanma isteği,Eski kocası,Unknown,Unknown
+Zeynep,Maadal,39.0,Düzce,12/10/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Hilal,Baş,22.0,Elazığ,13/10/2017,Bilinmiyor,Babası,Unknown,Unknown
+Öznur,Belli,24.0,İstanbul,14/10/2017,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Helin,Palandöken,17.0,İstanbul,14/10/2017,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Pınar,Saygılı,33.0,Kocaeli,15/10/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Esra,Özen,23.0,Antalya,15/10/2017,Bilinmiyor,Babası,Unknown,Unknown
+Hanife,Özen,47.0,Antalya,15/10/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Arzu,Gültekin,32.0,Gaziantep,17/10/2017,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Elif,Arslan,31.0,Kocaeli,20/10/2017,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Ganime,Başyiğit,31.0,Afyonkarahisar,22/10/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Selva Sağlam,Yılmaz,62.0,İstanbul,28/10/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nazmiye,Yıldız,38.0,Antalya,28/10/2017,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Berivan,Minaz,21.0,Adana,30/10/2017,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Şenay,Akdoğan,35.0,İstanbul,31/10/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Yasemin,Tüğyan,35.0,Denizli,02/11/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Dudu,Akın,64.0,Aksaray,04/11/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Meryem,Rençber,24.0,Sakarya,11/11/2017,Bilinmiyor,Eski kocası,Unknown,Unknown
+Rahime,Ok,25.0,Mersin,12/11/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Selda,Çelik,32.0,İstanbul,14/11/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Gülseven,Diken,49.0,Diyarbakır,16/11/2017,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Tuba,Çelik,35.0,Adana,17/11/2017,Maddi kaynaklı,Üvey oğlu,Unknown,Unknown
+Habibe,Karadavut,28.0,Yozgat,18/11/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ümmügül,Melek,19.0,Sakarya,19/11/2017,Bilinmiyor,Babası,Unknown,Unknown
+Elmas,Karasu,60.0,Konya,24/11/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Belkıs,Varlık,20.0,Şanlıurfa,26/11/2017,Bilinmiyor,Babası,Unknown,Unknown
+Asiye,Aykan,40.0,İstanbul,27/11/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Dilek,İnce,16.0,İstanbul,27/11/2017,Diğer,Erkek arkadaşı,Unknown,Unknown
+Azime,Kocaman,40.0,Düzce,30/11/2017,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Güllü,Yurtoğlu,22.0,Bursa,03/12/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Betül,Kaçar,11.0,Zonguldak,03/12/2017,Bilinmiyor,Babası,Unknown,Unknown
+Gülay,Gökdemir,39.0,Zonguldak,03/12/2017,Bilinmiyor,Eski kocası,Unknown,Unknown
+Aleyna,Can,17.0,İstanbul,03/12/2017,Kaza iddiası,Erkek arkadaşı,Unknown,Unknown
+Sevdet,Keskin,35.0,Batman,05/12/2017,Bilinmiyor,Akrabası,Unknown,Unknown
+Ayşe,Öztürk,19.0,Tekirdağ,05/12/2017,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Sultan,Uluışık,27.0,Antalya,05/12/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayşe,Zengin,41.0,Amasya,06/12/2017,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Mercan,Karaer,35.0,İstanbul,09/12/2017,Bilinmiyor,Oğlu,Unknown,Unknown
+Nafiye,Şahin,40.0,Bursa,10/12/2017,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Suna,Ocakverdi,30.0,Kocaeli,11/12/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Meryem,Küpeli,33.0,Sivas,13/12/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Nazlı Nur,Adıyaman,7.0,Kayseri,13/12/2017,Dolaylı,Babası,Unknown,Unknown
+Selenay,Adıyaman,16.0,Kayseri,13/12/2017,Dolaylı,Babası,Unknown,Unknown
+Safiye,Adıyaman,41.0,Kayseri,13/12/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Azize,K.,43.0,Manisa,17/12/2017,Kaza iddiası,Kocası,Unknown,Unknown
+Neslihan,Apa,36.0,Adana,18/12/2017,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Sibel,Kılıçlı,37.0,Adana,18/12/2017,Erkeğin reddedilmesi,Erkek arkadaşı,Unknown,Unknown
+Funda,Turan,40.0,İzmir,19/12/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Zülal,Tütüncü,21.0,İzmir,19/12/2017,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Nurcan,Yolcu,38.0,Hatay,23/12/2017,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Gamze,İlhan,28.0,Adana,23/12/2017,Maddi kaynaklı,Eski kocası,Unknown,Unknown
+Şükran,Ayrıkısa,38.0,Muğla,24/12/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Nadire,Metin,49.0,Uşak,24/12/2017,Bilinmiyor,Oğlu,Unknown,Unknown
+Rojbin,İ.,22.0,Diyarbakır,25/12/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Zuhal,Doğan,53.0,Ankara,27/12/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Dilek,Diner,38.0,Bolu,30/12/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Ayten,Keklik,17.0,Burdur,31/12/2017,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Buket,Şişek,18.0,İstanbul,31/12/2017,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Ceyda,Aycan,18.0,Karaman,02/01/2018,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Miray Hira,Yardım,2.0,İstanbul,03/01/2018,Bilinmiyor,Babası,Unknown,Unknown
+Elif Mina,Yardım,4.0,İstanbul,03/01/2018,Bilinmiyor,Babası,Unknown,Unknown
+Mediha,Akdağ,50.0,Aksaray,06/01/2018,Namus/ töre,Kocası,Unknown,Unknown
+Zeynep,Fedekar,79.0,Bilecik,07/01/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Beygözlü,60.0,Kahramanmaraş,10/01/2018,Bilinmiyor,Oğlu,Unknown,Unknown
+Halime,Sadat,38.0,Sivas,21/01/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Selva Hıdır,Ali,31.0,Kocaeli,22/01/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Khillo,34.0,Bursa,22/01/2018,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown
+Neslihan,Kaya,34.0,Gaziantep,22/01/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Elham,Atıfı,27.0,İstanbul,24/01/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Hürü,Sarıkaya,38.0,Afyonkarahisar,29/01/2018,Maddi kaynaklı,Dini nikahlı kocası,Unknown,Unknown
+Semye,Beyoğlu,50.0,Gaziantep,30/01/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Serpil,K.,45.0,İzmir,01/02/2018,Bilinmiyor,Akrabası,Unknown,Unknown
+Şefika,Sever,74.0,Iğdır,03/02/2018,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Melek,Ketmen,44.0,Batman,03/02/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Tatiana,Açan,54.0,İstanbul,05/02/2018,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Leyla,Karal,38.0,İstanbul,08/02/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Neziha,Öktem,35.0,Ankara,09/02/2018,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Asiye,Kılıçer,31.0,Konya,09/02/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hatice,Koç,50.0,Düzce,10/02/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nurgül,Karakoç,45.0,Zonguldak,12/02/2018,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Gizem,Eşit,19.0,Kars,13/02/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hafife,Temel,80.0,Van,13/02/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Zühal,Kırlangıç,47.0,Adana,14/02/2018,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Ecem,Balcı,17.0,Kocaeli,15/02/2018,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Nurdan,Şahin,13.0,Denizli,15/02/2018,Dolaylı,Babası,Unknown,Unknown
+Ayşe,Şahin,31.0,Denizli,15/02/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ganime,Varsak,28.0,Kırıkkale,16/02/2018,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Hürü,Temiz,65.0,Osmaniye,18/02/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Fadime,Korkmaz,65.0,İstanbul,19/02/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Melike,Çetinkaya,38.0,Balıkesir,20/02/2018,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Ebru,Çetinkaya,16.0,Balıkesir,20/02/2018,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Gülşen,Çetinkaya,20.0,Balıkesir,20/02/2018,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Cansu,Özbağ,25.0,Ankara,20/02/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hatice,Yolcu,37.0,Kayseri,23/02/2018,Maddi kaynaklı,Kocası,Unknown,Unknown
+Ayşe,Başaran,33.0,Isparta,27/02/2018,Kadının ayrılma/ boşanma isteği,Eski kocası,Unknown,Unknown
+Serpil,Halat,44.0,Muğla,27/02/2018,Bilinmiyor,Kayınpederi,Unknown,Unknown
+Gamze,Kuru,24.0,Çorum,28/02/2018,Bilinmiyor,Eski kocası,Unknown,Unknown
+Katherine,Çetin,34.0,Antalya,28/02/2018,Namus/ töre,Akrabası,Unknown,Unknown
+Kübra,Fırat,21.0,Malatya,03/03/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+S.d.,,40.0,İstanbul,05/03/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Dilara,Kandak,23.0,Antalya,05/03/2018,Bilinmiyor,Eski kocası,Unknown,Unknown
+Muradiye,Bektaş,42.0,İstanbul,06/03/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Lale,Yanık,42.0,Ordu,11/03/2018,Bilinmiyor,Eski kocası,Unknown,Unknown
+Zehra,Yılmaz,38.0,Antalya,12/03/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+İlknur,Çelik,23.0,Ankara,12/03/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Müzeyyen,Laçin,28.0,İzmir,15/03/2018,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Yrskul Zheenbek,Kyzy,26.0,Denizli,21/03/2018,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Filiz,Bolkan,49.0,Edirne,22/03/2018,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Gül Gülizar,Ayalp,28.0,Kahramanmaraş,27/03/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Sevda Betül,Altıntaş,23.0,Gaziantep,08/04/2018,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Güzel,Belli,44.0,Tekirdağ,08/04/2018,Gündelik hayata dair,Kocası,Unknown,Unknown
+Kübra Nur,Yılmaz,24.0,Nevşehir,11/04/2018,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Rezzan,Gündoğan,34.0,Niğde,13/04/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Esen,Dülger,26.0,Tekirdağ,13/04/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Derya,Çolak,27.0,İstanbul,16/04/2018,Bilinmiyor,Eski kocası,Unknown,Unknown
+Türkay,İsayova,33.0,Denizli,18/04/2018,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Serpil,Ertekin,43.0,Kocaeli,18/04/2018,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Fatma,Yapmaz,47.0,Sivas,20/04/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Elif,Tul,83.0,Adana,22/04/2018,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Deniz,Ariç,26.0,Manisa,24/04/2018,Namus/ töre,Kocası,Unknown,Unknown
+Hasibe,Aşuroğlu,44.0,Diyarbakır,26/04/2018,Diğer,Kocası,Unknown,Unknown
+İmran,Kandemir,27.0,İstanbul,27/04/2018,Bilinmiyor,Eski kocası,Unknown,Unknown
+Sevil,Bektaş,43.0,Muğla,27/04/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Zübeyde,Kamay,31.0,İstanbul,28/04/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Vicdan,Özetçi,56.0,İzmir,30/04/2018,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Hanife,Bicil,64.0,Çorum,01/05/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Öznur,Durgun,43.0,Gaziantep,01/05/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Nurhan,Doğan,20.0,İstanbul,04/05/2018,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Çiğdem,Alparslan,34.0,Bursa,04/05/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Derya,Kuru,43.0,Eskişehir,08/05/2018,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Satı,Fındık,38.0,Ankara,08/05/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gonca,Aksakal,35.0,Bursa,09/05/2018,Kaza iddiası,Kocası,Unknown,Unknown
+Ayşe,Karahan,41.0,Denizli,11/05/2018,Maddi kaynaklı,Kocası,Unknown,Unknown
+Hülya,Büyükkaplan,28.0,Bursa,13/05/2018,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Mühibe,E.,48.0,Yozgat,15/05/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Kıymet,Özkan,81.0,Edirne,15/05/2018,Gündelik hayata dair,Kocası,Unknown,Unknown
+Gülhizar,Ersöz,70.0,Manisa,17/05/2018,Bilinmiyor,Oğlu,Unknown,Unknown
+Pınar,Çelik,38.0,Kastamonu,18/05/2018,Erkeğin reddedilmesi,Akrabası,Unknown,Unknown
+Rümeysa,Sakin,18.0,Bursa,19/05/2018,Namus/ töre,Babası,Unknown,Unknown
+Havva,Sakin,38.0,Bursa,19/05/2018,Namus/ töre,Kocası,Unknown,Unknown
+Nezihe,Temel,79.0,Kahramanmaraş,20/05/2018,Hırsızlık,Saldırgan,Unknown,Unknown
+Nezihe,Uçar,64.0,Gaziantep,21/05/2018,Bilinmiyor,Oğlu,Unknown,Unknown
+Aytekin,Muzmun,62.0,Balıkesir,21/05/2018,Bilinmiyor,Oğlu,Unknown,Unknown
+Selver,Kaya,71.0,Kayseri,26/05/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Seher,Çetintaş,34.0,İstanbul,27/05/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Suna,Doğru,42.0,Aydın,28/05/2018,Bilinmiyor,Oğlu,Unknown,Unknown
+Şule,Çet,23.0,Ankara,29/05/2018,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Sezen,Alkan,23.0,Kars,30/05/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nilay,Güngör,55.0,Adana,31/05/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Hanife,Akdişli,78.0,Kahramanmaraş,31/05/2018,Maddi kaynaklı,Akrabası,Unknown,Unknown
+İpek,Yılmazcan,37.0,Bursa,01/06/2018,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Fağırci,26.0,Antalya,03/06/2018,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Esra,Köşker,32.0,Nevşehir,05/06/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fadime,Yün,52.0,İzmir,05/06/2018,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Zerrin Neşe,Üçücü,26.0,Kırklareli,07/06/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Müge,Çoban,22.0,Denizli,09/06/2018,Diğer,Erkek arkadaşı,Unknown,Unknown
+Meryem,Aydoğdu,21.0,İstanbul,12/06/2018,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Nur,Ş.,28.0,Muğla,12/06/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Selim,20.0,Adana,14/06/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Aysel,Aruk,48.0,Diyarbakır,19/06/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Dima,Ashalem,18.0,Bursa,20/06/2018,Erkeğin reddedilmesi,Akrabası,Unknown,Unknown
+Ecrin,Elgün,2.0,İstanbul,20/06/2018,Diğer,Babası,Unknown,Unknown
+Nurşen,Elgün,19.0,İstanbul,20/06/2018,Diğer,Kocası,Unknown,Unknown
+Gülsüm,Köse,42.0,Gaziantep,21/06/2018,Dolaylı,Damadı,Unknown,Unknown
+Gülşen,Yakar,22.0,Gaziantep,21/06/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Döne,Aksu,28.0,Manisa,22/06/2018,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Eylül,Yağlıkara,8.0,Ankara,22/06/2018,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Fatma,Gülistan,28.0,Konya,23/06/2018,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
+Elif Kaya,Yavuz,40.0,Kocaeli,25/06/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Sevilay,Aka,29.0,Diyarbakır,25/06/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Melek,Sakarbalkanıgeçen,38.0,Edirne,25/06/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Özgül,Uçaçelik,55.0,Kırıkkale,26/06/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Oya,Öztürk,32.0,İstanbul,27/06/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Refiye,Atam,50.0,Edirne,28/06/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Zemzem,Selver,37.0,Şanlıurfa,03/07/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Hatice,Uzun,34.0,İstanbul,03/07/2018,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Karin Ellen,Hitzel,60.0,Antalya,08/07/2018,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Zümrethen,Kutluay,60.0,Manisa,11/07/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Gülşen,Narşap,47.0,İzmir,11/07/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Simge,Sezer,24.0,Samsun,14/07/2018,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Suna,Özbey,67.0,Isparta,17/07/2018,Hırsızlık,Saldırgan,Unknown,Unknown
+Süreyya,Can,27.0,Mersin,17/07/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Aysel,Kurt,23.0,Gaziantep,19/07/2018,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Filiz,Kahya,38.0,Aydın,21/07/2018,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Güneş,Karaçuban,31.0,İstanbul,21/07/2018,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Emine Özlem,Karakılıç,45.0,Aydın,21/07/2018,Dolaylı,Akrabası,Unknown,Unknown
+Saibe,Yükselir,50.0,Konya,24/07/2018,Diğer,Erkek arkadaşı,Unknown,Unknown
+Fehime,Küçük,58.0,İstanbul,27/07/2018,Bilinmiyor,Damadı,Unknown,Unknown
+Ayşegül,Çelik,39.0,İstanbul,27/07/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Kader,Key,38.0,İstanbul,27/07/2018,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Zübeyde,Demirbozan,21.0,Antalya,29/07/2018,Kıskançlık,Kocası,Unknown,Unknown
+Ümmü,Akbaş,57.0,Uşak,30/07/2018,Gündelik hayata dair,Kocası,Unknown,Unknown
+Melek,Akta,49.0,Bursa,06/08/2018,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown
+Hulud,Hemdos,24.0,İstanbul,07/08/2018,Namus/ töre,Kocası,Unknown,Unknown
+Belma,Yavuz,28.0,Bursa,07/08/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Sarıgül,Hamarat,36.0,Tekirdağ,08/08/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Kübra,Oğur,24.0,Batman,09/08/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nuriye,Yasak,56.0,Kırklareli,10/08/2018,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Esma,Arslan,13.0,Denizli,11/08/2018,Bilinmiyor,Babası,Unknown,Unknown
+Sevgi,Arslan,45.0,Denizli,11/08/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Bahar,Saluğu,32.0,İstanbul,19/08/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Cahide,İnan,40.0,Batman,21/08/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Nazıra,Babajonava,52.0,İstanbul,24/08/2018,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Mine,İ.,19.0,Gaziantep,24/08/2018,Kaza iddiası,Kocası,Unknown,Unknown
+Vesile,Kaya,20.0,Adıyaman,25/08/2018,Bilinmiyor,Babası,Unknown,Unknown
+Elif,Eker,58.0,Çorum,25/08/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Işıl,Kaya,18.0,Adıyaman,25/08/2018,Bilinmiyor,Babası,Unknown,Unknown
+Hasret,Soylu,86.0,Kahramanmaraş,26/08/2018,Bilinmiyor,Oğlu,Unknown,Unknown
+Gülşen Eken,Bulut,58.0,Antalya,27/08/2018,Bilinmiyor,Oğlu,Unknown,Unknown
+Sevim,Taşdemir,30.0,Muş,27/08/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Pakize,Kurt,62.0,Mersin,03/09/2018,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Bedirye,Kargı,68.0,Trabzon,04/09/2018,Dolaylı,Damadı,Unknown,Unknown
+Makbule,Kocaman,24.0,Denizli,06/09/2018,Maddi kaynaklı,Kocası,Unknown,Unknown
+Jale,Çağlar,58.0,Ankara,07/09/2018,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Tuğba,Yıldırım,27.0,Kırklareli,10/09/2018,Erkeğin reddedilmesi,Erkek kardeşi,Unknown,Unknown
+Elif,Parlakyıldız,45.0,Kocaeli,10/09/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nuray,Çil,43.0,Aksaray,11/09/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Sezen,Aslanbaba,30.0,Adana,12/09/2018,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+İmane,Marras,20.0,İstanbul,13/09/2018,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Esma,Aksakal,76.0,İstanbul,19/09/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nurten,Avar,70.0,Isparta,20/09/2018,Hırsızlık,Saldırgan,Unknown,Unknown
+Güner,Çağraş,45.0,Iğdır,20/09/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Aynur,Gedik,37.0,Aksaray,21/09/2018,Gündelik hayata dair,Dini nikahlı kocası,Unknown,Unknown
+Fulya,Arpat,35.0,Muğla,22/09/2018,Kıskançlık,Eski kocası,Unknown,Unknown
+Hanım,İzollu,30.0,Mersin,22/09/2018,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Zekiye,Keleş,43.0,İstanbul,24/09/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,Orki,61.0,Adıyaman,25/09/2018,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Şengül,Vatansever,35.0,Bursa,28/09/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Birsen,Ş.,37.0,İstanbul,28/09/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Khomedova,Mekhriboni,33.0,Manisa,30/09/2018,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Cemile,Kızıltaş,66.0,Aydın,30/09/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Meryem,Karaca,40.0,Ankara,04/10/2018,Erkeğin reddedilmesi,Kocası,Unknown,Unknown
+İkram,D.,57.0,İstanbul,04/10/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Ziynet,Terzi,36.0,Antalya,05/10/2018,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Özlem,Uçar,28.0,Gaziantep,07/10/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Melahat,Mersinli,66.0,İzmir,08/10/2018,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Şeyda,Ayyıldız,33.0,Tekirdağ,11/10/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hamide,Çavdar,61.0,Denizli,13/10/2018,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Ümmühan,Taşpınar,22.0,Isparta,18/10/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Seval,Sargün,37.0,Afyonkarahisar,22/10/2018,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Dilek,Marabi,47.0,Uşak,22/10/2018,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Turnagül,Çuntar,35.0,Kayseri,23/10/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Özlem,Meşeli,38.0,Bursa,25/10/2018,Namus/ töre,Eski kocası,Unknown,Unknown
+Fatma,Güraslan,36.0,İstanbul,25/10/2018,Kıskançlık,Kocası,Unknown,Unknown
+Elmas,Demir,26.0,Ankara,27/10/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Havva,Çay,27.0,İzmir,28/10/2018,Namus/ töre,Akrabası,Unknown,Unknown
+Ayşe,Özcan,38.0,Manisa,29/10/2018,Bilinmiyor,Eski kocası,Unknown,Unknown
+Emine,Akgül,25.0,Kayseri,01/11/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hanife,Babayiğit,24.0,Konya,01/11/2018,Kıskançlık,Kocası,Unknown,Unknown
+Rahime,Gencer,35.0,Denizli,10/11/2018,Bilinmiyor,Oğlu,Unknown,Unknown
+Cemile,Kılavur,54.0,Şanlıurfa,10/11/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Zahide,Oğuz,42.0,İstanbul,12/11/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Sebiha,Sepil,20.0,Gaziantep,13/11/2018,Gündelik hayata dair,Dini nikahlı kocası,Unknown,Unknown
+Pakize,Çiftçi,56.0,Kahramanmaraş,13/11/2018,Dolaylı,Damadı,Unknown,Unknown
+Sibel,Akpınar,24.0,Kahramanmaraş,13/11/2018,Diğer,Kocası,Unknown,Unknown
+Samiye,Ölmez,58.0,Trabzon,13/11/2018,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Özlem,Çınar,22.0,Mersin,14/11/2018,Namus/ töre,Babası,Unknown,Unknown
+Songül,Güleçyüz,52.0,Ankara,16/11/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Sedef,Şen,30.0,Çanakkale,20/11/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Günay,Torun,55.0,Bursa,22/11/2018,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+F.g.,,28.0,Isparta,22/11/2018,Kıskançlık,Kocası,Unknown,Unknown
+Vildan,Nerede,28.0,Diyarbakır,23/11/2018,Namus/ töre,Kocası,Unknown,Unknown
+Emine,Dikbaş,20.0,Hatay,23/11/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Hatice,Korkmaz,72.0,Tokat,24/11/2018,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Cemile,Ertürkoğlu,34.0,Mersin,28/11/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Emine,Çakır,39.0,Ankara,29/11/2018,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Merve,Şahin,25.0,Samsun,02/12/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Rojin,Yetiş,19.0,Diyarbakır,07/12/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Serpil,Yıldız,43.0,Kayseri,08/12/2018,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Emine,Topluca,25.0,Ankara,08/12/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Hürü,Ergi,55.0,Osmaniye,09/12/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Muazzez,Kınay,60.0,Ankara,09/12/2018,Dolaylı,Damadı,Unknown,Unknown
+Mehtap,Er,28.0,Ankara,09/12/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Korur,66.0,Bursa,10/12/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Şerife,Boztepe,20.0,Nevşehir,11/12/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Gülseren,Kartalci,30.0,Ankara,14/12/2018,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Meral,T.,45.0,İstanbul,17/12/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Nilüfer,Danış,50.0,Burdur,18/12/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Gizem,Danış,18.0,Burdur,18/12/2018,Bilinmiyor,Babası,Unknown,Unknown
+Esme El,Hüseyin,20.0,Konya,18/12/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Simge,Yıldız,26.0,Antalya,18/12/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Rojda,Bulgan,26.0,Mardin,21/12/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Nefise,Dolapçı,53.0,İstanbul,21/12/2018,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Sadiye,Andiç,58.0,Mardin,21/12/2018,Dolaylı,Damadı,Unknown,Unknown
+Meral,Uzda,29.0,Hatay,21/12/2018,Bilinmiyor,Akrabası,Unknown,Unknown
+Feride,Kaya,73.0,Ankara,24/12/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Sevgi,Völler,58.0,Tokat,24/12/2018,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Hediye,İnanç,34.0,Konya,25/12/2018,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+Mekiye,Kaya,38.0,Şanlıurfa,26/12/2018,Bilinmiyor,Kocası,Unknown,Unknown
+Sevda,Çopur,38.0,Adana,26/12/2018,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Nesrin,Cengiz,43.0,İzmir,29/12/2018,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Pınar,Çoban,31.0,İzmir,29/12/2018,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Tuğçe,Tatar,18.0,Adana,02/01/2019,Gündelik hayata dair,Babası,Unknown,Unknown
+Ganıra,Cabbarova,24.0,Burdur,03/01/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Kader,Erenuluğ,50.0,İzmir,04/01/2019,Bilinmiyor,Damadı,Unknown,Unknown
+Ceren Damar,Şenel,34.0,Ankara,04/01/2019,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Dilek,Dağdelen,34.0,Düzce,05/01/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Menekşe,Ay,55.0,Mersin,07/01/2019,Gündelik hayata dair,Oğlu,Unknown,Unknown
+Serpil,Erdoğan,35.0,Kütahya,10/01/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Sibel,Gülbaba,30.0,Malatya,11/01/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Özdemir,55.0,Malatya,11/01/2019,Bilinmiyor,Damadı,Unknown,Unknown
+Gül,K.,42.0,Bartın,13/01/2019,Kıskançlık,Kocası,Unknown,Unknown
+Suzan,Keleş,28.0,Kocaeli,14/01/2019,Maddi kaynaklı,Babası,Unknown,Unknown
+Rava,Kallajo,25.0,İstanbul,15/01/2019,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Rabia,Ezer,21.0,Hatay,16/01/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Melisa,Kalem,24.0,İzmir,18/01/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Kübra Olgun,Şahin,21.0,Edirne,18/01/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Didem,Uslu,32.0,Edirne,18/01/2019,Bilinmiyor,Babası,Unknown,Unknown
+Hürü,Açık,57.0,Osmaniye,22/01/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Leyla,Avcı,50.0,Adana,24/01/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Perwin,Mohammadı,32.0,Kırşehir,25/01/2019,Kıskançlık,Kocası,Unknown,Unknown
+Esma,Kurt,23.0,Şanlıurfa,27/01/2019,Kıskançlık,Kocası,Unknown,Unknown
+Songül,G.,38.0,İstanbul,31/01/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Tangaz,20.0,Muğla,31/01/2019,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Özlem,Göçer,21.0,Kütahya,04/02/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Dilek,Çakmak,36.0,Gaziantep,05/02/2019,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Özden,Şahin,60.0,Gaziantep,05/02/2019,Maddi kaynaklı,Damadı,Unknown,Unknown
+Sultan,Daşdelen,31.0,Gaziantep,05/02/2019,Maddi kaynaklı,Kocası,Unknown,Unknown
+Semra,Yaprak,27.0,Gaziantep,05/02/2019,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Aynur,Canıtez,46.0,Bursa,07/02/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Saja Jamel,Mansur,29.0,Bolu,07/02/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Siwar,Keblaw,20.0,Kocaeli,07/02/2019,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Meryem,B.,23.0,Bursa,07/02/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Mesude,Haşimi,26.0,Burdur,09/02/2019,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Alev,Yıldırım,28.0,Tokat,13/02/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Nilüfer,Kaya,43.0,Mersin,14/02/2019,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown
+Döndü,Şengül,41.0,Ankara,15/02/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Kübra,Aşkın,37.0,Mersin,15/02/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Ayten,B.,37.0,Ankara,16/02/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Sibel,Dudaklı,45.0,Bursa,21/02/2019,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
+Rabia,Tümkaya,20.0,Hatay,23/02/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Fidan,Güngör,35.0,Diyarbakır,23/02/2019,Kıskançlık,Kocası,Unknown,Unknown
+Selin,Çulha,25.0,Hatay,25/02/2019,Namus/ töre,Akrabası,Unknown,Unknown
+Dilek,Atalay,37.0,Aydın,01/03/2019,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Ayyuş,Çetin,53.0,İzmir,05/03/2019,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Arzu,Özkan,45.0,İstanbul,07/03/2019,Gündelik hayata dair,Oğlu,Unknown,Unknown
+Rabia,Kumaş,56.0,Trabzon,08/03/2019,Dolaylı,Damadı,Unknown,Unknown
+Leyla,Etiz,48.0,Mersin,15/03/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Erdoğan,22.0,İstanbul,17/03/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Yıldız,37.0,İzmir,18/03/2019,Bilinmiyor,Akrabası,Unknown,Unknown
+Sibel,Bektaş,34.0,Tunceli,18/03/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Nihal,Işıldar,37.0,Antalya,19/03/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Saadet,K.,41.0,Gaziantep,19/03/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Mine,Topçu,18.0,Tokat,20/03/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Müslime,B.,53.0,Konya,22/03/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Zeynep,Öztürk,45.0,Aydın,22/03/2019,Maddi kaynaklı,Kocası,Unknown,Unknown
+Seher,Polat,28.0,Erzurum,27/03/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Zeynep,Esin,11.0,Kırklareli,29/03/2019,Bilinmiyor,Akrabası,Unknown,Unknown
+Fatma,Şengül,48.0,İstanbul,30/03/2019,Diğer,Tanıdığı bir erkek,Unknown,Unknown
+Aslı Yıldız,Güçlü,28.0,Kahramanmaraş,02/04/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Hamide,Gezer,33.0,İzmir,03/04/2019,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Emine,Yıldız,45.0,Kahramanmaraş,04/04/2019,Bilinmiyor,Akrabası,Unknown,Unknown
+Najia,Arabzai,25.0,İstanbul,05/04/2019,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Eda,Kaymaklı,38.0,Mersin,08/04/2019,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Mukadder,Nogay,40.0,Afyonkarahisar,09/04/2019,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Cennet Çetin,Balaban,32.0,Osmaniye,10/04/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Mehtap,Çoban,40.0,İstanbul,12/04/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Dilek,Karakoç,41.0,Bilecik,12/04/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Dudu,Çeştepe,40.0,Zonguldak,12/04/2019,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+Hatice,Şahin,16.0,Afyonkarahisar,13/04/2019,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Aysel,Şahin,20.0,Afyonkarahisar,13/04/2019,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Reyhan,İrketi,51.0,Adana,18/04/2019,Dolaylı,Akrabası,Unknown,Unknown
+Ayla,Öneker,39.0,Adana,18/04/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Fatma,Bayram,48.0,Manisa,19/04/2019,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Rabia,Bayram,23.0,Manisa,19/04/2019,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Arzu,Sabancaoğlu,25.0,İstanbul,20/04/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Şeynur,A.,31.0,Malatya,20/04/2019,Bilinmiyor,Kayınpederi,Unknown,Unknown
+Dilan,Tutucu,22.0,İzmir,23/04/2019,Gündelik hayata dair,Eski erkek arkadaşı,Unknown,Unknown
+Sultan,Çınkır,42.0,Osmaniye,23/04/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Sibel,Akçalı,50.0,İzmir,25/04/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayşe,İ.,45.0,Şanlıurfa,27/04/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Aycan,Bozbay,36.0,Sakarya,28/04/2019,Maddi kaynaklı,Kocası,Unknown,Unknown
+Gamze,Ünlü,32.0,Muğla,28/04/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Serra,Bozbay,4.0,Sakarya,28/04/2019,Maddi kaynaklı,Babası,Unknown,Unknown
+Hatice,Ü.,24.0,İzmir,29/04/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Naciye,Saygın,72.0,Tekirdağ,30/04/2019,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown
+Dilek,Ö.,41.0,Kocaeli,30/04/2019,Gündelik hayata dair,Oğlu,Unknown,Unknown
+Ayşe Zeynep,Paşaoğlu,48.0,Iğdır,03/05/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Gülhanım,Doğu,46.0,Antalya,04/05/2019,Kıskançlık,Eski kocası,Unknown,Unknown
+Billur,Cucur,40.0,İstanbul,06/05/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Dilek,Zengin,41.0,Osmaniye,06/05/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Songül,Dinler,24.0,Bingöl,08/05/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Gülşen,Gündüz,60.0,Uşak,10/05/2019,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Gökçe,Saygı,39.0,Antalya,13/05/2019,Bilinmiyor,Saldırgan,Unknown,Unknown
+Fatma,Kalkan,39.0,İzmir,15/05/2019,Bilinmiyor,Oğlu,Unknown,Unknown
+Ayşenur,Erçin,30.0,Samsun,16/05/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Zehra,Ç.,38.0,Kastamonu,17/05/2019,Bilinmiyor,Kayınpederi,Unknown,Unknown
+Özgü,Oturak,32.0,Kocaeli,18/05/2019,Gündelik hayata dair,Kocası,Unknown,Unknown
+Sultan,Satılmış,49.0,Afyonkarahisar,18/05/2019,Maddi kaynaklı,Kocası,Unknown,Unknown
+Nergis,Yavaş,45.0,Aydın,19/05/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Gizem,Tabak,24.0,İzmir,20/05/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Feride,Genç,37.0,İstanbul,20/05/2019,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Müzeyyen Boylu,İssi,43.0,Diyarbakır,20/05/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Ulviye,Demir,52.0,Kahramanmaraş,20/05/2019,Bilinmiyor,Akrabası,Unknown,Unknown
+Anneliese Ilse,Gansert,65.0,Antalya,21/05/2019,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Fındık,Şahin,58.0,Niğde,21/05/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Sakine,Oğuz,57.0,Tunceli,21/05/2019,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Seher,Özer,30.0,Aydın,22/05/2019,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Sevdiye,Tosun,79.0,İzmir,23/05/2019,Bilinmiyor,Oğlu,Unknown,Unknown
+Hüsniye,Işık,29.0,Tekirdağ,23/05/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Hatice,Dabaz,65.0,Bartın,24/05/2019,Bilinmiyor,Oğlu,Unknown,Unknown
+Ayşe Özlem,Bağdemir,45.0,İstanbul,25/05/2019,Aldatılma şüphesi,Eski kocası,Unknown,Unknown
+Merve,Ünal,26.0,Diyarbakır,27/05/2019,Gündelik hayata dair,Erkek arkadaşı,Unknown,Unknown
+Zeynep,Katan,78.0,Kayseri,27/05/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Fatma,Yılmaz,45.0,Kütahya,31/05/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Aygül,Günler,39.0,Diyarbakır,02/06/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Sarantuya,Tsendsuren,34.0,İstanbul,03/06/2019,Kıskançlık,Kocası,Unknown,Unknown
+Emel,Yalçın,62.0,Mersin,04/06/2019,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Perihan,Durmuşoğlu,28.0,İstanbul,11/06/2019,Bilinmiyor,Akrabası,Unknown,Unknown
+Nada,Bandar,17.0,Çorum,12/06/2019,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Tuğba,Ekiz,25.0,Karaman,13/06/2019,Kıskançlık,Kocası,Unknown,Unknown
+Elif Özde,Uzun,29.0,İstanbul,13/06/2019,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Vicdan,Ürgüp,42.0,Yalova,13/06/2019,Dolaylı,Akrabası,Unknown,Unknown
+Melekşah,Yılmaz,22.0,Batman,14/06/2019,Bilinmiyor,Kocası,Unknown,Unknown
+İnayet,Ç.,44.0,Tekirdağ,17/06/2019,Bilinmiyor,Oğlu,Unknown,Unknown
+Dilek,Öksüzoğlu,20.0,Samsun,17/06/2019,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Firdevs,Sarıoğlu,29.0,İstanbul,17/06/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Filiz,Sarı,32.0,Mersin,18/06/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Şener,Akyurt,49.0,İstanbul,19/06/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Habibe,Çevik,43.0,İzmir,20/06/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Fatma,Akta,40.0,İzmir,20/06/2019,Dolaylı,Akrabası,Unknown,Unknown
+Ketevan Katamadze,Dönmez,61.0,Antalya,21/06/2019,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Gülümser,Özgözcan,61.0,Aydın,23/06/2019,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Mukaddes Bağdat,Dahir,15.0,Adana,24/06/2019,Gündelik hayata dair,Erkek kardeşi,Unknown,Unknown
+Gülnur,Yılmaz,28.0,Balıkesir,27/06/2019,Diğer,Babası,Unknown,Unknown
+Kezban,Yıldız,46.0,Konya,27/06/2019,Gündelik hayata dair,Kocası,Unknown,Unknown
+Filiz,Kaplan,42.0,Mersin,28/06/2019,Gündelik hayata dair,Eski kocası,Unknown,Unknown
+Tuğba,Sarı,18.0,Konya,28/06/2019,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Şeyma,Sarı,25.0,Konya,28/06/2019,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Firuza,Akhmedova,24.0,İstanbul,28/06/2019,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Derya,Oğan,34.0,İstanbul,29/06/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Gökcen,Şişman,20.0,Çorum,30/06/2019,Kaza iddiası,Kocası,Unknown,Unknown
+Halime,Akça,25.0,Ankara,30/06/2019,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Şükran,Cantaş,57.0,İstanbul,01/07/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Filiz,Kurtuluş,49.0,Bursa,03/07/2019,Gündelik hayata dair,Kocası,Unknown,Unknown
+Songül,Yalçın,25.0,Bursa,10/07/2019,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Büşra,Güçlü,21.0,Adana,10/07/2019,Gündelik hayata dair,Kocası,Unknown,Unknown
+Sevim,Koç,70.0,Konya,11/07/2019,Bilinmiyor,Akrabası,Unknown,Unknown
+Elif,E.,24.0,Tekirdağ,11/07/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Chen,Haiyun,42.0,İstanbul,14/07/2019,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Müberra,Kuzdan,26.0,Kahramanmaraş,15/07/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Nimet,Yurday,32.0,Kütahya,15/07/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Seher,O.,40.0,İstanbul,17/07/2019,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Çiğdem,Kurtoğlu,26.0,Kilis,17/07/2019,Bilinmiyor,Babası,Unknown,Unknown
+Hasine,Şanlı,41.0,Denizli,19/07/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Özlem,Ergül,35.0,İstanbul,20/07/2019,Maddi kaynaklı,Kocası,Unknown,Unknown
+Ebru,Tenk,34.0,Kocaeli,20/07/2019,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unknown
+Gülen,Pamukçu,27.0,İstanbul,23/07/2019,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Halime,Şenal,31.0,Antalya,24/07/2019,Kıskançlık,Dini nikahlı kocası,Unknown,Unknown
+Nuray,Anar,46.0,Kocaeli,25/07/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Mürvet,İ.,71.0,İzmir,25/07/2019,Gündelik hayata dair,Akrabası,Unknown,Unknown
+Fatma,Aydoğdu,40.0,Çanakkale,25/07/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Hatice,Kavak,36.0,Mersin,26/07/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Gülay,Şimşek,27.0,Kayseri,01/08/2019,Namus/ töre,Erkek arkadaşı,Unknown,Unknown
+Asiye,Güzel,45.0,Antalya,02/08/2019,Kıskançlık,Eski kocası,Unknown,Unknown
+Feher,Alipoor,42.0,Ankara,02/08/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Meryem,D.,31.0,Adana,05/08/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Ulviye,İnce,52.0,Eskişehir,05/08/2019,Diğer,Dini nikahlı kocası,Unknown,Unknown
+Nuray,Toprak,43.0,Yozgat,06/08/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Nesibe,C.,69.0,Kırıkkale,07/08/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Zühre,Sevinç,78.0,Gaziantep,08/08/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Rukiye,E.,17.0,Şanlıurfa,08/08/2019,Bilinmiyor,Babası,Unknown,Unknown
+Filiz,E.,40.0,Şanlıurfa,08/08/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Arzu,Ertan,39.0,Muğla,09/08/2019,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Fatma Hülya,Yıldız,48.0,Ankara,10/08/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+İfakat,Doğan,64.0,Kayseri,13/08/2019,Diğer,Üvey oğlu,Unknown,Unknown
+Kader Kübra,Çiko,20.0,Antalya,14/08/2019,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Merve,Kotan,19.0,Aydın,15/08/2019,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Ekim,Türkmen,22.0,Aydın,15/08/2019,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Emine,Şahin,25.0,Samsun,15/08/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Ayşe,Adıgüzel,58.0,Isparta,15/08/2019,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Asiye,Aydoğmuş,37.0,Isparta,15/08/2019,Kadının ayrılma/ boşanma isteği,Dini nikahlı kocası,Unknown,Unknown
+Emrah,K.,36.0,Yalova,17/08/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Zümrüt,Er,20.0,İzmir,17/08/2019,Bilinmiyor,Akrabası,Unknown,Unknown
+Burcu,B.,31.0,Kütahya,18/08/2019,Bilinmiyor,Kayınpederi,Unknown,Unknown
+Emine,Bulut,38.0,Kırıkkale,18/08/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Sultan,Ünlükıraner,52.0,Adana,19/08/2019,Dolaylı,Damadı,Unknown,Unknown
+Bedriye,Kangal,80.0,Balıkesir,20/08/2019,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Halise,Narin,32.0,Diyarbakır,21/08/2019,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
+Emine,Nuyan,35.0,Ağrı,21/08/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Emel Hac,Hüseyin,35.0,Batman,23/08/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Emine,B.,35.0,Samsun,24/08/2019,Bilinmiyor,Babası,Unknown,Unknown
+Meryem,B.,60.0,Samsun,24/08/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Tuba,Erkol,37.0,Konya,24/08/2019,Namus/ töre,Kocası,Unknown,Unknown
+Gülsüm,Karasu,41.0,Konya,27/08/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Tuğba,Anlak,30.0,İstanbul,27/08/2019,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown
+Ayşe,Gür,49.0,Mersin,28/08/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Kebire,Atamaz,48.0,Elazığ,28/08/2019,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Meryem,Köken,50.0,Ordu,29/08/2019,Bilinmiyor,Oğlu,Unknown,Unknown
+Zeynep,Atagün,17.0,Denizli,30/08/2019,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unknown
+Zeynep,Yavuz,35.0,İstanbul,31/08/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Melike,Baştürk,42.0,Tekirdağ,31/08/2019,Kıskançlık,Eski kocası,Unknown,Unknown
+Sibel,Çetinel,36.0,Niğde,02/09/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Birsen,Mıngır,48.0,Konya,03/09/2019,Namus/ töre,Kocası,Unknown,Unknown
+Yuliia,Bilohub,42.0,Antalya,03/09/2019,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown
+Sibel,Köksal,38.0,Ankara,03/09/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Hafize,Kurban,23.0,Denizli,04/09/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Ayten,A.,53.0,Sakarya,09/09/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Ozodkhon,Abdıkarımova,24.0,Zonguldak,09/09/2019,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Asiye,Tatlısoy,53.0,Niğde,11/09/2019,Diğer,Akrabası,Unknown,Unknown
+Sultan,Bilen,34.0,Adana,12/09/2019,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Tülin,Beygirci,48.0,Bursa,12/09/2019,Gündelik hayata dair,Oğlu,Unknown,Unknown
+Lütfiye,Yüksel,45.0,Adana,12/09/2019,Gündelik hayata dair,Eski kocası,Unknown,Unknown
+Naciye,Torunoğlu,57.0,İstanbul,13/09/2019,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Türkan,K.,26.0,Manisa,13/09/2019,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown
+Gamze,Kurt,18.0,Manisa,14/09/2019,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unknown
+İrem,Ayrancı,30.0,Eskişehir,14/09/2019,Hırsızlık,Saldırgan,Unknown,Unknown
+Meral,Güral,28.0,Ankara,19/09/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Bilem,Doğru,23.0,Hatay,19/09/2019,Erkeğin reddedilmesi,Akrabası,Unknown,Unknown
+Nazlıcan,Aydın,13.0,İstanbul,20/09/2019,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
+Kader,Aydın,42.0,İstanbul,20/09/2019,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Esin,Özkaya,62.0,Edirne,20/09/2019,Bilinmiyor,Oğlu,Unknown,Unknown
+Görgün,Baştosun,85.0,İzmir,20/09/2019,Bilinmiyor,Oğlu,Unknown,Unknown
+Yeter,Baysal,45.0,Nevşehir,23/09/2019,Diğer,Kocası,Unknown,Unknown
+İnan,B.,45.0,Antalya,25/09/2019,Maddi kaynaklı,Kocası,Unknown,Unknown
+Melahat,Taşkıran,59.0,Nevşehir,26/09/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Hülya,Sülün,40.0,Bursa,26/09/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Melike,Demirci,19.0,Adana,27/09/2019,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+Seher,E.,30.0,Yalova,27/09/2019,Kıskançlık,Kocası,Unknown,Unknown
+Gülseren,Yılmaz,32.0,Antalya,27/09/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
+Tuğçe,Baran,22.0,İzmir,30/09/2019,Kaza iddiası,Erkek arkadaşı,Unknown,Unknown
+Rajae Ait,Lhaj,24.0,Antalya,30/09/2019,Diğer,Akrabası,Unknown,Unknown
+Keziban,Kaya,32.0,Ağrı,07/10/2019,Diğer,Babası,Unknown,Unknown
+Saime,Solmaz,52.0,Ağrı,07/10/2019,Diğer,Kocası,Unknown,Unknown
+Huriye,Helvacı,53.0,Afyonkarahisar,07/10/2019,Hırsızlık,Saldırgan,Unknown,Unknown
+Cevahir,Çay,30.0,Kayseri,07/10/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Gülören,Ay,83.0,Samsun,08/10/2019,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Gizem Vural,Dik,27.0,Kayseri,09/10/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Işıl,Aydın,40.0,Balıkesir,09/10/2019,Gündelik hayata dair,Kocası,Unknown,Unknown
+Sebahat,Türk,89.0,Sinop,14/10/2019,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+Ayşe,Acar,36.0,Kocaeli,16/10/2019,Kıskançlık,Eski kocası,Unknown,Unknown
+Zümra,İlkinci,8.0,Kocaeli,16/10/2019,Bilinmiyor,Babası,Unknown,Unknown
+Güllü,Yılmaz,30.0,Diyarbakır,17/10/2019,Kıskançlık,Kocası,Unknown,Unknown
+Birgül,Bilal,32.0,İzmir,17/10/2019,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
+Özden,Durak,38.0,İstanbul,21/10/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Fatima,Karaközgil,80.0,İstanbul,23/10/2019,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Sude Naz,Atalay,12.0,Afyonkarahisar,26/10/2019,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
+Nuran,Gökalp,39.0,Tekirdağ,28/10/2019,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Asena,Ercan,27.0,Muğla,30/10/2019,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
+Çiğdem,Tokgöz,28.0,Kayseri,30/10/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Seda,Kurt,40.0,İstanbul,04/11/2019,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Muteber,Akbulut,49.0,Diyarbakır,04/11/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Aysun,Yeşil,55.0,Uşak,05/11/2019,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Seda,Çelik,33.0,İzmir,09/11/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Sultan,Şimşek,38.0,Antalya,09/11/2019,Maddi kaynaklı,Kocası,Unknown,Unknown
+Ceren,Şimşek,9.0,Antalya,09/11/2019,Maddi kaynaklı,Babası,Unknown,Unknown
+Sultan,K.,18.0,Tekirdağ,12/11/2019,Bilinmiyor,Babası,Unknown,Unknown
+Sosin,Küçükgüven,47.0,Bursa,13/11/2019,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
+Döndü,A.,40.0,İzmir,13/11/2019,Namus/ töre,Kocası,Unknown,Unknown
+Halidiye El,Hamid,20.0,Konya,15/11/2019,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
+Nurgül,Yılmaz,45.0,Manisa,15/11/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown
+Serpil,Sarı,38.0,Osmaniye,18/11/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Güleda,Cankel,19.0,Isparta,19/11/2019,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Sibel,Kaya,41.0,Hatay,20/11/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Nevin,N.,31.0,Manisa,20/11/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Zübeyde,Delen,38.0,İstanbul,21/11/2019,Maddi kaynaklı,Kocası,Unknown,Unknown
+Nihal,A.,40.0,İstanbul,24/11/2019,Diğer,Babası,Unknown,Unknown
+Firdus,Aliyeva,51.0,Antalya,24/11/2019,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Sevgi,P.,48.0,İzmir,26/11/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Ayşe Tuba,Arslan,45.0,Eskişehir,29/11/2019,Bilinmiyor,Eski kocası,Unknown,Unknown
+Lisha,Yu,31.0,Bilecik,30/11/2019,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
+Durdu,G.,54.0,Adana,01/12/2019,Maddi kaynaklı,Oğlu,Unknown,Unknown
+Ceylan,Ortayayla,26.0,İzmir,02/12/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Leyla,B.,30.0,Adana,02/12/2019,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
+Ceren,Özdemir,20.0,Ordu,04/12/2019,Bilinmiyor,Saldırgan,Unknown,Unknown
+Gül,Efe,38.0,Burdur,11/12/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Zehra,Erdemir,40.0,Bayburt,12/12/2019,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+Didem,Mengü,30.0,İstanbul,12/12/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Emine,D.,32.0,Mersin,13/12/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Filiz,Tekin,38.0,İzmir,15/12/2019,Gündelik hayata dair,Kocası,Unknown,Unknown
+Nazan,Can,35.0,Balıkesir,18/12/2019,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
+Gülderen,Yıldırım,48.0,İstanbul,19/12/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Vusule,Yaşar,45.0,Balıkesir,21/12/2019,Namus/ töre,Oğlu,Unknown,Unknown
+Mazouzi,Fatiha,52.0,İstanbul,22/12/2019,Namus/ töre,Dini nikahlı kocası,Unknown,Unknown
+Nesibe,Aslan,65.0,Kastamonu,26/12/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Deniz,K.,27.0,Diyarbakır,28/12/2019,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+Tuğba,Kaya,23.0,Osmaniye,28/12/2019,Bilinmiyor,Babası,Unknown,Unknown
+Fatma,Çatalbaş,53.0,Osmaniye,30/12/2019,Bilinmiyor,Oğlu,Unknown,Unknown
+Deniz,Öngür,37.0,Ankara,30/12/2019,Bilinmiyor,Kocası,Unknown,Unknown
+Nazmiye,Koyuncu,19.0,Ankara,31/12/2019,Maddi kaynaklı,Akrabası,Unknown,Unknown
+Selin,Kartal,20.0,Balıkesir,31/12/2019,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unknown
