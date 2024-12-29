@@ -9,8 +9,8 @@ Serpil,Aydoğdu,30,İstanbul,31/01/2008,Boşanma,Kocası,Bıçaklama,Tutuklu
 Beyaz,Alkan,30,Van,01/02/2008,Şiddetli Geçimsizlik,Kocası,Belirtilmemiş,None
 Sıdıka,Karakış,63,Eskişehir,01/02/2008,Tespit Edilemeyen,Üvey oğlu,Vurucu Silah,None
 Binevş,Yürekli,33,Şanlıurfa,03/02/2008,Cinnet,Kocası,Kesici Alet,İntihar
-Şerife Hicret,Rençber,13,Antalya,04/02/2008,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Üvey baba,Ateşli Silah,Tutuklu
 Tuğba,Rençber,28,Antalya,04/02/2008,Ayrılık,Dini nikahlı kocası,Ateşli Silah,Tutuklu
+Şerife Hicret,Rençber,13,Antalya,04/02/2008,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Üvey baba,Ateşli Silah,Tutuklu
 Asya,Yavuz,27,Mardin,05/02/2008,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Eniştesi,Ateşli Silah,None
 Beyhan,Yavuz,37,Mardin,05/02/2008,Reddetme,Dini nikahlı kocası,Ateşli Silah,None
 Saniye,Özkan,60,İstanbul,08/02/2008,Madde bağımlılığı,Oğlu,İşkence,None
@@ -67,9 +67,9 @@ Durdu,Karataş,52,Antalya,22/12/2008,Erkeğin istediği bir şeyin gerçekleşme
 Şennur,Özkan,41,Eskişehir,23/12/2008,Boşanmak isteme,Kocası,Vurucu Silah,None
 Fatma,Aktaş,81,Bursa,28/12/2008,Hırsızlık,Akrabası,Boğma,None
 Medine,Kızmaz,25,Mardin,31/12/2008,Boşanmak isteme,Kocası ve erkek kardeşleri,Ateşli Silah,None
-Nazmiye,Çam,26,Trabzon,01/01/2009,Tespit Edilemeyen,"Kayıpederi, Kocası,Kayınbiraderi","Darp,\xa0İşkence",Tutuklu
 Meryem,Tahnal,Reşit,Kocaeli,01/01/2009,Tespit Edilemeyen,Akrabaları,Tespit Edilemeyen,Tutuklu
 Melike,Tahnal,Reşit Değil,Kocaeli,01/01/2009,Tespit Edilemeyen,Akrabaları,Tespit Edilemeyen,Tutuklu
+Nazmiye,Çam,26,Trabzon,01/01/2009,Tespit Edilemeyen,"Kayıpederi, Kocası,Kayınbiraderi","Darp,\xa0İşkence",Tutuklu
 Ayşe,Özkaraca,50,İstanbul,03/01/2009,Tartışma,Kocası,Ateşli Silah,Tutuklu
 Kader,Sağlam,30,İzmir,04/01/2009,Boşanma,Kocası,Ateşli Silah,Tutuklu
 Goncagül,Köseoğlu,22,Bursa,12/01/2009,Boşanma,Aile Meclisi - Erkek Kardeşi,Ateşli Silah,None
@@ -84,16 +84,16 @@ Jeldeza,Mustafavoviç,58,Antalya,11/02/2009,Para,Tanıdığı Birileri,Tespit Ed
 Gamze,Özkan,20,Bursa,13/02/2009,Annesini Korurken,Babası,Ateşli Silah,None
 Nural,Özkan,42,Van,13/02/2009,Boşanma Talebi,Kocası,Ateşli Silah,None
 Ayfer,Özbaşaran,Reşit,Ankara,15/02/2009,Kriz ve İşsizlik,Kocası,Ateşli Silah,None
-Hatice,Serin,51,İstanbul,16/02/2009,Aldatma Şüphesi,Kocası,Ateşli Silah,None
 Akkadın,Baş,38,İstanbul,16/02/2009,Aldatma Şüphesi,Kocası,Ateşli Silah,None
+Hatice,Serin,51,İstanbul,16/02/2009,Aldatma Şüphesi,Kocası,Ateşli Silah,None
 Esra,Çelepkulu,17,İstanbul,22/02/2009,Reddetme,Arkadaşı,Kesici Alet,None
 Nuray,Akça,23,İstanbul,23/02/2009,Tartışma,Kocası,Kesici Alet,None
 Sude Nur,Ateş,6,Antalya,24/02/2009,Bilinmiyor,Akraba,Ateşli Silah,None
 Zübeyde,Dinç,41,Antalya,01/03/2009,Kıskançlık,Eski Kocası,Boğma,None
 Münevver,Karabulut,17,İstanbul,03/03/2009,Kıskançlık,Sevgilisi,İşkence,None
 Dilan,Pirinç,28,İstanbul,11/03/2009,Para,Tespit Edilemeyen,Kesici Alet,None
-Oya,Ertaş,41,İstanbul,12/03/2009,Para,Kocası,Kesici Alet,None
 Havva,Akkır,43,Sakarya,12/03/2009,Para,Sevgilisi,Kesici Alet,None
+Oya,Ertaş,41,İstanbul,12/03/2009,Para,Kocası,Kesici Alet,None
 Burcu,Güçlü,35,İzmir,20/03/2009,Para,Tanıdığı Birisi,İşkence,None
 Hüsna,Korkmaz,56,Gaziantep,20/03/2009,para sebebi ile,Akraba,Kesici Alet,None
 Derya,Gün,26,Eskişehir,23/03/2009,Ayrılık,Eski Kocası,Ateşli Silah,Tutuklu
@@ -121,8 +121,8 @@ Selva,Üner,None,Unknown,23/05/2009,Ayrılık,Akraba,Ateşli Silah,None
 Meryem,Özgan,Reşit,Bursa,25/05/2009,Kıskançlık,Kocası,Dövülme,İntihar
 Filiz,Karataş,20,Gaziantep,30/05/2009,Ayrılık,Eski Kocası,Kesici Alet,None
 Esra,Akyüz,6,Hatay,01/06/2009,Tecavüze uğrayıp katledildi,Tanımadığı biri,Dövülme,None
-Sevim,Kutlu,32,Adana,02/06/2009,Kıskançlık,Kocası,Ateşli Silah,None
 Ayşe,Aydemir,45,Adana,02/06/2009,Kıskançlık,Akraba,Ateşli Silah,None
+Sevim,Kutlu,32,Adana,02/06/2009,Kıskançlık,Kocası,Ateşli Silah,None
 Emine,Karadağ,29,İzmir,11/06/2009,Ayrılık,Eski Kocası,Ateşli Silah,None
 Tuğba,B.,21,İzmir,04/07/2009,Kıskançlık,Akraba,Ateşli Silah,None
 Didar,Hayta,26,Mersin,06/07/2009,Ayrılık,Eski Sevgilisi,Ateşli Silah,None
@@ -159,8 +159,8 @@ Buse,Han,14,İzmir,12/10/2009,Tecavüze uğrayıp katledildi,Akraba,Bıçaklama,
 İlgin,Özalp,28,İstanbul,15/10/2009,Ayrılık,Eski Sevgilisi,Ateşli Silah,None
 Meral,Yıldırım,24,Gaziantep,21/10/2009,Kıskançlık,Kocası,Ateşli Silah,None
 Ayşe,Yörük,76,Denizli,21/10/2009,Para,Akraba,Dövülme,None
-Rabia,Akkılıç,25,Adana,26/10/2009,Kriz ve İşsizlik,Kocası,Ateşli Silah,None
 Gülay,Akbaş,27,Muğla,26/10/2009,Kıskançlık,Sevgilisi,Boğma,None
+Rabia,Akkılıç,25,Adana,26/10/2009,Kriz ve İşsizlik,Kocası,Ateşli Silah,None
 Berrin,Akmansoluk,45,Adana,27/10/2009,Ayrılık,Kocası,Bilinmiyor,None
 Zehra,Taş,44,İstanbul,27/10/2009,Para,Tanıdığı Biri,Bıçaklama,None
 Sefaniye,Altun,37,Bursa,03/11/2009,Boşanma,Eski Kocası,Ateşli Silah,None
@@ -168,25 +168,25 @@ Ayşe,Çal,21,Aksaray,06/11/2009,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edil
 Kübra,Kocatürk,22,Aksaray,06/11/2009,"Para, tecavüz",Tanıdığı Biri,Kesici Alet,None
 Demet,Eygi,26,Adana,07/11/2009,Reddetme,Tanıdığı Birisi,Bıçaklama,None
 Müjgan,Öz,18,Ordu,10/11/2009,Ayrılık,Eski Sevgilisi,Bıçaklama,None
-Tansel,Araz,62,Muğla,12/11/2009,Tespit Edilemeyen,Tanıdığı Birisi,Kesici Alet,None
 Yeter,Topçu,32,Zonguldak,12/11/2009,Kıskançlık,Kocası,İşkence,None
+Tansel,Araz,62,Muğla,12/11/2009,Tespit Edilemeyen,Tanıdığı Birisi,Kesici Alet,None
 Ayşe,Ayvaz,30,Kocaeli,16/11/2009,Ayrılık,Eski Sevgilisi,Ateşli Silah,None
 Ayşenur,Acar,59,Muğla,19/11/2009,Tespit Edilemeyen,Tanıdığı Biri,Bıçaklama,None
-Ayşe,Seferoğlu,Reşit,Ankara,26/11/2009,Reddetme,Eski Kocası,Bıçaklama,None
 Fatma,Topgöden,56,İzmir,26/11/2009,Kriz ve İşsizlik,Kocası,Kesici Alet,None
+Ayşe,Seferoğlu,Reşit,Ankara,26/11/2009,Reddetme,Eski Kocası,Bıçaklama,None
 Medine,Memi,16,Adıyaman,02/12/2009,Kadın hayatına dair bir karar vermek istediği için,Aile Meclisi - Bilinmiyor,İşkence,None
 Necla,Çiltik,42,İstanbul,02/12/2009,Kadın hayatına dair bir karar vermek istediği için,Oğlu,Kesici Alet,None
 Nesibe,Demir,66,İstanbul,09/12/2009,Hırsızlık,Tanımadığı Birisi,Tespit Edilemeyen,None
 Zeynep,Güneri,23,Kocaeli,10/12/2009,Reddetme,Eski Kocası,Ateşli Silah,None
 Zeynep Kamil,Gülaras,33,Antalya,11/12/2009,Kadın hayatına dair bir karar vermek istediği için,Sevgilisi,İşkence,None
-Aliona,Kisakova,35,İstanbul,19/12/2009,Kadın hayatına dair bir karar vermek istediği için,Kocası,Vurucu Silah,None
 Tuğçe,Anlaş,20,Adana,19/12/2009,Kıskançlık,Eski Sevgilisi,Kesici Alet,None
+Aliona,Kisakova,35,İstanbul,19/12/2009,Kadın hayatına dair bir karar vermek istediği için,Kocası,Vurucu Silah,None
 Özlem,Kukuk,27,İstanbul,22/12/2009,Ayrılık,Akraba,Ateşli Silah,None
 Gülfem,Kukuk,54,İstanbul,22/12/2009,Ayrılık,Akraba,Ateşli Silah,None
 Necmiye,Cankut,24,İstanbul,26/12/2009,Şiddeti Reddetme,Kocası,Kesici Alet,None
 Gülseren,Serin,45,İstanbul,26/12/2009,Boşanma,Kocası,Vurucu Silah,None
-Mine,Alagöz,41,İstanbul,28/12/2009,Tespit Edilemeyen,Bilinmiyor,Tespit Edilemeyen,None
 Mine,Elagöz,40,İstanbul,28/12/2009,Seri Cinayet,Seri Katil - 3 Kadın ölümü,İşkence,None
+Mine,Alagöz,41,İstanbul,28/12/2009,Tespit Edilemeyen,Bilinmiyor,Tespit Edilemeyen,None
 Hatice,Taptık,30,Iğdır,30/12/2009,Kıskançlık,Kocası,Bıçaklama,None
 Zehra,Özkan,34,Konya,01/01/2010,Tartışma,"Sevgilisi, Akrabası",Kesici Alet,Tutuklu
 Mürüvvet,Yaradılmış,55,İzmir,01/01/2010,Para,Tanımadığı Birisi,Belirtilmemiş,Tutuklu
@@ -195,19 +195,19 @@ Burcu,Çağlayan,22,Antalya,14/01/2010,Tespit Edilemeyen,Sevgilisi,Atılma,None
 Emine,Arslan,34,Gaziantep,28/01/2010,Tartışma,Kocası,Ateşli Silah,None
 Elif,Şişman,29,Kocaeli,28/01/2010,Kriz ve İşsizlik,Arkadaşı,İşkence,None
 Ece,Arslan,28,İstanbul,31/01/2010,Çete Davası,Tanıdığı Biri,Tespit Edilemeyen,None
-Esra,Yaşar,27,İzmir,05/02/2010,Seri Katil Cinayeti,Tespit Edilemeyen,Ateşli Silah,None
 Ebru,Şahin,23,Adana,05/02/2010,Boşanma,Kocası,Ateşli Silah,None
+Esra,Yaşar,27,İzmir,05/02/2010,Seri Katil Cinayeti,Tespit Edilemeyen,Ateşli Silah,None
 İnci,Bilici,44,Yalova,06/02/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,İşkence,None
 Hayati,Y.,35,Antalya,09/02/2010,Nefret Cinayeti,Tanımadığı Birisi,Kesici Alet,None
 Emel,Ekin,35,Adana,13/02/2010,Kadın hayatına dair bir karar vermek istediği için,Kocası,Bıçaklama,None
 Serpil,Çakıroğlu,35,Sakarya,15/02/2010,Boşanma,Kocası,Ateşli Silah,None
 Emriye,Çuhadar,28,Düzce,17/02/2010,Reddetme,Tanımadığı Biri,Asılma,None
-Yasemin,Keleş,29,İstanbul,18/02/2010,Reddetme,Sevgilisi,Ateşli Silah,None
 Şehime,Bahçe,50,Bursa,18/02/2010,Kıskançlık,Tanıdığı\xa0Birisi,Bıçaklama,None
+Yasemin,Keleş,29,İstanbul,18/02/2010,Reddetme,Sevgilisi,Ateşli Silah,None
 Gültekin,Akkaya,38,İstanbul,19/02/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Ateşli Silah,None
-Memnune,Özdemir,40,Malatya,20/02/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,İşkence,None
-Ferda,Gökdemir,30,Diyarbakır,20/02/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Üvey Babası,Bıçaklama,Kaçak
 Kadime,Şanlı,42,Malatya,20/02/2010,Kıskançlık,Kocası,Bıçaklama,Tutuklu
+Ferda,Gökdemir,30,Diyarbakır,20/02/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Üvey Babası,Bıçaklama,Kaçak
+Memnune,Özdemir,40,Malatya,20/02/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,İşkence,None
 Atike Cağnan,Özçağatay,44,Çanakkale,24/02/2010,Kriz ve İşsizlik,Kocası,Ateşli Silah,None
 Durdunaz,Hakverdi,20,Mersin,25/02/2010,Reddetme,Eski Sevgilisi,Bıçaklama,None
 Cansu,Özçağatay,17,Çanakkale,26/02/2010,Kriz ve İşsizlik,Babası,Ateşli Silah,None
@@ -218,41 +218,41 @@ Hediye,B.,25,Adana,05/03/2010,Sevgilisinin Olması,Erkek Kardeşi,Bıçaklama,No
 Müzeyyen,Neşeli,None,İzmir,07/03/2010,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
 Özlem,Ada,25,Kayseri,09/03/2010,Tespit Edilemeyen,Sevgilisi,Yüksek Yerden Düşme,None
 Zübeyde,Yorulmaz,18,İstanbul,10/03/2010,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,None
-Gülten,Sansur,43,Adana,11/03/2010,Polis Çağırma,Eski Damadı,Ateşli Silah,Tutuklu
 Nahide,A.,50,Edirne,11/03/2010,Barışmayı Reddetme,Kocası,Ateşli Silah,None
-Saadet,Ulus,24,Ardahan,12/03/2010,Reddetme,Tanımadığı Biri,İşkence,None
+Gülten,Sansur,43,Adana,11/03/2010,Polis Çağırma,Eski Damadı,Ateşli Silah,Tutuklu
 Sevil,B.,None,Unknown,12/03/2010,Boşanma,Kocası,Bıçaklama,None
-Ceyda,Şeker,15,Bursa,12/03/2010,Cinnet,Babası,Ateşli Silah,Tutuklu
 Hatice,Şeker,37,Bursa,12/03/2010,Cinnet,Kocası,Ateşli Silah,Tutuklu
+Ceyda,Şeker,15,Bursa,12/03/2010,Cinnet,Babası,Ateşli Silah,Tutuklu
+Saadet,Ulus,24,Ardahan,12/03/2010,Reddetme,Tanımadığı Biri,İşkence,None
 Hatice,Öztürk,23,Samsun,15/03/2010,Ayrılma Talebi,Kocası,Ateşli Silah,None
 Kardelen,Kurtoğlu,9,Ankara,15/03/2010,Tespit Edilemeyen,Tanımadığı Birisi,Bıçaklama,None
-Hacer,Balsak,51,Diyarbakır,18/03/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Derya,Demirel,None,Unknown,18/03/2010,Kıskançlık,Kocası,Dövülme,None
+Hacer,Balsak,51,Diyarbakır,18/03/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Dilek,Fil,None,İstanbul,19/03/2010,Reddetme,Sevgilisi,Ateşli Silah,None
 Sevim,Fil,None,İstanbul,19/03/2010,Arada kalma,Kızının sevgilisi,Ateşli Silah,None
 Fatma,Köfte,47,Kahramanmaraş,22/03/2010,Tespit Edilemeyen,Tespit Edilemeyen,Boğma,None
 Dilek,Alır,42,Adana,27/03/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,Tutuklu
 Firdevs,Aydoğdu,30,Çankırı,30/03/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Eski Kocası,Ateşli Silah,None
-Dilşah,Yelboğa,45,Batman,31/03/2010,Tespit Edilemeyen,Tespit Edilemeyen,Kesici alet,None
 Lütfiye,Dümen,41,Tekirdağ,31/03/2010,Cinnet,Tespit Edilemeyen,Ateşli Silah,None
+Dilşah,Yelboğa,45,Batman,31/03/2010,Tespit Edilemeyen,Tespit Edilemeyen,Kesici alet,None
 Songül,Selen,18,İstanbul,01/04/2010,Hırsızlık,Tanımadığı Birisi,Belirtilmemiş,None
-G.Ç.,,Reşit Değil,Edirne,01/04/2010,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,None
 Hicran,U.,None,Konya,01/04/2010,Tartışma,Sevgilisi,Bıçaklama,None
+G.Ç.,,Reşit Değil,Edirne,01/04/2010,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,None
 Gülistan,K.,28,Diyarbakır,01/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Dövülme,None
 Hafize,Topluca,27,Aydın,03/04/2010,Kıskançlık,Kocası,Ateşli Silah,None
 Aslıhan,Yılmaz,25,Mersin,05/04/2010,"Tartışma, Kendi hayatına karar verme",Sevgilisi,Ateşli Silah,None
-Aysel,Uslu,50,Aydın,06/04/2010,Tespit Edilemeyen,Eski Damadı,Ateşli Silah,Tutuklu
 Aysun,Uslu,25,Aydın,06/04/2010,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,Tutuklu
+Aysel,Uslu,50,Aydın,06/04/2010,Tespit Edilemeyen,Eski Damadı,Ateşli Silah,Tutuklu
 Güler,Koca,32,Muğla,09/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Bıçaklama,None
 Nazire,Ekberova,38,Iğdır,09/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,İşkence,None
 Oya,Karginer,35,Gaziantep,19/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Bilinmiyor,None
 Aynur,Kaçar,None,İstanbul,20/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Eski Kocası,Ateşli Silah,None
 Nilüfer Sevil,Gökmen,41,Adana,25/04/2010,Tespit Edilemeyen,Akraba,Ateşli Silah,None
 Ayşe Selen,Ayla,22,İzmir,26/04/2010,Seri Katil Cinayeti,Tespit Edilemeyen,Ateşli Silah,None
-Esra,Kaya,22,Ağrı,27/04/2010,Töre Cinayeti,Erkek Kardeşi,Bıçaklama,None
 Azra,Has,None,İzmir,27/04/2010,Seri Katil Cinayeti,Bilinmiyor,Ateşli Silah,None
-Leyla,Bakan,29,Manisa,29/04/2010,Boşanma,Kocası,Bilinmiyor,None
+Esra,Kaya,22,Ağrı,27/04/2010,Töre Cinayeti,Erkek Kardeşi,Bıçaklama,None
 Serdar,Şeran,31,İstanbul,29/04/2010,Nefret Cinayeti,Tanıdığı Birisi,Kesici Alet,Tutuklandı
+Leyla,Bakan,29,Manisa,29/04/2010,Boşanma,Kocası,Bilinmiyor,None
 N.E.,,None,Çorum,04/05/2010,Reddedilme,Tanıdığı Birisi,Yakılma,None
 Hatun,G.,None,Erzurum,05/05/2010,Töre,Kocası,Tespit Edilemeyen,None
 Tuğba,Yıldırım,25,İstanbul,05/05/2010,Ayrılık,Eski Sevgilisi,Ateşli Silah,None
@@ -260,8 +260,8 @@ Sevgi,Aslan,40,Ankara,06/05/2010,Kıskançlık,Babası,Bıçaklama,None
 Gülayşe,Bilgi,None,Muğla,09/05/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Serap,Demirel,38,Mersin,12/05/2010,Boşanma,Kocası,Tespit Edilemeyen,None
 Kezban,Ülger,22,Adana,14/05/2010,Boşanma Talebi,Kocası,Tespit Edilemeyen,None
-Reyhan,Arıdağ,24,Mersin,14/05/2010,Tespit Edilemeyen,Tespit Edilemeyen,Bıçakla,None
 Edibe,Göçer,Reşit,Mersin,14/05/2010,Kadın hayatına dair bir karar vermek istediği için,Kocası,Ateşli Silah,None
+Reyhan,Arıdağ,24,Mersin,14/05/2010,Tespit Edilemeyen,Tespit Edilemeyen,Bıçakla,None
 Yıldız,Gasır,Reşit,Şırnak,15/05/2010,Kadın hayatına dair bir karar vermek istediği için,Kocası,Bilinmiyor,None
 Filiz,Peker,26,Antalya,17/05/2010,Kadın hayatına dair bir karar vermek istediği için,Kocası,Boğma,None
 Derya,Demiral,21,İstanbul,19/05/2010,Tartışma,Sevgilisi,Dövülme,None
@@ -292,16 +292,16 @@ Songül,Acar,44,İzmir,20/07/2010,kıskançlık,Kocası,Kesici Alet,None
 Aslı,Baş,32,Muğla,21/07/2010,Tespit Edilemeyen,Tespit Edilemeyen,Yüksekten Düşme,Tespit Edilemeyen
 Çilem,Kolbaşı,19,İzmir,21/07/2010,Kadın hayatına dair bir karar vermek istediği için,Tanıdığı Biri,Ateşli Silah,None
 Simhan,Dernek,35,Antalya,23/07/2010,Para,Tanıdığı Biri,Ateşli Silah,None
-Gülbahar,Sağlam,20,Adana,25/07/2010,Reddetme,Eski Sevgilisi,Ateşli Silah,None
 Şahide,Aykutlu,27,Adana,25/07/2010,Tespit Edilemeyen,Tanıdığı Biri,Ateşli Silah,None
+Gülbahar,Sağlam,20,Adana,25/07/2010,Reddetme,Eski Sevgilisi,Ateşli Silah,None
 Sinem,Yurdanur,18,Bursa,26/07/2010,Tespit Edilemeyen,Sevgilisi,Dövülme,
 Zahide,Polat,20,Şanlıurfa,30/07/2010,Boşanma Talebi,Akraba,Ateşli Silah,None
-Nevin,Ertürk,46,Eskişehir,01/08/2010,Boşanma,Kocası,Bıçaklama,None
-Sevda Gül,Erkuş,22,Ankara,01/08/2010,Annesini Korurken,Tanıdığı Birisi,Kesici Alet,None
 Günay,Eldemir,57,Ankara,01/08/2010,Para,Tanıdığı Birileri,Kesici Alet,None
+Sevda Gül,Erkuş,22,Ankara,01/08/2010,Annesini Korurken,Tanıdığı Birisi,Kesici Alet,None
+Nevin,Ertürk,46,Eskişehir,01/08/2010,Boşanma,Kocası,Bıçaklama,None
 Mediha,Baştürk,19,Eskişehir,03/08/2010,Boşanma,Kocası,Bıçaklama,None
-Tülin,Kök,42,Aydın,04/08/2010,Tespit Edilemeyen,Tanımadığı Biri,Bıçaklama,None
 Makbule,Seyfi,41,Ankara,04/08/2010,Kıskançlık,Sevgilisi,İşkence,None
+Tülin,Kök,42,Aydın,04/08/2010,Tespit Edilemeyen,Tanımadığı Biri,Bıçaklama,None
 Nevin,Öztürk,None,Unknown,06/08/2010,Boşanma,Akraba,Bıçaklama,None
 Naşide,Dırmıkçı,61,İstanbul,11/08/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,İşkence,None
 Dilek,Ö.,None,Unknown,13/08/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,None
@@ -309,9 +309,9 @@ Dilek,Ö.,None,Unknown,13/08/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Nazlı,Umakoğlu,42,Adana,18/08/2010,Reddetme,Kocası,Boğma,None
 Ayten,Kıvılcım,17,Muğla,21/08/2010,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,None
 Gülbeyaz,Arslan,44,İstanbul,23/08/2010,Kıskançlık,Sevgilisi,Bıçaklama,Tutuklu
-Zeynep,Toprak,48,Eskişehir,23/08/2010,Anlaşmazlık,Komşusu,Ateşli Silah,None
 Gülcan,Bahçeci,35,Adana,23/08/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Dövülme,None
 Fatma,Toprak,60,Eskişehir,23/08/2010,Anlaşmazlık,Komşusu,Ateşli Silah,None
+Zeynep,Toprak,48,Eskişehir,23/08/2010,Anlaşmazlık,Komşusu,Ateşli Silah,None
 Mukaddes,Topval,24,Adana,24/08/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,İşkence,None
 Server,Güven,33,Trabzon,26/08/2010,Kriz ve İşsizlik,Sevgilisi,Ateşli Silah,None
 Rahime,Peker,57,Muğla,27/08/2010,Tespit Edilemeyen,Akraba,Kesici Alet,None
@@ -325,12 +325,12 @@ Zübeyde,Kılıç,None,İstanbul,09/09/2010,Tespit Edilemeyen,Eski Kocası,Kesic
 Rubaşa,Demir,43,Adana,09/09/2010,Kıskançlık,Kocası,Ateşli Silah,None
 Müzeyyen,Ayık,29,Gaziantep,13/09/2010,Boşanma,Erkek Kardeşi,Ateşli Silah,None
 Gülbeyaz,İpek,23,İstanbul,14/09/2010,Kıskançlık,Kocası,İşkence,None
-Öznur,Uluişden,11,Eskişehir,14/09/2010,Tespit Edilemeyen,Tanıdığı Biri,Boğma,None
 Tülay,M.,None,Unknown,14/09/2010,Boşanma,Eski Kocası,Tespit Edilemeyen,None
+Öznur,Uluişden,11,Eskişehir,14/09/2010,Tespit Edilemeyen,Tanıdığı Biri,Boğma,None
 Nadide,Şahin,34,Gaziantep,16/09/2010,Boşanma,Kocası,Ateşli Silah,None
 Leyla,A.,29,Antalya,17/09/2010,Boşanma Talebi,Kocası,Kesici Alet,None
-Fatma,Bozdağ,41,Eskişehir,18/09/2010,Kıskançlık,Kocası,Bilinmiyor,None
 Zeycan,Aydoğdu,20,Kocaeli,18/09/2010,Kıskançlık,Kocası,Boğma,None
+Fatma,Bozdağ,41,Eskişehir,18/09/2010,Kıskançlık,Kocası,Bilinmiyor,None
 Songül,Durmaz,54,Düzce,22/09/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Aygün,Kıranşan,24,Malatya,23/09/2010,Reddetme,Tanımadığı Biri,Boğma,None
 Şahide,Nargis,55,Hatay,24/09/2010,Tespit Edilemeyen,Üvey Oğlu,Bıçaklama,None
@@ -341,8 +341,8 @@ Birgül,Ö.,28,İzmir,04/10/2010,Boşanma,Eski eşi,Arabayla ezme ve Bıçaklama
 Duygu,Yerci,30,Mersin,04/10/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,sevgilisi,Boğma,None
 Halime,Oran,32,Kütahya,06/10/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Ateşli Silah,None
 Pınar,Kartal,25,Aydın,12/10/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Sevgilisi,Bıçaklama,İntihar
-Gülay,Kaman,33,Ankara,15/10/2010,Boşanma,Tanıdığı Biri,Ateşli Silah,İntihar
 Sevilay,Kaman,38,Ankara,15/10/2010,Kız kardeşini korurken,Kardeşinin Eski Kocası,Ateşli Silah,İntihar
+Gülay,Kaman,33,Ankara,15/10/2010,Boşanma,Tanıdığı Biri,Ateşli Silah,İntihar
 Hacer,Gündoğdu,48,İstanbul,16/10/2010,Boşanma,Eski Kocası,Ateşli Silah,None
 Hediye,Pamuk,25,Adana,16/10/2010,Boşanma,Erkek Kardeşi,Kesici Alet,None
 Hanife,Z.,32,Adana,17/10/2010,Tespit Edilemeyen,Erkek Kardeşi,Bıçaklama,None
@@ -352,11 +352,11 @@ Gülhanım,Gülep,40,İstanbul,22/10/2010,Para,Akraba,Bıçaklama,None
 Songül,Kılıç,40,İstanbul,22/10/2010,Tespit Edilemeyen,Tespit Edilemeyen,Bıçaklama,None
 Ceren Cennet,Demirtay,23,Ankara,23/10/2010,Evlilik Teklifini Reddetme,Eski Sevgilisi,Boğulma,İntihar
 Aynur,Güney,None,Sakarya,24/10/2010,Tartışma,Kocası,Kesici Alet,Tutuklu
-Müfide,T.,None,Unknown,25/10/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Havva,E.,15,Diyarbakır,25/10/2010,Tecavüz Sonrası Örtbas,Akrabaları,Asılma,None
+Müfide,T.,None,Unknown,25/10/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Ayten,Alptekin,44,İstanbul,27/10/2010,Ayrılık Talebi,Sevgilisi,Ateşli Silah,İntihar
-Semra,Yaşar,35,İstanbul,28/10/2010,Boşanma,Eski Kocası,Ateşli Silah,None
 Vahide,Erdem,40,Uşak,28/10/2010,Boşanma,Eski Kocası,Bıçaklama,None
+Semra,Yaşar,35,İstanbul,28/10/2010,Boşanma,Eski Kocası,Ateşli Silah,None
 Ayşe,Doğan,None,Unknown,29/10/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Bıçaklama,None
 Tülay,C.,36,Mersin,30/10/2010,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Elvan,Yıldırım,34,Ankara,01/11/2010,Tartışma,Kocası,Ateşli Silah,None
@@ -364,22 +364,22 @@ Yeliz,Karahasanoğlu,28,İstanbul,05/11/2010,Tartışma,Tanımadığı Birisi,At
 İlona,Tcaciuc,37,İstanbul,06/11/2010,Tespit Edilemeyen,Patronu,Bıçaklama,None
 Nurgül,Doğan,38,Gaziantep,08/11/2010,Tespit Edilemeyen,Tanıdığı Biri,Bıçakla,None
 Sevgi,Erciyas,44,Konya,09/11/2010,Tespit Edilemeyen,Tanıdığı Biri,Ateşli Silah,None
-Meral,Ergül,24,İzmir,12/11/2010,Bilinmiyor,Tespit Edilemeyen,Tespit Edilemeyen,None
 Songül,Budak,30,Muğla,12/11/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,İşkence,None
-Nergüzel,Kocabıyık,Reşit,İzmir,13/11/2010,Tespit Edilemeyen,Kocası,Kesici Alet,Tutuklu
+Meral,Ergül,24,İzmir,12/11/2010,Bilinmiyor,Tespit Edilemeyen,Tespit Edilemeyen,None
 Saniye,Tekdemir,73,Kayseri,13/11/2010,Kriz ve İşsizlik,Akraba,Bıçaklama,Tutuklu
-Serap,Toraman,None,İzmir,14/11/2010,Kıskançlık,Tespit Edilemeyen,İşkence,None
+Nergüzel,Kocabıyık,Reşit,İzmir,13/11/2010,Tespit Edilemeyen,Kocası,Kesici Alet,Tutuklu
 Emine,Antep,39,Sakarya,14/11/2010,Kıskançlık Krizi,Kocası,İşkence,Tutuklu
+Serap,Toraman,None,İzmir,14/11/2010,Kıskançlık,Tespit Edilemeyen,İşkence,None
 Sevgi,Taşkın,25,Bursa,15/11/2010,Kadın hayatına dair bir karar vermek istediği için,Kocası,İşkence,Tutuklu
 Çiğdem,Ş.,20,İzmir,16/11/2010,Tespit Edilemeyen,Nişanlısı,Ateşli Silah,None
-Sevgi,Kılıç,20,Gaziantep,19/11/2010,Namus,Babası,Ateşli Silah,Tutuklu
 Ayşe,Kılıç,21,Gaziantep,19/11/2010,Namus,Babası,Ateşli Silah,Tutuklu
+Sevgi,Kılıç,20,Gaziantep,19/11/2010,Namus,Babası,Ateşli Silah,Tutuklu
 Nergis,Karataş,18,İzmir,22/11/2010,Reddetme,Eski Sevgilisi,Ateşli Silah,İntihar
 Betül,Zıng,32,Mersin,23/11/2010,Reddetme,Eski Kocası,Ateşli Silah,None
 Leyla,Algan,28,Bursa,29/11/2010,Tehdit,Eski Sevgilisi,Boğma,None
-Fatma,Avcı,15,Van,04/12/2010,Tespit Edilemeyen,Tanıdığı\xa0Birisi,Ateşli Silah,İntihar
-Arzu,G.,23,İstanbul,04/12/2010,Tartışma,Tanıdığı Birisi,Ateşli Silah,None
 S.K.,,15,Erzurum,04/12/2010,Kız vermeme,Akraba,Ateşli Silah,İntihar
+Arzu,G.,23,İstanbul,04/12/2010,Tartışma,Tanıdığı Birisi,Ateşli Silah,None
+Fatma,Avcı,15,Van,04/12/2010,Tespit Edilemeyen,Tanıdığı\xa0Birisi,Ateşli Silah,İntihar
 Ayşe,Paşalı,42,Ankara,07/12/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Eski Kocası,Kesici Alet,Ağırlaştırılmış Müebbet
 Soney,Vural,26,İstanbul,13/12/2010,Töre Cinayeti,Abisi,Ateşli Silah,Ağırlaştırılmış Müebbet
 Gülşen,Altürk,27,Mersin,15/12/2010,Boşanma,Akraba,Boğma,None
@@ -403,22 +403,22 @@ Pınar Dilek,Demirci,29,Adana,16/01/2011,Kriz ve İşsizlik,Erkek Kardeşi,Kesic
 İpek,Tekin,19,Diyarbakır,17/01/2011,Namus,Aile Meclisi - Eski Eş,Ateşli Silah,None
 Adile,Erzurumlu,40,Gaziantep,26/01/2011,Namus,Babası,Ateşli Silah,None
 Hatice,Fırat,19,Mersin,03/02/2011,Namus,Aile Meclisi - Erkek Kardeşi,Kesici Alet,None
-Gülcan,Şahin,33,Bursa,04/02/2011,Para,İş Ortağı,Ateşli Silah,None
 Telli,Duvakoğlu,34,Nevşehir,04/02/2011,Tespit Edilemeyen,Sevgilisi,Boğma,None
+Gülcan,Şahin,33,Bursa,04/02/2011,Para,İş Ortağı,Ateşli Silah,None
 Remziye,Çakmak,42,Şanlıurfa,05/02/2011,Kriz ve İşsizlik,Kocası,Ateşli Silah,None
 Songül,Elçi,50,Tekirdağ,05/02/2011,Kıskançlık,Eski Kocası,Kesici Alet,None
 Arzu,Yıldırım,33,İstanbul,09/02/2011,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
 Ayla,Yıldırım,21,Kayseri,11/02/2011,Kıskançlık,Kocası,Kesici Alet,None
-Saliha,Erdem,60,İstanbul,14/02/2011,Kıskançlık,Eski Kocası,Ateşli Silah,None
 Zeynep,Salbaş,25,Kırşehir,14/02/2011,Reddetme,Sevgilisi,Ateşli Silah,None
 Gülhan,Alkan,18,Elazığ,14/02/2011,Boşanma,Babası,Ateşli Silah,None
+Saliha,Erdem,60,İstanbul,14/02/2011,Kıskançlık,Eski Kocası,Ateşli Silah,None
 Sema,Karakoca,19,Bursa,16/02/2011,Tespit Edilemeyen,Tespit Edilemeyen,İşkence,None
 Seniha,Yokuş,60,Edirne,16/02/2011,Para,Tanıdığı Biri,Kesici Alet,None
 Arzu,Odabaşı,None,Unknown,23/02/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Ateşli Silah,None
 Şehri,Filiz,None,Unknown,26/02/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Sevgilisi,Kesici Alet,None
 Ayşe,Gökçe,35,Bursa,06/03/2011,Namus,Damadı,Vurucu Alet,None
-Pınar,Türkmen,21,Gaziantep,07/03/2011,Reddetme,Eski Sevgilisi,Ateşli Silah,None
 Ayten,Erden,38,Balıkesir,07/03/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Babası,Darp,None
+Pınar,Türkmen,21,Gaziantep,07/03/2011,Reddetme,Eski Sevgilisi,Ateşli Silah,None
 Ünzile,Çalışkan,45,Tekirdağ,08/03/2011,Boşanma,Eski Kocası,Ateşli Silah,None
 Zahide,Tığlı,55,Giresun,08/03/2011,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
 Sevgi,S.,26,Adana,10/03/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Ateşli Silah,None
@@ -445,21 +445,21 @@ Türkan,Bacanak,52,Muğla,25/04/2011,Boşanma,Eski Kocası,Ateşli Silah,None
 Zeynep,Yılmaz,31,İstanbul,25/04/2011,Reddetme,Eski Kocası,Boğma,None
 Kader,Aksoy,8,Gaziantep,05/05/2011,Tespit Edilemeyen,Babası,Tespit Edilemeyen,None
 Melike,Aksoy,8,Gaziantep,05/05/2011,Tespit Edilemeyen,Babası,Ateşli Silah,None
-Gül,Aksoy,34,Gaziantep,05/05/2011,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Melisa,Aksoy,14,Gaziantep,05/05/2011,Tespit Edilemeyen,Babası,Ateşli Silah,None
+Gül,Aksoy,34,Gaziantep,05/05/2011,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Nebahat,Karakaya,15,Elazığ,07/05/2011,Reddetme,Evlenmek İsteyen Şahıs,Ateşli Silah,None
 Yeşim,Erdoğan,38,İstanbul,11/05/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Boğma,None
 Alis,Valishayeva,37,İstanbul,12/05/2011,Para,2 Arkadaşı,İşkence,None
 Özlem,Padak,31,İstanbul,18/05/2011,Namus,Erkek Kardeşi,Ateşli Silah,None
 Hülya,Tazegül,None,İstanbul,19/05/2011,Reddedilme,Kocası,Ateşli Silah,İntihar
 Ayşe,Baydemir,73,Konya,20/05/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Darp,None
-Saliha,Karakaya,39,Denizli,26/05/2011,Para,Kocası,Kesici Alet,None
+Fatime,Kundakçıoğlu,67,Zonguldak,26/05/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Akraba,Tespit Edilemeyen,None
 Habibe,Kundakçıoğlu,45,Zonguldak,26/05/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Akraba,Ateşli Silah,None
 Emine,Malkoç,52,İstanbul,26/05/2011,Boşanma,Damadı,Ateşli Silah,None
-Fatime,Kundakçıoğlu,67,Zonguldak,26/05/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Akraba,Tespit Edilemeyen,None
+Saliha,Karakaya,39,Denizli,26/05/2011,Para,Kocası,Kesici Alet,None
 Hayat,Beyazıt,None,Unknown,27/05/2011,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
-Birsen,Pehlivan,26,Antalya,29/05/2011,Kriz ve İşsizlik,Kocası,Ateşli Silah,None
 Gönül,Kargılı,35,İstanbul,29/05/2011,Kıskançlık,Patron,Ateşli Silah,None
+Birsen,Pehlivan,26,Antalya,29/05/2011,Kriz ve İşsizlik,Kocası,Ateşli Silah,None
 Sofia,,27,İstanbul,31/05/2011,Kıskançlık,Patron - Sevgili,Ateşli Silah,None
 Pınar,Altun,19,Hatay,01/06/2011,Namus,Bilinmiyor,Ateşli Silah,None
 Rahime Yıldız,Uçar,21,Ankara,21/06/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Eski Kocası,Kesici Alet,None
@@ -479,9 +479,9 @@ Semra,Aras,None,Kars,22/07/2011,Kriz ve İşsizlik,Kocası,Ateşli Silah,None
 Dilek,Koçyiğit,None,Unknown,24/07/2011,Boşanma,Kocası,Ateşli Silah,None
 Naile,Ekinci,None,Ankara,25/07/2011,Boşanma,Kocası,Ateşli Silah,None
 Gülsüm,Korkmaz,53,Burdur,29/07/2011,Boşanma,Damadı,Ateşli Silah,None
-Gülnaz,Erol,None,Unknown,29/07/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Kesici Alet,None
-Meliha,Karaduman,37,Mersin,29/07/2011,Kıskançlık,Sevgilisi,Ateşli Silah,None
 Hatice,Bülbül,95,İstanbul,29/07/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Oğlu,Vurucu Alet,None
+Meliha,Karaduman,37,Mersin,29/07/2011,Kıskançlık,Sevgilisi,Ateşli Silah,None
+Gülnaz,Erol,None,Unknown,29/07/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Kesici Alet,None
 Elem,Ünal,30,Adana,30/07/2011,Bilinmiyor,Kocası,Ateşli Silah,None
 Derya,Genç,None,Unknown,31/07/2011,Ayrılma Talebi,Sevgilisi,Ateşli Silah,None
 Didem,Soral,None,Unknown,01/08/2011,Nefret Cinayeti,Tanıdığı\xa0Birisi,Kesici Alet,None
@@ -511,23 +511,23 @@ Filiz,Aktaş,None,İzmir,06/10/2011,Tespit Edilemeyen,Eski Kocası,Ateşli Silah
 Yıldız,Yasavul,15,Kahramanmaraş,11/10/2011,Namus,Babası,Boğma,None
 Nurhan,Çadırcı,24,Aydın,17/10/2011,Boşanma,Kocası,Ateşli Silah,None
 Gülten,Kıvanç,50,Ankara,25/10/2011,Ayrılık,Kocası,Kesici Alet,None
-Faize,İlban,30,Gaziantep,26/10/2011,Kriz ve İşsizlik,Kocası,Kesici Alet,None
 Dilek,Tüncer,None,Bursa,26/10/2011,Boşanma Talebi,Kocası,Kesici Alet,Tutuklu
+Faize,İlban,30,Gaziantep,26/10/2011,Kriz ve İşsizlik,Kocası,Kesici Alet,None
 Yasemin,Özdemir,None,Bursa,27/10/2011,Tespit Edilemeyen,Bilinmiyor,Bıçaklama,None
 Sevim,Toktaş,19,Gaziantep,01/11/2011,Kadın hayatına dair bir karar vermek istediği için,Babası,İşkence,None
 Derya,Yılmaz,None,Unknown,03/11/2011,Nefret Cinayeti,Tanıdığı Birisi,Kesici Alet,Tutuklandı
 Gülay,Armağan,None,Unknown,03/11/2011,Aldatma,Kocası,Vurucu Alet,None
 Sevda,Kaya,None,Unknown,19/11/2011,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
-Özlem Aslan,Özoğlu,Reşit,Gaziantep,01/01/2012,Töre,Kayınpederi ve Kayınbiraderi,Tespit Edilemeyen,Tutuklu
 Emine,Düzkaya,Reşit,Gaziantep,01/01/2012,Töre,Kayınpederi ve Kayınbiraderi,Tespit Edilemeyen,Tutuklu
+Özlem Aslan,Özoğlu,Reşit,Gaziantep,01/01/2012,Töre,Kayınpederi ve Kayınbiraderi,Tespit Edilemeyen,Tutuklu
 Seher,Okusal,None,Unknown,01/01/2012,Tespit Edilmeyen,Kardeşi,Darp,None
 Emine,Yergelen,None,Unknown,03/01/2012,Ayrılma,Sevgilisi,Ateşli Silah,Bilinmiyor
 Hatice,Alkan,None,Unknown,06/01/2012,Reddetme,Kayınbiraderi,Bıçaklama,Yargılanıyor
 Selda,Akgüneş,None,Unknown,07/01/2012,Tespit Edilemeyen,Sevgilisi,Darp,None
 Sema,Ünlübay,None,Unknown,07/01/2012,Kriz,Erkek Kardeşi,Bıçaklama,Tutuksuz Yargılanmak Üzere Serbest Bırakıldı
 Öznur,Delibaş,None,Unknown,09/01/2012,Tespit Edilemeyen,Kocası,Boğulma,Tutuklu
-Arzu,Özmen,None,Unknown,16/01/2012,Aile Meclisi Kararı,Erkek Kardeşi,İşkence,Tutuklu
 Sündüs,Keleş,None,Unknown,16/01/2012,Tecavüz,Tanıdığı biri,Boğulma,"İtiraf etti,sonucu bilinmiyor"
+Arzu,Özmen,None,Unknown,16/01/2012,Aile Meclisi Kararı,Erkek Kardeşi,İşkence,Tutuklu
 Türkan,Sevinç,None,Unknown,21/01/2012,Kriz,Kocası,Bıçaklama,İntihar Etti
 Elena,Prokhorova,None,Unknown,25/01/2012,Kendi Hayatına Dair Karar Verdiği İçin,İş Arkadaşı,Atılma,Bilinmiyor
 Hatice,Şahin,None,Unknown,26/01/2012,Kendi Hayatına Dair Karar Verdiği İçin,Bilinmiyor,Tespit Edilemeyen,Bilinmiyor
@@ -553,8 +553,8 @@ Sabahat,Gezer,None,Unknown,02/03/2012,"Kıskançlık, Barışma Talebi",Eski Koc
 Diyar Japarzade,Bengitay,None,Unknown,08/03/2012,Kendi Hayatına Dair Karar Verdiği İçin,Akraba - Kocasının,Ateşli Silah,Tespit Edilemeyen
 Kamile,Özbek,None,Unknown,21/03/2012,Kendi Hayatına Dair Karar Verdiği İçin,Sevgilisi - Sevgilisinin Abisi,Ateşli Silah,Yargılanıyor
 Suzan,Yıldırım,None,Unknown,25/03/2012,Tespit Edilemeyen,Kocası,Ateşli Silah,Bilinmiyor
-Narine,Mkrtchyan,None,Unknown,26/03/2012,Kendi Hayatına Dair Karar Verdiği İçin,Tespit Edilemeyen,Tespit Edilemeyen,Tutuklu
 Esme,Türk,None,Unknown,26/03/2012,Reddetme,Eski Kocası,Ateşli Silah,Yargılanıyor
+Narine,Mkrtchyan,None,Unknown,26/03/2012,Kendi Hayatına Dair Karar Verdiği İçin,Tespit Edilemeyen,Tespit Edilemeyen,Tutuklu
 Fatma,Gezen,None,Unknown,27/03/2012,Kıskançlık,Kocası,Bıçaklama,Yargılanıyor
 Demet,Filcan,None,Unknown,28/03/2012,Boşanma Talebi,Kocası,Bıçaklama,None
 Şükran,Bacak,None,Unknown,30/03/2012,Tartışma,Kocası,Bıçaklama,None
@@ -576,15 +576,15 @@ Elif,Güleç,None,Unknown,10/05/2012,Kıskançlık,Kocası,Boğma,None
 Fatma,Tanrıkulu,None,Unknown,10/05/2012,Tartışma,Kocası,Bıçaklama,None
 Kader,Demiroğlu,None,Unknown,14/05/2012,Kıskançlık,Tanıdığı biri,Ateşli Silah,Yakalandı
 Nuriye,Yaşar,None,Unknown,14/05/2012,Boşanma,Kocası,Ateşli Silah,"Teslim oldu,sonucu bilinmiyor"
-Damla,Şenler,None,Unknown,15/05/2012,Başka Bir Kadını Korumak İçin,Kocası,Ateşli Silah,Yargılanıyor
 Leyla,Aydın,None,Unknown,15/05/2012,Boşanma,Kocası,Bıçaklama,Yakalanamadı
+Damla,Şenler,None,Unknown,15/05/2012,Başka Bir Kadını Korumak İçin,Kocası,Ateşli Silah,Yargılanıyor
 Fatma,Demir,None,Unknown,18/05/2012,Tecavüz,Komşusu,Boğulma,Tutuklu
 Özlem,Padak,None,Unknown,18/05/2012,Kendi Hayatına Dair Karar Verdiği İçin,Erkek Kardeşi,Ateşli Silah,Tutuklu
 Dilber,Yılmaz,None,Unknown,21/05/2012,Boşanma,Kocası,Bıçaklanma,"İtiraf etti,sonucu bilinmiyor"
+Saima,Y.,None,Unknown,23/05/2012,Başka Bir Kadını Korumak İçin,Oğlu,Ateşli Silah,"Teslim oldu,sonucu bilinmiyor"
+Melek,Gedik,None,Unknown,23/05/2012,Boşanma,Kocası,Ateşli Silah,"Teslim oldu,sonucu bilinmiyor"
 Ayşegül,Biçer,None,Unknown,23/05/2012,Kendi Hayatına Dair Karar Verdiği İçin,Erkek Kardeşi,Bıçaklanma,"Teslim oldu,sonucu bilinmiyor"
 Demet,Üçler,None,Unknown,23/05/2012,Boşanma Talebi,Kocası,Bıçaklama,None
-Melek,Gedik,None,Unknown,23/05/2012,Boşanma,Kocası,Ateşli Silah,"Teslim oldu,sonucu bilinmiyor"
-Saima,Y.,None,Unknown,23/05/2012,Başka Bir Kadını Korumak İçin,Oğlu,Ateşli Silah,"Teslim oldu,sonucu bilinmiyor"
 Demt,Üçer,None,Unknown,24/05/2012,Kriz,Kocası,Bıçaklama,Bilinmiyor
 Saliha,Karakaya,None,Unknown,27/05/2012,Boşanma,Kocası,Ateşli Silah,İntihar Etti
 Gönül,Kargılı,None,Unknown,29/05/2012,Kıskançlık,İş Arkadaşı,Ateşli Silah,Tutuklu
@@ -599,9 +599,9 @@ Netice,Barçın,None,Unknown,09/06/2012,İntihar Süsü,Şüpheli Ölüm,Atılma
 Türkan,Barış,None,Unknown,14/06/2012,Kendi Hayatına Dair Karar Verdiği İçin,Erkek Kardeşi,Ateşli Silah,Yargılanıyor
 Esin,Tavaslı,None,Unknown,22/06/2012,Tespit Edilemeyen,Sevgilisi,Bilinmiyor,Araştırılıyor
 B.,C.,45,Sakarya,25/06/2012,Kavga,Arkadaşı,Ateşli Silah,None
+Hülya,Ç.,None,Unknown,27/06/2012,Tespit Edilemeyen,Kocası,Ateşli Silah,Yakalanamadı
 Büşra,Özer,None,Unknown,27/06/2012,Boşanma,Kocası,Ateşli Silah,İntihar Etti
 Nazmiye,Cecer,None,Unknown,27/06/2012,Başka Bir Kadını Korumak İçin,Damadı,Ateşli Silah,İntihar Etti
-Hülya,Ç.,None,Unknown,27/06/2012,Tespit Edilemeyen,Kocası,Ateşli Silah,Yakalanamadı
 Nilgün,Çay,None,Unknown,28/06/2012,Kendi Hayatına Dair Karar Verdiği İçin,Sevgilisi,Bıçaklama,"Teslim oldu,sonucu bilinmiyor"
 Zeynep,Ece,None,Unknown,29/06/2012,Kıskançlık,Sevgilisi,Bıçaklama,"Teslim oldu,sonucu bilinmiyor"
 Neşe,S.,None,Unknown,01/07/2012,"Boşanma Talebi, Ayrı\xa0Yaşama",Kocası,Bıçaklama,None
@@ -647,9 +647,9 @@ Ayşegül,Yılmaz,None,Unknown,28/10/2012,Tespit Edilemeyen,Sevgilisi,Ateşli Si
 Beyzagül,Çullu,None,Unknown,28/10/2012,Tespit Edilemeyen,Tanımadığı Birisi,Ateşli Silah,None
 Şenay,Benzer,None,Unknown,01/11/2012,Şiddetli Geçimsizlik,Kocası,Ateşli Silah,None
 Birsen,Candan,None,Unknown,04/11/2012,Kıskançlık,Kocası,Bıçaklama,None
-Mutlu,Perktaş,None,Unknown,07/11/2012,Tartışma,Kocası,Kesici Alet,None
-Hasibe,Aşuroğlu,None,Unknown,07/11/2012,Sinir,Kocası,Ateşli Silah,None
 Serap,Güneşer,None,Unknown,07/11/2012,Nefret Cinayeti,Bilinmiyor,Kesici Alet,None
+Hasibe,Aşuroğlu,None,Unknown,07/11/2012,Sinir,Kocası,Ateşli Silah,None
+Mutlu,Perktaş,None,Unknown,07/11/2012,Tartışma,Kocası,Kesici Alet,None
 Medya,Oral,None,Unknown,20/11/2012,Nişanlısından ayrılmak istemesi,Nişanlısı,Ateşli Silah,None
 Hatice,Bertan,Reşit,Antalya,21/11/2012,Tespit Edilemeyen,Kocası,Darp,Tutuklu
 Emine,Çağlar,None,Unknown,26/11/2012,Ayrılma Talebi,Damadı,Ateşli Silah,None
@@ -665,37 +665,37 @@ Hasret,Daşlı,None,Unknown,17/12/2012,Töre,Eniştesi,Boğulma,None
 Meliha,Topçu,None,Unknown,18/12/2012,Tartışma,Kocası,Ateşli Silah,None
 Hatice,Çiftçi,Reşit Değil,Konya,21/12/2012,Kaçırılma,Tanımadığı Birisi,Boğulma,Tutuklu
 Hatice,Daşlı,None,Unknown,28/12/2012,"Tecavüz, Töre",Aile Meclisi,Boğulma,None
-Sema Karabağ,Danyıldız,None,Unknown,31/12/2012,Aldatma Şüphesi,Kocası,Ateşli Silah,None
 Arzu,Tekinkaya,None,Unknown,31/12/2012,Tespit Edilemeyen,Kocası,Ateşli Silah,None
-Fatma,Gürgen,None,Erzurum,01/01/2013,Tespit Edilemeyen,Kocası,Boğulma,None
+Sema Karabağ,Danyıldız,None,Unknown,31/12/2012,Aldatma Şüphesi,Kocası,Ateşli Silah,None
 Gülşah,Sarcan,None,Unknown,01/01/2013,Reddedilme,Eski Kocası,Kesici Alet,None
+Fatma,Gürgen,None,Erzurum,01/01/2013,Tespit Edilemeyen,Kocası,Boğulma,None
 Sevdiye,Kurumuş,None,Unknown,01/01/2013,Aldatma Şüphesi,Kocası,Boğma,None
 A.Ç.,,None,Mardin,03/01/2013,"Töre, Namus",Babası,Ateşli Silah,None
 Havva,K.,None,Unknown,06/01/2013,şNamus,Abisi,Ateşli Silah,None
 Şenay,Turan,None,Unknown,06/01/2013,Kıskançlık,Kocası,Yüksekten Düşma,None
 Gülay,Irmak,None,Unknown,07/01/2013,Boşanmak istemesi,Kocası,Ateşli Silah,None
-Emel,Erongan,None,Unknown,14/01/2013,Tespit Edilemeyen,Sevgilisi,Bıçaklama,None
 Gönül,Dilekçi,None,Unknown,14/01/2013,Boşanmak istediği için,Kocası,Bıçaklama,None
-Adviye,Genç,None,Unknown,14/01/2013,Boşanmak istemesi,Kocası,Bıçaklama,None
 Emire,Şendir,None,Unknown,14/01/2013,Kızını korurken,Damadı,Bıçaklama,None
+Adviye,Genç,None,Unknown,14/01/2013,Boşanmak istemesi,Kocası,Bıçaklama,None
+Emel,Erongan,None,Unknown,14/01/2013,Tespit Edilemeyen,Sevgilisi,Bıçaklama,None
 Şerife,Uysal,None,Unknown,17/01/2013,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,None
 Betül,Koçak,None,Unknown,18/01/2013,Boşanmak istemesi,Kocası,Bıçaklama,None
 Fevziye Melek,Duman,None,Unknown,19/01/2013,Bilinmiyor,Kocası,Boğulma,Tutuklu
+Mehtap,Civelek,None,Unknown,22/01/2013,Bilinmiyor,Kocası,Ateşli Silah,None
 Hanife,Telli,None,Unknown,22/01/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Zahide,Çarıklı,None,Unknown,22/01/2013,Annesinin başka erkeklerle görüştüğünü düşündüğü için,Oğlu,Boğma,None
-Mehtap,Civelek,None,Unknown,22/01/2013,Bilinmiyor,Kocası,Ateşli Silah,None
 Medine,Özkan,None,Unknown,23/01/2013,Kıskançlık,Terk ettiği kocası,Ateşli Silah,None
 Ayşe,Şahin,None,Unknown,30/01/2013,Tespit Edilemeyen,Babası,Vurucu Silah,None
 Selvinaz,Şahin,None,Unknown,30/01/2013,Tespit Edilemeyen,Kocası,Vurucu Silah,None
 Damla,Ay,None,Unknown,04/02/2013,Barışma isteğini red ettiği için.,Kocası,Ateşli Silah,None
-Nermin,Şen,None,Unknown,05/02/2013,Tespit Edilemeyen,Eski Kocası,Kesici Alet,None
 Fatma,Aykanlı,None,Unknown,05/02/2013,Boşanmak istiyor,Kocası,,None
-Aynur Zeliha,Çakılkaya,None,Unknown,05/02/2013,Tespit Edilemeyen,Eski Sevgilisi,"Dövülme, Bıçaklama",Tutuklu
 İmran,Kahya,None,Unknown,05/02/2013,Tespit Edilemeyen,Eski Sevgilisi,Kesici Alet,None
+Aynur Zeliha,Çakılkaya,None,Unknown,05/02/2013,Tespit Edilemeyen,Eski Sevgilisi,"Dövülme, Bıçaklama",Tutuklu
+Nermin,Şen,None,Unknown,05/02/2013,Tespit Edilemeyen,Eski Kocası,Kesici Alet,None
 Leyla,Ö.,None,Unknown,09/02/2013,Tespit Edilemeyen,Tanıdığı birisi,Ateşli Silah,None
 Ayşe,Günay,None,Unknown,13/02/2013,Tespit Edilemeyen,Kayıpederi,Ateşli Silah,None
-D.L,,None,Unknown,14/02/2013,Tespit EdilemeyenBilinmiyor,Tanıdığı birisi,Ateşli Silah,None
 Serpil,Topbaş,None,Unknown,14/02/2013,Evlilik teklifini red edince,Tanıdığı biri,Kesici Alet,None
+D.L,,None,Unknown,14/02/2013,Tespit EdilemeyenBilinmiyor,Tanıdığı birisi,Ateşli Silah,None
 Berna,Özdemir,None,Unknown,15/02/2013,Tespit EdilemeyenBilinmiyor,Eski Sevgilisi,Bıçaklama,None
 Merve,Dağlı,None,Unknown,24/02/2013,Tespit Edilemeyen,Kocası,Boğulma,None
 Ayşe,Acar,None,Unknown,25/02/2013,Tespit Edilemeyen,Sevgilisi,Bıçaklama,None
@@ -704,8 +704,8 @@ Yasemin,Kadı,None,Unknown,26/02/2013,Tespit Edilemeyen,Eski Sevgilisi,Ateşli S
 Fatma,İsoğlu,None,Unknown,01/03/2013,Kızını korurken,Damadı,Bıçaklama,None
 Fatma,Mercan,None,Unknown,02/03/2013,Tespit Edilemeyen,Eski Kocası Azmettirci,Ateşli Silah,Bilinmiyor
 Nazlı,Mercan,None,Unknown,02/03/2013,Tespit Edilemeyen,Babası Tuttuğu Azmettici,Ateşli Silah,None
-Gülcan,Çelen,None,Unknown,08/03/2013,Tespit Edilemeyen,Kocası,Bıçaklama,None
 Nazlı,Aydın,None,Unknown,08/03/2013,Tespit Edilemeyen,Eski Sevgilisi,Ateşli Silah,None
+Gülcan,Çelen,None,Unknown,08/03/2013,Tespit Edilemeyen,Kocası,Bıçaklama,None
 Sebahat,S.,None,Unknown,09/03/2013,Red edilince,Kocası,Bıçaklama,None
 Kadriye,Menkeş,None,Bursa,15/03/2013,Tespit Edilemeyen,Kocası,Vurucu Alet,
 Seda,(B.Ü),None,Unknown,15/03/2013,Nefret Cinayeti,Tespit Edilemeyen,Darp,None
@@ -717,22 +717,22 @@ Sarai,Sierra,None,Unknown,19/03/2013,Reddetme,Tanımadığı birisi,Vurucu Alet,
 Ümit Zehra,Aydar,None,Unknown,22/03/2013,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Gülşen,Yavuz,None,Unknown,25/03/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,
 Nurcan,Dönmez,None,Unknown,27/03/2013,Boşanmak istemesi,Kocası,Ateşli Silah,
-Hülya,Ege,None,Unknown,28/03/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Fatma,Balcı,None,Unknown,28/03/2013,Tespit Edilemeyen,Kocası,Boğma,None
+Hülya,Ege,None,Unknown,28/03/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Münire,Balı,None,Unknown,02/04/2013,Kızını damadından korumaya çalışırken,Damadı,Ateşli Silah,None
 Yeliz,Tek,None,Unknown,03/04/2013,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
-Gülşen,Ertuğrul,None,Unknown,05/04/2013,Tartışma,Kocası,Ateşli Silah,None
 Habibe,Çimen,None,Unknown,05/04/2013,Tespit Edilemeyen,Kocası,Darp,None
+Gülşen,Ertuğrul,None,Unknown,05/04/2013,Tartışma,Kocası,Ateşli Silah,None
 Deniz,Binen,None,Unknown,05/04/2013,Tespit Edilemeyen,Kocası,Bıçaklama,None
 Ferda,Kahya,None,Unknown,07/04/2013,Tespit Edilemeyen,Tespit Edilemeyen,Boğulma,None
 Hürrem,Babaoğlan,None,Unknown,08/04/2013,Arkadaşını Korurken,Arkadaşının Eski Sevgilsi,Ateşli Silah,None
 Şule Seçil,Tengir,None,Unknown,08/04/2013,Ayrılma,Eski Sevgilisi,Ateşli Silah,None
-Hülya,Aydın,None,Unknown,09/04/2013,Tespit Edilemeyen,Sevgilisi,Bıçaklama,None
 Fatma,Atagün,None,Unknown,09/04/2013,Tespit Edilemeyen,Eski sevgilisi,Bıçaklama,None
+Hülya,Aydın,None,Unknown,09/04/2013,Tespit Edilemeyen,Sevgilisi,Bıçaklama,None
+Gülcan,Zengin,None,Unknown,10/04/2013,Kadının Kendi Hayatına Dair Karar Vermek İstemesi,Abisi,Ateşli Silah,None
 Naime,K.,None,Unknown,10/04/2013,Tartışma,Oğlu,Kesici Alet,None
 Selma,Alasırt,None,Unknown,10/04/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Meryem,Köseci,None,Unknown,10/04/2013,Kıskançlık,Kocası,Ateşli Silah,None
-Gülcan,Zengin,None,Unknown,10/04/2013,Kadının Kendi Hayatına Dair Karar Vermek İstemesi,Abisi,Ateşli Silah,None
 Canan,Çömlek,None,Unknown,12/04/2013,Boşanma,Eski Kocası,Ateşli Silah,None
 Fethiye,Gökçen,None,Unknown,13/04/2013,Tespit Edilemeyen,Kocası,Bıçaklama,None
 Birgül,Dilek,None,Unknown,15/04/2013,Tespit Edilemeyen,Tanıdığı birisi,Ateşli Silah,None
@@ -750,17 +750,17 @@ Sevtap,Elmas,None,Unknown,10/05/2013,Tespit Edilemeyen,Eski Sevgilisi,Ateşli si
 Esra,K.,None,Unknown,15/05/2013,Tespit Edilemeyen,Sevgilisi,Bıçaklama,None
 Sibel,Özkişi,None,Unknown,20/05/2013,Tespit Edilemeyen,Eski Sevgilisi,Kesici Alet,None
 Türkan,S.,None,Unknown,22/05/2013,Tespit Edilemeyen,Eski Sevgilisi,Ateşli Silah,None
-Emine,Demirci,None,Unknown,22/05/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Figen,Özaslan,None,Unknown,22/05/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
+Emine,Demirci,None,Unknown,22/05/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Mevzüne,Can,None,Unknown,23/05/2013,Tartışma,Kocası,Boğma,None
 Pınar,Şahin,None,Unknown,24/05/2013,Boşanma Talebi,Kocası,Ateşli Silah,None
 Sevim,Kahyaoğlu,None,Unknown,27/05/2013,Reddetme,Tanıdığı birisi,Ateşli Silah,None
 Nazmiye,Sönmez,None,Unknown,30/05/2013,Namus Cinayeti,Erkek Kardeşi,Kesici Alet,None
 Zeynep,Çoban,None,Unknown,30/05/2013,Tespit Edilemeyen,Oğlu,Bıçaklama,None
-Zübeyde,Ediz,None,Unknown,01/06/2013,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Elif,Çakmak,None,Unknown,01/06/2013,Tartışma,Kocası,Bıçaklama,Teslim oldu
-Melisa,Sert,None,Unknown,04/06/2013,Tespit Edilemeyen,Kocası,Bıçaklama,None
+Zübeyde,Ediz,None,Unknown,01/06/2013,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Meliha,Sert,None,Unknown,04/06/2013,Tespit Edilemeyen,Kocası,Bıçaklama,Tutuklandı
+Melisa,Sert,None,Unknown,04/06/2013,Tespit Edilemeyen,Kocası,Bıçaklama,None
 Fatma,Dugar,None,Unknown,05/06/2013,Namus cinayeti,Kocası,Ateşli Silah,None
 Yasemin,Yanbak,None,Unknown,09/06/2013,Tartışma,Kocası,Ateşli Silah,None
 Şennur,Yarar,None,Unknown,10/06/2013,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Bilinmiyor
@@ -769,16 +769,16 @@ Fatma,İkibaş,None,Unknown,10/06/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,N
 Şükriye,Karakuş,None,Unknown,16/06/2013,Evi Terkettiği için,Kocası,Bıçaklama,Tutuklandı
 Gönül,Aksu,None,Unknown,19/06/2013,Tartısma,Kocası,Ateşli Silah,None
 Dudu,B.,None,Unknown,25/06/2013,Tartışma,Kocası,Ateşli Silah,Gözaltında
-Hatice,Kaçan,None,Unknown,26/06/2013,Reddetme,Eski Sevgilisi,Bıçaklama,Teslim oldu
-Sabiha,Uğuz,None,Unknown,26/06/2013,Tartışma,Kocası,Ateşli Silah,Intihar etti
-Dilan,Doğan,None,Unknown,26/06/2013,Töre Cinayeti,Kocası,Bıçaklama,Teslim oldu
 Güldane,Koçak,None,Unknown,26/06/2013,Tespit Edilemeyen,Kocası,Atılma,Tutuklandı
+Dilan,Doğan,None,Unknown,26/06/2013,Töre Cinayeti,Kocası,Bıçaklama,Teslim oldu
+Sabiha,Uğuz,None,Unknown,26/06/2013,Tartışma,Kocası,Ateşli Silah,Intihar etti
+Hatice,Kaçan,None,Unknown,26/06/2013,Reddetme,Eski Sevgilisi,Bıçaklama,Teslim oldu
 Muhterem,Göçmen,None,Unknown,28/06/2013,Boşanma Talebi,Kocası,Bıçaklama,None
 Dürdane,Bozkuş,None,Unknown,30/06/2013,Karşılıksız Aşk,Tanıdığı Birisi,Bıçaklama,Gözaltında
 Ayşe,Çelebi,None,Unknown,09/07/2013,Tespit Edilemeyen,Kocası,Dövülme,None
 Afaf,A.,None,Unknown,09/07/2013,Kazandığı parayı vermediği için,Sevgilisi,Dövülme,None
-Dora,Özer,None,Unknown,10/07/2013,Nefret Cinayeti,Tespit Edilemeyen,Bıçaklama,None
 Muazzez,Mutlu,None,Unknown,10/07/2013,Tespit Edilemeyen,Kocası,Bıçaklama,None
+Dora,Özer,None,Unknown,10/07/2013,Nefret Cinayeti,Tespit Edilemeyen,Bıçaklama,None
 Faize,K.,None,Unknown,15/07/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Y.A,,None,Unknown,15/07/2013,Şiddetli geçimsizlik,Kocası,Ateşli silah,None
 Gülşah,Özdemircioğlu,None,Unknown,17/07/2013,Tespit Edilemeyen,Eski eşi,Bıçaklama,Aranıyor
@@ -795,9 +795,9 @@ Serap,Fırat,None,Unknown,03/08/2013,Tespit Edilemeyen,Tanıdığı birisi,Ateş
 Seher,Çelik,None,Unknown,07/08/2013,Tespit Edilemeyen,Eski Kocası,Bıçalama,None
 Beyaz,Bal,None,Unknown,10/08/2013,Tartışma,Kocası,Bıçaklama,None
 Hediye,Atay,None,Unknown,13/08/2013,Tartışma,Kocası,Ateşli Silah,None
-Ayten,Öcel,None,Unknown,14/08/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
-Eda,Aydın,None,Unknown,14/08/2013,Tespit Edilemeyen,Kocası,Dövülme,None
 Yasemin,Yüksel,None,Unknown,14/08/2013,Şiddet,Kocası,Bıçaklama,None
+Eda,Aydın,None,Unknown,14/08/2013,Tespit Edilemeyen,Kocası,Dövülme,None
+Ayten,Öcel,None,Unknown,14/08/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Zeliha,Çıkmaz,None,Unknown,16/08/2013,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,İntihar etti
 Sefariya,Ateş,None,Unknown,16/08/2013,Tespit Edilemeyen,Babası,Ateşli Silah,Tutuklandı
 Cüziyete,Dünen,None,Unknown,17/08/2013,Tartışma,Kocası,Ateşli silah,Tutuklandı
@@ -809,19 +809,19 @@ Songül,Polat,None,Unknown,23/08/2013,Namus cinayeti,Kardeşi,Ateşli Silah,None
 Esra,Yalçın,None,Unknown,25/08/2013,Başka erkekle konuştuğu için,Sevgilisi,Tespit Edilemeyen,None
 Çilem Hülya,Berkil,None,Unknown,26/08/2013,Tartışma,Sevgilisi,Yakma,None
 Nilüfer,Türkoğlu,None,Unknown,28/08/2013,Boşanmak istediği için,Kocası,Ateşli Silah,None
-Nazliye,Sincar,None,Unknown,01/09/2013,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
-Karin,Sucu,None,Unknown,01/09/2013,Ayrılmak istemesi,Sevgilisi,Ateşli Silah,None
 T.Ş,,None,Unknown,01/09/2013,Tartışma,Sevgilisi,Darp,None
+Karin,Sucu,None,Unknown,01/09/2013,Ayrılmak istemesi,Sevgilisi,Ateşli Silah,None
+Nazliye,Sincar,None,Unknown,01/09/2013,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
 Emine,Fırat,None,Unknown,05/09/2013,Tespit Edilemeyen,Babası,Ateşli Silah,None
 Aslı,Demir,None,Unknown,07/09/2013,Tespit Edilemeyen,Sevgilisi,Bıçaklama,None
 Özlem,Taşoğlu,None,Unknown,09/09/2013,Tespit Edilemeyen,Sevgilisi,Bıçaklama,None
 Caterina Anna,Bury,None,Unknown,09/09/2013,Tartışma,Sevgilisi,Ateşli Silah,None
-Cemile,Zengin,None,Unknown,11/09/2013,Kızını korumaya çalırken,Kızının kocası,Ateşli Silah,None
 Gizem,Tunç,None,Unknown,11/09/2013,Tespit Edilemeyen,Eski Sevgilisi,"Ateşli Silah, Bıçaklama",None
+Cemile,Zengin,None,Unknown,11/09/2013,Kızını korumaya çalırken,Kızının kocası,Ateşli Silah,None
 Funda,Ercan,None,Unknown,12/09/2013,Tartışma,Babası,Ateşli Silah,None
-Mai,Kuriharac,None,Unknown,13/09/2013,Tespit Edilemeyen,Tanımadığı birisi,Bıçaklama,None
 Yasemin,Demir,None,Unknown,13/09/2013,Kızını korumaya çalışırken,Kocası,Ateşli Silah,None
 Kübra,Kalaycı,None,Unknown,13/09/2013,Ayrılmak istediği için,Kocası,Ateşli Silah,None
+Mai,Kuriharac,None,Unknown,13/09/2013,Tespit Edilemeyen,Tanımadığı birisi,Bıçaklama,None
 Semra,Aydın,None,Unknown,15/09/2013,Tespit Edilemeyen,Kocası,Boğulma,None
 Sedef,Berberoğlu,None,Unknown,15/09/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Elena,Radchikova,None,Unknown,16/09/2013,Platonik Aşk,Tanıdığı Birisi,Ateşli Silah,None
@@ -831,26 +831,26 @@ Hadice,Bozan,None,Unknown,24/09/2013,Tartışma,Kocası,Dövme,None
 M.K,,None,Unknown,26/09/2013,Tartışma,Kocası,Vurucu Alet,None
 İnci,Beyaz,None,Unknown,27/09/2013,Tespit Edilemeyen,Tespit Edilemeyen,Yanma,None
 Kader,A.,None,Unknown,27/09/2013,Tartışma,Kocası,Ateşli Silah,None
-Ayten,Sönmez,None,Unknown,28/09/2013,Kızını korurken,Kızının kocası,Ateşli Silah,None
 Zeliha,Meral,None,Unknown,28/09/2013,Boşanma Talebi,Kocası,Ateşli Silah,None
+Ayten,Sönmez,None,Unknown,28/09/2013,Kızını korurken,Kızının kocası,Ateşli Silah,None
 Zeliha,Ş.,None,Unknown,29/09/2013,Tartışma,Kocası,Ateşli Silah,None
 Amine,Talvar,None,Unknown,29/09/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Emeti,E.,None,Unknown,06/10/2013,Tespit Edilemeyen,Kocası,Bıçaklama,None
 Ayfer,Ataç,None,Unknown,10/10/2013,Tartışma,Kocası,Ateşli Silah,None
 Gülbeyaz,Özcan,None,Unknown,12/10/2013,Tespit Edilemeyen,Nişanlısı,Ateşli Silah,None
-Bedia,Ateşal,None,Unknown,13/10/2013,Tespit Edilemeyenr,Oğlu,Ateşli Silah,None
 Tevrat,Ateşal,None,Unknown,13/10/2013,Tespit Edilemeyen,Erkek Kardeşi,Ateşli Silah,None
+Bedia,Ateşal,None,Unknown,13/10/2013,Tespit Edilemeyenr,Oğlu,Ateşli Silah,None
 Sevda,Yılmaz,None,Unknown,14/10/2013,Tespit Edilemeyen,Kocası,Bıçaklama,None
 Yüksel,Erdoğan,None,Unknown,14/10/2013,Tartışma,Sevgilisi,Boğulma,None
-Emine,İnceyol,None,Unknown,16/10/2013,Boşanma Talebi,Kocası,Bıçaklama,None
 Filiz,Biçer,None,İzmir,16/10/2013,İlişkisinin ortaya çıkması,Sevgilisi,Yakılma,None
+Emine,İnceyol,None,Unknown,16/10/2013,Boşanma Talebi,Kocası,Bıçaklama,None
 Sanem,Kulan,None,Unknown,22/10/2013,Tespit Edilemeyen,Sevgilisi,Bıçaklama,None
 Sevim,Gündoğdu,None,Unknown,23/10/2013,Tartışma,Kocası,Bıçaklama,None
 Emine,Üçkaç,None,Unknown,23/10/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
-Sinem,Çalışkan,None,Unknown,25/10/2013,Boşanmak İstemesi,Kocası,Ateşli Silah,None
 Kezban,Doğan,None,Unknown,25/10/2013,Tartışma,Tanıdığı Birisi,Boğulma,None
-Gülbeyaz,Öztürk,None,Unknown,26/10/2013,Boşanma Talebi,Kocası,Ateşli SIlah,None
+Sinem,Çalışkan,None,Unknown,25/10/2013,Boşanmak İstemesi,Kocası,Ateşli Silah,None
 Neslihan,Kutlu,None,Unknown,26/10/2013,Aldattığı düşünüldüğü için,Sevgilisi,Darp,None
+Gülbeyaz,Öztürk,None,Unknown,26/10/2013,Boşanma Talebi,Kocası,Ateşli SIlah,None
 Nuray,Çelik,None,Unknown,27/10/2013,Tespit Edilemeyen,Eski Nişanlısı,Ateşli Silah,None
 Raziye,Buruk,None,Unknown,28/10/2013,Tartışma,Kocası,Bıçaklama,None
 Emine,Biçer,None,Unknown,31/10/2013,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,None
@@ -859,18 +859,18 @@ Zeynep,Taş,None,Unknown,06/11/2013,Tespit Edilemeyen,Eniştesi,Darp,None
 Metanet,Bağoğlu,None,Unknown,12/11/2013,Tartışma,Kocası,Ateşli Silah,None
 Sülbiye,T.,None,Unknown,13/11/2013,Tespit Edilemeyen,Oğlu,Bıçaklama,None
 Fatma,Demir,None,Unknown,14/11/2013,Reddetme,Eski Kocası,Ateşli Silah,None
-Güllücan,Özbir,None,Unknown,15/11/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
-Rojda,Kaya,None,Unknown,15/11/2013,Tespit Edilemeyen,Babası,Ateşli Silah,None
 Ebru,Temiz,None,Unknown,15/11/2013,Tartışma,Kocası,Ateşli Silah,None
+Rojda,Kaya,None,Unknown,15/11/2013,Tespit Edilemeyen,Babası,Ateşli Silah,None
 Dilan,Kaya,None,Unknown,15/11/2013,Tespit Edilemeyen,Babası,Ateşli Silah,None
+Güllücan,Özbir,None,Unknown,15/11/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Fatma,Brimond,None,Unknown,17/11/2013,Tespit Edilemeyen,Tespit Edilemeyen,Bıçaklama,None
 Hayriye,Tan,None,Unknown,18/11/2013,Kıskançlık,Kocası,"Bıçaklama, Ateşli Silah",None
 Ayfer,Adıyeke,None,Unknown,20/11/2013,Tespit Edilemeyen,Kayınpederi,Boğulma,None
 Songül,Malçok,None,Unknown,25/11/2013,Tespit Edilemeyen,Dini Nikahlı\xa0Kocası,Boğulma,None
 Sevtap,Pala,None,Unknown,25/11/2013,Tartışma,Kocası,Bıçaklama,None
 Zeynep,Söğüt,None,Adana,26/11/2013,Tespit Edilemeyen,"Sevgilisi, Tanıdığı Birileri",Tespit Edilemeyen,None
-Nesrin,Dayangençsevim,None,Unknown,28/11/2013,Boşanma Talebi,Kocası,Bıçaklama,None
 Zeynep,D.,None,Unknown,28/11/2013,Tespit Edilemeyen,Kocası,Boğulma,None
+Nesrin,Dayangençsevim,None,Unknown,28/11/2013,Boşanma Talebi,Kocası,Bıçaklama,None
 Semra,Ok,None,Unknown,29/11/2013,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Ebru,Bilik,None,Unknown,01/12/2013,Tespit Edilemeyen,Tespit Edilemeyen,Bıçaklama,None
 Nimet,Çağan,None,Unknown,05/12/2013,Tartışma,Kocası,Bıçaklama,None
@@ -892,25 +892,24 @@ Ayşe,Bulut,None,Unknown,24/12/2013,Ayrılma,Eski Sözlüsü,Ateşli Silah,None
 Nurgül,E.,None,Unknown,25/12/2013,Tartışma,Kocası,Boğulma,None
 Aslı,Ç.,None,Unknown,26/12/2013,Ayrılma Talebi,Kocası,Ateşli Silah,None
 Esma,Ekinci,None,Unknown,26/12/2013,Tespit Edilemeyen,Arkadaşi,Boğulma,None
-Halime,Özdoğan,None,Unknown,29/12/2013,Boşanma Talebi,Kocası,Boğulma,None
 Fatma,A.,None,Unknown,29/12/2013,Tartışma,Kocası,Bıçaklama,None
 Evrim,Aktuğ,None,Unknown,29/12/2013,Evlilik Teklifini Reddetme,Tanıdığı\xa0Birisi,Ateşli Silah,None
+Halime,Özdoğan,None,Unknown,29/12/2013,Boşanma Talebi,Kocası,Boğulma,None
 Fatma,Sezer,None,Unknown,30/12/2013,Tartışma,Kocası,Bıçaklama,None
 Nebiye,Katırcı,None,Unknown,30/12/2013,İliskide Geçimsizlik,Kocası,Ateşli Silah,None
-Hanife,D.,None,Unknown,31/12/2013,Sofra Kurmadığı İçin,Oğlu,Dövülme,None
 Ebru,Erenler,None,Unknown,31/12/2013,Tartışma,Erkek Arkadaşı,Ateşli Silah,None
+Hanife,D.,None,Unknown,31/12/2013,Sofra Kurmadığı İçin,Oğlu,Dövülme,None
 Zehra,Topdağ,None,Unknown,01/01/2014,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,None
 Yeşim,Yalçıntaş,None,Unknown,02/01/2014,Red Edilme,Eski Erkek Arkadaşı,Ateşli Silah,None
 Zehra,A.,None,Unknown,11/01/2014,Tartışma,Kocası,Kesici Alet,None
-Kader,Erten,None,Unknown,12/01/2014,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
+Kader,Erten,14,Siirt,12/01/2014,Aldatılma Şüphesi,Kayınpederi,Ateşli Silah,None
 K.A.,,None,Unknown,12/01/2014,Tespit Edilemeyen,Tespit Edilemeyen,Boğulma,None
-Kader,Ertem,Reşit Değil,Siirt,12/01/2014,Aldatılma Şüphesi,Kayınpederi,Ateşli Silah,None
 Hatice,Dost,None,Unknown,13/01/2014,Boşanma Talebi,Kocası,Kesici Alet,None
 Hacer,Cengiz,None,Unknown,15/01/2014,Tespit Edilemeyen,"Torunu, Akrabaları",Tespit Edilemeyen,None
 Şengül,Ünlüyayla,None,Unknown,15/01/2014,Evi Terk Etmesi,Kocası,Ateşli Silah,None
 Gülsenem,Yuca,None,Unknown,15/01/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
-Elmas,Öztürk,None,Unknown,16/01/2014,Tartışma,Eski Kocası,Boğulma,None
 Selma,Yurdakul,None,Unknown,16/01/2014,Tespit Edilemeyen,Erkek Kardeşi,Vurucu Silah,None
+Elmas,Öztürk,None,Unknown,16/01/2014,Tartışma,Eski Kocası,Boğulma,None
 Mukaddes,Tüfekçi,None,Unknown,18/01/2014,Boşanma Talebi,Kocası,Kesici Silah,None
 Pervil,Çetin,None,Unknown,18/01/2014,Tartışma,Kocası,Ateşli Silah,None
 Servet,D.,None,Unknown,22/01/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
@@ -927,45 +926,45 @@ Rahşan,Çetin,None,Unknown,03/02/2014,Tartışma,Tanıdığı Birisi,Boğulma,N
 Çiçek,Mayalı,None,Unknown,11/02/2014,Tartışma,Sevgilisi,Kesici Alet,None
 Meltem,Özdaş,None,Unknown,17/02/2014,Aldatma Şüphesi,Kayınpederi,Ateşli Silah,None
 Sevda,Başar,None,Unknown,21/02/2014,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,None
-Fatma,Kayabaş,None,Unknown,22/02/2014,Kızını\xa0korumak istemesi,Damadı,"Ateşli Silah, Yanma",None
 Gülay,G.,None,Unknown,22/02/2014,Terk Edilme,Kocası,"Ateşli Silah, Yanma",None
 Gülnaz,Kurt,None,Unknown,22/02/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
+Fatma,Kayabaş,None,Unknown,22/02/2014,Kızını\xa0korumak istemesi,Damadı,"Ateşli Silah, Yanma",None
 Yankı Özkan,Yıldırır,None,Unknown,24/02/2014,Tespit Edilemeyen,Kayınpederi,Ateşli Silah,None
 Hazel,Şimşek,None,Unknown,26/02/2014,Tespit Edilemeyen,Nişanlısı,Ateşli Silah,None
 Gönül,Çiçek,None,Unknown,02/03/2014,Tartışma,Kocası,Ateşli Silah,None
+Ayşe,Atıcı,None,Unknown,03/03/2014,Tespit Edilemeyen,Kocası,Kesici Alet,None
 Songül,Aydemir,None,Unknown,03/03/2014,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
 Firdevs,Yılmaz,None,Unknown,03/03/2014,Tartışma,Kocası,Boğulma,None
-Ayşe,Atıcı,None,Unknown,03/03/2014,Tespit Edilemeyen,Kocası,Kesici Alet,None
 Zarsangh,Faızı,None,Unknown,05/03/2014,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
 Olga,Vornikova,None,Unknown,05/03/2014,Tartışma,Oğlu,Yanma,None
-Aysel,Aydemir,None,Unknown,06/03/2014,Tespit Edilemeyen,Kocasının Erkek Kardeşi,Kesici Alet,None
 Özge,Gündoğan,None,Unknown,06/03/2014,Ayrılma,Eski Sevgilisi,Ateşli Silah,None
+Aysel,Aydemir,None,Unknown,06/03/2014,Tespit Edilemeyen,Kocasının Erkek Kardeşi,Kesici Alet,None
 Birgül,Ergen,None,Unknown,10/03/2014,Tartışma,Kocası,Ateşli Silah,None
 A.E.,,None,Unknown,11/03/2014,Boşanma Talebi,Eniştesi,Ateşli Silah,None
 Hanime,Aslan,None,Unknown,11/03/2014,Boşanma Talebi,Oğlu,Ateşli Silah,None
 Ayten,Demir,None,Unknown,11/03/2014,Velayet,Eski Kocasının Kardeşi,Ateşli Silah,None
 Zehra,Aydın,None,Unknown,11/03/2014,Namus,Kocası,Boğma,None
 Emine,C.,None,Unknown,15/03/2014,Tartışma,Kocası,Kesici Alet,None
-Aysel,Filizfidanoğlu,None,Unknown,17/03/2014,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Aysel,Ü.,None,Unknown,17/03/2014,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
-Dudu,Babayiğit,None,Unknown,19/03/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
+Aysel,Filizfidanoğlu,None,Unknown,17/03/2014,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Semam,Şimşek,None,Unknown,19/03/2014,Akrabasını\xa0Kocasınan Korurken,Eniştesi,Ateşli Silah,None
-Züleyha,Kurt,None,Unknown,23/03/2014,Ayrılma,Eski Sevgilisi,Ateşli Silah,None
+Dudu,Babayiğit,None,Unknown,19/03/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
 Zehra,Tezcan,None,Unknown,23/03/2014,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
-N.D.,,None,Unknown,25/03/2014,Aldatma Şüphesi,Kocası,Ateşli Silah,None
+Züleyha,Kurt,None,Unknown,23/03/2014,Ayrılma,Eski Sevgilisi,Ateşli Silah,None
 Sevda,Salyak,None,Unknown,25/03/2014,Evlenme Talebi,Sevgilisi,Kesici Alet,None
+N.D.,,None,Unknown,25/03/2014,Aldatma Şüphesi,Kocası,Ateşli Silah,None
 Hatice,Otur,None,Unknown,26/03/2014,Boşanma Talebi,Kocası,Kesici Alet,None
 Tülay,E.,None,Unknown,28/03/2014,Tespit Edilemeyen,Tespit Edilemeyen,Belirtilmemiş,None
-Meyaser,Can,None,Unknown,30/03/2014,Tartışma,Kocası,Kesici Alet,None
 Selcan,Milaslıoğlu,None,Unknown,30/03/2014,Boşanma Talebi,Kocası,Kesici Alet,None
 Emine,Ay,None,Unknown,30/03/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
+Meyaser,Can,None,Unknown,30/03/2014,Tartışma,Kocası,Kesici Alet,None
 Özge,B.,None,Unknown,01/04/2014,Tespit Edilemeyen,Sevgilisi,Darp,None
 Kezban,Akbalık,None,Unknown,04/04/2014,Tartışma,Kocası (nikahsız),Ateşli Silah,None
 Asiye Ülkü,Korkmaz,None,Unknown,05/04/2014,Tartışma,Kocası,Kesici Alet,None
 Sabiha,İvenç,None,Unknown,05/04/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
 Ester,Parker,None,Unknown,06/04/2014,Tartışma,Kocası,Kesici Alet,None
-Easter Parker,Sengir,None,Unknown,07/04/2014,Kıskançlık,Kocası,Kesici Alet,http://www.haberturk.com/gundem/haber/936616-abdli-esini-cocugunun-gozu-onunde-oldurdu
 Sevgi,Dinçer,None,Unknown,07/04/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
+Easter Parker,Sengir,None,Unknown,07/04/2014,Kıskançlık,Kocası,Kesici Alet,http://www.haberturk.com/gundem/haber/936616-abdli-esini-cocugunun-gozu-onunde-oldurdu
 R.K.A,,None,Unknown,08/04/2014,Tespit Edilemeyen,Kızının Kocası,Ateşli Silah,None
 E.A,,None,Unknown,08/04/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Fatma,Ç.,None,Unknown,09/04/2014,Tartışma,Kocası,"Darp, Vurucu Silah",None
@@ -976,11 +975,11 @@ Zeynep,Baysal,None,Unknown,11/04/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
 E.D.,,None,Unknown,17/04/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Nahiye,Kirmit,None,Unknown,20/04/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Sevginaz,Tığlı,None,Unknown,21/04/2014,Tespit Edilemeyen,Eski Kocası,Kesici Alet,None
-Nuray,Yıldız,None,Unknown,22/04/2014,Tartışma,Sevgilisi,Ateşli Silah,None
 Çağla,Joker,None,Unknown,22/04/2014,Nefret Cinayeti,Bilinmiyor,Ateşli Silah,None
+Nuray,Yıldız,None,Unknown,22/04/2014,Tartışma,Sevgilisi,Ateşli Silah,None
 Şerife,Şen,None,Unknown,22/04/2014,Tartışma,Sevgilisi,Ateşli Silah,None
-Ladin,Şimsek,None,Unknown,23/04/2014,Tespit Edilemeyen,Babası,Ateşli Silah,None
 Nazan,Şimşek,None,Unknown,23/04/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
+Ladin,Şimsek,None,Unknown,23/04/2014,Tespit Edilemeyen,Babası,Ateşli Silah,None
 Özlem,Işık,31,Konya,25/04/2014,Tespit Edilemeyen,Sevgilisi,"Kesici Alet, Ezme",None
 Semiha,K.,None,Unknown,26/04/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Fulya Bahçıvanoğlu,Güney,None,Unknown,29/04/2014,Boşanma Talebi,Kocası,Ateşli SIlah,None
@@ -991,20 +990,20 @@ Banu,Kesler,None,Unknown,05/05/2014,Kıskançlık,Nişanlısı,"Dövme, Vurma",N
 Remziye,Eripek,None,Unknown,05/05/2014,Tartışma,Kocası,"Dövme, Vurucu Silah",None
 Hanife,Filiz,None,Unknown,07/05/2014,Kardeşini Korurken,Kardeşinin Eşi,Ateşli Silah,None
 Rukiye,Özkaraalp,None,Unknown,07/05/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
-Feride,Köseoğlu,None,Unknown,11/05/2014,Tartışma,Kocası,Ateşli Silah,None
-İrem,Köroğlu,None,Unknown,11/05/2014,Tespit Edilemeyen,Babası,Ateşli Silah,None
 Fevziye,Saklar,None,Unknown,11/05/2014,Tartışma,Sevgilisi,Kesici Alet,None
+İrem,Köroğlu,None,Unknown,11/05/2014,Tespit Edilemeyen,Babası,Ateşli Silah,None
+Feride,Köseoğlu,None,Unknown,11/05/2014,Tartışma,Kocası,Ateşli Silah,None
 Dilek,Aypar,None,Unknown,13/05/2014,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,None
 Ayşe,Topçu,None,Unknown,16/05/2014,Tartışma,Kocası,Kesici Alet,None
 Cennet,Günana,None,Unknown,20/05/2014,Reddetme,Eski Nişanlısı,Ateşli Silah,None
-Eda,Çapan,None,Unknown,22/05/2014,Tespit Edilemeyen,Üvey Babası,Ateşli Silah,None
 Melek,Çapan,None,Unknown,22/05/2014,Tespit Edilemeyen,Dini Nikahlı Eşi,Ateşli Silah,None
+Eda,Çapan,None,Unknown,22/05/2014,Tespit Edilemeyen,Üvey Babası,Ateşli Silah,None
 Seda,Çapan,None,Unknown,22/05/2014,Tespit Edilemeyen,Üvey Babası,Ateşli Silah,None
 Dilber,Kılıç,None,Unknown,24/05/2014,Boşanma Talebi,Kocası,Kesici Alet,None
 Fatma,Koçak,None,Unknown,26/05/2014,Tespit Edilemeyen,Aile Meclisi,Ateşli Silah,None
 Züleyha,Mıhçıoğlu,None,Unknown,27/05/2014,Tespit Edilemeyen,Sevgilisi,Kesici Alet,None
-Burcu Akyol,Çapar,None,Unknown,27/05/2014,Tespit Edilemeyen,Kocası,Dövülme,None
 Saadet,İnal,None,Unknown,27/05/2014,Tespit Edilemeyen,Damadı,Boğma,None
+Burcu Akyol,Çapar,None,Unknown,27/05/2014,Tespit Edilemeyen,Kocası,Dövülme,None
 Ferhinas,Polat,None,Unknown,28/05/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Öznur,K.,None,Unknown,29/05/2014,Tartışma,Kocası,Ateşli Silah,None
 Meryem,Döş,None,Unknown,30/05/2014,Tartışma,Erkek Kardeşi,Ateşli Silah,None
@@ -1026,23 +1025,23 @@ Muteber,Polat,None,Unknown,25/06/2014,Tartışma,Kocası,Kesici Alet,None
 Hilal,Özcan,None,Unknown,27/06/2014,Namus,Abisi,Belirtilmemiş,None
 Hülya,Tosun,None,Unknown,30/06/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
 Emine,Baş,None,Unknown,30/06/2014,Tartışma,Eski Kocası,Ateşli Silah,None
+Nuray,Atay,None,Unknown,02/07/2014,Kızkardeşini Korurken,Tanıdığı Birisi,Ateşli Silah,None
+Şengül,Özek,None,Unknown,02/07/2014,Tespit Edilemeyen,Tanıdığı Birisi,Ateşli Silah,None
 Adalet,Kahraman,None,Unknown,02/07/2014,Kıskançlık,Kocası,Vurucu Silah,None
 Hülya,B.,None,Unknown,02/07/2014,Tartışma,Kocası,Ateşli Silah,None
-Şengül,Özek,None,Unknown,02/07/2014,Tespit Edilemeyen,Tanıdığı Birisi,Ateşli Silah,None
-Nuray,Atay,None,Unknown,02/07/2014,Kızkardeşini Korurken,Tanıdığı Birisi,Ateşli Silah,None
 Şadiye,Aslan,None,Unknown,04/07/2014,Tartışma,Kocası,Ateşli Silah,None
-Dilek,Balsak,None,Unknown,04/07/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Sibel,Kazankaya,None,Unknown,04/07/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
+Dilek,Balsak,None,Unknown,04/07/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Dilek,G.,None,Unknown,05/07/2014,Namus,Babası,Kesici Alet,None
 Hatice,D.,None,Unknown,06/07/2014,Töre Cinayeti,Erkek Kardeşi,Ateşli Silah,None
 Melek,Ören,None,Unknown,07/07/2014,Tartışma,Kuzeni,Kesici Alet,None
 Şükriye,Yılmaz,None,Unknown,07/07/2014,Tartışma,Oğlu,Dövülme,None
-Derya,Çetin,None,Unknown,08/07/2014,Tartışma,Kocası,Ateşli Silah,None
 Şefika,Söylemez,None,Unknown,08/07/2014,Barışmak Istememesi,Kocası,Ateşli Silah,None
+Derya,Çetin,None,Unknown,08/07/2014,Tartışma,Kocası,Ateşli Silah,None
 Nuriye,T.,None,Unknown,09/07/2014,Bakire Olmaması,Nişanlısı,Kesici Alet,None
 Ayfer,S.,None,Unknown,10/07/2014,Tartışma,Eskİ Sevgilisi,Kesici Alet,None
-Kanat,Abishevo,None,Unknown,11/07/2014,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Kadriye,Temel,None,Unknown,11/07/2014,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
+Kanat,Abishevo,None,Unknown,11/07/2014,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Svetlana,G.,None,Unknown,13/07/2014,Kıskançlık,Eski Kocası,Ateşli Silah,None
 Mehtap,Ay,None,Unknown,14/07/2014,Tartışma,Kocası,Ateşli Silah,None
 Meryem,K.,None,Unknown,15/07/2014,Tartışma,Kocası,Kesici Alet,None
@@ -1056,45 +1055,45 @@ Medihe,A.,None,Unknown,23/07/2014,Tartışma,Kocası,Ateşli Silah,None
 Filiz,Tosunoğlu,None,Unknown,24/07/2014,Tespit Edilemeyen,Sevgilisi,Vurucu Alet,None
 İsmi,Bilinmiyor,None,Unknown,25/07/2014,Tespit Edilemeyen,Bilinmiyor,Kesici Alet,None
 Hediye,Öztürk,None,Unknown,28/07/2014,Aldatma Şüphesi,Kocası,Boğulma,None
-Nalan Emine,Sadık,None,Unknown,02/08/2014,Tespit Edilemeyen,Tanıdığı BIrisi,Ateşli Silah,None
 Selime,G.,None,Unknown,02/08/2014,Tartışma,Kocası,Kesici Alet,None
+Nalan Emine,Sadık,None,Unknown,02/08/2014,Tespit Edilemeyen,Tanıdığı BIrisi,Ateşli Silah,None
 Nadia,Aljendi,None,Unknown,02/08/2014,Tespit Edilemeyen,Yeğeni,Kesici Alet,None
 Necla,Çağdaşoğulları,None,Unknown,04/08/2014,Tartışma,Kocası,Ateşli Silah,None
 Luma,Ahmed,None,Unknown,09/08/2014,Namus,Aile Meclisi,Ateşli Silah,None
 Beyza,Tahtacı,None,Unknown,15/08/2014,Bilinmiyor,Babası,Boğma,None
-D.Ö,,None,Unknown,15/08/2014,Reddetme,Kocası,Ateşli Silah,None
-Gülnar,Maldakhanova,None,Unknown,15/08/2014,Tartışma,Tanıdığı Birisi,Boğularak,None
 Bahtışen,Gürel,None,Unknown,15/08/2014,Tartışma,Abisi,Ateşli Silah,None
 Netice,Oral,None,Unknown,15/08/2014,Tartışma,Abisi,Ateşli Silah,None
+Gülnar,Maldakhanova,None,Unknown,15/08/2014,Tartışma,Tanıdığı Birisi,Boğularak,None
+D.Ö,,None,Unknown,15/08/2014,Reddetme,Kocası,Ateşli Silah,None
 Hülya,Çelik,None,Unknown,17/08/2014,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
 Özlem,Yıldırım,None,Unknown,20/08/2014,Tespit Edilemeyen,Üvey Oğlu,Boğulma,None
-Meral,Timdik,None,Unknown,24/08/2014,Tartışma,Kocası,Ateşli Silah,None
 Zehra,Şimşek,None,Unknown,24/08/2014,Tartışma,Kocası,Vurucu Silah,None
+Meral,Timdik,None,Unknown,24/08/2014,Tartışma,Kocası,Ateşli Silah,None
 Miyase,Şahin,None,Unknown,25/08/2014,Tartışma,Kocası,Ateşli Silah,None
-Dilafruz,Ashuralieva,None,Unknown,25/08/2014,Tartışma,Annesinin Sevgilisi,Kesici Alet,None
 Aylin Conker,Yayla,None,Unknown,25/08/2014,Tartışma,Kocası,Ateşli Silah,None
+Dilafruz,Ashuralieva,None,Unknown,25/08/2014,Tartışma,Annesinin Sevgilisi,Kesici Alet,None
 Elif,Ş.,None,Unknown,27/08/2014,Boşanma Talebi,Kocası,Kesici Alet,None
 Sevim,Anarat,None,Unknown,30/08/2014,Tartışma,Tanıdığı Birisi,Kesici Alet,None
 Canan,U.,None,Unknown,31/08/2014,Tartışma,Kardeşi,Ateşli Silah,None
-Ceyda,Kayalar,None,Unknown,01/09/2014,Tespit Edilemeyen,Tanıdığı BIrisi,Ateşli Silah,None
 Neriman,Y.,None,Unknown,01/09/2014,Tespit Edilemeyen,Tespit Edilemeyen,Vurucu Silah,None
+Ceyda,Kayalar,None,Unknown,01/09/2014,Tespit Edilemeyen,Tanıdığı BIrisi,Ateşli Silah,None
 Nazlı,Şeker,None,Unknown,02/09/2014,Evlenme Talebini Reddetme,Akrabası,Ateşli Silah,None
 Gülay,Hamarat,None,Unknown,02/09/2014,Tespit Edilemeyen,Abisi,Ateşli Silah,None
 Zeliha Şule,Demiray,None,Unknown,03/09/2014,Barışma Talebi,Eski Kocası,Ateşli Silah,None
 Özgün,Aslan,None,Unknown,07/09/2014,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Yankı\xa0Duygu,Bayrak,None,Unknown,08/09/2014,Tespit Edilemeyen,Nişanlısı,Ateşli Silah,None
-Halime,Yelmez,None,Unknown,09/09/2014,Kıskançlık,Kocası,Boğulma,None
 Nezahat,Yolcu,None,Unknown,09/09/2014,Tespit Edilemeyen,Kocası,Ateşli Silah,None
-Fatma,Şerban,None,Unknown,10/09/2014,Tespit Edilemeyen,Sevgilisi,Kesici Alet,http://www.hurriyet.com.tr/gundem/27218529.asp
+Halime,Yelmez,None,Unknown,09/09/2014,Kıskançlık,Kocası,Boğulma,None
 Sultan,Kaymaz,None,Unknown,10/09/2014,Evlenme Teklifini Reddetme,Tanıdığı Birisi,Ateşli Silah,None
+Fatma,Şerban,None,Unknown,10/09/2014,Tespit Edilemeyen,Sevgilisi,Kesici Alet,http://www.hurriyet.com.tr/gundem/27218529.asp
 Nazmiye,Çam,None,Unknown,10/09/2014,Kızını korurken,Eski Damadı,Kesici Alet,None
 Burcu,Çiftçi,None,Unknown,11/09/2014,Kıskançlık,Kocası,Ateşli Silah,None
 Ayşe,Y.,None,Unknown,13/09/2014,Tartışma,Oğlu,Kesici Alet,None
 Şeker,Dikbıyık,None,Unknown,15/09/2014,Tartışma,Kocası,Kesici Alet,None
 Hatice,Kaçmaz,None,Unknown,15/09/2014,Reddetme,Tanıdığı Birisi,Kesici Alet,None
 İsmi,Bilinmiyor,None,Unknown,17/09/2014,Tespit Edilemeyen,Tespit Edilemeyen,Boğulma,None
-Zahide,Akgül,None,Unknown,18/09/2014,Töre,Babası,Boğularak,None
 Elif,Y.,None,Unknown,18/09/2014,Tespit Edilemeyen,Kocası,"Kesici Alet, Vurucu Alet",None
+Zahide,Akgül,None,Unknown,18/09/2014,Töre,Babası,Boğularak,None
 İsmi,Bilinmiyor,None,Unknown,20/09/2014,Tartışma,Kocası,Ateşli Silah,None
 Jesica,Nankabirwa,None,Unknown,21/09/2014,Tespit Edilemeyen,Tespit Edilemeyen,Yüksek Bir Kattan Düşerek,None
 Gülten,A.,None,Unknown,22/09/2014,Tartışma,Tanıdığı Birisi,Ateşli Silah,None
@@ -1107,25 +1106,25 @@ Yazgülü,Sarı,None,Unknown,29/09/2014,Kıskançlık,Kocası,Ateşli Silah,None
 Saliha,Tokat,None,Unknown,30/09/2014,Tartışma,Eski Sevgilisi,Ateşli Silah,None
 Seliha,Tokat,None,Unknown,30/09/2014,Tartışma,Eski Sevgilisi,Ateşli Silah,None
 Elif,Köse,None,Unknown,01/10/2014,Boşanma Talebi,Kocası,Kesici Alet,None
-Ayşe,Polat,None,Unknown,04/10/2014,Tespit Edilemeyen,Tespit Edilemeyen,Yanma,None
 Eylül Duru,Polat,None,Unknown,04/10/2014,Tespit Edilemeyen,Tespit Edilemeyen,Yanma,None
 Melisa Hazal,Polat,None,Unknown,04/10/2014,Tespit Edilemeyen,Tespit Edilemeyen,Yanma,None
+Ayşe,Polat,None,Unknown,04/10/2014,Tespit Edilemeyen,Tespit Edilemeyen,Yanma,None
+Songül,Kılıçaslan,None,Unknown,07/10/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
 Kader,Bingöl,None,Unknown,07/10/2014,Tartışma,Kocası,Kesici Alet,None
 Ayşe,Güneş,None,Unknown,07/10/2014,Tespit Edilemeyen,Eski Sevgilisi,Ateşli Silah,None
-Songül,Kılıçaslan,None,Unknown,07/10/2014,Boşanma Talebi,Kocası,Ateşli Silah,None
 Çingene,Gül,None,Unknown,09/10/2014,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
 Bahar,Topal,None,Unknown,10/10/2014,Tespit Edilemeyen,Oğlu,Ateşli Silah,None
-Seda,Taşman,None,Unknown,10/10/2014,Kıskançlık,Sevgilisi,Ateşli Silah,None
-Saadet,Hayırlı,None,Unknown,10/10/2014,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
-Zehra,Çoban,None,Unknown,10/10/2014,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Ayşe,Zorlu,None,Unknown,10/10/2014,Boşanma Talebi,Kocası,Kesici Alet,None
-B.T.,,None,Unknown,11/10/2014,Tespit Edilemeyen-,Oğlu,Ateşli Silah,None
-Fatma,Karaca,None,Unknown,11/10/2014,Tartışma,Kocası,Kesici Alet,None
+Seda,Taşman,None,Unknown,10/10/2014,Kıskançlık,Sevgilisi,Ateşli Silah,None
+Zehra,Çoban,None,Unknown,10/10/2014,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
+Saadet,Hayırlı,None,Unknown,10/10/2014,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
 Hülya,Kaytan,None,Unknown,11/10/2014,Aldatma Şüphesi,Sevgilisi,Ateşli Silah,None
+Fatma,Karaca,None,Unknown,11/10/2014,Tartışma,Kocası,Kesici Alet,None
+B.T.,,None,Unknown,11/10/2014,Tespit Edilemeyen-,Oğlu,Ateşli Silah,None
 Eda,Şahin,None,Unknown,13/10/2014,Namus,Abisi,Ateşli Silah,None
+Corti,Emel,None,Unknown,19/10/2014,Nefret Cinayeti,Tespit Edilemeyen,"Kesici, Vurucu Alet",None
 Mahmure,Karakule,None,Unknown,19/10/2014,Kıskançlık,Sevgilisi,Kesici Alet,None
 Huriye,Kara,None,Unknown,19/10/2014,Aldatma Şüphesi,Kocası,Ateşli Silah,None
-Corti,Emel,None,Unknown,19/10/2014,Nefret Cinayeti,Tespit Edilemeyen,"Kesici, Vurucu Alet",None
 Melek,Karataş,None,Unknown,20/10/2014,Tartışma,Tanıdığı Birisi,Kesici Alet,None
 Hülya,Çadırcı,None,Unknown,24/10/2014,Boşanma Talebi,Kocası,Kesici Alet,None
 İnci,Avcı,None,Unknown,25/10/2014,Kızını Korumaya Çalışırken,Damadı,Kesici Alet,None
@@ -1145,52 +1144,52 @@ Makbule,Cengiz,None,Unknown,10/11/2014,Tartışma,Sevgilisinin Arkadaşı,Ateşl
 Fatma,Zaim,None,Unknown,12/11/2014,Ayrılma Talebi,Sevgilisi,Ateşli Silah,None
 Fatma,Uğuz,None,Unknown,12/11/2014,Ayrılma Talebi,Sevgilisi,Ateşli Silah,None
 Dilara Münevver,Yeşiltepe,None,Unknown,13/11/2014,Tartışma,Abisi,Kesici Alet,None
-Fadime,Ser,None,Unknown,17/11/2014,Tartışma,Kocası,Ateşli Silah,None
 İnci,Ateş,None,Unknown,17/11/2014,Tartışma,Sevgilisi,Ateşli Silah,None
+Fadime,Ser,None,Unknown,17/11/2014,Tartışma,Kocası,Ateşli Silah,None
 Tuğba,Garan,None,Unknown,20/11/2014,Tartışma,Sevgilisi,Ateşli Silah,None
 Serra,Yalnız,None,Unknown,20/11/2014,Tartışma,Kocası,Ateşli Silah,None
 Erguvan,Karoğlu,None,Unknown,22/11/2014,Kıskançlık,Eski Sevgilisi,Ateşli Silah,None
 Kadriye,Karaca,None,Unknown,27/11/2014,Alacak Verecek Meselesi,Tanıdığı Birisi,Kesici Alet,None
 Gülay,A.,None,Unknown,29/11/2014,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
+Eda,Okutgen,None,Unknown,01/12/2014,Tartışma,Eski Kocası,Kesici Alet,None
 Filiz,Ören,None,Unknown,01/12/2014,Aldatılma Şüphesi,Kocası,Kesici Alet,None
 Emine,Börü,None,Unknown,01/12/2014,Tartışma,Kocası,Ateşli Silah,None
-Eda,Okutgen,None,Unknown,01/12/2014,Tartışma,Eski Kocası,Kesici Alet,None
 Ayşe,Hakan,None,Unknown,02/12/2014,Kıskançlık,Kocası,"Vurucu, Kesici Alet",None
 Zehra,Demir,None,Unknown,07/12/2014,Tartışma,Abisi,Kesici Alet,None
 T.E.,,None,Unknown,08/12/2014,Tespit Edilemeyen,Arkadaşı,Belirtilmemiş,None
 Aysun,Açıkgöz,None,Unknown,09/12/2014,Tespit Edilemeyen,Annesi,Ateşli Silah,None
-Yasemin,Çetiner,None,Unknown,10/12/2014,Tartışma,Eski Kocası,Kesici Alet,None
 Büşra,Çiftçi,None,Unknown,10/12/2014,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
-Ayşegül,Kurtuluş,None,Unknown,11/12/2014,Tespit Edilemeyen,Kocası,Kesici Alet,None
+Yasemin,Çetiner,None,Unknown,10/12/2014,Tartışma,Eski Kocası,Kesici Alet,None
 Gülşen,Süzen,None,Unknown,11/12/2014,Tartışma,Tanıdığı Birisi,Boğma,None
 Nursel,Ateş,None,Unknown,11/12/2014,Tartışma,Sevgilisi,Kesici Alet,None
+Ayşegül,Kurtuluş,None,Unknown,11/12/2014,Tespit Edilemeyen,Kocası,Kesici Alet,None
 Pınar,Duru,None,Unknown,12/12/2014,Tartışma,Kocası,Kesici Alet,None
-Meral,Engin,None,Unknown,12/12/2014,Boşanma Talebi,Kocası,Kesici Alet,None
 Merve,Ciblavi,None,Unknown,12/12/2014,Namus,Kocası,Kesici Alet,None
 Tuba,Arık,None,Unknown,12/12/2014,Barışma Talebini Geri Çevirme,Eski Kocası,Kesici Alet,None
+Meral,Engin,None,Unknown,12/12/2014,Boşanma Talebi,Kocası,Kesici Alet,None
 Ayfer,Şahin,None,Unknown,14/12/2014,Rededilme,Kocası,Ateşli Silah,None
 Meryam,Artan,None,Unknown,14/12/2014,Başka bir adamla evlenmesi,Oğlu,Ateşli Silah,None
 Tuğba,Arık,None,Unknown,15/12/2014,Tartışma,Eski Kocası,Kesici Alet,None
 Alev,Güven,None,Unknown,16/12/2014,Boşanma Talebi,Kocası,Kesici Alet,None
 Canan,Göktaş,None,Unknown,17/12/2014,Rededilme,Eski Sevgilisi,Kesici Alet,None
 Asiye,Çilingir,None,Unknown,18/12/2014,Alacak Verecek Meselesi,Oğlu,Darp,None
-Nazmiye,Akyol,None,Unknown,19/12/2014,Kıskançlık,Kocası,Ateşli Silah,None
-Fatma,Olcay,None,Unknown,19/12/2014,Tartışma,Damadının Kardeşi,Ateşli Silah,None
-Fatma,Geçitli,None,Unknown,19/12/2014,Dedikodu,Tanıdığı Birisi,Kesici Alet,None
 Betül,Geçitli,None,Unknown,19/12/2014,Dedikodu,Tanıdığı Birisi,Kesici Alet,None
-Gönül,Yıldırım,None,Unknown,20/12/2014,Tespit Edilemeyen,Oğlu,Kesici Alet,None
+Fatma,Geçitli,None,Unknown,19/12/2014,Dedikodu,Tanıdığı Birisi,Kesici Alet,None
+Fatma,Olcay,None,Unknown,19/12/2014,Tartışma,Damadının Kardeşi,Ateşli Silah,None
+Nazmiye,Akyol,None,Unknown,19/12/2014,Kıskançlık,Kocası,Ateşli Silah,None
 Gönül,Yardım,None,Unknown,20/12/2014,Tartışma,Oğlu,Kesici Alet,None
+Gönül,Yıldırım,None,Unknown,20/12/2014,Tespit Edilemeyen,Oğlu,Kesici Alet,None
 Yüksel Ela,D.,None,Unknown,23/12/2014,Tespit Edilemeyen,Tanıdığı Birisi,Ateşli Silah,None
 Hatice Alper,Kavalcı,None,Unknown,23/12/2014,Kıskançlık,Kocası,Ateşli Silah,None
 Senem,Ögelge,None,Unknown,24/12/2014,Tespit Edilemeyen,Babası,Ateşli Silah,None
-Sinem,Ögelge,None,Unknown,24/12/2014,Tartışma,Kocası,Ateşli Silah,İntihar etti.
 Simge,Ögelge,None,Unknown,24/12/2014,Tespit Edilemeyen,Babası,Ateşli Silah,None
+Sinem,Ögelge,None,Unknown,24/12/2014,Tartışma,Kocası,Ateşli Silah,İntihar etti.
 Özlem,Yıldız,None,Unknown,27/12/2014,Kıskançlık,Üvey Annesi,Boğularak,None
 İsmi,Bilinmiyor,None,Unknown,29/12/2014,Tespit Edilemeyen,Tespit Edilemeyen,"Kesici Alet, Darp",None
-Nurten,A.,None,Unknown,29/12/2014,Tespit Edilemeyen,Eski Kocası,Kesici Alet,None
 İsmi,Bilinmiyor,None,Unknown,29/12/2014,Tespit Edilemeyen,Bilinmiyor,Kesici Alet,None
-A.Y.,,None,Unknown,31/12/2014,Tespit Edilemeyen,Kocası,Tespit Edilemeyen,None
+Nurten,A.,None,Unknown,29/12/2014,Tespit Edilemeyen,Eski Kocası,Kesici Alet,None
 Hediye,Y.,None,Unknown,31/12/2014,Tartışma,Oğlu,Kesici Alet,None
+A.Y.,,None,Unknown,31/12/2014,Tespit Edilemeyen,Kocası,Tespit Edilemeyen,None
 Meltem,K.,None,Unknown,31/12/2014,Kıskançlık,Kocası,Ateşli Silah,None
 Gülhan,Kaygın,None,Unknown,01/01/2015,Para,Tespit Edilemeyen,Keskin Alet,None
 Hürriyet,B.,None,Unknown,02/01/2015,Tespit Edilemeyen,Tespit Edilemeyen,Vurucu Alet,None
@@ -1198,13 +1197,13 @@ Neriman,Aktarmacı,None,Unknown,05/01/2015,Tespit Edilemeyen,Tespit Edilemeyen,B
 Öznur,Bozan,None,Unknown,09/01/2015,Tespit Edilemeyen,Kocası,Kesici Alet,None
 Dudu,Çapar,None,Unknown,10/01/2015,Tartışma,Sevgilisi,Dövülme,None
 Leyla,Salman,None,Unknown,11/01/2015,Tartışma,Tanıdığı\xa0Birisi,Ateşli Silah,None
-Bircan Çatal,Toptaş,None,Unknown,12/01/2015,Tartışma,Kocası,Ateşli Silah,None
 Serap,Atak,None,Unknown,12/01/2015,Kızını Korurken,Kızının Nişanlısı,Kesici Alet,None
 Hatice,Vanlı,None,Unknown,12/01/2015,Kıskançlık,Nişanlısı,Kesici Alet,None
+Bircan Çatal,Toptaş,None,Unknown,12/01/2015,Tartışma,Kocası,Ateşli Silah,None
 Nurcan,Bıyıklı,None,Unknown,13/01/2015,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
-Hayriye,Suna,None,Unknown,15/01/2015,Tespit Edilemeyen,Tespit Edilemeyen,Vurucu Alet,None
 Hadiya Al,Casım,None,Unknown,15/01/2015,Tespit Edilemeyen,Tanıdığı Birisi,Dövülme,None
 Hatice,Topçu,None,Unknown,15/01/2015,Barışma Talebi,Kocası,Ateşli Silah,İntihar Etti
+Hayriye,Suna,None,Unknown,15/01/2015,Tespit Edilemeyen,Tespit Edilemeyen,Vurucu Alet,None
 Pınar,Güneş,None,Unknown,17/01/2015,Tespit Edilemeyen,Bilinmiyor,Kesici Alet,None
 Havva,Boyacı,None,Unknown,18/01/2015,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
 Nurten,Çelikbaş,None,Unknown,18/01/2015,Tespit Edilemeyen,Sevgilisi,"Darp, Kesici Alet",None
@@ -1213,26 +1212,26 @@ Z.O,,None,Unknown,20/01/2015,Terk Edilme,Kocası,Kesici Alet,None
 Medine,Taşkın,None,Unknown,21/01/2015,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Nuran,Dutlu,None,Unknown,22/01/2015,Para,Tespit Edilemeyen,Kesici Alet,http://www.milliyet.com.tr/katil-zanlisina-linc-girisimi--gundem-2015066/
 İsmi,Bilinmiyor,None,Unknown,25/01/2015,Tartışma,Damadı,Kesici Alet,None
-Kezban,H.,None,Unknown,25/01/2015,Tartışma,Kocası,Ateşli Silah,None
 İsmi,Bilinmiyor,None,Unknown,25/01/2015,Tartışma,Kocası,Kesici Alet,None
+Kezban,H.,None,Unknown,25/01/2015,Tartışma,Kocası,Ateşli Silah,None
 Saniye,Ulukaya,None,Unknown,26/01/2015,Ayrılma Talebi,Kocası,Kesici Alet,None
 Çiğdem,Çeledir,None,Unknown,29/01/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Zübeyde,A.,None,Unknown,29/01/2015,Tartışma,Oğlu,Ateşli Silah,None
 Songül,A.,None,Unknown,29/01/2015,Tartışma,Kocası,Kesici Alet,None
 Azime,Erdoğmuş,None,Unknown,03/02/2015,Tartışma,Sevgilisi,Ateşli Silah,None
 Nazife,Karlılar,None,Unknown,05/02/2015,Tartışma,Kocası,Kesici Alet,None
-Fatma,Ö.,None,Unknown,05/02/2015,Tartışma,Eski Kocası,Ateşli Silah,None
 Fareset,Çakır,None,Unknown,05/02/2015,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
-Özlem,Durmuş,None,Unknown,06/02/2015,Tespit Edilemeyen,Kocası,Ateşli Silah,None
+Fatma,Ö.,None,Unknown,05/02/2015,Tartışma,Eski Kocası,Ateşli Silah,None
 Hanife,Durmuş,None,Unknown,06/02/2015,Tespit Edilemeyen,Babası,Ateşli Silah,None
+Özlem,Durmuş,None,Unknown,06/02/2015,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Öznur,Ocaklı,None,Unknown,07/02/2015,Tartışma,Tespit Edilemeyen,Kesici Alet,None
 Şule,Tirimoğulları,None,Unknown,09/02/2015,Kızını Korurken,Damadı,Ateşli Silah,None
 Nesrin,Özdemir,None,Unknown,10/02/2015,Annelerini Korumaya Çalışırken,Babası,Ateşli Silah,None
 Mekkiye,Özdemir,None,Unknown,10/02/2015,Tartışma,Kocası,Ateşli Silah,None
 Duygu,Özdemir,None,Unknown,10/02/2015,Annelerini Korumaya Çalışırken,Babası,Ateşli Silah,None
+Dursun,Teker,None,Unknown,14/02/2015,Para,Kayınbiraderi,Boğulma,None
 Meryem,Yılmaz,None,Unknown,14/02/2015,Tartışma,Kocası,Kesici Alet,None
 Özgecan,Aslan,None,Unknown,14/02/2015,Tecavüze Direndiği İçin,Tanımadığı Birisi,Kesici Alet,None
-Dursun,Teker,None,Unknown,14/02/2015,Para,Kayınbiraderi,Boğulma,None
 Kübra,Kart,None,Unknown,18/02/2015,Tespit Edilemeyen,Kocası,Kesici Alet,None
 Hüsne,Aslan,None,Unknown,19/02/2015,Reddetme,Sevgilisi,"Dövme, Ezilme",None
 Nuriye,Saçı,None,Unknown,22/02/2015,Tartışma,Sevgilisi,Kesici Alet,None
@@ -1241,9 +1240,9 @@ Mehtap,Özcan,None,Unknown,23/02/2015,Tespit Edilemeyen,Kocası,Kesici Alet,None
 Şule,Cımbılaz,None,Unknown,24/02/2015,Kızını korumaya çalışırken,Kızının Sevgilisi,Ateşli Silah,None
 Sabiha,Teskiricioğlu,None,Unknown,24/02/2015,Tartışma,Üvey Oğlu,Kesici Alet,None
 Türkan,Alkaya,None,Unknown,25/02/2015,Tecavüze Direnme,Tanımadığı\xa0Birisi,Kesici Alet,None
-Şölen,Doğan,None,Unknown,01/03/2015,Tespit Edilemeyen,Tespit Edilemeyen,Otopsi Yapılıcak,None
 İsmi,Bilinmiyor,None,Unknown,01/03/2015,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
 Şemsiye,Budak,None,Unknown,01/03/2015,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
+Şölen,Doğan,None,Unknown,01/03/2015,Tespit Edilemeyen,Tespit Edilemeyen,Otopsi Yapılıcak,None
 Emine,Küçük,None,Unknown,02/03/2015,Para,Tanıdığı Birisi,Ateşli Silah,None
 Rabiye,Akpınar,None,Unknown,04/03/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Deniz,Aktaş,None,Unknown,04/03/2015,Tartışma,Sevgilisi,Ateşli Silah,None
@@ -1257,8 +1256,8 @@ Gülistan,Çelik,None,Unknown,15/03/2015,Tespit Edilemeyen,Tespit Edilemeyen,Bo�
 Hilal,Ünal,None,Unknown,15/03/2015,Namus,Kayınpederi,Ateşli Silah,None
 Serime,Balık,None,Unknown,16/03/2015,Namus,"Baba, Oğul",Ateşli Silah,None
 Ayşe,Işık,None,Unknown,16/03/2015,Namus,"Baba, Oğul",Ateşli Silah,None
-Aslıhan Zeynep,Tahtacı,None,Unknown,17/03/2015,Bebek Ağladığı İçin,Babası,Darp,None
 Kıymet,H.,None,Unknown,17/03/2015,Kıskançlık,Kocası,Kesici Alet,Tutuklandı
+Aslıhan Zeynep,Tahtacı,None,Unknown,17/03/2015,Bebek Ağladığı İçin,Babası,Darp,None
 Hanım,Çakmak,None,Unknown,18/03/2015,Reddedilme,Sevgilisi,Kesici Alet,None
 Ayşegül,Bülbül,None,Unknown,18/03/2015,Platonik Aşk,Akraba,Kesici Alet,None
 Ayşe,K.,None,Unknown,18/03/2015,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,None
@@ -1276,8 +1275,8 @@ Pakize,Açıkgöz,None,Unknown,30/03/2015,Tespit Edilemeyen,Kocası,Ateşli Sila
 Fatma,Düz,None,Unknown,01/04/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Ülker,Demirayak,None,Unknown,02/04/2015,Aldatma Şüphesi,Sevgilisi,Ateşli Silah,None
 Gülhanım,Özyer,None,Unknown,05/04/2015,Tespit Edilemeyen,Damadı,Kesici Alet,None
-Nevin,Kılıç,None,Unknown,06/04/2015,Reddetme,Tanıdığı Birisi,Kesici Alet,None
 Güllü,Hassan,None,Unknown,06/04/2015,Tartışma,Kocası,Darp,None
+Nevin,Kılıç,None,Unknown,06/04/2015,Reddetme,Tanıdığı Birisi,Kesici Alet,None
 Sonçiçek,Karacaağa,None,Unknown,09/04/2015,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 İlkay,Atmışkara,None,Unknown,10/04/2015,Tartışma,Sevgilisi,Kesici Alet,None
 Ceylan,Dağılı,None,Unknown,10/04/2015,Aldatma Şüphesi,Kocası,Ateşli Silah,None
@@ -1292,9 +1291,9 @@ Yaşare,Karakök,None,Unknown,18/04/2015,Kıskançlık,Eski Kocası,Belirtilmemi
 Ahin,Özkan,None,Unknown,18/04/2015,Tecavüz,Tanımadığı Birisi,Kesici Alet,None
 İpek,Bakımcı,None,Unknown,19/04/2015,Tartışma,Kocası,Ateşli Silah,None
 Özlem,Yener,None,Unknown,20/04/2015,Nişan Bozma,Eski Nişanlısı,Ateşli Silah,None
-Ayça,Tekin,None,Unknown,22/04/2015,Tartışma,Arkadaşı,"Darp, Boğma",None
 Esra,Gülyol,None,Unknown,22/04/2015,Tespit Edilemeyen,Eski Sevgilisi,Ateşli Silah,None
 Güneş,Kavlak,None,Unknown,22/04/2015,Kızını Korurken,Akrabası,Ateşli Silah,None
+Ayça,Tekin,None,Unknown,22/04/2015,Tartışma,Arkadaşı,"Darp, Boğma",None
 Yasemin,Sönmez,None,Unknown,23/04/2015,Tartışma,Nişanlısı,Kesici Alet,None
 Feride,Karadere,None,Unknown,26/04/2015,Tespit Edilemeyen,Tespit Edilemeyen,Darp,None
 Meral,Duran,None,Unknown,28/04/2015,"Ayrılma Talebi, Tartışma",Kocası,Kesici Alet,None
@@ -1307,8 +1306,8 @@ Güller,Durmuş,None,Unknown,10/05/2015,Boşanma Talebi,Kocası,Ateşli Silah,No
 Ömür,Alarçin,None,Unknown,13/05/2015,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,None
 Nargiza,Tairova,None,Unknown,15/05/2015,Tespit Edilemeyen,Sevgilisi,Boğma,None
 Fatma,Duhan,None,Unknown,15/05/2015,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,None
-E.F.G.,,None,Unknown,18/05/2015,Tartışma,Kocası,Ateşli Silah,None
 Filiz,Kaymaz,None,Unknown,18/05/2015,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
+E.F.G.,,None,Unknown,18/05/2015,Tartışma,Kocası,Ateşli Silah,None
 Hacer,Aladağ,None,Unknown,21/05/2015,Tartışma,Kocası,Boğma,None
 Hacer,Aladak,None,Unknown,21/05/2015,Şiddet Görme,Kocası,Boğma,None
 Ayşe,Pınar,None,Unknown,22/05/2015,Tartışma,Abisi,Darp,None
@@ -1318,8 +1317,8 @@ Dürdane,Yüksel,None,Unknown,23/05/2015,Tartışma,Sevgilisi,Ateşli Silah,None
 Elif,Duran,None,Unknown,24/05/2015,Tartışma,Kocası,Ateşli Silah,None
 Maggie,Badgo,None,Unknown,26/05/2015,Sebebsiz,Tanımadığı Birisi,Ateşli Silah,None
 Neslihan,Say,None,Unknown,27/05/2015,Tartışma,Kocası,Ateşli Silah,None
-Ayfer Gökmen,Demir,None,Unknown,27/05/2015,Tartışma,Kocası,Ateşli Silah,None
 Güler,Yıldırım,None,Unknown,27/05/2015,Tartışma,Kocası,Kesici Alet,None
+Ayfer Gökmen,Demir,None,Unknown,27/05/2015,Tartışma,Kocası,Ateşli Silah,None
 Neslihan,Gönültaş,None,Unknown,27/05/2015,Tartışma,Kocası,Ateşli Silah,None
 Menekşe,Y.,None,Unknown,01/06/2015,Tespit Edilemeyen,Kocası,Boğma,None
 Ole,Mahmut,None,Unknown,02/06/2015,Kıskançlık,Kocası,Kesici Alet,None
@@ -1331,8 +1330,8 @@ Rebiha,Bükçüoğlu,None,Unknown,10/06/2015,Tespit Edilemeyen,Tespit Edilemeyen
 Berrak,Güneş,None,Unknown,11/06/2015,Tespit Edilemeyen,Babası,Kesici Alet,None
 Ayşe,Güneş,None,Unknown,11/06/2015,Tespit Edilemeyen,Kocası,Kesici Alet,None
 Canan,Koçoğlu,None,Unknown,13/06/2015,Tespit Edilemeyen,Eski Kayınbiraderi,Kesici Alet,None
-Fatma,Nur,None,Unknown,15/06/2015,Tespit Edilemeyen,Dayısı,Kesici Alet,None
 Merve,Kundakçı,None,Unknown,15/06/2015,Tespit Edilemeyen,Erkek Kardeşi,Kesici Alet,None
+Fatma,Nur,None,Unknown,15/06/2015,Tespit Edilemeyen,Dayısı,Kesici Alet,None
 Özlem,Aydın,None,Unknown,15/06/2015,Aldatma,Kocası,Ateşli Silah,None
 Cansu,Kaya,None,Unknown,17/06/2015,Tecavüz,Tanıdığı Birileri,"Boğulma, Darp",None
 Ayşe,Atasayar,None,Unknown,18/06/2015,Tartışma,Sevgilisi,Darp,None
@@ -1343,9 +1342,9 @@ Arzu,Köse,None,Unknown,18/06/2015,Tartışma,Kocası,Ateşli Silah,None
 E.Y.,,None,Unknown,20/06/2015,Tartışma,Sevgilisi,Ateşli Silah,None
 Satı,Şimşek,None,Unknown,21/06/2015,Husumet,Tanıdığı Birisi,Ateşli Silah,None
 Saadet,Dündar,None,Unknown,25/06/2015,Tespit Edilemeyen,Kocası,Ateşli Silah,None
-Ayşe,Şahin,None,Unknown,26/06/2015,Kızını\xa0Korumak İsterken,Eski Damadı,Ateşli Silah,None
 Şeyma,Şahin,None,Unknown,26/06/2015,Akrablalarını\xa0Korurken,Eski Enişte,Ateşli Silah,None
 Şeyda,Şahin,None,Unknown,26/06/2015,Akrablalarını\xa0Korurken,Eski Enişte,Ateşli Silah,None
+Ayşe,Şahin,None,Unknown,26/06/2015,Kızını\xa0Korumak İsterken,Eski Damadı,Ateşli Silah,None
 Şerife,Şahin,None,Unknown,26/06/2015,Tartışma,Eski Kocası,Ateşli Silah,None
 A.Ç.,,None,Unknown,27/06/2015,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Selvi,Pektaş,None,Unknown,28/06/2015,Tartışma,Eski Kocası,Ateşli Silah,None
@@ -1354,33 +1353,33 @@ Ayser,K.,None,Unknown,01/07/2015,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Yasemin,Örencik,None,Unknown,06/07/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Rasime,Koçbay,None,Unknown,08/07/2015,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Melisa,Kolpar,None,Unknown,09/07/2015,Tespit Edilemeyen,Sevgilisi,Boğma,None
-Yeşim,Korkmaz,None,Unknown,14/07/2015,Tartışma,Sevgilisi,"Dövme, Darp",None
 Filiz,Yazgı,None,Unknown,14/07/2015,Akrabasını Korurken,Akraba,Ateşli Silah,None
-Gonca,Özbulduk,None,Unknown,14/07/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Sevda,Yazgı,None,Unknown,14/07/2015,Kızını Korurken,Damadı,Ateşli Silah,None
+Gonca,Özbulduk,None,Unknown,14/07/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
+Yeşim,Korkmaz,None,Unknown,14/07/2015,Tartışma,Sevgilisi,"Dövme, Darp",None
 Feride,Uslu,None,Unknown,16/07/2015,Tespit Edilemeyen,Babası,Ateşli Silah,None
 Havva,Altıntaş,None,Unknown,18/07/2015,Tespit Edilemeyen,Kocası,Ateşli Silah,İntihar
 Elif,K.,None,Unknown,20/07/2015,Tespit Edilemeyen,Kocası,Kesici Alet,None
 T.K.,,None,Unknown,27/07/2015,Tespit Edilemeyen,Eski Kocası,Kesici Alet,None
 Şükran,Aylar,None,Unknown,27/07/2015,Yetiştirme Yurdundan Kaçtığı\xa0İçin,Babası,Kesici Alet,None
-Leyla,Damcı,None,Unknown,31/07/2015,Tartışma,Tanıdığı\xa0Birisi,Kesici Alet,None
 Gülcan,Damcı,None,Unknown,31/07/2015,Tartışma,Tanıdığı\xa0Birisi,Kesici Alet,None
+Leyla,Damcı,None,Unknown,31/07/2015,Tartışma,Tanıdığı\xa0Birisi,Kesici Alet,None
 Sadiye,Döner,None,Unknown,05/08/2015,Tartışma,Kocası,Darp,None
 Zeliha,Güvendik,None,Unknown,07/08/2015,Tartışma,Eski Sevgili,Ateşli Silah,None
 Rabia,Aydın,None,Unknown,07/08/2015,Tartışma,Kocası,Kesici Alet,None
 Leyla,K.,None,Unknown,10/08/2015,Tartışma,Kocası,Ateşli Silah,None
-Elif,Çam,None,Unknown,13/08/2015,Ayrılma Talebi,Kocası,Ateşli Silah,None
 Suzan,Çağlayan,None,Unknown,13/08/2015,Cinsel İlişkiyi Reddetme,Tanıdığı Birisi,Kesici Alet,None
 Burcu,Şengel,None,Unknown,13/08/2015,Düğünün Ertelenmesi,Nişanlısı,Kesici Alet,None
-Ayşe,Güloğlu,None,Unknown,16/08/2015,Kızını Korurken,Damadı,Kesici Alet,None
+Elif,Çam,None,Unknown,13/08/2015,Ayrılma Talebi,Kocası,Ateşli Silah,None
 Nuray,Paylan,None,Unknown,16/08/2015,Tartışma,Kocası,Ateşli Silah,İntihar
+Ayşe,Güloğlu,None,Unknown,16/08/2015,Kızını Korurken,Damadı,Kesici Alet,None
 Şeyma,Şahin,None,Unknown,17/08/2015,Ayrılma Talebi,Kocası,Ateşli Silah,None
 Fettah,Şahin,None,Unknown,18/08/2015,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Satı,Karamete,None,Unknown,19/08/2015,Tespit Edilemeyen,Oğlu,Kesici Alet,None
 Gülfer,Gem,None,Unknown,20/08/2015,Husumet,Tanıdığı Birisi,Ateşli Silah,None
 Hülya,Tilki,None,Unknown,21/08/2015,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
-Sezer,Acar,None,Unknown,25/08/2015,Tartışma,Abisi,Darp,None
 Güneş,K.,None,Unknown,25/08/2015,Tartışma,Sevgilisi,"Kesici Alet, Darp",None
+Sezer,Acar,None,Unknown,25/08/2015,Tartışma,Abisi,Darp,None
 Sedef,Tuncay,None,Mersin,26/08/2015,Tespit Edilemeyen,Sevgilisi,"Darp, Boğulma",Tutuklu
 Nuray,Çakmak,None,Giresun,27/08/2015,Ayrılma,Eski Sevgili,Ateşli Silah,None
 Songül,Ateş,43,Antalya,27/08/2015,Arkadaşını Korurken,Arkadaşının Kocası,Kesici Alet,None
@@ -1390,57 +1389,57 @@ Tutku,Linda,None,Trabzon,31/08/2015,Nefret Cinayeti,Tanımadığı Birisi,Kesici
 Leyla,C.,18,Ankara,02/09/2015,Ayrılma Talebi,Kocası,Kesici Alet,None
 Gülşah,Akdağ,32,Diyarbakır,03/09/2015,Tartışma,Kocası,Ateşli Silah,İntihar
 Nuriye,Altıparmak,37,Mersin,06/09/2015,Terketme,Sevgilisi,Ateşli Silah,None
-Gülizar,Borak,24,Mersin,06/09/2015,Tartışma,Kocası,Ateşli Silah,None
 Bahar,Bakırcı,17,Samsun,06/09/2015,Tartışma,Sevgilisi,Ateşli Silah,None
-B.K.,,17,Samsun,07/09/2015,Tartışma,Sevilisi,Ateşli Silah,None
+Gülizar,Borak,24,Mersin,06/09/2015,Tartışma,Kocası,Ateşli Silah,None
 Birgül,Taş,39,Konya,07/09/2015,Kıskançlık,Sevgilisinin Oğlu,Ateşli Silah,None
+B.K.,,17,Samsun,07/09/2015,Tartışma,Sevilisi,Ateşli Silah,None
 Safiye,Demir,33,Antalya,08/09/2015,Barışma Talebini Reddetme,Eski Kocası,Ateşli Silah,None
 Gülden,Çobanoğlu,31,İzmir,09/09/2015,Tartışma,Eskİ Kocası,Ateşli Silah,None
-Ayşe,Teke,51,Düzce,11/09/2015,Tartışma,Tanıdığı Birisi,Ateşli Silah,None
 Nezahet,Teke,52,Düzce,11/09/2015,Tartışma,Tanıdığı Birisi,Ateşli Silah,None
+Ayşe,Teke,51,Düzce,11/09/2015,Tartışma,Tanıdığı Birisi,Ateşli Silah,None
 Diya,Hudra,32,Bursa,12/09/2015,Kıskançlık,Sevgilisi,Kesici Alet,None
-Bedriye,Taşkın,44,Çanakkale,14/09/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
-Leyla,Ad,None,İstanbul,14/09/2015,Arkadaşını Korurken,Tanıdığı Birisi,Ateşli Silah,None
 Ayşe,Yazıcı,38,İstanbul,14/09/2015,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
 Derya,E.,25,Adana,14/09/2015,Namus,Abisi,Ateşli Silah,None
+Bedriye,Taşkın,44,Çanakkale,14/09/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
+Leyla,Ad,None,İstanbul,14/09/2015,Arkadaşını Korurken,Tanıdığı Birisi,Ateşli Silah,None
 Aleyna,Erbil,14,Adana,16/09/2015,İntikam (yanlış kişiyi vurdu),Tanımadığı Birisi,Ateşli Silah,None
 Şükran,Kılıç,None,Aydın,17/09/2015,Husumet,Tanıdığı Birisi,Ateşli Silah,None
-Nebahat,Akbaş,47,Sakarya,19/09/2015,Tartışma,Kocası,Kesici Alet,None
-Odıkhon,Mamadalieva,28,İstanbul,19/09/2015,Kıskançlık,Sevgilisi,Ateşli Silah,None
 Teslime,Güler,53,Manisa,19/09/2015,Tartışma,Kocası,Yakılma,None
+Odıkhon,Mamadalieva,28,İstanbul,19/09/2015,Kıskançlık,Sevgilisi,Ateşli Silah,None
+Nebahat,Akbaş,47,Sakarya,19/09/2015,Tartışma,Kocası,Kesici Alet,None
 Dilara Minel,Demir,None,İstanbul,22/09/2015,Tartışma,Sevgilisi,Ateşli Silah,None
 Betül,Erkenci,24,Manisa,23/09/2015,Tartışma,Tanıdığı Birisi,Kesici Alet,None
-Ayşe,Akyüz,19,Mardin,24/09/2015,Namus,Ailesi,"Kesici Alet, Yanma",Bilinmiyor
 Adalet,Toprak,44,Diyarbakır,24/09/2015,Annenin Kızlarını Öldürmesi,Kocası,Kesici Alet,None
+Ayşe,Akyüz,19,Mardin,24/09/2015,Namus,Ailesi,"Kesici Alet, Yanma",Bilinmiyor
 Neziha,Sağlam,45,Bursa,26/09/2015,Kızını Korurken,Damadı,Ateşli Silah,None
 Semira,Halili,23,Şanlıurfa,28/09/2015,Ailesinden İzinsiz Evlendiği İçin,Abisi,Ateşli Silah,None
 Emine,Tektaş,32,Antalya,29/09/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Ömür,Yıldırım,None,Kütahya,01/10/2015,Tespit Edilemeyen,Sevgilisi,Tespit Edilemeyen,Tutuklu
 Leyla,Cengiz,18,Ankara,01/10/2015,Tartışma,Kocası,Kesici Alet,None
 Fatma,Dikmen,20,Kocaeli,03/10/2015,Tartışma,Babası,Ateşli Silah,None
-Hacer,Çetindağ,33,Kocaeli,04/10/2015,Gasp,Tespit Edilemeyen,Kesici Alet,None
 Gülşah,Akdağ,32,Diyarbakır,04/10/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
+Hacer,Çetindağ,33,Kocaeli,04/10/2015,Gasp,Tespit Edilemeyen,Kesici Alet,None
 Nuriye,K.,37,Sivas,05/10/2015,Ayrılma,Sevgilisi,Ateşli Silah,None
 Yasemin Gölgesiz,Özdemir,45,Aydın,08/10/2015,Tartışma,Kocası,Kesici Alet,None
 Dilay,Gül,21,Bolu,14/10/2015,Reddedilme,Tanıdığı BIrisi,Kesici Alet,None
 Fatma,Karacayaka,51,Eskişehir,17/10/2015,Tespit Edilemeyen,Kocası,Kesici Alet,None
-Zeliha,Aksoy,72,Kırıkkale,19/10/2015,Tespit Edilemeyen,Kocası,Kesici Alet,None
 Dilek,Doğan,24,İstanbul,19/10/2015,Tartışma,Tanımadığı Birisi/ Polis,Ateşli Silah,Tutuklu
+Zeliha,Aksoy,72,Kırıkkale,19/10/2015,Tespit Edilemeyen,Kocası,Kesici Alet,None
 Selda,Akalın,None,Elazığ,20/10/2015,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,İntihar
 Rahime,Yaşar,43,Edirne,21/10/2015,Reddetme,Akrabası,Ateşli Silah,None
 Selma,İnam,27,Zonguldak,26/10/2015,Ayrılma Talebi,Kocası,Kesici Alet,None
-Nurcan,G.,47,İzmir,29/10/2015,Tartışma,Kocası,Kesici Alet,None
 Ayşe Bilgehan,Üney,34,İstanbul,29/10/2015,Tartışma,Kocası,Ateşli Silah,None
-Şenay,Öz,47,Mersin,30/10/2015,Kıskançlık,Eski Kocası,Ateşli Silah,None
+Nurcan,G.,47,İzmir,29/10/2015,Tartışma,Kocası,Kesici Alet,None
 Şengül,Suvay,45,Antalya,30/10/2015,Ayrılma Talebi,Eski Sevgilisi,Kesici Alet,None
+Şenay,Öz,47,Mersin,30/10/2015,Kıskançlık,Eski Kocası,Ateşli Silah,None
 Zübeyde,Yüksel,34,İstanbul,31/10/2015,Tartışma,Sevgilisi,Ateşli Silah,None
-Nil,Turan,30,Kütahya,02/11/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Fatma,Yılmaz,83,Balıkesir,02/11/2015,Kızını Korurken,Damadı,Ateşli Silah,None
 Fatma,Şenses,57,Balıkesir,02/11/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
+Nil,Turan,30,Kütahya,02/11/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Serap,Çiçek,38,İzmir,03/11/2015,Bilinmiyor,Erkek Arkadaşı,Boğma,None
-Figen,Arıkan,34,İstanbul,04/11/2015,Tespit Edilemeyen,Kocası,Ateşli Silah,None
-Dilber,Akkuş,28,Iğdır,04/11/2015,Mental Disorder,Kocası,Kesici Alet,None
 Serap,Ünal,46,İstanbul,04/11/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
+Dilber,Akkuş,28,Iğdır,04/11/2015,Mental Disorder,Kocası,Kesici Alet,None
+Figen,Arıkan,34,İstanbul,04/11/2015,Tespit Edilemeyen,Kocası,Ateşli Silah,None
 Fatma,Çakır,None,Ankara,07/11/2015,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Gülten,Foçadan,45,İzmir,08/11/2015,Miras Husumeti,Erkek Kardeşi,Ateşli Silah,None
 Sonay,Demir,32,Bursa,11/11/2015,Tartışma,Tanıdığı Birisi,Ateşli Silah,None
@@ -1453,8 +1452,8 @@ Nilay,,None,İstanbul,23/11/2015,Nefret Cinayeti,Tanıdığı Birisi,Kesici Alet
 Hilal,Gülçek,20,İstanbul,24/11/2015,"Reddettme, Kıskançlık",Eski Nişanlısı,Ateşli Silah,None
 Fadime Aytekin,Demirkıran,21,Bursa,30/11/2015,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
 Mükerrem,Alemdağ,41,Bursa,30/11/2015,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,None
-Huriye,Balasar,40,Konya,02/12/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Damla,İbru,23,İzmir,02/12/2015,Boşanma Talebi,Kocası,Kesici Alet,None
+Huriye,Balasar,40,Konya,02/12/2015,Boşanma Talebi,Kocası,Ateşli Silah,None
 Alev,,None,İstanbul,03/12/2015,Nefret Cinayeti,Tespit Edilemeyen,Kesici Alet,None
 F.K.,,None,İstanbul,03/12/2015,Nefret Cinayeti,Tespit Edilemeyen,Kesici Alet,None
 Beyza,Türkoğlu,17,Kırıkkale,04/12/2015,Namus,Babası,"Kesici Alet, Boğma",None
@@ -1465,13 +1464,13 @@ Ayşe,B.,50,Bingöl,08/12/2015,Tespit Edilemeyen,Erkek Kardeşi,Kesici Alet,None
 Hatice,Şahin,31,Samsun,10/12/2015,Kız Kardeşini Korurken,Kız kardeşinin kocası,Ateşli Silah,None
 Zahide,Genç,60,Antalya,12/12/2015,Mental Disorder,Oğlu,Boğma,Tutuklu
 Olesia,Kupriyanova,None,Unknown,12/12/2015,Tespit Edilemeyen,Tespit Edilemeyen,"Delici, Kesici Alet",None
-Semra,Azgın,42,Gaziantep,13/12/2015,Miras,Abileri,Ateşli Silah,None
-Zahide,Genç,60,Antalya,13/12/2015,Tartışma,Oğlu,Vurucu Alet,None
 Şenay,Akdemir,35,Erzincan,13/12/2015,Tartışma,Tanıdığı Birisi,Kesici Alet,None
+Zahide,Genç,60,Antalya,13/12/2015,Tartışma,Oğlu,Vurucu Alet,None
+Semra,Azgın,42,Gaziantep,13/12/2015,Miras,Abileri,Ateşli Silah,None
 Elif,Kınacı,41,Gaziantep,13/12/2015,Miras,Abileri,Ateşli Silah,None
 Hülya,Seyyar,17,Antalya,14/12/2015,Tespit Edilemeyen,Tanımadığı Birisi,Seyir halindeki otomobilden atılarak,None
-Neslihan,T.,23,Kayseri,15/12/2015,Tartışma,Nişanlısı,Kesici Alet,Tutuklu
 Hüsniye,Amar,30,Şanlıurfa,15/12/2015,Tespit Edilemeyen,Bilinmiyor,Belirtilmemiş,None
+Neslihan,T.,23,Kayseri,15/12/2015,Tartışma,Nişanlısı,Kesici Alet,Tutuklu
 Feride,Ateş,51,Gaziantep,17/12/2015,Tespit Edilemeyen,Tespit Edilemeyen,Belirtilmemiş,None
 Ayşe,Özdemir,80,Giresun,18/12/2015,Tartışma,Oğlu,Aletle Boğma,Tutuklu
 Gizem,Şen,24,Kırklareli,19/12/2015,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
@@ -1484,8 +1483,8 @@ Sultan,Sarı,40,Aydın,31/12/2015,Tartışma,Eski Kocası,Kesici Alet,None
 Şükran,Akçakoca,None,Osmaniye,01/01/2016,Tespit Edilemeyen,Babası,Ateşli Silah,Tutuklu
 Songül,Demir,None,Batman,03/01/2016,Tespit Edilemeyen,Nişanlısı,Kesici Alet,İntihar
 Duygu,Şen,None,İzmir,04/01/2016,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
-Rabia,Kızılkaya,19,Adana,08/01/2016,Tespit Edilemeyen,Babası,Ateşli Silah,Tutuklu
 Hatıra,Hakverdiyeva,None,Antalya,08/01/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Yok
+Rabia,Kızılkaya,19,Adana,08/01/2016,Tespit Edilemeyen,Babası,Ateşli Silah,Tutuklu
 Nesibe,S.,None,Çorum,09/01/2016,Tartışma,Oğlu,Ateşli Sialh,Tutuklu
 Güler,Subaşı,None,Artvin,18/01/2016,Tespit Edilemeyen,Tespit Edilemeyen,Düşme,Yok
 Muazzez,Bakıryapan,Reşit,Bursa,19/01/2016,Tespit Edilemeyen,Oğlu,Kesici Alet,Tutuklu
@@ -1495,21 +1494,21 @@ Nurcan,Arslan,None,İstanbul,30/01/2016,Boşanma Talebi,Kocası,Ateşli Silah,Tu
 Bahar,Turan,None,İstanbul,30/01/2016,Boşanma Talebi,Kocası,Ateşli Silah,İntihar
 Yıldız,Tongul,None,Adana,03/02/2016,İlişkisi olması,Abisi,Ateşli Silah,Tutuklu
 Tülin,Türe,None,Bursa,03/02/2016,Kıskançlık,Kocası,Kesici Alet,İntihar
-Nuran,Çakmak,None,Tekirdağ,05/02/2016,Ayrılma Talebi,Kocası,Ateşli Silah,Tespit Edilemeyen
 Nesrin,Aksoy,None,Ankara,05/02/2016,Para,Akrabası,Ateşli Silah,İntihar
+Nuran,Çakmak,None,Tekirdağ,05/02/2016,Ayrılma Talebi,Kocası,Ateşli Silah,Tespit Edilemeyen
+Tuğba,Taş,None,Gaziantep,05/02/2016,Boşanma Talebi,Kocası,Ateşli Silah,Aranıyor
 Şenal,Çakmak,None,Gaziantep,05/02/2016,Akrabasını Korurken,Yeğeninin Kocası,Ateşli Silah,Aranıyor
+Türkan,Taş,None,Gaziantep,05/02/2016,Tespit Edilemeyen,Kuzeni,Ateşli Silah,Aranıyor
 Gülay,Taş,None,Gaziantep,05/02/2016,Tespit Edilemeyen,Kocasının Yeğeni,Ateşli Silah,Aranıyor
 Nurhayat,Aksoy,None,Ankara,05/02/2016,Para,Akrabası,Ateşli Silah,İntihar
-Tuğba,Taş,None,Gaziantep,05/02/2016,Boşanma Talebi,Kocası,Ateşli Silah,Aranıyor
-Türkan,Taş,None,Gaziantep,05/02/2016,Tespit Edilemeyen,Kuzeni,Ateşli Silah,Aranıyor
 Sıdıka,Denktaş,None,Manisa,07/02/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Türkan,Sarıkaya,None,Adana,08/02/2016,Reddedilme,Tanıdığı Birisi,Darp,Tutuklu
 Hatice,Aksoy,None,Karaman,08/02/2016,Tecavüz,Tanımadığı Birisi,Boğularak,Tutuklu
-Fatma,Baysal,None,Yalova,11/02/2016,Boşanmasına sebeb olduğuna inanması,Babası,Ateşli Silah,İntihar
 Yağmur,Güneş,None,İstanbul,11/02/2016,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
-Kübra,Acar,None,Denizli,12/02/2016,Tespit Edilemeyen,Tespit Edilemeyen,Darp,Gözaltı
-Elif Zelal,Yeni,None,İstanbul,12/02/2016,Ayrılma Talebi,Sevgilisi,Ateşli Silah,İntihar
+Fatma,Baysal,None,Yalova,11/02/2016,Boşanmasına sebeb olduğuna inanması,Babası,Ateşli Silah,İntihar
 Tuğba,T.,None,Gaziantep,12/02/2016,Tespit Edilemeyen,Sevgilisi,Ateşlil Silah,Kaçak
+Elif Zelal,Yeni,None,İstanbul,12/02/2016,Ayrılma Talebi,Sevgilisi,Ateşli Silah,İntihar
+Kübra,Acar,None,Denizli,12/02/2016,Tespit Edilemeyen,Tespit Edilemeyen,Darp,Gözaltı
 Hamiyet,U.,None,İstanbul,14/02/2016,Kaza,Kocası,Ateşli Silah,Gözaltı
 Yeliz,Tokçak,None,Aydın,15/02/2016,Tespit Edilemeyen,Eski Sevgilisi,Ateşli Silah,Tutuklu
 Tansu Tenay,Çakı,None,Trabzon,15/02/2016,Tespit Edilemeyen,Babası,Ateşli Silah,İntihar
@@ -1517,33 +1516,33 @@ Münevver,Behice,None,Diyarbakır,16/02/2016,Ayrılma Talebi,Sevgilisi,Ateşli S
 Nergis,Özen,None,Tekirdağ,18/02/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Gonca,Bora,None,Ankara,20/02/2016,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
 Zeynep,Çelebi,None,İstanbul,22/02/2016,Annesiyle görüşmesi,Kocası,Ateşli Silah,İntihar
-Hediye,Yazıcı,None,Diyarbakır,24/02/2016,Boşanma Talebi,Kocası,Kesici Alet,Tutuklu
-Bilinmiyor,,None,Ağrı,24/02/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Gülfer,Taflan,None,Bartın,24/02/2016,Kıskançlık,Kocası,Ateşli Silah,Tutuklu
+Bilinmiyor,,None,Ağrı,24/02/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Necla,Sağlam,None,Zonguldak,24/02/2016,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Yok
+Hediye,Yazıcı,None,Diyarbakır,24/02/2016,Boşanma Talebi,Kocası,Kesici Alet,Tutuklu
 Burcu,Acar,None,Adana,25/02/2016,Tartışma,Tanımadığı Birisi,Ateşli Silah,Yok
 Zeliha,Köse,None,İzmir,27/02/2016,Ayrılma Talebi,Sevgilisi,Ateşli Silah,Tutuklu
-Fatma,Karakoyun,None,Kocaeli,01/03/2016,"Tartışma, Boşanma Talebi",Kocası,Ateşli Silah,İntihar
 Emine,Başdan/Baştan,None,Kocaeli,01/03/2016,Kızını Korurken,Damadı,Ateşli Silah,İntihar
+Fatma,Karakoyun,None,Kocaeli,01/03/2016,"Tartışma, Boşanma Talebi",Kocası,Ateşli Silah,İntihar
 Beysun Özkamışlı,Düz,None,Kocaeli,02/03/2016,Tartışma,Kocası,Ateşli Silah,İntihar
-Bilinmiyor,,None,Gaziantep,04/03/2016,Tespit Edilemeyen,Tespit Edilemeyen,Yakılarak,Tespit Edilemeyen
 Buse,,None,İstanbul,04/03/2016,Nefret Cinayeti,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
+Bilinmiyor,,None,Gaziantep,04/03/2016,Tespit Edilemeyen,Tespit Edilemeyen,Yakılarak,Tespit Edilemeyen
 Yasemin,Altun,None,İstanbul,06/03/2016,Reddedilme,Kocası,Kesici Alet,Tutuklu
-Hilmiye,Demirtürk,None,Zonguldak,06/03/2016,Oğlunu korurken,Tanıdığı Birisi,Ateşli Silah,Tutuklu
 Safiye,Geyik,None,Zonguldak,06/03/2016,Reddedilme,Sevgilisi,Ateşli Silah,Tutuklu
+Hilmiye,Demirtürk,None,Zonguldak,06/03/2016,Oğlunu korurken,Tanıdığı Birisi,Ateşli Silah,Tutuklu
 Demet,Karakaş,None,İstanbul,07/03/2016,Boşanmba Talebi,Kocası,Kesici Alet,Tutuklu
 Neriman,Akçay,None,İzmir,08/03/2016,Tartışma,Sevgilisi,Kesici Alet,Tutuklu
 Hediye,Durmaz,None,Hakkari,08/03/2016,Tespit Edilemeyen,Akraba,Ateşli Silah,Tutuklu
 Şükran,Durmaz,None,Hakkari,08/03/2016,Tespit Edilemeyen,Akraba,Ateşli Silah,Tutuklu
-Nermin,Akçay,None,İzmir,09/03/2016,Tartışma,Sevgilisi,Kesici Alet,Tutuklu
-Sahura,Kara,None,Manisa,09/03/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Selma,Kiraz,None,Şanlıurfa,09/03/2016,Tespit Edilemeyen,Kocası,Darp,Tutuklu
+Sahura,Kara,None,Manisa,09/03/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
+Nermin,Akçay,None,İzmir,09/03/2016,Tartışma,Sevgilisi,Kesici Alet,Tutuklu
 Ayşe,Şöhmelioğlu,None,Gaziantep,10/03/2016,Tartışma,Abisi,Ateşli Silah,Tutuklu
 Sebahat,Özdemir,None,Uşak,13/03/2016,Tespit Edilemeyen,Eski Kocası,Boğularak,Tutuklu
-Adalet,Maydos,Reşit,Antalya,15/03/2016,Tespit Edilemeyen,Tanıdığı Birisi,Boğularak,Tutuklu
 Sueda,Üçoğlu,None,İzmir,15/03/2016,Reddedilme,Eski Sevgilisi,Ateşli Silah,Tutuklu
-Gönül,Çakı,None,Trabzon,16/03/2016,Tespit Edilemeyen,Kocası,Ateşli Silah,İntihar
+Adalet,Maydos,Reşit,Antalya,15/03/2016,Tespit Edilemeyen,Tanıdığı Birisi,Boğularak,Tutuklu
 Tansu,Çakı/Tenay,None,Trabzon,16/03/2016,Tespit Edilemeyen,Babası,Ateşli Silah,İntihar
+Gönül,Çakı,None,Trabzon,16/03/2016,Tespit Edilemeyen,Kocası,Ateşli Silah,İntihar
 N.T.B,,None,Ankara,18/03/2016,Reddedilme,Eski Sevgilisi,Ateşli Silah,Tutuklu
 F.A.,,None,Tekirdağ,20/03/2016,Nefret Cinayeti,Tanıdığı Birisi,Kesici Alet,Tutuklu
 Latife,Çetinkaya,None,İstanbul,21/03/2016,Torununun sevgilisinin ayrılmayı kabul edememesi,Tanımadığı Birisi,Yakılarak,Tutuklu
@@ -1554,12 +1553,12 @@ Akram,Naghıbzadeh,None,İstanbul,26/03/2016,Tespit Edilemeyen,Sevgilisi,"Ateşl
 Aynur,Kanbur,None,İstanbul,26/03/2016,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
 Ayşegül,Şimşek,None,Manisa,28/03/2016,Tespit Edilemeyen,Kocası,Ateşli Silah,Tutuklu
 Neslihan,Kızılkaya,None,Erzurum,28/03/2016,Ayrılma Talebi,Kocası,Kesici Alet,İntihar
-Ayşeğül,Ş.,None,Manisa,29/03/2016,Tespit Edilemeyen,Kocası,Ateşli Silah,Tutuklu
-Elena,Carnelia,None,İstanbul,29/03/2016,Tespit Edilemeyen,Tanımadığı Birisi,Darp,Tutuklu
 Afet,Çağlayan,None,Elazığ,29/03/2016,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
+Elena,Carnelia,None,İstanbul,29/03/2016,Tespit Edilemeyen,Tanımadığı Birisi,Darp,Tutuklu
+Ayşeğül,Ş.,None,Manisa,29/03/2016,Tespit Edilemeyen,Kocası,Ateşli Silah,Tutuklu
 Sibel,Ç.,None,Şanlıurfa,30/03/2016,Tartışma,Sevgilisi,"Darp, Boğularak",Tutuklu
-Miyase,Bedir,None,Düzce,31/03/2016,Tespit Edilemeyen,Tespit Edilemeyen,Darp,Soruşturma Sürüyor
 Elveda,Battal,None,Konya,31/03/2016,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
+Miyase,Bedir,None,Düzce,31/03/2016,Tespit Edilemeyen,Tespit Edilemeyen,Darp,Soruşturma Sürüyor
 Gülay,Öztürk,None,Ankara,03/04/2016,Tartışma,Kocası,Ateşli Silah,Tespit Edilemeyen
 Gönül,Gürbüz,None,Kayseri,04/04/2016,Tartışma,Kocası,"Darp, Vurucu Alet",Tutuklu
 Melek,Şengönül,None,Tekirdağ,06/04/2016,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
@@ -1593,9 +1592,9 @@ Ayla,Coşkunlar,Reşit,İzmir,26/05/2016,Para,Tanımadığı Birisi,DarP,Tutuklu
 Zübeyde,Ünlü,None,Adana,27/05/2016,Reddetme,Eski Sevgilisi,Ateşli Silah,Tutuklu
 Ayşegül,Aslan,None,Muğla,28/05/2016,"Reddedilme, Namus",Eski Kocası,Ateşli Silah,Tutuklu
 Esra,Gövem,None,Balıkesir,29/05/2016,Tartışma,Eski Kocası,Kesici Alet,Kaçak
-Gizem,Bulut,None,Manisa,30/05/2016,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
 Fatma,Kayıkçı,None,İstanbul,30/05/2016,Tespit Edilemeyen,Tanıdıği Birisi,Kesici Alet,Kaçak
 Fazile,Özmen,None,Iğdır,30/05/2016,Tespit Edilemeyen,Kocası,Kesici Alet,Tutuklu
+Gizem,Bulut,None,Manisa,30/05/2016,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
 Yıldız,Eryılmaz,None,İstanbul,14/06/2016,Kıskançlık,Eski Kocası,Ateşli Silah,Kaçak
 O.D.,,Reşit,Malatya,15/06/2016,Tespit Edilemeyen,Tanımadığı Birisi,Yakılarak,Tutuklu
 Cansel,Bağlı,None,Manisa,17/06/2016,Tespit Edilemeyen,"Kardeşi, Babası",Kesici Alet,Tutuklu
@@ -1609,8 +1608,8 @@ Bahar,Akbaş,None,Kocaeli,23/06/2016,Boşanma Talebi,Kocası,Ateşli Silah,İnti
 İlknur,Yüce,None,Ankara,24/06/2016,"Tartışma, Husumet",Tanıdığı Birisi,Ateşli Silah,Tutuklu
 Gürsu,Ulaşan,None,Ankara,24/06/2016,"Tartışma, Husumet",Tanıdığı Birisi,Ateşli Silah,Tutuklu
 Selma,Güngör,None,Gaziantep,25/06/2016,Tartışma,Akrabası,Kesici Alet,Tutuklu
-Gizem,Ekici,None,Yalova,26/06/2016,Tecavüz,Akrabası,Boğularak,Tutuklu
 Sema,Yıldırım,None,Adana,26/06/2016,Tespit Edilemeyen,Eski Sevgilisi,Ateşli Silah,İntihar
+Gizem,Ekici,None,Yalova,26/06/2016,Tecavüz,Akrabası,Boğularak,Tutuklu
 Asiye,Özbay,None,Kocaeli,28/06/2016,Tartışma,Kocası,Ateşli Silah,Tutuklu
 Özlem,Sarıkurtbay,None,Antalya,02/07/2016,Tartışma,Kocası,Ateşli Silah,Tutuklu
 Banu,Demirok,None,Konya,07/07/2016,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,Tutuklu
@@ -1619,9 +1618,9 @@ Fatma,Baloğlu,None,Giresun,07/07/2016,Kavga,Eski Kocası,Ateşli Silah,Tutuklu
 Fatma,Şengül,None,Mersin,08/07/2016,Tespit Edilemeyen,Kocası,"Boğularak, Kesici Alet",Tutuklu
 Menel,İsmail,None,Adana,09/07/2016,Tartışma,Kocası,Kesici Alet,Tutuklu
 Arzu,N.,None,Kayseri,11/07/2016,Tartışma,Kocası,Kesici Alet,İntihar
-Şükran,Gülçelik,None,Antalya,12/07/2016,Tespit Edilemeyen,Damadı,Ateşli Silah,Tutuklu
-Funda,Özdemir,None,İzmir,12/07/2016,Tespit Edilemeyen,Nişanlısı,Kesici Alet,Kaçak
 Sibel,Çelik,None,İzmir,12/07/2016,Tespit Edilemeyen,Tespit Edilemeyen,Yakılarak,Tespit Edilemeyen
+Funda,Özdemir,None,İzmir,12/07/2016,Tespit Edilemeyen,Nişanlısı,Kesici Alet,Kaçak
+Şükran,Gülçelik,None,Antalya,12/07/2016,Tespit Edilemeyen,Damadı,Ateşli Silah,Tutuklu
 Medine,Özata,None,Kırıkkale,14/07/2016,Tartışma,Kocası,Ateşli Silah,Tutuklu
 Anakız,Dorum,None,Karaman,14/07/2016,Namus,Kocası,Darp,Tutuklu
 Fatma,Ağgül,None,Gaziantep,15/07/2016,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
@@ -1629,8 +1628,8 @@ Hanife,Akman,None,Balıkesir,18/07/2016,Tespit Edilemeyen,Erkek Kardeşi,Kesici 
 Nadire,Akbaş,None,Mardin,19/07/2016,Tespit Edilemeyen,Akrabası,Ateşli Silah,Tutuklu
 Şehriban,,None,Mardin,20/07/2016,Kızını\xa0Korurken,Damadı,Ateşli Silah,Tutuklu
 Berivan,Bayram,None,Van,23/07/2016,Tespit Edilemeyen,Kocası,Ateşli Silah,Kaçak
-Nurcan,Efe,None,Bursa,26/07/2016,Reddedilme,Eski Sevgilisi,Kesici Alet,Tutuklu
 Nurdane,A.,None,Yozgat,26/07/2016,Tespit Edilemeyen,Oğlu,Ateşli Silah,Tutuklu
+Nurcan,Efe,None,Bursa,26/07/2016,Reddedilme,Eski Sevgilisi,Kesici Alet,Tutuklu
 İlknur,Parlayan,None,İzmir,27/07/2016,Tartışma,Sevgilisi,Kesici Alet,İntihar
 Emine/Amine,Demirtaş,None,Batman,31/07/2016,Arkadaşlarıyla Mesajlaşma,"Abisi, Babası","Darp, Elektrik Verme",Tutuklu
 Hande,Kader,None,İstanbul,01/08/2016,Nefret Cinayeti,Tespit Edilemeyen,Yakılarak,Tespit Edilemeyen
@@ -1657,8 +1656,8 @@ Gülten,Gülpınar,None,Adana,17/08/2016,Tespit Edilemeyen,Tespit Edilemeyen,Kes
 Gülhanım,Ekber,None,Trabzon,17/08/2016,Tartışma,Abisi,Kesici Alet,Kaçak
 Naime,Öztemurcu,None,Çorum,18/08/2016,Tartışma,Damadı,Kesici Alet,Tutuklu
 Zehra,K.,None,Manisa,19/08/2016,Boşanma Talebi,Kocası,Kesici Alet,Tutuklu
-Türkan,Köse,None,Gaziantep,20/08/2016,Kızını Korurken,Damadı,Kesici Alet,Kaçak
 Muazzez,Türkyılmaz,None,Antalya,20/08/2016,Tartışma,Eski Kocası,Kesici Alet,Kaçak
+Türkan,Köse,None,Gaziantep,20/08/2016,Kızını Korurken,Damadı,Kesici Alet,Kaçak
 Fatma,Demir,Reşit,Samsun,22/08/2016,Tespit Edilemeyent,Tespit Edilemeyen,Boğularak,Tespit Edilemeyen
 Nazife,Ersoy,None,Karaman,26/08/2016,Boşanma Talebi,Kocası,Ateşli Silah,İntihar
 Nazlı,G.,None,Kocaeli,26/08/2016,Silahını Temizlerken,Kocası,Ateşli Silah,Tutuklu
@@ -1666,9 +1665,9 @@ Gizem,Şopal,None,Antalya,27/08/2016,Tartışma,Sevgilisi,Zorla Uçurumdan Atma,
 Çiğdem,Pala,None,Diyarbakır,30/08/2016,Tespit Edilemeyen,Kocası,Ateşli Silah,Kaçak
 Violet,Nantoba,None,İstanbul,02/09/2016,Tespit Edilemeyen,Tanıdığı Birileri,"Darp, Boğularak",Tutuklu
 Suphiye,Avşar,None,Mersin,04/09/2016,Barışma İsteğini Reddetme,Erkek Kardeşi,Kesici Alet,Tutuklu
-Beyaz,Çetinkaya,None,Sinop,06/09/2016,Gasp,Tanımadığı Birisi,Darp,Tutuklu
-Hatice,Çimentepe,None,Denizli,06/09/2016,Tespit Edilemeyen,Tespit Edilemeyen,Bilinmiyor,Tespit Edilemeyen
 Mine Demet,Güngör,None,İstanbul,06/09/2016,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
+Hatice,Çimentepe,None,Denizli,06/09/2016,Tespit Edilemeyen,Tespit Edilemeyen,Bilinmiyor,Tespit Edilemeyen
+Beyaz,Çetinkaya,None,Sinop,06/09/2016,Gasp,Tanımadığı Birisi,Darp,Tutuklu
 Sema,Acar,None,Şanlıurfa,07/09/2016,Tespit Edilemeyen,Kocası,Ateşli Silah,Tutuklu
 H.A.,,None,Diyarbakır,07/09/2016,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,Kaçak
 Dilek,Uslu,None,Eskişehir,08/09/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
@@ -1696,9 +1695,9 @@ Fatma,Metinöz,None,Ankara,02/10/2016,Boşanma Talebi,Kocası,Ateşli Silah,İnt
 Elvan,Dedeler,None,Eskişehir,04/10/2016,Kıskançlık,Kocası,Kesici Alet,Tutuklu
 Havva,Eker,None,Şanlıurfa,05/10/2016,Tespit Edilemeyen,Kocası,Boğma,Kaçak
 Roshan,Arab,None,Trabzon,06/10/2016,Tartışma,Sevgilisi,Kesici Alet,Tutuklu
-Hüsne,K.,None,Osmaniye,07/10/2016,Tartışma,Oğlu,Darp,Tutuklu
-Müberra,B.,None,İstanbul,07/10/2016,Tartışma,Kocası,Ateşli Silah,Kaçak
 Hava,Eker,None,Adıyaman,07/10/2016,Tartışma,Kocası,Boğularak,Tutuklu
+Müberra,B.,None,İstanbul,07/10/2016,Tartışma,Kocası,Ateşli Silah,Kaçak
+Hüsne,K.,None,Osmaniye,07/10/2016,Tartışma,Oğlu,Darp,Tutuklu
 Hasret,Akdoğan,None,Muğla,08/10/2016,Reddedilme,Eski Kocası,Ateşli Silah,İntihar
 Senem,Zeybek,None,Aydın,09/10/2016,Boşanma Talebi,Kocası,Ateşli Silah,Kaçak
 Saniye,Özdemir,None,Aydın,09/10/2016,Kızını Korurken,Damadı,Ateşli Silah,Kaçak
@@ -1732,17 +1731,17 @@ Zeynep,Demir,None,Elazığ,07/11/2016,Tartışma,Damadı,Ateşli Silah,Tutuklu
 İmhan,Kılıç,None,Adana,07/11/2016,Tartışma,Kocası,Ateşli Silah,Tutuklu
 Ü.D.,,None,Kayseri,08/11/2016,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
 Kübra,Karğın,None,İstanbul,10/11/2016,Ayrılma Talebi,Sevgilisi,Ateşli Silah,İntihar
-Nargül,Ölmez,None,Ordu,11/11/2016,Tespit Edilemeyen,Evey Oğlu,Boğularak,Tutuklu
 Nurgül,Ölmez,None,Ordu,11/11/2016,Tespit Edilemeyen,Üvey Oğlu,Boğularak,Tutuklu
+Nargül,Ölmez,None,Ordu,11/11/2016,Tespit Edilemeyen,Evey Oğlu,Boğularak,Tutuklu
 Nursen,Şengül,None,Antalya,12/11/2016,Tespit Edilemeyen,Kocası,Yakılarak,İntihar
-Ayşe,Şahin,None,Kütahya,16/11/2016,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,İntihar
 Havva,Er,None,Konya,16/11/2016,Tespit Edilemeyen,Arkadaşı,Ateşli Silah,Tutuklu
+Ayşe,Şahin,None,Kütahya,16/11/2016,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,İntihar
 Filiz,Yurdabak,None,Konya,17/11/2016,Tartışma,Eski Kocası,Kesici Alet,Tutuklu
 Gülşan,Yurdabak,None,Konya,17/11/2016,Kızını Korurken,Eski Damadı,Kesici Alet,Tutuklu
-Hafize Müjde,Özere,None,Muğla,19/11/2016,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,Tutuklu
 Fatma Elif,Uysal,None,İzmir,19/11/2016,Tartışma,Eski Kocası,Ateşli Silah,İntihar
-Beyza,T.,None,Kırıkkale,21/11/2016,Namus,Babası,"Kesici Alet, Boğma",Tutuklu
+Hafize Müjde,Özere,None,Muğla,19/11/2016,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,Tutuklu
 Sibel,Keklik,None,Adana,21/11/2016,Tespit Edilemeyen,Kocası,Kesici Alet,İntihar
+Beyza,T.,None,Kırıkkale,21/11/2016,Namus,Babası,"Kesici Alet, Boğma",Tutuklu
 Sinem,Alptuğ,None,İzmir,22/11/2016,"Tartışma, Kavga",Tanımadığı Birileri,Ateşli Silah,Tutuklu
 Selime,Ateş,None,Eskişehir,24/11/2016,Tartışma,Kocası,Kesici Alet,Tutuklu
 Seyide,D.,None,Adana,29/11/2016,Tespit Edilemeyen,Kayınbiraderi,Ateşli Silah,Tutuklu
@@ -1759,11 +1758,11 @@ Songül,E.,None,Adana,10/12/2016,Tespit Edilemeyen,Tanımadığı Birisi,Boğula
 Berfin,Yıldız,None,Bolu,10/12/2016,Reddedilme,Eski Sevgilisi,Ateşli Silah,Tutuklu
 L.D.,,None,İzmir,11/12/2016,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
 Bediha,Elmısri,None,Gaziantep,14/12/2016,Tespit Edilemeyen,Tespit Edilemeyen,Boğularak,Tespit Edilemeyen
-Amine,B.,None,Diyarbakır,16/12/2016,Tespit Edilemeyen,Oğlu,Ateşli Silah,Tutuklu
 Süheyla,Es,None,Hakkari,16/12/2016,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
-Gülnaziye,Köseoğlu,None,Bursa,17/12/2016,Boşanma Talebi,Kocası,"Kesici Alet, Ateşli Silah",İntihar
+Amine,B.,None,Diyarbakır,16/12/2016,Tespit Edilemeyen,Oğlu,Ateşli Silah,Tutuklu
 Gamze,T.,None,Antalya,17/12/2016,Tespit Edilemeyen,Kocası,Ateşli Silah,Gözaltı
 Fatma,Köse/Kale,None,Bursa,17/12/2016,Kızını\xa0Korurken,Damadı,"Kesici Alet, Ateşli Silah",İntihar
+Gülnaziye,Köseoğlu,None,Bursa,17/12/2016,Boşanma Talebi,Kocası,"Kesici Alet, Ateşli Silah",İntihar
 Kader,Korkmaz,None,İzmir,18/12/2016,Tartışma,Kocası,"Boğma, Kesici Alet",Firarı
 İsmi,Bilinmiyor,None,Ağrı,18/12/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 İsmi,Bilinmiyor,None,Ağrı,18/12/2016,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
@@ -1772,12 +1771,12 @@ Pelda,Karaduman,Reşit Değil,Diyarbakır,01/01/2017,Aldatma,Sevgilisi,Tespit Ed
 Şadiye,Yılmaz,None,Çanakkale,02/01/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Ülfet,Şenkaya,None,Eskişehir,02/01/2017,Gasp,Tanımadığı Birileri,Darp,Tutuklu
 Neriman,Yıldız,None,Balıkesir,03/01/2017,Tespit Edilemeyen,Kocası,"Darp, Boğularak",Tespit Edilemeyen
-Elmas,Ragıpoğlu,None,Trabzon,04/01/2017,Tespit Edilemeyen,Kardeşi,Ateşli Silah,Tutuklu
-Asuman,Ragıpoğlu,None,Trabzon,04/01/2017,Tespit Edilemeyen,Kardeşi,Ateşli Silah,Tutuklu
 Zehra,Ragıpoğlu,None,Trabzon,04/01/2017,Tespit Edilemeyen,Kardeşi,Ateşi Silah,Tutuklu
+Asuman,Ragıpoğlu,None,Trabzon,04/01/2017,Tespit Edilemeyen,Kardeşi,Ateşli Silah,Tutuklu
+Elmas,Ragıpoğlu,None,Trabzon,04/01/2017,Tespit Edilemeyen,Kardeşi,Ateşli Silah,Tutuklu
+Ronava,Kolarx,None,Konya,05/01/2017,Kıskançlık,Tanıdığı Birisi,Ateşli Silah,Kaçak
 Naciye,Arı,None,İzmir,05/01/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 İlknur,Hare,None,İstanbul,05/01/2017,Tartışma,Kocası,Kesici Alet,İntihar
-Ronava,Kolarx,None,Konya,05/01/2017,Kıskançlık,Tanıdığı Birisi,Ateşli Silah,Kaçak
 Sibel,Güler,None,Mersin,12/01/2017,Tespit Edilemyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Aygün,Yönyül,None,Balıkesir,12/01/2017,Boşanma Talebi,Kocası,Kesici Alet,Kaçak
 Nebahat,Uysal,Reşit,Antalya,13/01/2017,Tespit Edilemeyen,Tanıdığı Birileri,Ateşli Silah,Soruşturma Sürüyor
@@ -1794,8 +1793,8 @@ Nurhan,Yaktı,None,Kocaeli,17/01/2017,Kızını Korurken,Damadı,Ateşli Silah,K
 Aysun,Bozcan,None,Kocaeli,17/01/2017,Başka bir kadını korumak isterken,Ablasının Kocası,Ateşli Silah,Kaçak
 Gülizar,D.,None,İstanbul,17/01/2017,Tartışma,Sevgilisi,Ateşli Silah,"İntihar, Tutuklu"
 Sultan,Eren,None,İstanbul,19/01/2017,Tespit Edilemeyen,Kocası,Tespit Edilemeyen,Kaçak
-Neriman,Taş,None,Giresun,20/01/2017,Kızını Korurken,Damadı,Kesici Alet,Kaçak
 Ayşe,Kuru,None,Giresun,20/01/2017,Boşanma Talebi,Kocası,Kesici Alet,Kaçak
+Neriman,Taş,None,Giresun,20/01/2017,Kızını Korurken,Damadı,Kesici Alet,Kaçak
 Sultan,E.,None,İstanbul,21/01/2017,Tespit Edilemeyen,Kocası,Ateşli Silah,Tutuklu
 Dilek,Yiğit,None,Şanlıurfa,22/01/2017,Kaza Kurşunu,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
 Ö.S.,,None,Edirne,23/01/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
@@ -1821,8 +1820,8 @@ Nilüfer,Şenkaya,None,Eskişehir,22/02/2017,Gasp,Tanımadığı Birileri,Darp,T
 Hüsniye,Kaya,Reşit,İstanbul,23/02/2017,Para,Tanıdığı Birisi,Kesici Alet,Tutuklu
 Emine,L.,None,İzmir,25/02/2017,Tartışma,Tespit Edilemeyen,Ateşli Silah,Kaçak
 Elif,Isparta,None,Balıkesir,27/02/2017,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
-G.A.,,None,Van,01/03/2017,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tutuklu
 Ceylan,Timuroğlu,None,İstanbul,01/03/2017,Kendi Hayatına Karar Verdiği İçin,Abisi,Ateşli Silah,Tutuklu
+G.A.,,None,Van,01/03/2017,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tutuklu
 Nevin,Gültekin,None,Kastamonu,06/03/2017,Tespit Edilemeyen,Tespit Edilemeyen,Asılma,Tespit Edilemeyen
 Makbule,Öntaş,None,İzmir,06/03/2017,Tespit Edilemeyen,Torunu,Darp,Tutuklu
 Sinem,Özlü,None,Antalya,07/03/2017,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,Tutuklu
@@ -1893,8 +1892,8 @@ Neşe,Karaca,None,İzmir,13/05/2017,Kaza,Tanımadığı Birileri,Ateşli Silah,A
 Birice,Dölek,None,Mardin,15/05/2017,Kaza,Üvey oğlu,Ateşli Silah,Tutuklu
 Işık,İkizoğlu,None,İzmir,16/05/2017,Tartışµa,Eski Kocası,Vurucu Alet,Tutuklu
 Fatma,Yıldız,None,Konya,17/05/2017,Kızını\xa0Korurken,Eski Damadı,Ateşli Silah,Aranıyor
-Yasemin,Yıldız,Reşit,Konya,17/05/2017,Tartışma,Eski Kocası,Ateşli Silah,Tutuklu
 Fatma,Yıldız,Reşit,Konya,17/05/2017,Kızını\xa0Korurken,Eski Damadı,Ateşli Silah,Tutuklu
+Yasemin,Yıldız,Reşit,Konya,17/05/2017,Tartışma,Eski Kocası,Ateşli Silah,Tutuklu
 Nurcan,Demiröz,None,Antalya,18/05/2017,Tartışma,Sevgilisi,Ateşli Silah,İntihar
 Seher,K.,None,Samsun,18/05/2017,Tespit Edilemeyen,Oğlu,Kesici Alet,Tutuklu
 Rabiya,San,None,Kayseri,19/05/2017,Tespit Edilemeyen,Tespit Edilemeyen,Balkondan Düşme,Tespit Edilemeyen
@@ -1905,8 +1904,8 @@ Sevgi,İzmirli,None,İstanbul,23/05/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tes
 Elene,Gokadze,None,Ordu,23/05/2017,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
 L.A.,,None,Zonguldak,23/05/2017,Tespit Edilemeyen,Tanıdığı Birisi,Tespit Edilemeyen,Tutuklu
 Şemsihan,Kavut,None,Diyarbakır,24/05/2017,Aldatılma İddiası,Kocası,Ateşli Silah,Tutuklu
-Fatma,E.,None,Hatay,24/05/2017,Tespit Edilemeyen,Oğlu,Ateşli Silah,Tutuklu
 Emine,Keskin,None,Bursa,24/05/2017,Tartışma,Kocası,Boğularak,Tutuklu
+Fatma,E.,None,Hatay,24/05/2017,Tespit Edilemeyen,Oğlu,Ateşli Silah,Tutuklu
 Sinem,Çelik,None,İstanbul,25/05/2017,Namus,"Abisi, Eniştesi",Tespit Edilemeyen,Tespit Edilemeyen
 Emine,Ç.,None,Bartın,26/05/2017,Tespit Edilemeyen,Tespit Edilemeyen,Uçurumdan düşme,Tespit Edilemeyen
 Hanife,Mal,None,Edirne,26/05/2017,Husumet,Tanıdıkları Biri,Ateşli Silah,Aranıyor
@@ -1918,9 +1917,9 @@ Serap,Ergu,None,İzmir,30/05/2017,Tartışma,Kocası,Kesici Alet,İntihar
 Semira,Arslan,Reşit Değil,Hatay,31/05/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Soruşturma Sürüyor
 E.U.,,Reşit Değil,Yalova,01/06/2017,Tecavüz,Tanımadığı Birisi,Tespit Edilemeyen,Tutuklu
 Filiz,Akbaş,None,İzmir,02/06/2017,Tartışma,Sevgilisi,Kesici Alet,Tutuklu
+Fadime,Boz,None,Denizli,02/06/2017,Kızkardeşini korurken,Kız kardeşinin kocası,Ateşli Silah,Tutuklu
 Şengül,Sezgince,None,Denizli,02/06/2017,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
 Bilen,İçoğlu,None,Antalya,02/06/2017,Kızkardeşini korurken,Kız kardeşinin kocası,Ateşli Silah,Tutuklu
-Fadime,Boz,None,Denizli,02/06/2017,Kızkardeşini korurken,Kız kardeşinin kocası,Ateşli Silah,Tutuklu
 Dilem İçoğlu,Öz,None,Antalya,03/06/2017,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
 Birgül,Çeçen,None,İstanbul,04/06/2017,Tartışma,Kocası,Ateşli Silah,Tutuklu
 İsmi,Bilinmiyor,None,Kars,05/06/2017,Tespit Edilemeyen,Bilinmiyor,Yakılarak,Tespit Edilemeyen
@@ -1942,9 +1941,9 @@ N.M.,,None,Tekirdağ,23/06/2017,Tespit Edilemeyen,Tespit Edilemeyen,Düşme,Tesp
 Emine,Acar,None,Mardin,23/06/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Aranıyor
 Nazife,Y.,None,Ankara,26/06/2017,Tespit Edilemeyen,Eski Kocası,Kesici Alet,Tutuklu
 Ayşe,Pamuk,None,Konya,28/06/2017,Tespit Edilemeyen,Tespit Edilemeyen,Asılarak,Tespit Edilemeyen
-Güner,Şahlan,None,Bursa,30/06/2017,Tartışma,Kocası,Kesici Alet,İntihar
 Servet,Yılmaz,None,İstanbul,30/06/2017,Tartışma,Oğlu,Darp,Tutuklu
 Karanfil,D.,None,Elazığ,30/06/2017,Tartışma,Oğlu,Darp,Aranıyor
+Güner,Şahlan,None,Bursa,30/06/2017,Tartışma,Kocası,Kesici Alet,İntihar
 Songül,Yanil,None,Hatay,01/07/2017,Ayrılma Talebi,Kocası,Tespit Edilemeyen,Tutuklu
 Güzide,Y.,None,Gaziantep,02/07/2017,Tartışma,Kocası,Ateşli Silah,Aranıyor
 Zahra,Sinol,None,Şanlıurfa,04/07/2017,Tespit Edilemeyen,Babası,Kesici Alet,Tutuklu
@@ -1957,8 +1956,8 @@ Canan,Güler,None,Çorum,09/07/2017,Bilinmiyor,Tespit Edilemeyen,Darp,Tespit Edi
 Saniye,Demir,None,Kütahya,11/07/2017,Tartışma,Tanımadığı\xa0Birisi,Kesici Alet,Tutuklu
 Meral,Polat,None,Kayseri,13/07/2017,Tespit Edilemeyen,Kocası,Kesici Alet,Tutuklu
 Christina,Rommel,None,İstanbul,17/07/2017,Tespit Edilemeyen,Tanıdığı Birileri,Kesici Alet,Aranıyor
-Derya,Benli,None,Çorum,19/07/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Sayal,Say,None,Kayseri,19/07/2017,Para,Tanıdığı Birileri,Boğularak,Tutuklu
+Derya,Benli,None,Çorum,19/07/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Asiye,Çokal,None,Zonguldak,20/07/2017,Tespit Edilemeyen,Tespit Edilemeyen,Boğularak,Tespit Edilemeyen
 Fatma,Özkale,None,Adana,20/07/2017,Tartışma,Eski Kocası,Ateşli Silah,Tutuklu
 Ümran,Yetişken,None,Antalya,20/07/2017,Tespit Edilemeyen,Tanıdığı Birisi,Ateşli Silah,Tutuklu
@@ -1971,13 +1970,13 @@ Elif,Çevik,None,Konya,27/07/2017,Tespit Edilemeyen,Kocası,Ateşli Silah,İntih
 İsmi,Bilinmiyor,None,Ağrı,28/07/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Sevda,Ertan,None,Şanlıurfa,29/07/2017,Annesini Korurken,Babası,Ateşli Silah,Tutuklu
 Hanife,Ertan,None,Şanlıurfa,29/07/2017,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
-Nilgün,Ertan,None,Diyarbakır,30/07/2017,Tartışma,Babası,Ateşli Silah,Aranıyor
 Ayşe,Meşe,None,Tokat,30/07/2017,Reddedilme,Eski Sevgili,Kesici Alet,Tutuklu
 Hanife,Azarak,None,Diyarbakır,30/07/2017,Tartışma,Eski Kocası,Ateşli Silah,Aranıyor
+Nilgün,Ertan,None,Diyarbakır,30/07/2017,Tartışma,Babası,Ateşli Silah,Aranıyor
 Nadime,Narin,None,Ağrı,01/08/2017,Tartışma,Kocası,Kesici Alet,İntihar
 Safiye Sabiha,Ural,None,Denizli,04/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
-Zülfiye,Çoşkun,None,Adana,05/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Sümbül,Ilğın,None,Düzce,05/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
+Zülfiye,Çoşkun,None,Adana,05/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Elvan,Tutak,Reşit,Diyarbakır,06/08/2017,Tespit Edilemeyen,Kocası,"Kesici Alet, Darp",İntihar
 Gülsime,Öziş,None,Kocaeli,10/08/2017,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
 Şadiye,Akay,None,Antalya,11/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Boğularak,Tespit Edilemeyen
@@ -1986,8 +1985,8 @@ Döndü,Açıkgöz,None,Manisa,14/08/2017,Husumet,Tanıdığı Birisi,Ateşli Si
 Pınar,Kaynak,None,Trabzon,15/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,"Darp, Kesici Alet",Tespit Edilemeyen
 Esma,Güler,None,Zonguldak,16/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
 Yonca,Duman,None,İzmir,16/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Darp,Tespit Edilemeyen
-Zeynep,Yörük,None,Antalya,17/08/2017,Tartışma,Kocası,Kesici Alet,Aranıyor
 Sevim,Görmez,None,İstanbul,17/08/2017,Para,Torunu,Kesici Alet,Tutuklu
+Zeynep,Yörük,None,Antalya,17/08/2017,Tartışma,Kocası,Kesici Alet,Aranıyor
 Hacer,Göral,None,Konya,19/08/2017,Tartışma,Sevgilisi,Kesici Alet,Tutuklu
 Emine,Ayaz,None,Antalya,21/08/2017,Husumet,Akraba,Ateşli Silah,Tutuklu
 Serap,Topuzoğlu,None,İzmir,27/08/2017,Tartışma,Oğlu,"Darp, Vurucu Alet",Tutuklu
@@ -1995,25 +1994,25 @@ Hatice,Çelebi,None,Aydın,28/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşl
 Uvfa,Naasan,None,Mersin,29/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
 Ayşe,Cuma,None,Mersin,29/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
 Güler Yıldız,Elüman,None,Antalya,30/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
-Mevruş,Deveci,None,Sivas,31/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
-Halise,Çiftçi,None,Denizli,31/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
-Sevda,Yetişir,None,Konya,31/08/2017,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
 Güldane,Canbaz,None,Balıkesir,31/08/2017,Tespit Edilemeyen,Kocası,Ateşli Silah,Tutuklu
+Halise,Çiftçi,None,Denizli,31/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
+Mevruş,Deveci,None,Sivas,31/08/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
+Sevda,Yetişir,None,Konya,31/08/2017,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
 Nihal,Subakan,None,Aydın,02/09/2017,Tespit Edilemeyen,Kocası,Ateşli Silah,İntihar
 Alime,Demirdağ,None,İstanbul,03/09/2017,Ayrılma Talebi,Kocası,Kesici Alet,Tutuklu
 Nahiye,A.,None,Şanlıurfa,04/09/2017,Tartışma,Üvey Oğlu,Darp,Aranıyor
 Emine,Günay,None,Samsun,05/09/2017,Reddedilme,Tanıdığı Birisi,Ateşli Silah,İntihar
 Emine,Günay,None,Samsun,05/09/2017,Reddedilme,Tanıdığı Birisi,Ateşli Silah,İntihar
 Fatma,Kutal,None,Kocaeli,06/09/2017,Tespit Edilemeyen,Akrabası,Ateşli Silah,Tutuklu
-Perihan,Akın,None,Samsun,07/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
-İsmi,Bilinmiyor,None,Samsun,07/09/2017,Tespit Edilemeyen,Tanımadığı\xa0Birisi,Ateşli Silah,Tutuklu
 Sümer,Uyan,None,İzmir,07/09/2017,Para,Tanıdığı Birisi,Darp,Tutuklu
-Nil,Kayar,None,İzmir,08/09/2017,Tespit Edilemeyen,Tanımadığı Birisi,Ateşli Silah,Tutuklu
+İsmi,Bilinmiyor,None,Samsun,07/09/2017,Tespit Edilemeyen,Tanımadığı\xa0Birisi,Ateşli Silah,Tutuklu
+Perihan,Akın,None,Samsun,07/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
 Sevgi,A.,None,Niğde,08/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen
-Vahide,Aykan,None,Muş,08/09/2017,Tespit Edilemeyen,Akrabası,Ateşli Silah,Tutuklu
 Besra,Aykan,None,Muş,08/09/2017,Tespit Edilemeyen,Akrabası,Ateşli Silah,Tutuklu
-Ayten,Aykan,None,Muş,08/09/2017,Tespit Edilemeyen,Kocası,Ateşli Silah,Tutuklu
 Sultan,Aykan,None,Muş,08/09/2017,Tespit Edilemeyen,Abisi,Ateşli Silah,Tutuklu
+Vahide,Aykan,None,Muş,08/09/2017,Tespit Edilemeyen,Akrabası,Ateşli Silah,Tutuklu
+Ayten,Aykan,None,Muş,08/09/2017,Tespit Edilemeyen,Kocası,Ateşli Silah,Tutuklu
+Nil,Kayar,None,İzmir,08/09/2017,Tespit Edilemeyen,Tanımadığı Birisi,Ateşli Silah,Tutuklu
 Adile,Deniz,None,Gaziantep,09/09/2017,Boşanma Talebi,Kocası,Ateşli Silah,Aranıyor
 Nazmiye,T.,None,Ankara,10/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Asılarak,Tespit Edilemeyen
 İsmi,Bilinmiyor,None,Niğde,10/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
@@ -2023,18 +2022,18 @@ Sanaa Mımı Abdelrahman,Mkboul,None,Konya,13/09/2017,Tespit Edilemeyen,Tanıdı
 Deniz Güneş,Adıyaman,None,Bursa,13/09/2017,Ayrılma Talebi,Kocası,Kesici Alet,Tutuklu
 Fatıma,Boumendıl,None,Konya,14/09/2017,Karısınla arkadaşlık ettiği için,Tanıdığı Birisi,Kesici Alet,Tutuklu
 Sanaa Mımı Abdelrahman,Mkboul,None,Konya,14/09/2017,Ayrılma Talebi,Kocası,Kesici Alet,Tutuklu
-Zerrin Demir,Güvener,None,İstanbul,15/09/2017,Ayrılma Talebi,Kocası,Ateşli Silah,İntihar
-Betül,Demir,None,İstanbul,15/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Soruşturma Sürüyor
-İsmi,Bilinmiyor,None,Adana,15/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Boğularak,Tespit Edilemeyen
 Ayşe,Cömetoğlu,None,Aydın,15/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Boğularak,Tespit Edilemeyen
+İsmi,Bilinmiyor,None,Adana,15/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Boğularak,Tespit Edilemeyen
 Zerrin Demir,Güvener,None,İstanbul,15/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Soruşturma Sürüyor
+Betül,Demir,None,İstanbul,15/09/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Soruşturma Sürüyor
+Zerrin Demir,Güvener,None,İstanbul,15/09/2017,Ayrılma Talebi,Kocası,Ateşli Silah,İntihar
 Seda,Kuzucu,None,Burdur,19/09/2017,Tartışma,Sevgilisi,Ateşli Silah,Tutuklu
 Özbek Zarifa,Shokirova,None,İstanbul,19/09/2017,İntikam,Eski Kocası,Kesici Alet,Aranıyor
 Hüsniye,Bilgi,None,Bolu,20/09/2017,Tartışma,Kocası,Kesici Alet,Tutuklu
 Özay,K.,None,Kilis,21/09/2017,Boşanma Talebi,Kocası,Ateşli Silah,Tutuklu
+İsmanperi,A.,None,Bursa,22/09/2017,Tartışma,Kocası,Kesici Alet,Tutuklu
 Halla,Barakat,None,İstanbul,22/09/2017,Tartışma,Tanıdığı Birisi,"Kesici Alet, Darp",Tutuklu
 Orouba,Barakat,None,İstanbul,22/09/2017,Tartışma,Tanıdığı Birisi,"Kesici Alet, Darp",Tutuklu
-İsmanperi,A.,None,Bursa,22/09/2017,Tartışma,Kocası,Kesici Alet,Tutuklu
 Bahriye,Üngeç,None,İzmir,23/09/2017,Tartışma,Tanıdığı Birisi,Ateşli Silah,Aranıyor
 Sode,Çelik,None,Şanlıurfa,26/09/2017,Tartışma,Oğlu,Ateşli Silah,Tutuklu
 Hanım,Birgül,None,Uşak,28/09/2017,Tartışma,Eski Kocası,Kesici Alet,Tutuklu
@@ -2054,10 +2053,10 @@ Nazlı,Uyanık,None,Zonguldak,10/10/2017,Tespit Edilemeyen,Çocukları,Kesici Al
 Selma,Aslan,None,İstanbul,10/10/2017,Tartışma,Eski Kocası,Ateşli Silah,İntihar
 Hilal,İzci,None,Ankara,12/10/2017,Husumet,Tanıdığı Birileri,Ateşli Silah,Tutuklu
 Hilal,B.,None,Elazığ,13/10/2017,Tespit Edilemeyen,Babası,Kesici Alet,Tutuklu
-Öznur,Belli,None,İstanbul,14/10/2017,Namus,Abisi,Ateşli Silah,Aranıyor
-Helin,Palandöken,None,İstanbul,14/10/2017,Kıskançlık,Eski Sevgilisi,Ateşli Silah,Tutuklu
-Hanife,Özen,Reşit,Antalya,14/10/2017,Geçimsizlik,Kocası,Ateşli Silah,Tutuklu
 Esra,Özen,Reşit,Antalya,14/10/2017,Geçimsizlik,Babası,Ateşli Silah,Tutuklu
+Öznur,Belli,None,İstanbul,14/10/2017,Namus,Abisi,Ateşli Silah,Aranıyor
+Hanife,Özen,Reşit,Antalya,14/10/2017,Geçimsizlik,Kocası,Ateşli Silah,Tutuklu
+Helin,Palandöken,None,İstanbul,14/10/2017,Kıskançlık,Eski Sevgilisi,Ateşli Silah,Tutuklu
 Zeliha,Gül,None,Şanlıurfa,23/10/2017,Maganda Kurşunu,Tanımadığı Birileri,Ateşli Silah,Tespit Edilemeyen
 Gizem,Y.,None,Eskişehir,24/10/2017,Boşanma Talebi,Kocası,Kesici Alet,Tutuklu
 Eylem Gülçin,Kanık,None,Aydın,25/10/2017,Para,Tanıdığı Birileri,"Boğularak, Yakılarak",Tutuklu
@@ -2083,12 +2082,12 @@ Dilek,Diner,Reşit,Bolu,01/12/2017,Tartışma,Sevgilisi,"Boğulma, Darp",Tutuklu
 Betül,K.,Reşit Değil,Zonguldak,01/12/2017,Tartışma,Babası,Ateşli Silah,Tutuklu
 Gülay,G.,None,Zonguldak,01/12/2017,Tartışma,Eski Kocası,Ateşli Silah,Tutuklu
 Gülseven,D.,None,Diyarbakır,02/12/2017,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli Silah,Tespit Edilemeyen
-Gülay,Gökdemir,Reşit,Zonguldak,02/12/2017,Tartışma,Kocası,Ateşli Silah,Tutuklu
 Betül,Kaçar,Reşit Değil,Zonguldak,02/12/2017,Tartışma,Babası,Ateşli Silah,Tutuklu
-Ayşe,Z.,None,Amasya,05/12/2017,Tartışma,Kocası,Kesici Alet,Aranıyor
+Gülay,Gökdemir,Reşit,Zonguldak,02/12/2017,Tartışma,Kocası,Ateşli Silah,Tutuklu
 S.K.,,None,Batman,05/12/2017,Tespit Edilemeyen,Sevgilisi,Ateşli Silah,İntihar
-Sultan,Uluışık,None,Antalya,05/12/2017,"Ayrılma Talebi, Kıskançlık",Kocası,Kesici Alet,Tutuklu
 Ayşe,Öztürk,None,Tekirdağ,05/12/2017,Reddedilme,Tanıdığı Birileri,Ateşli Silah,Tutuklu
+Ayşe,Z.,None,Amasya,05/12/2017,Tartışma,Kocası,Kesici Alet,Aranıyor
+Sultan,Uluışık,None,Antalya,05/12/2017,"Ayrılma Talebi, Kıskançlık",Kocası,Kesici Alet,Tutuklu
 Mercan,Karaer,None,İstanbul,09/12/2017,Tespit Edilemeyen,"Oğlu, Kardeşi",Ateşli Silah,Tutuklu
 Z.K.,,Reşit Değil,Erzincan,10/12/2017,Kaza,Akrabası,Ateşli Silah,Tutuklu
 Figen,A.,None,Konya,10/12/2017,Kaza,Oğlu,Ateşli Silah,Gözetim Altında
