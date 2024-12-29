@@ -6888,7 +6888,7 @@ Details: {'Name': 'Nasibe', 'Surname': 'Işık', 'Age': 62, 'City': 'Ankara', 'D
 
 Details: {'Name': 'Filiz', 'Surname': 'Güneş', 'Age': 26, 'City': 'Denizli', 'Date': Timestamp('2010-06-15 00:00:00'), 'Reason': 'Kadının ayrılma/ boşanma isteği', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
-Details: {'Name': 'K.', 'Surname': 'y.', 'Age': 53, 'City': 'Balıkesir', 'Date': Timestamp('2010-06-15 00:00:00'), 'Reason': 'Erkeğin reddedilmesi', 'Relation with murderer': 'Tanıdığı bir erkek', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+Details: {'Name': 'K.', 'Surname': 'Y.', 'Age': 53, 'City': 'Balıkesir', 'Date': Timestamp('2010-06-15 00:00:00'), 'Reason': 'Erkeğin reddedilmesi', 'Relation with murderer': 'Tanıdığı bir erkek', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Faike', 'Surname': 'Yılmaz', 'Age': 50, 'City': 'Adana', 'Date': Timestamp('2010-06-22 00:00:00'), 'Reason': 'Gündelik hayata dair', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
@@ -6904,7 +6904,7 @@ Details: {'Name': 'Leyla', 'Surname': 'Oğuz', 'Age': 57, 'City': 'Bursa', 'Date
 
 Details: {'Name': 'Makbule', 'Surname': 'Aksoy', 'Age': 30, 'City': 'Bursa', 'Date': Timestamp('2010-07-09 00:00:00'), 'Reason': 'Kadının ayrılma/ boşanma isteği', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
-Details: {'Name': 'E.', 'Surname': 'f.', 'Age': 2, 'City': 'Amasya', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Cinsel saldırı', 'Relation with murderer': 'Saldırgan', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+Details: {'Name': 'E.', 'Surname': 'F.', 'Age': 2, 'City': 'Amasya', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Cinsel saldırı', 'Relation with murderer': 'Saldırgan', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Aslı', 'Surname': 'Kaya', 'Age': 24, 'City': 'İstanbul', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Kadının ayrılma/ boşanma isteği', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
