@@ -3429,7 +3429,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Sevim Karanlık'},{None},{'Bolu'},{'16/05/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Çarpma Sonucu'},{'Tespit Edilemeyen'}
 {'Gülten K.'},{None},{'Antalya'},{'14/05/2016'},{'Tespit Edilemeyen'},{'Akrabası'},{'Yok'},{'Kesici Alet'},{'İntihar'}
 {'Necmiye Ceren Baran'},{None},{'Ankara'},{'11/05/2016'},{'Tartışma'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Dilek İnanç'},{None},{'Edirne'},{'10/05/2016'},{'Mal Tartışması'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Dilek İnanç Adıgüzel'},{None},{'Edirne'},{'10/05/2016'},{'Mal Tartışması'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Güner Günal'},{None},{'Iğdır'},{'08/05/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Asmer Guliyeva'},{None},{'İstanbul'},{'06/05/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Neşe Adıgüzel'},{None},{'İstanbul'},{'04/05/2016'},"{'Tartışma, Namus'}",{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
@@ -4591,7 +4591,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Tuğba Korkmaz'},{'21'},{'Tunceli'},{'16/03/2011'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
 {'Sevgi S.'},{'26'},{'Adana'},{'10/03/2011'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Ateşli Silah'},{None}
 {'Zahide Tığlı'},{'55'},{'Giresun'},{'08/03/2011'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Gerçekleşmemiş'},{'Ateşli Silah'},{None}
-{'Ünzile Çalışkan'},{'45'},{'Çorlu'},{'08/03/2011'},{'Boşanma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'Ünzile Çalışkan'},{'45'},{'Çorlu'},{'05/03/2011'},{'Boşanma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
 {'Ayten Erden'},{'38'},{'Balıkesir'},{'07/03/2011'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Babası'},{'yok'},{'Darp'},{None}
 {'Pınar Türkmen'},{'21'},{'Gaziantep'},{'07/03/2011'},{'Reddetme'},{'Eski Sevgilisi'},{'yok'},{'Ateşli Silah'},{None}
 {'Ayşe Gökçe'},{'35'},{'Bursa'},{'06/03/2011'},{'Namus'},{'Damadı'},{'yok'},{'Vurucu Alet'},{None}
