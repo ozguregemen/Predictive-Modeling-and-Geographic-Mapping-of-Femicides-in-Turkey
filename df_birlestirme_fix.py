@@ -239,22 +239,33 @@ def date_within_tolerance_vectorized(df1, df2, date_column, tolerance_days=2):
 
 #     return False
 
-def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname", similarity_threshold=0.8):
+def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname"):
     """
     İsim ve soyisim eşleşmesini vektörel olarak kontrol eder.
     """
-    df1_names = df1[name_column].fillna("").str.strip()
-    df2_names = df2[name_column].fillna("").str.strip()
-    df1_surnames = df1[surname_column].fillna("").str.strip()
-    df2_surnames = df2[surname_column].fillna("").str.strip()
+    df1_names = df1[name_column].str[0].fillna("")  # İlk harfi al
+    df2_names = df2[name_column].str[0].fillna("")
     
-    def is_similar(name1, name2):
-        return SequenceMatcher(None, name1, name2).ratio() > similarity_threshold
+    df1_surnames = df1[surname_column].fillna("")
+    df2_surnames = df2[surname_column].fillna("")
+    
+    # İsim baş harfi eşleşmesi
+    name_matches = df1_names.values[:, None] == df2_names.values
 
-    name_matches = [[is_similar(n1, n2) for n2 in df2_names] for n1 in df1_names]
-    surname_matches = [[s1 == s2 or (len(s1) == 2 and s1[1] == "." and s1[0] == s2[0]) for s2 in df2_surnames] for s1 in df1_surnames]
-    
-    return pd.DataFrame(name_matches) & pd.DataFrame(surname_matches)
+    # Soyisim eşleşmesini kontrol etmeden önce boş soyadını kontrol et
+    surname_matches = [
+        [
+            s1 == s2 or 
+            (len(s1) == 2 and s1[1] == "." and len(s2) > 0 and s1[0] == s2[0])
+            if len(s1) > 1 else False  # Eğer s1 uzunluğu uygunsa kontrol et
+            for s2 in df2_surnames
+        ]
+        for s1 in df1_surnames
+    ]
+
+    surname_matches = pd.DataFrame(surname_matches, index=df1.index, columns=df2.index).values
+    return name_matches & surname_matches
+
 
 # def merge_records(df1, df2):
 #     """İki DataFrame'i birleştirir ve eksik değerleri tamamlar."""
@@ -314,22 +325,16 @@ def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname
 def merge_records_vectorized(df1, df2, date_column="Date"):
     """Optimize edilmiş birleştirme işlemi."""
     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
+    
     name_matches = names_match_vectorized(df1, df2)  # İsim eşleşmeleri
 
     merged_records = []
     matched_indices = set()
 
     for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
-        date_mask = (df2[date_column] >= start) & (df2[date_column] <= end)
-        
-        # `name_matches` doğru boyutta boolean maskesi olarak kullanılıyor
-        if idx1 < len(name_matches):
-            name_mask = name_matches.iloc[idx1, :]
-        else:
-            name_mask = pd.Series(False, index=df2.index)
-
-        combined_mask = date_mask & name_mask
-        matches = df2[combined_mask]
+        date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
+        # Burada iloc yerine direkt numpy indekslemesi kullanılacak
+        matches = df2[date_matches & name_matches[idx1]]
 
         if not matches.empty:
             for idx2, row2 in matches.iterrows():
