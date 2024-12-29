@@ -139,7 +139,7 @@ def sort_by_date(data, date_column):
 def normalize_city_name(city):
     """Normalize city names."""
     if not isinstance(city, str) or city.lower() in ["none", "null", "nan", ""]:
-        return "Unknown"
+        return "None"
     
     # Şehir adını normalize et
     city = city.strip("{}' ").strip()
