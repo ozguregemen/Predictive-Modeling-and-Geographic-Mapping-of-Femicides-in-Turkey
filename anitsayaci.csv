@@ -405,8 +405,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Filiz Çankıroğlu'},{'41'},{'Bayburt'},{'26/12/2023'},{'Tartışma'},{'Eski iş arkadaşı'},{'Yok'},{'Boğma'},{'Tutuklu'}
 {'Zehra Barbak'},{'Reşit'},{'İzmir'},{'25/12/2023'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Sultan Başer'},{'Reşit'},{'Ankara'},{'25/12/2023'},"{'Tartışma, Kıskançlık'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Gözde Karamuş'},{'Reşit'},{'İzmir'},{'22/12/2023'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihara Teşebbüs'}
-{'Gözde Karamus'},{'Reşit'},{'İzmir'},{'21/12/2023'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'},{'Var (Uzaklaştırma Kararı)'},{'Ateşli Silah'},{'Tutuklu'}
+{'Gözde Karamuş'},{'29'},{'İzmir'},{'21/12/2023'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'},{'Var (Uzaklaştırma Kararı)'},{'Ateşli Silah'},{'Tutuklu'}
 {'Burcu Erdanlı'},{'Reşit'},{'Bursa'},{'20/12/2023'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Havva Şenol'},{'Reşit'},{'Afyonkarahisar'},{'20/12/2023'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Cemile Şenol'},{'Reşit'},{'Afyonkarahisar'},{'20/12/2023'},{'Kızını Korumaya Çalışırken'},{'Eski Damadı'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
