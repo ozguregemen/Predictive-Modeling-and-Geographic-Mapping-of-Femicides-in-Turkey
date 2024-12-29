@@ -3,6 +3,7 @@ import sys
 import codecs
 import unicodedata
 from datetime import timedelta
+import time
 
 # UTF-8 standardını ayarladık
 try:
@@ -200,85 +201,140 @@ def reorder_columns(df):
     columns = ['Name', 'Surname', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer', 'Method of killing', 'Murderer status']
     return df[columns]
 
-# Toleranslı tarih eşleştirme
-def date_within_tolerance(date1, date2, tolerance_days=2):
-    """Tarihler arasında toleransı kontrol eder."""
-    delta = abs((date1 - date2).days)
-    return delta <= tolerance_days
+# # Toleranslı tarih eşleştirme
+# def date_within_tolerance(date1, date2, tolerance_days=2):
+#     """Tarihler arasında toleransı kontrol eder."""
+#     delta = abs((date1 - date2).days)
+#     return delta <= tolerance_days
 
-def names_match(name1, name2, surname1, surname2):
+def date_within_tolerance_vectorized(df1, df2, date_column, tolerance_days=2):
+    """Vektörel tarih toleransı kontrolü."""
+    df1[date_column] = pd.to_datetime(df1[date_column], format="%d/%m/%Y", errors="coerce")
+    df2[date_column] = pd.to_datetime(df2[date_column], format="%d/%m/%Y", errors="coerce")
+    
+    df1_start = df1[date_column] - timedelta(days=tolerance_days)
+    df1_end = df1[date_column] + timedelta(days=tolerance_days)
+
+    return df1_start, df1_end
+
+# def names_match(name1, name2, surname1, surname2):
+#     """
+#     İsim ve soyisimlerin tam veya kısmi eşleşmesini kontrol eder.
+#     - İsimler birebir aynıysa: Eşleşir.
+#     - Soyisimlerden biri kısaltılmışsa, baş harf diğer soyadında olmalı.
+#     """
+#     # İsimlerin tam eşleşmesi
+#     if name1 == name2:
+#         # Eğer soyadlardan biri eksikse veya birebir eşleşiyorsa
+#         if not surname1 or not surname2 or surname1 == surname2:
+#             return True
+
+#         # Soyad kısaltmasını kontrol et
+#         if len(surname1) == 2 and surname1[1] == "." and surname1[0] == surname2[0]:
+#             return True
+#         if len(surname2) == 2 and surname2[1] == "." and surname2[0] == surname1[0]:
+#             return True
+
+#     return False
+
+def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname"):
     """
-    İsim ve soyisimlerin tam veya kısmi eşleşmesini kontrol eder.
-    - İsimler birebir aynıysa: Eşleşir.
-    - Soyisimlerden biri kısaltılmışsa, baş harf diğer soyadında olmalı.
+    İsim ve soyisim eşleşmesini vektörel olarak kontrol eder.
     """
-    # İsimlerin tam eşleşmesi
-    if name1 == name2:
-        # Eğer soyadlardan biri eksikse veya birebir eşleşiyorsa
-        if not surname1 or not surname2 or surname1 == surname2:
-            return True
+    df1_names = df1[name_column].str[0].fillna("")  # İlk harfi al
+    df2_names = df2[name_column].str[0].fillna("")
+    
+    df1_surnames = df1[surname_column].fillna("")
+    df2_surnames = df2[surname_column].fillna("")
+    
+    # İsim baş harfi ve soyisim eşleşmesi
+    name_matches = df1_names.values[:, None] == df2_names.values
+    surname_matches = df1_surnames.values[:, None] == df2_surnames.values
+    
+    return name_matches & surname_matches
 
-        # Soyad kısaltmasını kontrol et
-        if len(surname1) == 2 and surname1[1] == "." and surname1[0] == surname2[0]:
-            return True
-        if len(surname2) == 2 and surname2[1] == "." and surname2[0] == surname1[0]:
-            return True
+# def merge_records(df1, df2):
+#     """İki DataFrame'i birleştirir ve eksik değerleri tamamlar."""
+#     # Eksik veri olarak kabul edilen değerler
+#     missing_values = ["Unknown", "None", "Tespit Edilemeyen", "Bilinmiyor"]
 
-    return False
+#     merged_records = []
+#     matched_indices = set()
 
-def merge_records(df1, df2):
-    """İki DataFrame'i birleştirir ve eksik değerleri tamamlar."""
-    # Eksik veri olarak kabul edilen değerler
-    missing_values = ["Unknown", "None", "Tespit Edilemeyen", "Bilinmiyor"]
+#     # İlk DataFrame'in satırlarını döngüye al
+#     for idx1, row1 in df1.iterrows():
+#         match_found = False
+
+#         for idx2, row2 in df2.iterrows():
+#             if idx2 in matched_indices:
+#                 continue  # Daha önce eşleşen satırları atla
+
+#             # Tarihler ve isimler eşleşiyor mu?
+#             date1 = pd.to_datetime(row1["Date"], format="%d/%m/%Y", errors="coerce")
+#             date2 = pd.to_datetime(row2["Date"], format="%d/%m/%Y", errors="coerce")
+
+#             if date_within_tolerance(date1, date2) and names_match(
+#                 row1["Name"], row2["Name"], row1["Surname"], row2["Surname"]
+#             ):
+#                 # Eksik değerleri NaN'e çevir
+#                 row1 = row1.replace(missing_values, pd.NA)
+#                 row2 = row2.replace(missing_values, pd.NA)
+
+#                 # Satırları birleştir
+#                 merged_row = row1.combine_first(row2)
+
+#                 # Soyadı seçerken uzun olanı al
+#                 merged_row["Surname"] = resolve_last_name(row1, row2)
+
+#                 # Eksik değerleri tekrar tanımlı hale getir
+#                 merged_row = merged_row.fillna("Unknown")
+
+#                 merged_records.append(merged_row)
+#                 matched_indices.add(idx2)
+#                 match_found = True
+#                 break
+
+#         # Eşleşme bulunamazsa, orijinal satırı ekle
+#         if not match_found:
+#             merged_records.append(row1)
+
+#     # İkinci DataFrame'de eşleşmeyen satırları ekle
+#     for idx2, row2 in df2.iterrows():
+#         if idx2 not in matched_indices:
+#             row2 = row2.replace(missing_values, pd.NA)  # Eksik değerleri kontrol et
+#             row2 = row2.fillna("Unknown")  # Eksik olanları doldur
+#             merged_records.append(row2)
+
+#     # Birleştirilmiş kayıtları DataFrame olarak döndür
+#     return pd.DataFrame(merged_records)
+
+def merge_records_vectorized(df1, df2, date_column="Date"):
+    """Optimize edilmiş birleştirme işlemi."""
+    df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
+    
+    name_matches = names_match_vectorized(df1, df2)  # İsim eşleşmeleri
 
     merged_records = []
     matched_indices = set()
 
-    # İlk DataFrame'in satırlarını döngüye al
-    for idx1, row1 in df1.iterrows():
-        match_found = False
+    for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
+        date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
+        matches = df2[date_matches & name_matches[idx1]]
 
-        for idx2, row2 in df2.iterrows():
-            if idx2 in matched_indices:
-                continue  # Daha önce eşleşen satırları atla
+        if not matches.empty:
+            for idx2, row2 in matches.iterrows():
+                if idx2 not in matched_indices:
+                    merged_row = df1.iloc[idx1].combine_first(row2)
+                    merged_records.append(merged_row)
+                    matched_indices.add(idx2)
+                    break
+        else:
+            merged_records.append(df1.iloc[idx1])
 
-            # Tarihler ve isimler eşleşiyor mu?
-            date1 = pd.to_datetime(row1["Date"], format="%d/%m/%Y", errors="coerce")
-            date2 = pd.to_datetime(row2["Date"], format="%d/%m/%Y", errors="coerce")
-
-            if date_within_tolerance(date1, date2) and names_match(
-                row1["Name"], row2["Name"], row1["Surname"], row2["Surname"]
-            ):
-                # Eksik değerleri NaN'e çevir
-                row1 = row1.replace(missing_values, pd.NA)
-                row2 = row2.replace(missing_values, pd.NA)
-
-                # Satırları birleştir
-                merged_row = row1.combine_first(row2)
-
-                # Soyadı seçerken uzun olanı al
-                merged_row["Surname"] = resolve_last_name(row1, row2)
-
-                # Eksik değerleri tekrar tanımlı hale getir
-                merged_row = merged_row.fillna("Unknown")
-
-                merged_records.append(merged_row)
-                matched_indices.add(idx2)
-                match_found = True
-                break
-
-        # Eşleşme bulunamazsa, orijinal satırı ekle
-        if not match_found:
-            merged_records.append(row1)
-
-    # İkinci DataFrame'de eşleşmeyen satırları ekle
     for idx2, row2 in df2.iterrows():
         if idx2 not in matched_indices:
-            row2 = row2.replace(missing_values, pd.NA)  # Eksik değerleri kontrol et
-            row2 = row2.fillna("Unknown")  # Eksik olanları doldur
             merged_records.append(row2)
 
-    # Birleştirilmiş kayıtları DataFrame olarak döndür
     return pd.DataFrame(merged_records)
 
 # Dosya yolları
@@ -448,7 +504,7 @@ df1 = pd.read_csv(csv_file_3)
 df2 = pd.read_csv(csv_file_4)
 
 # Birleştirme işlemi
-merged_df = merge_records(df1, df2)
+merged_df = merge_records_vectorized(df1, df2)
 
 # Tarihe göre sıralama
 merged_df = sort_by_date(merged_df, 'Date')
@@ -469,12 +525,15 @@ df_anitsayac = pd.read_csv(csv_file_anitsayac)
 df_kadincinayetleriorg = pd.read_csv(csv_file_kadincinayetleriorg)
 
 # Birleştirme işlemi
-merged_df_total = merge_records(df_anitsayac, df_kadincinayetleriorg)
+merged_df_total = merge_records_vectorized(df_anitsayac, df_kadincinayetleriorg)
 
 # Tarihe göre sıralama
 merged_df_total = sort_by_date(merged_df_total, 'Date')
 
-# Birleştirilen veriyi kaydet
+# Birleştirilen veriyi kaydet ve ne kadar sürdüğünü ekrana yazdır.
 output_file_total = "merged_femicide_df_deneme.csv"
+start_time = time.time()
 merged_df_total.to_csv(output_file_total, index=False, encoding="utf-8")
-print(f"Merged data has been saved to {output_file_total}.")
+end_time = time.time()
+print(f"Merged data saved to {output_file_total}. Time taken: {end_time - start_time} seconds")
+
