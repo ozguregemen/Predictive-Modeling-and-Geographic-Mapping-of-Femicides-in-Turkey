@@ -1694,9 +1694,8 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Fatma Uluğ'},{'Reşit'},{'Uşak'},{'27/11/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Leyla Öztürk'},{'Reşit'},{'Mersin'},{'26/11/2020'},{'Reddedilme'},{'Amcasının Oğlu'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Yurdagül Özkan'},{'Reşit'},{'Kahramanmaraş'},{'26/11/2020'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Yurdagül Ö'},{'Reşit'},{'Kahramanmaraş'},{'26/11/2020'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Esengül Prıehaeusser'},{'Reşit'},{'Karaman'},{'25/11/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Güllü\xa0Dokuyucu'},{'Reşit'},{'Gaziantep'},{'23/11/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
+{'Güllü Dokuyucu'},{'Reşit'},{'Gaziantep'},{'23/11/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Gülten Yiğit'},{'Reşit'},{'Gaziantep'},{'23/11/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Asılarak'},{'Tespit Edilemeyen'}
 {'Gülender S.'},{'Reşit'},{'Samsun'},{'22/11/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Asılarak'},{'Tespit Edilemeyen'}
 {'Hasret Yüksekkavas'},{'Reşit'},{'Eskişehir'},{'21/11/2020'},{'Tartışma'},{'Kardeşi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
