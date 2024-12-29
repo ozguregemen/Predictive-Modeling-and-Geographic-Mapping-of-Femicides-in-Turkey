@@ -219,6 +219,12 @@ def date_within_tolerance_vectorized(df1, df2, date_column, tolerance_days=2):
 
     return df1_start, df1_end
 
+def is_similar(a, b, threshold=0.8):
+    """Check if two strings are similar using SequenceMatcher."""
+    if not a or not b:  # Boş değerler için False döndür
+        return False
+    return SequenceMatcher(None, a.lower(), b.lower()).ratio() > threshold
+
 # def names_match(name1, name2, surname1, surname2):
 #     """
 #     İsim ve soyisimlerin tam veya kısmi eşleşmesini kontrol eder.
@@ -243,114 +249,58 @@ def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname
     """
     İsim ve soyisim eşleşmesini vektörel olarak kontrol eder.
     """
-    df1_names = df1[name_column].str[0].fillna("")  # İlk harfi al
-    df2_names = df2[name_column].str[0].fillna("")
+    df1_names = df1[name_column].fillna("").str.lower()
+    df2_names = df2[name_column].fillna("").str.lower()
     
-    df1_surnames = df1[surname_column].fillna("")
-    df2_surnames = df2[surname_column].fillna("")
+    df1_surnames = df1[surname_column].fillna("").str.lower()
+    df2_surnames = df2[surname_column].fillna("").str.lower()
     
-    # İsim baş harfi eşleşmesi
-    name_matches = df1_names.values[:, None] == df2_names.values
-
-    # Soyisim eşleşmesini kontrol etmeden önce boş soyadını kontrol et
+    name_matches = [
+        [is_similar(n1, n2) for n2 in df2_names] for n1 in df1_names
+    ]
+    
     surname_matches = [
         [
-            s1 == s2 or 
-            (len(s1) == 2 and s1[1] == "." and len(s2) > 0 and s1[0] == s2[0])
-            if len(s1) > 1 else False  # Eğer s1 uzunluğu uygunsa kontrol et
+            is_similar(s1, s2) or 
+            (len(s1) == 2 and s1[1] == "." and s1[0] == s2[0])  # Kısaltma kontrolü
             for s2 in df2_surnames
         ]
         for s1 in df1_surnames
     ]
-
-    surname_matches = pd.DataFrame(surname_matches, index=df1.index, columns=df2.index).values
-    return name_matches & surname_matches
-
-
-# def merge_records(df1, df2):
-#     """İki DataFrame'i birleştirir ve eksik değerleri tamamlar."""
-#     # Eksik veri olarak kabul edilen değerler
-#     missing_values = ["Unknown", "None", "Tespit Edilemeyen", "Bilinmiyor"]
-
-#     merged_records = []
-#     matched_indices = set()
-
-#     # İlk DataFrame'in satırlarını döngüye al
-#     for idx1, row1 in df1.iterrows():
-#         match_found = False
-
-#         for idx2, row2 in df2.iterrows():
-#             if idx2 in matched_indices:
-#                 continue  # Daha önce eşleşen satırları atla
-
-#             # Tarihler ve isimler eşleşiyor mu?
-#             date1 = pd.to_datetime(row1["Date"], format="%d/%m/%Y", errors="coerce")
-#             date2 = pd.to_datetime(row2["Date"], format="%d/%m/%Y", errors="coerce")
-
-#             if date_within_tolerance(date1, date2) and names_match(
-#                 row1["Name"], row2["Name"], row1["Surname"], row2["Surname"]
-#             ):
-#                 # Eksik değerleri NaN'e çevir
-#                 row1 = row1.replace(missing_values, pd.NA)
-#                 row2 = row2.replace(missing_values, pd.NA)
-
-#                 # Satırları birleştir
-#                 merged_row = row1.combine_first(row2)
-
-#                 # Soyadı seçerken uzun olanı al
-#                 merged_row["Surname"] = resolve_last_name(row1, row2)
-
-#                 # Eksik değerleri tekrar tanımlı hale getir
-#                 merged_row = merged_row.fillna("Unknown")
-
-#                 merged_records.append(merged_row)
-#                 matched_indices.add(idx2)
-#                 match_found = True
-#                 break
-
-#         # Eşleşme bulunamazsa, orijinal satırı ekle
-#         if not match_found:
-#             merged_records.append(row1)
-
-#     # İkinci DataFrame'de eşleşmeyen satırları ekle
-#     for idx2, row2 in df2.iterrows():
-#         if idx2 not in matched_indices:
-#             row2 = row2.replace(missing_values, pd.NA)  # Eksik değerleri kontrol et
-#             row2 = row2.fillna("Unknown")  # Eksik olanları doldur
-#             merged_records.append(row2)
-
-#     # Birleştirilmiş kayıtları DataFrame olarak döndür
-#     return pd.DataFrame(merged_records)
+    
+    return pd.DataFrame(name_matches) & pd.DataFrame(surname_matches)
 
 def merge_records_vectorized(df1, df2, date_column="Date"):
-    """Optimize edilmiş birleştirme işlemi."""
-    df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
+    """Tam optimize edilmiş ve performans odaklı birleştirme."""
+    df1[date_column] = pd.to_datetime(df1[date_column], format="%d/%m/%Y", errors="coerce")
+    df2[date_column] = pd.to_datetime(df2[date_column], format="%d/%m/%Y", errors="coerce")
     
-    name_matches = names_match_vectorized(df1, df2)  # İsim eşleşmeleri
+    # Tarih aralığı kontrolü
+    df1_start = df1[date_column] - timedelta(days=2)
+    df1_end = df1[date_column] + timedelta(days=2)
 
-    merged_records = []
-    matched_indices = set()
+    # Tarih eşleşmesi ve isim eşleşmesi
+    date_matches = (df2[date_column].values[None, :] >= df1_start.values[:, None]) & \
+                   (df2[date_column].values[None, :] <= df1_end.values[:, None])
+    name_matches = names_match_vectorized(df1, df2).values
 
-    for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
-        date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
-        # Burada iloc yerine direkt numpy indekslemesi kullanılacak
-        matches = df2[date_matches & name_matches[idx1]]
+    # Kombine eşleşmeler
+    combined_matches = date_matches & name_matches
 
-        if not matches.empty:
-            for idx2, row2 in matches.iterrows():
-                if idx2 not in matched_indices:
-                    merged_row = df1.iloc[idx1].combine_first(row2)
-                    merged_records.append(merged_row)
-                    matched_indices.add(idx2)
-                    break
-        else:
-            merged_records.append(df1.iloc[idx1])
+    # Birleştirme işlemi
+    matched_pairs = combined_matches.nonzero()
+    matched_records = [
+        df1.iloc[i].combine_first(df2.iloc[j]) for i, j in zip(*matched_pairs)
+    ]
 
-    for idx2, row2 in df2.iterrows():
-        if idx2 not in matched_indices:
-            merged_records.append(row2)
+    # Eşleşmeyenleri ekleme
+    unmatched_df1 = df1.loc[~df1.index.isin(matched_pairs[0])]
+    unmatched_df2 = df2.loc[~df2.index.isin(matched_pairs[1])]
 
-    return pd.DataFrame(merged_records)
+    merged_df = pd.concat([pd.DataFrame(matched_records), unmatched_df1, unmatched_df2], ignore_index=True)
+    return merged_df
+
+
 
 
 # Dosya yolları
