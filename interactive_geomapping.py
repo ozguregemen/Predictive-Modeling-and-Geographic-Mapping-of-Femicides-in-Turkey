@@ -96,7 +96,6 @@ def format_details(victim_list, cause_list, date_list):
 
     return details
 
-
 @app.callback(
     Output('details', 'children'),
     Input('map', 'clickData')
