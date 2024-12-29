@@ -416,10 +416,10 @@ Sema,Karakoca,19,Bursa,16/02/2011,Tespit Edilemeyen,Tespit Edilemeyen,İşkence,
 Seniha,Yokuş,60,Edirne,16/02/2011,Para,Tanıdığı Biri,Kesici Alet,None
 Arzu,Odabaşı,None,Unknown,23/02/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Ateşli Silah,None
 Şehri,Filiz,None,Unknown,26/02/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Sevgilisi,Kesici Alet,None
+Ünzile,Çalışkan,45,Tekirdağ,05/03/2011,Boşanma,Eski Kocası,Ateşli Silah,None
 Ayşe,Gökçe,35,Bursa,06/03/2011,Namus,Damadı,Vurucu Alet,None
 Pınar,Türkmen,21,Gaziantep,07/03/2011,Reddetme,Eski Sevgilisi,Ateşli Silah,None
 Ayten,Erden,38,Balıkesir,07/03/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Babası,Darp,None
-Ünzile,Çalışkan,45,Tekirdağ,08/03/2011,Boşanma,Eski Kocası,Ateşli Silah,None
 Zahide,Tığlı,55,Giresun,08/03/2011,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,None
 Sevgi,S.,26,Adana,10/03/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Ateşli Silah,None
 Tuğba,Korkmaz,21,Tunceli,16/03/2011,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Sevgilisi,Ateşli Silah,None
@@ -1582,7 +1582,7 @@ Zekiye,Keskin,None,Samsun,01/05/2016,Tespit Edilemeyen,Tespit Edilemeyen,Ateşli
 Neşe,Adıgüzel,None,İstanbul,04/05/2016,"Tartışma, Namus",Oğlu,Kesici Alet,Tutuklu
 Asmer,Guliyeva,None,İstanbul,06/05/2016,Tartışma,Kocası,Kesici Alet,Tutuklu
 Güner,Günal,None,Iğdır,08/05/2016,Tartışma,Kocası,Ateşli Silah,Tutuklu
-Dilek,İnanç,None,Edirne,10/05/2016,Mal Tartışması,Babası,Ateşli Silah,Tutuklu
+Dilek İnanç,Adıgüzel,None,Edirne,10/05/2016,Mal Tartışması,Babası,Ateşli Silah,Tutuklu
 Necmiye Ceren,Baran,None,Ankara,11/05/2016,Tartışma,Eski Sevgilisi,Ateşli Silah,İntihar
 Gülten,K.,None,Antalya,14/05/2016,Tespit Edilemeyen,Akrabası,Kesici Alet,İntihar
 Sevim,Karanlık,None,Bolu,16/05/2016,Tespit Edilemeyen,Tespit Edilemeyen,Çarpma Sonucu,Tespit Edilemeyen
