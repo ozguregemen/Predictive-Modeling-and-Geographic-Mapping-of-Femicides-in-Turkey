@@ -139,7 +139,7 @@ def sort_by_date(data, date_column):
 def normalize_city_name(city):
     """Normalize city names."""
     if not isinstance(city, str) or city.lower() in ["none", "null", "nan", ""]:
-        return "None"
+        return "Unknown"
     
     # Şehir adını normalize et
     city = city.strip("{}' ").strip()
@@ -153,6 +153,40 @@ def apply_normalization(df, column_name='City'):
     """Apply normalization and manual overrides to a DataFrame."""
     df[column_name] = df[column_name].apply(normalize_city_name)
     return df
+
+def extract_name_parts(name):
+    """
+    Name sütunundan isim ve soyisim bilgilerini ayırır.
+    """
+    if not isinstance(name, str) or name.strip() == "":
+        return "", ""  # Geçersiz isim varsa boş döner
+    
+    parts = name.split()
+    if len(parts) > 1:
+        first_name = " ".join(parts[:-1])  # Son kelime hariç tümü isim
+        last_name = parts[-1]  # Son kelime soyisim
+    else:
+        first_name = parts[0]  # Tek kelime varsa isim olarak kabul edilir
+        last_name = ""  # Soyisim yok
+    return first_name.strip(), last_name.strip()
+
+def resolve_last_name(row1, row2):
+    """
+    Daha uzun karaktere sahip soyisim bilgisini seçer.
+    """
+    _, last_name1 = extract_name_parts(row1["Name"])
+    _, last_name2 = extract_name_parts(row2["Name"])
+
+    # Boş olanları göz ardı et
+    if not last_name1:
+        return last_name2
+    if not last_name2:
+        return last_name1
+
+    # Daha uzun olanı tercih et
+    if len(last_name1) >= len(last_name2):
+        return last_name1
+    return last_name2
 
 # Dosya yolları
 csv_input_file_1 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\listedeneme_3.csv"
