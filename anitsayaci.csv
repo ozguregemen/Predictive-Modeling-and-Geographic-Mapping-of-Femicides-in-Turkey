@@ -564,7 +564,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Havva Altınöz'},{'Reşit'},{'Balıkesir'},{'18/08/2023'},{'Boşanma Talebi'},{'Kocası'},{'Var'},{'Ateşli Slah'},{'Tutuklu'}
 {'Gizem Kılınç'},{'Reşit'},{'Zonguldak'},{'18/08/2023'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{'Soruşturma Sürüyor'}
 {'Fouza Lounici'},{'Reşit'},{'İstanbul'},{'18/08/2023'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Yüksekten Düşme'},{'Tutuklu'}
-{'Melek Yavuz'},{'Reşit'},{'Kastamonu'},{'18/08/2023'},"{'Boşanma Talebi, Reddedilme'}",{'Kocası'},{'Yok'},{'Kesici Alet'},{'İntihar'}
+{'Melek Yavuz'},{'34'},{'Kastamonu'},{'18/08/2023'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'İntihar'}
 {'Züleyha Adıgüzel'},{'Reşit'},{'Tekirdağ'},{'16/08/2023'},{'Ayrılma Talebi'},{'Sevgilisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Fatma Duygu Özkan'},{'Reşit'},{'İstanbul'},{'15/08/2023'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Yüksekten Düşme'},{'Tutuklu'}
 {'Gülfidan Öztürk'},{'Reşit'},{'Zonguldak'},{'15/08/2023'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
