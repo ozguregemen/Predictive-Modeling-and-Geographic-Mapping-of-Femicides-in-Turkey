@@ -269,6 +269,26 @@ def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname
 
     return name_matches & surname_matches
 
+def resolve_age(age1, age2):
+    """
+    Yaş değerlerini karşılaştırır ve en doğru olanı seçer.
+    - Öncelik sırasına göre: Geçerli olan sayısal değer, ardından dolu string değer.
+    """
+    # Eğer age1 geçerli değilse veya "Reşit" ya da "Reşit Değil" ise, age2'yi döndür
+    if pd.isna(age1) or age1 in ["Unknown", "", None, "Reşit", "Reşit Değil"]:
+        return age2
+    # Eğer age2 geçerli değilse, age1'i döndür
+    if pd.isna(age2) or age2 in ["Unknown", "", None, "Reşit", "Reşit Değil"]:
+        return age1
+    # Her ikisi de doluysa, sayısal olanı tercih et
+    try:
+        age1 = int(age1)
+        age2 = int(age2)
+        return max(age1, age2)  # İkisi de sayısalsa daha büyük olanı al
+    except ValueError:
+        return age1  # Sayıya çevrilemeyen varsa age1'i döndür
+
+
 
 # def merge_records_vectorized(df1, df2, date_column="Date"):
 #     """Optimize edilmiş birleştirme işlemi."""
@@ -318,11 +338,8 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
                 if idx2 not in matched_indices:
                     merged_row = df1.iloc[idx1].combine_first(row2)
 
-                    # Age değerini karşılaştır ve en dolu olanı seç
-                    if pd.isna(merged_row["Age"]) or merged_row["Age"] in ["Unknown", ""]:
-                        merged_row["Age"] = row2["Age"]
-                    elif pd.isna(row2["Age"]) or row2["Age"] in ["Unknown", ""]:
-                        merged_row["Age"] = df1.iloc[idx1]["Age"]
+                    # Yaş karşılaştırma ve doğru değeri seçme
+                    merged_row["Age"] = resolve_age(merged_row["Age"], row2["Age"])
 
                     merged_records.append(merged_row)
                     matched_indices.add(idx2)
@@ -332,11 +349,10 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
 
     for idx2, row2 in df2.iterrows():
         if idx2 not in matched_indices:
-            row2["Age"] = "Unknown" if pd.isna(row2["Age"]) else row2["Age"]
+            row2["Age"] = resolve_age("Unknown", row2["Age"])  # Eksik değeri tamamla
             merged_records.append(row2)
 
     return pd.DataFrame(merged_records)
-
 
 
 # Dosya yolları
