@@ -270,6 +270,36 @@ def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname
     return name_matches & surname_matches
 
 
+# def merge_records_vectorized(df1, df2, date_column="Date"):
+#     """Optimize edilmiş birleştirme işlemi."""
+#     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
+    
+#     name_matches = names_match_vectorized(df1, df2)  # İsim eşleşmeleri
+
+#     merged_records = []
+#     matched_indices = set()
+
+#     for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
+#         date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
+#         # Burada iloc yerine direkt numpy indekslemesi kullanılacak
+#         matches = df2[date_matches & name_matches[idx1]]
+
+#         if not matches.empty:
+#             for idx2, row2 in matches.iterrows():
+#                 if idx2 not in matched_indices:
+#                     merged_row = df1.iloc[idx1].combine_first(row2)
+#                     merged_records.append(merged_row)
+#                     matched_indices.add(idx2)
+#                     break
+#         else:
+#             merged_records.append(df1.iloc[idx1])
+
+#     for idx2, row2 in df2.iterrows():
+#         if idx2 not in matched_indices:
+#             merged_records.append(row2)
+
+#     return pd.DataFrame(merged_records)
+
 def merge_records_vectorized(df1, df2, date_column="Date"):
     """Optimize edilmiş birleştirme işlemi."""
     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
@@ -281,13 +311,19 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
 
     for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
         date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
-        # Burada iloc yerine direkt numpy indekslemesi kullanılacak
         matches = df2[date_matches & name_matches[idx1]]
 
         if not matches.empty:
             for idx2, row2 in matches.iterrows():
                 if idx2 not in matched_indices:
                     merged_row = df1.iloc[idx1].combine_first(row2)
+
+                    # Age değerini dolu olanı seçerek güncelle
+                    if pd.isna(merged_row["Age"]) or merged_row["Age"] in ["Unknown", "", None]:
+                        merged_row["Age"] = row2["Age"]
+                    elif pd.isna(row2["Age"]) or row2["Age"] in ["Unknown", "", None]:
+                        merged_row["Age"] = df1.iloc[idx1]["Age"]
+
                     merged_records.append(merged_row)
                     matched_indices.add(idx2)
                     break
