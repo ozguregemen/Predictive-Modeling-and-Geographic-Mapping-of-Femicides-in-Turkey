@@ -5,7 +5,7 @@ import unicodedata
 from datetime import timedelta
 import time
 from difflib import SequenceMatcher
-
+import numpy as np
 
 # UTF-8 standardını ayarladık
 try:
@@ -174,15 +174,6 @@ def extract_name_parts(name):
         last_name = ""  # Soyisim yok
     return first_name.strip(), last_name.strip()
 
-# def split_name_column(df):
-#     """
-#     Name sütununu First Name ve Last Name sütunlarına ayırır.
-#     """
-#     df[['Name', 'Surname']] = df['Name'].apply(
-#         lambda x: pd.Series(extract_name_parts(x))
-#     )
-#     return df
-
 def split_name_column(df):
     """
     Name sütununu Name ve Surname sütunlarına ayırır.
@@ -211,7 +202,6 @@ def split_name_column(df):
         lambda x: pd.Series(process_name(x))
     )
     return df
-
 
 def resolve_last_name(row1, row2):
     """Soyadı seçerken en uzun olanı veya dolu olanı tercih eder."""
@@ -249,32 +239,13 @@ def is_similar(a, b, threshold=0.8):
         return False
     return SequenceMatcher(None, a.lower(), b.lower()).ratio() > threshold
 
-# def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname"):
-#     """
-#     İsim ve soyisim eşleşmesini vektörel olarak kontrol eder.
-#     """
-#     df1_names = df1[name_column].str[0].fillna("")  # İlk harfi al
-#     df2_names = df2[name_column].str[0].fillna("")
-    
-#     df1_surnames = df1[surname_column].fillna("")
-#     df2_surnames = df2[surname_column].fillna("")
-    
-#     # İsim baş harfi eşleşmesi
-#     name_matches = df1_names.values[:, None] == df2_names.values
-
-#     # Soyisim eşleşmesini kontrol etmeden önce boş soyadını kontrol et
-#     surname_matches = [
-#         [
-#             s1 == s2 or 
-#             (len(s1) == 2 and s1[1] == "." and len(s2) > 0 and s1[0] == s2[0])
-#             if len(s1) > 1 else False  # Eğer s1 uzunluğu uygunsa kontrol et
-#             for s2 in df2_surnames
-#         ]
-#         for s1 in df1_surnames
-#     ]
-
-#     surname_matches = pd.DataFrame(surname_matches, index=df1.index, columns=df2.index).values
-#     return name_matches & surname_matches
+def normalize_text(text):
+    """Türkçe karakterleri normalize eder."""
+    if not isinstance(text, str):
+        return text
+    text = text.strip().lower()
+    translation_table = str.maketrans("çğıöşü", "cgiosu")
+    return text.translate(translation_table)
 
 def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname"):
     """
@@ -317,38 +288,6 @@ def resolve_age(age1, age2):
         return max(age1, age2)  # İkisi de sayısalsa daha büyük olanı al
     except ValueError:
         return age1  # Sayıya çevrilemeyen varsa age1'i döndür
-
-
-
-# def merge_records_vectorized(df1, df2, date_column="Date"):
-#     """Optimize edilmiş birleştirme işlemi."""
-#     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
-    
-#     name_matches = names_match_vectorized(df1, df2)  # İsim eşleşmeleri
-
-#     merged_records = []
-#     matched_indices = set()
-
-#     for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
-#         date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
-#         # Burada iloc yerine direkt numpy indekslemesi kullanılacak
-#         matches = df2[date_matches & name_matches[idx1]]
-
-#         if not matches.empty:
-#             for idx2, row2 in matches.iterrows():
-#                 if idx2 not in matched_indices:
-#                     merged_row = df1.iloc[idx1].combine_first(row2)
-#                     merged_records.append(merged_row)
-#                     matched_indices.add(idx2)
-#                     break
-#         else:
-#             merged_records.append(df1.iloc[idx1])
-
-#     for idx2, row2 in df2.iterrows():
-#         if idx2 not in matched_indices:
-#             merged_records.append(row2)
-
-#     return pd.DataFrame(merged_records)
 
 def merge_records_vectorized(df1, df2, date_column="Date"):
     """Optimize edilmiş birleştirme işlemi."""
