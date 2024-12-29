@@ -6,7 +6,6 @@ from datetime import timedelta
 import time
 from difflib import SequenceMatcher
 
-
 # UTF-8 standardını ayarladık
 try:
     sys.stdout.reconfigure(encoding='utf-8')  
@@ -111,6 +110,19 @@ manual_overrides = {
     'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak', 'Zinguldak': 'Zonguldak', 'Ereğli': 'Zonguldak',
     'Devrek' : 'Zonguldak'
 }
+
+# log file path
+matched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\matched_log.txt"
+unmatched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\unmatched_log.txt"
+
+# Log dosyalarını temizle
+with open("matched_log.txt", "w", encoding="utf-8") as file:
+    file.write("[INFO] Matched records log initialized.\n")
+    file.write("\n")
+
+with open("unmatched_log.txt", "w", encoding="utf-8") as file:
+    file.write("[INFO] Unmatched records log initialized.\n")
+    file.write("\n")
 
 # Fonksiyonlar
 def clean_columns(data):
@@ -302,38 +314,73 @@ def resolve_city(city1, city2):
     # Her iki şehir de geçerliyse, daha anlamlı olanı döndür
     return city1 if city1 != "Unknown" else city2
 
+def write_log(log_file, message, stage="INFO"):
+    """Log dosyasına bilgi yazar."""
+    with open(log_file, "a", encoding="utf-8") as file:
+        file.write(f"[{stage}] {message}\n")
+
+def log_matched_records(log_file, source_row, target_row, result_row):
+    """Eşleşen kayıtları logla."""
+    with open(log_file, "a", encoding="utf-8") as file:
+        file.write("[MATCHED] Source: ")
+        file.write(str(source_row))
+        file.write("\n")
+        file.write(" | Target: ")
+        file.write(str(target_row))
+        file.write("\n")
+        file.write(" -> Result: ")
+        file.write(str(result_row))
+        file.write("\n")
+        file.write("\n")
+
+def log_unmatched_records(log_file, unmatched_row):
+    """Eşleşmeyen kayıtları logla."""
+    with open(log_file, "a", encoding="utf-8") as file:
+        file.write(f"Details: {unmatched_row}\n")
+        file.write("\n")
+
 def merge_records_vectorized(df1, df2, date_column="Date"):
     """Optimize edilmiş birleştirme işlemi."""
+
     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
     
     name_matches = names_match_vectorized(df1, df2)  # İsim eşleşmeleri
 
     merged_records = []
     matched_indices = set()
-
+    matched_count = 0
     for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
         date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
         matches = df2[date_matches & name_matches[idx1]]
 
         if not matches.empty:
+            matched_count += len(matches)  # Eşleşen kayıt sayısını artır
             for idx2, row2 in matches.iterrows():
                 if idx2 not in matched_indices:
                     merged_row = df1.iloc[idx1].combine_first(row2)
-
+                    
                     # Yaş karşılaştırma ve doğru değeri seçme
                     merged_row["Age"] = resolve_age(merged_row["Age"], row2["Age"])
 
                     # City sütununu güncelle
                     merged_row["City"] = resolve_city(df1.iloc[idx1]["City"], row2["City"])
+                    
+                     # Eşleşen kayıtları logla
+                    log_matched_records(matched_log_file, df1.iloc[idx1].to_dict(), row2.to_dict(), merged_row.to_dict())
 
                     merged_records.append(merged_row)
                     matched_indices.add(idx2)
                     break
         else:
             merged_records.append(df1.iloc[idx1])
+            log_unmatched_records(unmatched_log_file, df1.iloc[idx1].to_dict())
 
     for idx2, row2 in df2.iterrows():
         if idx2 not in matched_indices:
+
+            log_unmatched_records(unmatched_log_file, row2.to_dict())
+
+            # Eksik yaşı tamamla ve kaydı ekle
             row2["Age"] = resolve_age("Unknown", row2["Age"])  # Eksik değeri tamamla
             merged_records.append(row2)
 
