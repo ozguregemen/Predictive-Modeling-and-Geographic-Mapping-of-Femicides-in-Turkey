@@ -84,6 +84,10 @@
  | Target: {'Name': 'Hatice', 'Surname': 'Şekerci', 'Age': 37, 'City': 'Bursa', 'Date': Timestamp('2010-03-12 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Hatice', 'Surname': 'Şeker', 'Age': 37, 'City': 'Bursa', 'Date': Timestamp('2010-03-12 00:00:00'), 'Reason': 'Cinnet', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Tutuklu'}
 
+[MATCHED] Source: {'Name': 'Kardelen', 'Surname': 'Kurtoğlu', 'Age': '9', 'City': 'Ankara', 'Date': Timestamp('2010-03-12 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tanımadığı Birisi', 'Method of killing': 'Bıçaklama', 'Murderer status': 'Unknown'}
+ | Target: {'Name': 'Kardelen', 'Surname': 'Kurtoğlu', 'Age': 9, 'City': 'Ankara', 'Date': Timestamp('2010-03-12 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Saldırgan', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+ -> Result: {'Name': 'Kardelen', 'Surname': 'Kurtoğlu', 'Age': 9, 'City': 'Ankara', 'Date': Timestamp('2010-03-12 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tanımadığı Birisi', 'Method of killing': 'Bıçaklama', 'Murderer status': 'Unknown'}
+
 [MATCHED] Source: {'Name': 'Hacer', 'Surname': 'Balsak', 'Age': '51', 'City': 'Diyarbakır', 'Date': Timestamp('2010-03-18 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
  | Target: {'Name': 'Hacer', 'Surname': 'Balsak', 'Age': 51, 'City': 'Diyarbakır', 'Date': Timestamp('2010-03-18 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Hacer', 'Surname': 'Balsak', 'Age': 51, 'City': 'Diyarbakır', 'Date': Timestamp('2010-03-18 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
