@@ -4,6 +4,8 @@ import codecs
 import unicodedata
 from datetime import timedelta
 import time
+from difflib import SequenceMatcher
+
 
 # UTF-8 standardını ayarladık
 try:
@@ -237,21 +239,22 @@ def date_within_tolerance_vectorized(df1, df2, date_column, tolerance_days=2):
 
 #     return False
 
-def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname"):
+def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname", similarity_threshold=0.8):
     """
     İsim ve soyisim eşleşmesini vektörel olarak kontrol eder.
     """
-    df1_names = df1[name_column].str[0].fillna("")  # İlk harfi al
-    df2_names = df2[name_column].str[0].fillna("")
+    df1_names = df1[name_column].fillna("").str.strip()
+    df2_names = df2[name_column].fillna("").str.strip()
+    df1_surnames = df1[surname_column].fillna("").str.strip()
+    df2_surnames = df2[surname_column].fillna("").str.strip()
     
-    df1_surnames = df1[surname_column].fillna("")
-    df2_surnames = df2[surname_column].fillna("")
+    def is_similar(name1, name2):
+        return SequenceMatcher(None, name1, name2).ratio() > similarity_threshold
+
+    name_matches = [[is_similar(n1, n2) for n2 in df2_names] for n1 in df1_names]
+    surname_matches = [[s1 == s2 or (len(s1) == 2 and s1[1] == "." and s1[0] == s2[0]) for s2 in df2_surnames] for s1 in df1_surnames]
     
-    # İsim baş harfi ve soyisim eşleşmesi
-    name_matches = df1_names.values[:, None] == df2_names.values
-    surname_matches = df1_surnames.values[:, None] == df2_surnames.values
-    
-    return name_matches & surname_matches
+    return pd.DataFrame(name_matches) & pd.DataFrame(surname_matches)
 
 # def merge_records(df1, df2):
 #     """İki DataFrame'i birleştirir ve eksik değerleri tamamlar."""
