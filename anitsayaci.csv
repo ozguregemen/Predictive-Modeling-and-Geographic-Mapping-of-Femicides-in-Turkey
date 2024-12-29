@@ -4111,9 +4111,8 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Şengül Ünlüyayla'},{None},{None},{'15/01/2014'},{'Evi Terk Etmesi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
 {'Hacer Cengiz'},{None},{None},{'15/01/2014'},{'Tespit Edilemeyen'},"{'Torunu, Akrabaları'}",{'Yok'},{'Tespit Edilemeyen'},{None}
 {'Hatice Dost'},{None},{None},{'13/01/2014'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
-{'Kader Erten'},{None},{None},{'12/01/2014'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{None}
 {'K.A.'},{None},{None},{'12/01/2014'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Boğulma'},{None}
-{'Kader Ertem'},{'Reşit Değil'},{'Siirt'},{'12/01/2014'},{'Aldatılma Şüphesi'},{'Kayınpederi'},{'Yok'},{'Ateşli Silah'},{None}
+{'Kader Erten'},{'14'},{'Siirt'},{'12/01/2014'},{'Aldatılma Şüphesi'},{'Kayınpederi'},{'Yok'},{'Ateşli Silah'},{None}
 {'Zehra A.'},{None},{None},{'11/01/2014'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
 {'Yeşim Yalçıntaş'},{None},{None},{'02/01/2014'},{'Red Edilme'},{'Eski Erkek Arkadaşı'},{'Yok'},{'Ateşli Silah'},{None}
 {'Zehra Topdağ'},{None},{None},{'01/01/2014'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{None}
