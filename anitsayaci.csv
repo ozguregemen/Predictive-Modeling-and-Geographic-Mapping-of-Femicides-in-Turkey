@@ -2759,7 +2759,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Derya Kuru'},{'Reşit'},{'Eskişehir'},{'08/05/2018'},{'Tespit Edilemeyen'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Satı F.'},{'Reşit'},{'Ankara'},{'08/05/2018'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Çiğdem Alpaslan'},{'Reşit'},{'Bursa'},{'05/05/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Çiğdem Alpaslan'},{'Reşit'},{'Bursa'},{'05/05/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Aranıyor'}
 {'Nurhan Doğan'},{'Reşit'},{'İstanbul'},{'04/05/2018'},{'Reddedilme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Vicdan Özetçi'},{'Reşit'},{'İzmir'},{'04/05/2018'},{'Reddedilme'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Zeynep Çeliksoy'},{'Reşit Değil'},{'Balıkesir'},{'03/05/2018'},{'Annesinin eski sevgilisini reddetmesi'},{'Annesinin Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
