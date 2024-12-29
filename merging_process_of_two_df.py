@@ -10,7 +10,7 @@ import unicodedata
 def normalize_city_name(city):
     """Normalize city names."""
     if not isinstance(city, str) or city.lower() in ["none", "null", "nan", ""]:
-        return "Unknown"
+        return "None"
     
     city = city.strip("{}").strip("'").strip()
     city = unicodedata.normalize('NFKC', city).title()
