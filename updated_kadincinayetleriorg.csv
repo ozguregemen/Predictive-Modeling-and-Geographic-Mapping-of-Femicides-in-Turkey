@@ -4,7 +4,7 @@ Berrin,Özçekirdek,34,Adana,11/01/2010,Bilinmiyor,Erkek arkadaşı,Unknown,Unkn
 Derya,Boğa,34,Adana,12/01/2010,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
 Alime,İşlek,57,Kütahya,12/01/2010,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
 Pervin,T.,24,Ankara,14/01/2010,Diğer,Akrabası,Unknown,Unknown
-Z.u.,,20,Diyarbakır,17/01/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
+Z.,u.,20,Diyarbakır,17/01/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
 Emine,Arslan,34,Gaziantep,28/01/2010,Bilinmiyor,Kocası,Unknown,Unknown
 Elif,Şişman,29,Kocaeli,28/01/2010,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
 Aliye Sultan,Şen,4,Gaziantep,03/02/2010,Diğer,Akrabası,Unknown,Unknown
@@ -98,7 +98,7 @@ Gülay,Gündoğdu,36,Çorum,10/06/2010,Kadının ayrılma/ boşanma isteği,Koca
 Birsen,İçli,31,Diyarbakır,12/06/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown
 Nasibe,Işık,62,Ankara,12/06/2010,Kıskançlık,Kocası,Unknown,Unknown
 Filiz,Güneş,26,Denizli,15/06/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
-K.y.,,53,Balıkesir,15/06/2010,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
+K.,y.,53,Balıkesir,15/06/2010,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
 Hülya,Yolcubal,36,Muğla,19/06/2010,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
 Faike,Yılmaz,50,Adana,22/06/2010,Gündelik hayata dair,Kocası,Unknown,Unknown
 Mürüvvet,Yaradılmış,55,İzmir,23/06/2010,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
@@ -113,7 +113,7 @@ Makbule,Aksoy,30,Bursa,09/07/2010,Kadının ayrılma/ boşanma isteği,Kocası,U
 Gülfer,E.,57,Ankara,09/07/2010,Maddi kaynaklı,Kocası,Unknown,Unknown
 Özlem,Özden,24,Karaman,11/07/2010,Bilinmiyor,Eski kocası,Unknown,Unknown
 Ayten,Kıvılcım,17,Muğla,13/07/2010,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
-E.f.,,2,Amasya,13/07/2010,Cinsel saldırı,Saldırgan,Unknown,Unknown
+E.,f.,2,Amasya,13/07/2010,Cinsel saldırı,Saldırgan,Unknown,Unknown
 Aslı,Kaya,24,İstanbul,13/07/2010,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
 Şenay,Gör,43,Ankara,14/07/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
 Hacer,Gündoğdu,48,İstanbul,16/07/2010,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
@@ -350,7 +350,7 @@ Fatma,Bağcı,50,Denizli,19/06/2011,Kadının ayrılma/ boşanma isteği,Kocası
 Rahime Yıldız,Uçar,21,Ankara,22/06/2011,Kıskançlık,Kocası,Unknown,Unknown
 Rengiye,Mersinli,45,Bartın,22/06/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Derya,Türk,18,Düzce,23/06/2011,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
-M.G.,,25,Bitlis,23/06/2011,Tartışma,Eski kocası,Unknown,Unknown
+M.,G.,25,Bitlis,23/06/2011,Tartışma,Eski kocası,Unknown,Unknown
 Özlem,İlpars,24,İzmir,25/06/2011,Aldatılma şüphesi,Dini nikahlı kocası,Unknown,Unknown
 Birgül,Akgül,45,Muğla,25/06/2011,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
 Nurgül,Kaya,37,Malatya,27/06/2011,Bilinmiyor,Kocası,Unknown,Unknown
@@ -464,7 +464,7 @@ Meltem,Çeviker,19,Nevşehir,20/12/2011,Bilinmiyor,Dini nikahlı kocası,Unknown
 Havva,Akyıldız,22,Malatya,20/12/2011,Erkeğin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown
 Ayşe,Silinmez,58,Sakarya,23/12/2011,Bilinmiyor,Kocası,Unknown,Unknown
 Bediha,Yavuz,32,Kocaeli,23/12/2011,Hırsızlık,Saldırgan,Unknown,Unknown
-Ş.d.,,12,Kahramanmaraş,24/12/2011,Cinsel saldırı,Saldırgan,Unknown,Unknown
+Ş.,d.,12,Kahramanmaraş,24/12/2011,Cinsel saldırı,Saldırgan,Unknown,Unknown
 Viktoria,Sarı,33,Antalya,24/12/2011,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Hacer,A.,21,Adıyaman,28/12/2011,Namus/ töre,Erkek kardeşi,Unknown,Unknown
 Sultan,Bakır,23,Antalya,01/01/2012,Aldatılma şüphesi,Kocası,Unknown,Unknown
@@ -728,7 +728,7 @@ Zübeyde,Ediz,35,Antalya,02/07/2013,Kıskançlık,Dini nikahlı kocası,Unknown,
 Ayşe,Ç.,39,Afyonkarahisar,09/07/2013,Bilinmiyor,Kocası,Unknown,Unknown
 Dora,Özer,24,Aydın,11/07/2013,Diğer,Saldırgan,Unknown,Unknown
 Muazzez,Mutlu,32,Muğla,11/07/2013,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
-F.a.,,23,Batman,15/07/2013,Bilinmiyor,Kocası,Unknown,Unknown
+F.,a.,23,Batman,15/07/2013,Bilinmiyor,Kocası,Unknown,Unknown
 Gülşah,Özdemiroğlu,27,Aydın,16/07/2013,Bilinmiyor,Eski kocası,Unknown,Unknown
 Hatice,Palta,25,Uşak,17/07/2013,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
 Cüziyete,Dünen,47,Kocaeli,17/07/2013,Bilinmiyor,Kocası,Unknown,Unknown
@@ -756,7 +756,7 @@ Songül,Polat,37,İstanbul,21/08/2013,Namus/ töre,Erkek kardeşi,Unknown,Unknow
 Hadice,Bozan,67,Adıyaman,24/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
 Esra,Yalçın,31,Kocaeli,25/08/2013,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
 Çilem Hülya,Berkil,30,Antalya,26/08/2013,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
-M.k.,,36,Çankırı,26/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
+M.,k.,36,Çankırı,26/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
 Kader,Adak,19,Aksaray,27/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
 Nilüfer,Türkoğlu,36,Diyarbakır,28/08/2013,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Zeliha,Şen,63,Mersin,29/08/2013,Bilinmiyor,Kocası,Unknown,Unknown
@@ -865,7 +865,7 @@ Gülsenem,Yuca,36,Kars,15/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,U
 Şengül,Ünlüyayla,42,İstanbul,15/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Elmas,Öztürk,37,Kırşehir,16/01/2014,Bilinmiyor,Eski kocası,Unknown,Unknown
 Mukaddes,Tüfekçi,47,Manisa,18/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
-K.t.,,17,İstanbul,22/01/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+K.,t.,17,İstanbul,22/01/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
 Servet,Değirmenci,48,Aydın,22/01/2014,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Mübarek,Turan,33,Diyarbakır,24/01/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
 Şenay,Gedik,54,Hatay,24/01/2014,Diğer,Damadı,Unknown,Unknown
@@ -1014,7 +1014,7 @@ Gülnar,Maldakhanova,36,Uşak,13/08/2014,Bilinmiyor,Erkek arkadaşı,Unknown,Unk
 Bahtışen,Gürel,69,Giresun,14/08/2014,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
 Netice,Oral,74,Giresun,14/08/2014,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
 Sultan,Karaoğlan,19,İstanbul,15/08/2014,Kıskançlık,Erkek arkadaşı,Unknown,Unknown
-D.ö.,,55,Ankara,15/08/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
+D.,ö.,55,Ankara,15/08/2014,Gündelik hayata dair,Kocası,Unknown,Unknown
 Nihal,Karadağ,23,İstanbul,15/08/2014,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
 Hülya,Çelik,40,Ankara,17/08/2014,Bilinmiyor,Eski kocası,Unknown,Unknown
 Özlem,Yıldırım,43,Bursa,20/08/2014,Gündelik hayata dair,Üvey oğlu,Unknown,Unknown
@@ -1087,7 +1087,7 @@ Emine,Börü,35,Diyarbakır,01/12/2014,Bilinmiyor,Kocası,Unknown,Unknown
 Eda,Okutgen,41,İzmir,01/12/2014,Bilinmiyor,Eski kocası,Unknown,Unknown
 Ayşe,Hakan,27,Kocaeli,02/12/2014,Kıskançlık,Kocası,Unknown,Unknown
 Zehra,Demir,33,İzmir,07/12/2014,Namus/ töre,Erkek kardeşi,Unknown,Unknown
-T.e.,,33,Rize,08/12/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
+T.,e.,33,Rize,08/12/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
 Aysun,Açıkgöz,59,Ankara,08/12/2014,Bilinmiyor,Oğlu,Unknown,Unknown
 Yasemin,Çetiner,42,Mersin,10/12/2014,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
 Büşra,Çiftçi,20,Van,10/12/2014,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
@@ -1414,7 +1414,7 @@ Yıldız,Tongul,31,Adana,03/02/2016,Namus/ töre,Erkek kardeşi,Unknown,Unknown
 Tuba,Taş,21,Gaziantep,05/02/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Türkan,Demir,22,Gaziantep,05/02/2016,Dolaylı,Akrabası,Unknown,Unknown
 Şenel,Çakmak,36,Gaziantep,05/02/2016,Dolaylı,Akrabası,Unknown,Unknown
-A.k.,,35,İstanbul,05/02/2016,Diğer,Kocası,Unknown,Unknown
+A.,k.,35,İstanbul,05/02/2016,Diğer,Kocası,Unknown,Unknown
 Nesrin,Aksoy,20,Ankara,05/02/2016,Maddi kaynaklı,Akrabası,Unknown,Unknown
 Nurhayat,Aksoy,40,Ankara,05/02/2016,Maddi kaynaklı,Akrabası,Unknown,Unknown
 Gül,Taş,13,Gaziantep,05/02/2016,Dolaylı,Akrabası,Unknown,Unknown
@@ -1424,7 +1424,7 @@ Elif Zelal,Yeni,16,Aksaray,11/02/2016,Kadının ayrılma/ boşanma isteği,Erkek
 Kübra,Acar,52,Denizli,12/02/2016,Bilinmiyor,Saldırgan,Unknown,Unknown
 Hamiyet,Uğur,25,İstanbul,14/02/2016,Kaza iddiası,Kocası,Unknown,Unknown
 Türkan,Sarıkaya,25,Adana,15/02/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
-M.b.,,31,Diyarbakır,15/02/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
+M.,b.,31,Diyarbakır,15/02/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
 Burcu Akkuş,Kaya,29,Amasya,16/02/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
 Zeynep,Çelebi,24,İstanbul,22/02/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Gülfer,Taflan,23,Bartın,23/02/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
@@ -1451,7 +1451,7 @@ Sebahat,Özdemir,21,Uşak,12/03/2016,Bilinmiyor,Kocası,Unknown,Unknown
 Gönül,Çakı,51,Trabzon,15/03/2016,Bilinmiyor,Kocası,Unknown,Unknown
 Tansu Tenay,Çakı,18,Trabzon,15/03/2016,Bilinmiyor,Babası,Unknown,Unknown
 Sueda,Üçoğlu,17,İzmir,17/03/2016,Kıskançlık,Eski erkek arkadaşı,Unknown,Unknown
-F.a.,,35,Tekirdağ,20/03/2016,Bilinmiyor,Saldırgan,Unknown,Unknown
+F.,a.,35,Tekirdağ,20/03/2016,Bilinmiyor,Saldırgan,Unknown,Unknown
 Latife,Çetinkaya,76,İstanbul,23/03/2016,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown
 Aynur,Gökhan,52,Aydın,23/03/2016,Bilinmiyor,Kocası,Unknown,Unknown
 Neslihan,Kızılkaya,31,Erzurum,28/03/2016,Erkeğin barışma isteğinin reddedilmesi,Eski kocası,Unknown,Unknown
@@ -1462,13 +1462,13 @@ Elveda,Battal,33,Konya,31/03/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
 Emine,Aydın,52,İstanbul,02/04/2016,Diğer,Erkek kardeşi,Unknown,Unknown
 Gönül,Gürbüz,43,Kayseri,04/04/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
 Serap,Demir,33,Mersin,09/04/2016,Bilinmiyor,Eski erkek arkadaşı,Unknown,Unknown
-E.n.a.,,6,İstanbul,10/04/2016,Cinsel saldırı,Akrabası,Unknown,Unknown
+E.,,6,İstanbul,10/04/2016,Cinsel saldırı,Akrabası,Unknown,Unknown
 Filiz,Coşkun,36,Gaziantep,11/04/2016,Bilinmiyor,Kocası,Unknown,Unknown
 Hülya Rüya,Polat,33,İzmir,11/04/2016,Bilinmiyor,Kocası,Unknown,Unknown
 Rita Darı,Winkler,39,Kocaeli,13/04/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
 Gülcan,Demir,30,Elazığ,13/04/2016,Aldatılma şüphesi,Kocası,Unknown,Unknown
 Hatice,Öztürk,75,Kocaeli,14/04/2016,Bilinmiyor,Oğlu,Unknown,Unknown
-S.m.a.,,25,Gaziantep,14/04/2016,Namus/ töre,Erkek kardeşi,Unknown,Unknown
+S.,,25,Gaziantep,14/04/2016,Namus/ töre,Erkek kardeşi,Unknown,Unknown
 Güllü,Çelik,66,Bursa,17/04/2016,Bilinmiyor,Kocası,Unknown,Unknown
 Emine,Uysal,55,İzmir,18/04/2016,Bilinmiyor,Akrabası,Unknown,Unknown
 Sultan,Zora,22,Denizli,19/04/2016,Aldatılma şüphesi,Erkek arkadaşı,Unknown,Unknown
@@ -1544,7 +1544,7 @@ Meltem,Ece,25,Manisa,11/08/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unk
 Hande,Kader,23,İstanbul,12/08/2016,Diğer,Saldırgan,Unknown,Unknown
 Şeyda,Bak,30,Konya,13/08/2016,Bilinmiyor,Babası,Unknown,Unknown
 Neşadiye,Gökmen,46,Manisa,15/08/2016,Bilinmiyor,Kocası,Unknown,Unknown
-K.Ç.,,26,Bitlis,16/08/2016,Bilinmiyor,Kocası,Unknown,Unknown
+K.,Ç.,26,Bitlis,16/08/2016,Bilinmiyor,Kocası,Unknown,Unknown
 Gülizar,Turan,22,Antalya,16/08/2016,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown
 Gülhanım,Ekber,33,Trabzon,17/08/2016,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown
 Türkan,Köse,64,Gaziantep,17/08/2016,Bilinmiyor,Damadı,Unknown,Unknown
@@ -1589,7 +1589,7 @@ Zeynep,Aksoylar,17,Şanlıurfa,11/10/2016,Namus/ töre,Erkek kardeşi,Unknown,Un
 Arife,Çolak,20,Tokat,14/10/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Irmak,Kupal,4,Manisa,14/10/2016,Cinsel saldırı,Saldırgan,Unknown,Unknown
 Samaya,K.,66,Balıkesir,17/10/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown
-M.a.,,29,Van,17/10/2016,Bilinmiyor,Kocası,Unknown,Unknown
+M.,a.,29,Van,17/10/2016,Bilinmiyor,Kocası,Unknown,Unknown
 Mehtap,Özkanlı,30,İzmir,23/10/2016,Namus/ töre,Eski kocası,Unknown,Unknown
 Fulya,Özdemir,29,Antalya,25/10/2016,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
 Derya,Demirkan,22,İstanbul,26/10/2016,Diğer,Eski kocası,Unknown,Unknown
@@ -1674,7 +1674,7 @@ Cemile,Şentürk,29,Antalya,19/02/2017,Kadının ayrılma/ boşanma isteği,Koca
 Ayşe,Kupal,10,Manisa,21/02/2017,Dolaylı,Babası,Unknown,Unknown
 Suriye,Kupal,27,Manisa,21/02/2017,Aldatılma şüphesi,Kocası,Unknown,Unknown
 Nilüfer,Şenkaya,64,Eskişehir,22/02/2017,Hırsızlık,Saldırgan,Unknown,Unknown
-F.ç.,,25,Ağrı,25/02/2017,Bilinmiyor,Kocası,Unknown,Unknown
+F.,ç.,25,Ağrı,25/02/2017,Bilinmiyor,Kocası,Unknown,Unknown
 Kadriye,Güçlü,29,Diyarbakır,27/02/2017,Dolaylı,Akrabası,Unknown,Unknown
 Elif,Isparta,50,Balıkesir,28/02/2017,Bilinmiyor,Saldırgan,Unknown,Unknown
 Ceylan,Timuroğlu,24,İstanbul,01/03/2017,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
@@ -1943,7 +1943,7 @@ Serpil,Halat,44,Muğla,27/02/2018,Bilinmiyor,Kayınpederi,Unknown,Unknown
 Gamze,Kuru,24,Çorum,28/02/2018,Bilinmiyor,Eski kocası,Unknown,Unknown
 Katherine,Çetin,34,Antalya,28/02/2018,Namus/ töre,Akrabası,Unknown,Unknown
 Kübra,Fırat,21,Malatya,03/03/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
-S.d.,,40,İstanbul,05/03/2018,Bilinmiyor,Kocası,Unknown,Unknown
+S.,d.,40,İstanbul,05/03/2018,Bilinmiyor,Kocası,Unknown,Unknown
 Dilara,Kandak,23,Antalya,05/03/2018,Bilinmiyor,Eski kocası,Unknown,Unknown
 Muradiye,Bektaş,42,İstanbul,06/03/2018,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown
 Lale,Yanık,42,Ordu,11/03/2018,Bilinmiyor,Eski kocası,Unknown,Unknown
@@ -2104,7 +2104,7 @@ Samiye,Ölmez,58,Trabzon,13/11/2018,Maddi kaynaklı,Erkek kardeşi,Unknown,Unkno
 Songül,Güleçyüz,52,Ankara,16/11/2018,Bilinmiyor,Kocası,Unknown,Unknown
 Sedef,Şen,30,Çanakkale,20/11/2018,Bilinmiyor,Kocası,Unknown,Unknown
 Günay,Torun,55,Bursa,22/11/2018,Bilinmiyor,Erkek kardeşi,Unknown,Unknown
-F.g.,,28,Isparta,22/11/2018,Kıskançlık,Kocası,Unknown,Unknown
+F.,g.,28,Isparta,22/11/2018,Kıskançlık,Kocası,Unknown,Unknown
 Vildan,Nerede,28,Diyarbakır,23/11/2018,Namus/ töre,Kocası,Unknown,Unknown
 Emine,Dikbaş,20,Hatay,23/11/2018,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown
 Hatice,Korkmaz,72,Tokat,24/11/2018,Maddi kaynaklı,Oğlu,Unknown,Unknown
