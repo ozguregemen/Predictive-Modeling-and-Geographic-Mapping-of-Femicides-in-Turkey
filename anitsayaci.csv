@@ -4788,7 +4788,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Sevim Fil'},{None},{İstanbul},{'19/03/2010'},{'Arada kalma'},{'Kızının sevgilisi'},{'yok'},{'Ateşli Silah'},{None}
 {'Hacer Balsak'},{51},{Diyarbakır},{'18/03/2010'},{'Tespit Edilemeyen'},{'Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
 {'Derya Demirel'},{None},{None},{'18/03/2010'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Dövülme'},{None}
-{'Kardelen Kurtoğlu'},{9},{Ankara},{'15/03/2010'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Bıçaklama'},{None}
+{'Kardelen Kurtoğlu'},{9},{Ankara},{'12/03/2010'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Bıçaklama'},{None}
 {'Hatice Öztürk'},{23},{Samsun},{'15/03/2010'},{'Ayrılma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
 {'Ceyda Şeker'},{15},{Bursa},{'12/03/2010'},{'Cinnet'},{'Babası'},{'yok'},{'Ateşli Silah'},{Tutuklu}
 {'Hatice Şeker'},{37},{Bursa},{'12/03/2010'},{'Cinnet'},{'Kocası'},{'yok'},{'Ateşli Silah'},{Tutuklu}
