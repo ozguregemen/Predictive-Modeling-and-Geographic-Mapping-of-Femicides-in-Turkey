@@ -410,8 +410,6 @@ Details: {'Name': 'Sevil', 'Surname': 'B.', 'Age': 'Unknown', 'City': 'Unknown',
 
 Details: {'Name': 'Hatice', 'Surname': 'Öztürk', 'Age': '23', 'City': 'Samsun', 'Date': Timestamp('2010-03-15 00:00:00'), 'Reason': 'Ayrılma Talebi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
 
-Details: {'Name': 'Kardelen', 'Surname': 'Kurtoğlu', 'Age': '9', 'City': 'Ankara', 'Date': Timestamp('2010-03-15 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tanımadığı Birisi', 'Method of killing': 'Bıçaklama', 'Murderer status': 'Unknown'}
-
 Details: {'Name': 'Derya', 'Surname': 'Demirel', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2010-03-18 00:00:00'), 'Reason': 'Kıskançlık', 'Relation with murderer': 'Kocası', 'Method of killing': 'Dövülme', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Dilek', 'Surname': 'Fil', 'Age': 'Unknown', 'City': 'İstanbul', 'Date': Timestamp('2010-03-19 00:00:00'), 'Reason': 'Reddetme', 'Relation with murderer': 'Sevgilisi', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
@@ -6821,8 +6819,6 @@ Details: {'Name': 'Halime', 'Surname': 'C.', 'Age': 47, 'City': 'İzmir', 'Date'
 Details: {'Name': 'Hanife', 'Surname': 'Ertaş', 'Age': 40, 'City': 'Samsun', 'Date': Timestamp('2010-03-05 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Medine', 'Surname': 'Kılıç', 'Age': 0, 'City': 'Malatya', 'Date': Timestamp('2010-03-08 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Babası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
-
-Details: {'Name': 'Kardelen', 'Surname': 'Kurtoğlu', 'Age': 9, 'City': 'Ankara', 'Date': Timestamp('2010-03-12 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Saldırgan', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Cemile', 'Surname': 'Karataş', 'Age': 39, 'City': 'Gaziantep', 'Date': Timestamp('2010-03-17 00:00:00'), 'Reason': 'Namus/ töre', 'Relation with murderer': 'Erkek kardeşi', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
