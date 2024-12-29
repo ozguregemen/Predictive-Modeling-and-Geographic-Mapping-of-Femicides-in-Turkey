@@ -3327,9 +3327,8 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Fatma Metinöz'},{None},{'Ankara'},{'02/10/2016'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Seycan B.'},{None},{'Malatya'},{'01/10/2016'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Kaçak'}
 {'Hayriye Aslan'},{None},{'Bolu'},{'30/09/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Özlem Yıldırmaz Kınık'},{None},{'İzmir'},{'29/09/2016'},{'Reddedilme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Kadriye Polat'},{None},{'Antalya'},{'28/09/2016'},{'Reddedilme'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Kadriye Polat'},{None},{'Antalya'},{'27/09/2016'},{'Kız İsteme'},{'Tanıdığı Birileri'},{'Yok'},{'Ateşli Silah'},{'Kaçak'}
+{'Özlem Yıldırmaz'},{18},{'İzmir'},{'29/09/2016'},{'Reddedilme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
+{'Kadriye Polat'},{17},{'Antalya'},{'28/09/2016'},{'Kız Vermeme'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Leyla Demirtaş'},{None},{'Ereğli'},{'27/09/2016'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Ümmihan Kara'},{None},{'Çorum'},{'23/09/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Esma Kamalı'},{None},{'Kütahya'},{'22/09/2016'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
