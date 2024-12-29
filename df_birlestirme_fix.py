@@ -174,14 +174,44 @@ def extract_name_parts(name):
         last_name = ""  # Soyisim yok
     return first_name.strip(), last_name.strip()
 
+# def split_name_column(df):
+#     """
+#     Name sütununu First Name ve Last Name sütunlarına ayırır.
+#     """
+#     df[['Name', 'Surname']] = df['Name'].apply(
+#         lambda x: pd.Series(extract_name_parts(x))
+#     )
+#     return df
+
 def split_name_column(df):
     """
-    Name sütununu First Name ve Last Name sütunlarına ayırır.
+    Name sütununu Name ve Surname sütunlarına ayırır.
+    Kısaltmalar durumunda Name ve Surname'i doğru şekilde işler.
     """
+    def process_name(name):
+        if not isinstance(name, str) or name.strip() == "":
+            return "", ""  # Geçersiz isim varsa boş döner
+        
+        parts = name.split()
+        if len(parts) == 1 and '.' in parts[0]:  # Eğer tek bir kısaltma varsa
+            initials = parts[0].split('.')
+            initials = [i + "." for i in initials if i]  # Her harfin yanına nokta ekle
+            if len(initials) == 2:
+                return initials[0], initials[1]
+            return initials[0], ""
+        elif len(parts) > 1:
+            first_name = " ".join(parts[:-1])  # Son kelime hariç tümü isim
+            last_name = parts[-1]  # Son kelime soyisim
+        else:
+            first_name = parts[0]
+            last_name = ""
+        return first_name.strip(), last_name.strip()
+    
     df[['Name', 'Surname']] = df['Name'].apply(
-        lambda x: pd.Series(extract_name_parts(x))
+        lambda x: pd.Series(process_name(x))
     )
     return df
+
 
 def resolve_last_name(row1, row2):
     """Soyadı seçerken en uzun olanı veya dolu olanı tercih eder."""
