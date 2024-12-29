@@ -12,7 +12,7 @@ df['Full_Name'] = df['Name'] + ' ' + df['Surname']
 city_counts = df.groupby('City').agg(
     Victim_List=('Full_Name', list),  # Ölen kadınların tam isimlerini listele
     Cause_List=('Reason', list),      # Öldürülme şekillerini listele
-    Date_List=('Date',list),          # Cinayet tarihlerini listele
+    Date_List=('Date', list),         # Cinayet tarihlerini listele
     Femicide_Count=('Full_Name', 'count')  # Öldürülen kişi sayısı
 ).reset_index()
 
@@ -32,7 +32,7 @@ fig = px.choropleth(
     featureidkey='properties.name',
     color='Femicide_Count',
     color_continuous_scale='Reds',
-    custom_data=['Femicide_Count', 'Victim_List', 'Cause_List', 'Date_List']  # Özel veriler olarak isimleri ve öldürülme şekillerini ekle
+    custom_data=['Femicide_Count', 'Victim_List', 'Cause_List', 'Date_List']
 )
 
 # Hover özelliğini iyileştirin
@@ -76,15 +76,25 @@ app.layout = html.Div([
     ], style={'display': 'flex'})
 ])
 
+# def format_details(victim_list, cause_list, date_list):
+#     details = "**Details**\n\n"
+#     details += "| Victim       | Cause       | Date       |\n"
+#     details += "|--------------|-------------|------------|\n"
+#     for victim, cause, date in zip(victim_list, cause_list, date_list):
+#         details += f"| {victim} | {cause} | {date} |\n"
+#     return details
 
 def format_details(victim_list, cause_list, date_list):
+    # Başlıkları ve ayracı ekleyin
     details = "**Details**\n\n"
-    details += "| Victim       | Cause       | Date       |\n"
-    details += "|--------------|-------------|------------|\n"
-    for victim, cause, date in zip(victim_list, cause_list, date_list):
-        details += f"| {victim} | {cause} | {date} |\n"
-    return details
+    details += "Victim          | Cause            | Date\n"
+    details += "--------------- | ---------------- | ----------\n"
 
+    # Her bir satırı ekleyin
+    for victim, cause, date in zip(victim_list, cause_list, date_list):
+        details += f"{victim:<15} | {cause:<16} | {date}\n"
+
+    return details
 
 
 @app.callback(
@@ -106,3 +116,4 @@ def display_details(click_data):
 
 if __name__ == '__main__':
     app.run_server(debug=True)
+
