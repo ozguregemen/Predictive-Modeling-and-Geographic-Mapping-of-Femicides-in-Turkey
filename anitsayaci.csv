@@ -3306,8 +3306,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Sultan Ton'},{None},{'Kayseri'},{'17/10/2016'},{'Tespit Edilemeyen'},{'Torunları'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Sultan T.'},{None},{'Kayseri'},{'17/10/2016'},{'Tartışma'},{'Torunları'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'D.Ö.'},{None},{'Kahramanmaraş'},{'17/10/2016'},{'Tartışma'},{'Abisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Arife Çolak'},{None},{'Tokat'},{'14/10/2016'},{'Kendi Hayatına Dair Karar Almak İstediği İçin'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Arife Çolak'},{None},{'Tokat'},{'14/10/2016'},"{'Reddedilme, Tartışma'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Arife Çolak'},{20},{'Tokat'},{'14/10/2016'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Irmak Kupal'},{'Reşit Değil'},{'Manisa'},{'14/10/2016'},{'Tecavüz'},{'Tanıdığı Birisi'},{'Yok'},"{'Tecavüz, Elle Boğma'}",{'Tutuklu'}
 {'Zeynep Aksoylar'},{None},{'Şanlıurfa'},{'12/10/2016'},{'Tespit Edilemeyen'},{'Babası ve Erkek Kardeşi'},{'Yok'},{'Kesici Alet'},{'Bilinmiyor'}
 {'Çiğdem Koç'},{None},{'İstanbul'},{'11/10/2016'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
