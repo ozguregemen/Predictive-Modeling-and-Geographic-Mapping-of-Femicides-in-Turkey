@@ -35,9 +35,9 @@ Nurten,Çelikbaş,31,Bolu,18/01/2015,Aldatılma şüphesi,Erkek arkadaşı,Unkno
 Nuran,Dutlu,21,Kocaeli,22/01/2015,Maddi kaynaklı,Tanıdığı bir erkek,Unknown,Unknown
 Güler,Dursun,,Giresun,09/05/2015,Boşanma Talebi,Kocası,Ateşli Silah,
 Güller,Durmuş,47,Unknown,10/05/2015,Boşanma Talebi,Kocası,Ateşli Silah,Unknown
-Güler,Dursun,54,Bayburt,14/07/2016,Tartışma,Tanıdığı bir erkek,Unknown,Unknown
 Anakız,Dorum,,Karaman,14/07/2016,Namus,Kocası,Darp,Tutuklu
 Medine,Özata,,Kırıkkale,14/07/2016,Tartışma,Kocası,Ateşli Silah,Tutuklu
+Güler,Dursun,54,Bayburt,14/07/2016,Tartışma,Tanıdığı bir erkek,Unknown,Unknown
 Fatma,Ağgül,,Gaziantep,15/07/2016,Tespit Edilemeyen,Tespit Edilemeyen,Kesici Alet,Tespit Edilemeyen
 Hanife,Akman,,Balıkesir,18/07/2016,Tespit Edilemeyen,Erkek Kardeşi,Kesici Alet,Tutuklu
 Nadire,Akbaş,,Mardin,19/07/2016,Tespit Edilemeyen,Akrabası,Ateşli Silah,Tutuklu
@@ -48,8 +48,8 @@ Aynur,Karademir,26,Adana,17/06/2017,Kıskançlık,Karısı,Ateşli Silah,Tutuklu
 Nil,Kayar,31,İzmir,08/09/2017,Tespit Edilemeyen,Tanımadığı Birisi,Ateşli Silah,Tutuklu
 Adile,Deniz,42,Gaziantep,09/09/2017,Boşanma Talebi,Kocası,Ateşli Silah,Aranıyor
 Üsküdar,Kulaksız,,İzmir,29/11/2017,Tartışma,Eski Kocası,Boğularak,Tutuklu
-Şengül,Çataloğlu,Reşit,Kastamonu,29/11/2017,Para,Tanımadığı Birileri,Ateşli Silah,Tutuklu
 Sebahat,Çataloğlu,Reşit,Kastamonu,29/11/2017,Para,Tanımadığı Birileri,Ateşli Silah,Tutuklu
+Şengül,Çataloğlu,Reşit,Kastamonu,29/11/2017,Para,Tanımadığı Birileri,Ateşli Silah,Tutuklu
 Gülseven,Diken,Reşit,Diyarbakır,30/11/2017,Tespit Edilemeyen,Amcası,Tespit Edilemeyen,Soruşturma Sürüyor
 Güneş,Yıldıztan,Reşit,Kocaeli,01/12/2017,Namus,Aile Meclisi,Tespit Edilemeyen,Tutuklu
 Sevdet,Keskin,35,Batman,05/12/2017,Bilinmiyor,Akrabası,Unknown,Unknown
@@ -59,11 +59,10 @@ Ayşe,Zengin,41,Amasya,06/12/2017,Kadının ayrılma/ boşanma isteği,Kocası,U
 Mercan,Karaer,35,İstanbul,09/12/2017,Bilinmiyor,Oğlu,Unknown,Unknown
 Nafiye,Şahin,40,Bursa,10/12/2017,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown
 Suna,Ocakverdi,30,Kocaeli,11/12/2017,Bilinmiyor,Kocası,Unknown,Unknown
-Selenay,Adıyaman,Reşit Değil,Kayseri,13/12/2017,Tespit Edilemeyen,Babası,Kesici Alet,İntihar
 Meryem,Küpeli,33,Sivas,13/12/2017,Bilinmiyor,Kocası,Unknown,Unknown
+Selenay,Adıyaman,Reşit Değil,Kayseri,13/12/2017,Tespit Edilemeyen,Babası,Kesici Alet,İntihar
 Mediha,Akdağ,Reşit,Aksaray,06/01/2018,"Boşanma Talebi, Kendi hayatına karar vermek istemesiReşit",Kocası,Ateşli Silah,Tutuklu
 Zübeyde,K.,Reşit,İstanbul,28/04/2018,Bilinmiyor,Kocası,Ateşli Silah,Tutuklu
-Zübeyde,Kamay,31,İstanbul,28/04/2018,Bilinmiyor,Kocası,Unknown,Unknown
 Elif,Eker,Reşit,Çorum,25/08/2018,Tartışma,Kocası,Boğularak,Tutuklu
 Vesile,Kaya,20,Adıyaman,25/08/2018,Bilinmiyor,Babası,Unknown,Unknown
 Fatma,Gürdal,Reşit,Sakarya,22/09/2018,Reddedilme,Tanıdığı Birisi,Ateşli Silah,İntihar
