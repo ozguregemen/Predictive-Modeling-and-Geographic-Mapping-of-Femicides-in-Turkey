@@ -314,15 +314,22 @@ def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname
 def merge_records_vectorized(df1, df2, date_column="Date"):
     """Optimize edilmiş birleştirme işlemi."""
     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
-    
     name_matches = names_match_vectorized(df1, df2)  # İsim eşleşmeleri
 
     merged_records = []
     matched_indices = set()
 
     for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
-        date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
-        matches = df2[date_matches & name_matches[idx1]]
+        date_mask = (df2[date_column] >= start) & (df2[date_column] <= end)
+        
+        # `name_matches` doğru boyutta boolean maskesi olarak kullanılıyor
+        if idx1 < len(name_matches):
+            name_mask = name_matches.iloc[idx1, :]
+        else:
+            name_mask = pd.Series(False, index=df2.index)
+
+        combined_mask = date_mask & name_mask
+        matches = df2[combined_mask]
 
         if not matches.empty:
             for idx2, row2 in matches.iterrows():
@@ -339,6 +346,7 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
             merged_records.append(row2)
 
     return pd.DataFrame(merged_records)
+
 
 # Dosya yolları
 csv_input_file_1 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\listedeneme_3.csv"
