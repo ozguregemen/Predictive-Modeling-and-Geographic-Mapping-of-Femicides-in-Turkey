@@ -1688,22 +1688,21 @@ Esma,Kamalı,None,Kütahya,21/09/2016,Tespit Edilemeyen,Eski Kocası,Ateşli Sil
 Esma,Kamalı,None,Kütahya,22/09/2016,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,İntihar
 Ümmihan,Kara,None,Çorum,23/09/2016,Tartışma,Kocası,Kesici Alet,Tutuklu
 Leyla,Demirtaş,None,Zonguldak,27/09/2016,Tartışma,Tanıdığı Birisi,Ateşli Silah,Tutuklu
-Kadriye,Polat,None,Antalya,27/09/2016,Kız İsteme,Tanıdığı Birileri,Ateşli Silah,Kaçak
-Kadriye,Polat,None,Antalya,28/09/2016,Reddedilme,Tanıdığı Birisi,Ateşli Silah,Tutuklu
-Özlem Yıldırmaz,Kınık,None,İzmir,29/09/2016,Reddedilme,Eski Sevgilisi,Ateşli Silah,İntihar
+Kadriye,Polat,17,Antalya,28/09/2016,Kız Vermeme,Tanıdığı Birisi,Ateşli Silah,Tutuklu
+Özlem,Yıldırmaz,18,İzmir,29/09/2016,Reddedilme,Eski Sevgilisi,Ateşli Silah,İntihar
 Hayriye,Aslan,None,Bolu,30/09/2016,Tartışma,Kocası,Kesici Alet,Tutuklu
 Seycan,B.,None,Malatya,01/10/2016,Tespit Edilemeyen,Tanıdığı Birisi,Ateşli Silah,Kaçak
 Fatma,Metinöz,None,Ankara,02/10/2016,Boşanma Talebi,Kocası,Ateşli Silah,İntihar
 Elvan,Dedeler,None,Eskişehir,04/10/2016,Kıskançlık,Kocası,Kesici Alet,Tutuklu
 Havva,Eker,None,Şanlıurfa,05/10/2016,Tespit Edilemeyen,Kocası,Boğma,Kaçak
 Roshan,Arab,None,Trabzon,06/10/2016,Tartışma,Sevgilisi,Kesici Alet,Tutuklu
-Hava,Eker,None,Adıyaman,07/10/2016,Tartışma,Kocası,Boğularak,Tutuklu
-Müberra,B.,None,İstanbul,07/10/2016,Tartışma,Kocası,Ateşli Silah,Kaçak
 Hüsne,K.,None,Osmaniye,07/10/2016,Tartışma,Oğlu,Darp,Tutuklu
+Müberra,B.,None,İstanbul,07/10/2016,Tartışma,Kocası,Ateşli Silah,Kaçak
+Hava,Eker,None,Adıyaman,07/10/2016,Tartışma,Kocası,Boğularak,Tutuklu
 Hasret,Akdoğan,None,Muğla,08/10/2016,Reddedilme,Eski Kocası,Ateşli Silah,İntihar
-Figen,Titiz,None,Mersin,09/10/2016,Tartışma,Kocası,Boğularak,Tutuklu
 Senem,Zeybek,None,Aydın,09/10/2016,Boşanma Talebi,Kocası,Ateşli Silah,Kaçak
 Saniye,Özdemir,None,Aydın,09/10/2016,Kızını Korurken,Damadı,Ateşli Silah,Kaçak
+Figen,Titiz,None,Mersin,09/10/2016,Tartışma,Kocası,Boğularak,Tutuklu
 Çiğdem,Koç,None,İstanbul,11/10/2016,Tespit Edilemeyen,Eski Kocası,Kesici Alet,Tutuklu
 Zeynep,Aksoylar,None,Şanlıurfa,12/10/2016,Tespit Edilemeyen,Babası ve Erkek Kardeşi,Kesici Alet,Bilinmiyor
 Irmak,Kupal,Reşit Değil,Manisa,14/10/2016,Tecavüz,Tanıdığı Birisi,"Tecavüz, Elle Boğma",Tutuklu
@@ -2055,10 +2054,10 @@ Nazlı,Uyanık,None,Zonguldak,10/10/2017,Tespit Edilemeyen,Çocukları,Kesici Al
 Selma,Aslan,None,İstanbul,10/10/2017,Tartışma,Eski Kocası,Ateşli Silah,İntihar
 Hilal,İzci,None,Ankara,12/10/2017,Husumet,Tanıdığı Birileri,Ateşli Silah,Tutuklu
 Hilal,B.,None,Elazığ,13/10/2017,Tespit Edilemeyen,Babası,Kesici Alet,Tutuklu
-Esra,Özen,Reşit,Antalya,14/10/2017,Geçimsizlik,Babası,Ateşli Silah,Tutuklu
+Öznur,Belli,None,İstanbul,14/10/2017,Namus,Abisi,Ateşli Silah,Aranıyor
 Helin,Palandöken,None,İstanbul,14/10/2017,Kıskançlık,Eski Sevgilisi,Ateşli Silah,Tutuklu
 Hanife,Özen,Reşit,Antalya,14/10/2017,Geçimsizlik,Kocası,Ateşli Silah,Tutuklu
-Öznur,Belli,None,İstanbul,14/10/2017,Namus,Abisi,Ateşli Silah,Aranıyor
+Esra,Özen,Reşit,Antalya,14/10/2017,Geçimsizlik,Babası,Ateşli Silah,Tutuklu
 Zeliha,Gül,None,Şanlıurfa,23/10/2017,Maganda Kurşunu,Tanımadığı Birileri,Ateşli Silah,Tespit Edilemeyen
 Gizem,Y.,None,Eskişehir,24/10/2017,Boşanma Talebi,Kocası,Kesici Alet,Tutuklu
 Eylem Gülçin,Kanık,None,Aydın,25/10/2017,Para,Tanıdığı Birileri,"Boğularak, Yakılarak",Tutuklu
@@ -2509,9 +2508,9 @@ Simge,Yıldız,Reşit,Antalya,19/12/2018,Tespit Edilemeyen,Eski Nişanlısı,Ate
 Meral,U.,Reşit,Hatay,19/12/2018,Tartışma,Kayınpederi,Ateşli Silah,Tutuklu
 Sadiye,Andış,Reşit,Mardin,20/12/2018,Tartışma,Damadı,Ateşli Silah,Tutuklu
 Lina,Halid,Reşit,İstanbul,20/12/2018,"Husumet, Tartışma",Akrabası,"Darp, Boğma, Yakma",Tutuklu
-Amira,Alyassouf,Reşit,Konya,21/12/2018,Tartışma,Kocasının Kardeşi,Kesici Alet,Tutuklu
-Rojda,Bulga,Reşit,Mardin,21/12/2018,Tespit Edilemeyen,Kocası,Ateşli Silah,Aranıyor
 Sadiye,Andiç,Reşit,Mardin,21/12/2018,Tespit Edilemeyen,Damadı,Ateşli Silah,Aranıyor
+Rojda,Bulga,Reşit,Mardin,21/12/2018,Tespit Edilemeyen,Kocası,Ateşli Silah,Aranıyor
+Amira,Alyassouf,Reşit,Konya,21/12/2018,Tartışma,Kocasının Kardeşi,Kesici Alet,Tutuklu
 Zuhal,Kayalp,Reşit,Bursa,22/12/2018,Tartışma,Kocası,Kesici Alet,Tutuklu
 Hediye,İnanç,Reşit,Konya,22/12/2018,Tartışma,Eski Kocası,Kesici Alet,Tutuklu
 Zübeyde,Demirbozan,Reşit,Antalya,22/12/2018,Kıskançlık,Kocası,Boğularak,Tutuklu
