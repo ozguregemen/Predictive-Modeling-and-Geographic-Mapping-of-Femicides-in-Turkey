@@ -204,6 +204,10 @@
  | Target: {'Name': 'Hilal', 'Surname': 'Demir', 'Age': 24, 'City': 'İstanbul', 'Date': Timestamp('2010-06-25 00:00:00'), 'Reason': 'Kıskançlık', 'Relation with murderer': 'Eski erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Hilal', 'Surname': 'Demir', 'Age': 24, 'City': 'İstanbul', 'Date': Timestamp('2010-06-25 00:00:00'), 'Reason': 'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Bıçaklama', 'Murderer status': 'Unknown'}
 
+[MATCHED] Source: {'Name': 'Nurhayat', 'Surname': 'Ferimaz', 'Age': '45', 'City': 'Tekirdağ', 'Date': Timestamp('2010-06-27 00:00:00'), 'Reason': 'Kıskançlık', 'Relation with murderer': 'Kocası', 'Method of killing': 'Boğma', 'Murderer status': 'Unknown'}
+ | Target: {'Name': 'Nurhayat', 'Surname': 'Ferimaz', 'Age': 45, 'City': 'Tekirdağ', 'Date': Timestamp('2010-06-27 00:00:00'), 'Reason': 'Aldatılma şüphesi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+ -> Result: {'Name': 'Nurhayat', 'Surname': 'Ferimaz', 'Age': 45, 'City': 'Tekirdağ', 'Date': Timestamp('2010-06-27 00:00:00'), 'Reason': 'Kıskançlık', 'Relation with murderer': 'Kocası', 'Method of killing': 'Boğma', 'Murderer status': 'Unknown'}
+
 [MATCHED] Source: {'Name': 'Derya', 'Surname': 'F.', 'Age': '24', 'City': 'Karaman', 'Date': Timestamp('2010-07-06 00:00:00'), 'Reason': 'Kriz ve İşsizlik', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
  | Target: {'Name': 'Derya', 'Surname': 'Fakir', 'Age': 24, 'City': 'Karaman', 'Date': Timestamp('2010-07-06 00:00:00'), 'Reason': 'Kadının ayrılma/ boşanma isteği', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Derya', 'Surname': 'F.', 'Age': 24, 'City': 'Karaman', 'Date': Timestamp('2010-07-06 00:00:00'), 'Reason': 'Kriz ve İşsizlik', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
@@ -519,6 +523,10 @@
 [MATCHED] Source: {'Name': 'Şehri', 'Surname': 'Filiz', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2011-02-26 00:00:00'), 'Reason': 'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle', 'Relation with murderer': 'Sevgilisi', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
  | Target: {'Name': 'Şehri', 'Surname': 'Filiz', 'Age': 31, 'City': 'İstanbul', 'Date': Timestamp('2011-02-26 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Şehri', 'Surname': 'Filiz', 'Age': 31, 'City': 'İstanbul', 'Date': Timestamp('2011-02-26 00:00:00'), 'Reason': 'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle', 'Relation with murderer': 'Sevgilisi', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
+
+[MATCHED] Source: {'Name': 'Ünzile', 'Surname': 'Çalışkan', 'Age': '45', 'City': 'Tekirdağ', 'Date': Timestamp('2011-03-05 00:00:00'), 'Reason': 'Boşanma', 'Relation with murderer': 'Eski Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
+ | Target: {'Name': 'Ünzile', 'Surname': 'Çalışkan', 'Age': 42, 'City': 'Tekirdağ', 'Date': Timestamp('2011-03-05 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Eski kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+ -> Result: {'Name': 'Ünzile', 'Surname': 'Çalışkan', 'Age': 45, 'City': 'Tekirdağ', 'Date': Timestamp('2011-03-05 00:00:00'), 'Reason': 'Boşanma', 'Relation with murderer': 'Eski Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
 
 [MATCHED] Source: {'Name': 'Ayten', 'Surname': 'Erden', 'Age': '38', 'City': 'Balıkesir', 'Date': Timestamp('2011-03-07 00:00:00'), 'Reason': 'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle', 'Relation with murderer': 'Babası', 'Method of killing': 'Darp', 'Murderer status': 'Unknown'}
  | Target: {'Name': 'Ayten', 'Surname': 'Erden', 'Age': 38, 'City': 'Balıkesir', 'Date': Timestamp('2011-03-07 00:00:00'), 'Reason': 'Gündelik hayata dair', 'Relation with murderer': 'Babası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
@@ -3076,6 +3084,10 @@
  | Target: {'Name': 'Zeliha', 'Surname': 'Aksoy', 'Age': 72, 'City': 'Kırıkkale', 'Date': Timestamp('2015-10-21 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Zeliha', 'Surname': 'Aksoy', 'Age': 72, 'City': 'Kırıkkale', 'Date': Timestamp('2015-10-19 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Kocası', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
 
+[MATCHED] Source: {'Name': 'Rahime', 'Surname': 'Yaşar', 'Age': '43', 'City': 'Edirne', 'Date': Timestamp('2015-10-21 00:00:00'), 'Reason': 'Reddetme', 'Relation with murderer': 'Akrabası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
+ | Target: {'Name': 'Rahime', 'Surname': 'Yaşar', 'Age': 43, 'City': 'Edirne', 'Date': Timestamp('2015-10-21 00:00:00'), 'Reason': 'Erkeğin reddedilmesi', 'Relation with murderer': 'Tanıdığı bir erkek', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+ -> Result: {'Name': 'Rahime', 'Surname': 'Yaşar', 'Age': 43, 'City': 'Edirne', 'Date': Timestamp('2015-10-21 00:00:00'), 'Reason': 'Reddetme', 'Relation with murderer': 'Akrabası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
+
 [MATCHED] Source: {'Name': 'Selma', 'Surname': 'İnam', 'Age': '27', 'City': 'Zonguldak', 'Date': Timestamp('2015-10-26 00:00:00'), 'Reason': 'Ayrılma Talebi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
  | Target: {'Name': 'Selma', 'Surname': 'İnam', 'Age': 27, 'City': 'Zonguldak', 'Date': Timestamp('2015-10-25 00:00:00'), 'Reason': 'Aldatılma şüphesi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Selma', 'Surname': 'İnam', 'Age': 27, 'City': 'Zonguldak', 'Date': Timestamp('2015-10-26 00:00:00'), 'Reason': 'Ayrılma Talebi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
@@ -3455,6 +3467,10 @@
 [MATCHED] Source: {'Name': 'Güner', 'Surname': 'Günal', 'Age': 'Unknown', 'City': 'Iğdır', 'Date': Timestamp('2016-05-08 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Tutuklu'}
  | Target: {'Name': 'Güner', 'Surname': 'Günal', 'Age': 33, 'City': 'Iğdır', 'Date': Timestamp('2016-05-08 00:00:00'), 'Reason': 'Gündelik hayata dair', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Güner', 'Surname': 'Günal', 'Age': 33, 'City': 'Iğdır', 'Date': Timestamp('2016-05-08 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Tutuklu'}
+
+[MATCHED] Source: {'Name': 'Dilek İnanç', 'Surname': 'Adıgüzel', 'Age': 'Unknown', 'City': 'Edirne', 'Date': Timestamp('2016-05-10 00:00:00'), 'Reason': 'Mal Tartışması', 'Relation with murderer': 'Babası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Tutuklu'}
+ | Target: {'Name': 'Dilek İnanç', 'Surname': 'Adıgüzel', 'Age': 30, 'City': 'Edirne', 'Date': Timestamp('2016-05-10 00:00:00'), 'Reason': 'Maddi kaynaklı', 'Relation with murderer': 'Eski kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+ -> Result: {'Name': 'Dilek İnanç', 'Surname': 'Adıgüzel', 'Age': 30, 'City': 'Edirne', 'Date': Timestamp('2016-05-10 00:00:00'), 'Reason': 'Mal Tartışması', 'Relation with murderer': 'Babası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Tutuklu'}
 
 [MATCHED] Source: {'Name': 'Necmiye Ceren', 'Surname': 'Baran', 'Age': 'Unknown', 'City': 'Ankara', 'Date': Timestamp('2016-05-11 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'İntihar'}
  | Target: {'Name': 'Necmiye Ceren', 'Surname': 'Baran', 'Age': 20, 'City': 'Ankara', 'Date': Timestamp('2016-05-11 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Eski erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
@@ -6099,6 +6115,10 @@
 [MATCHED] Source: {'Name': 'Fatima', 'Surname': 'Karaközgil', 'Age': 'Reşit', 'City': 'İstanbul', 'Date': Timestamp('2019-10-23 00:00:00'), 'Reason': 'Para', 'Relation with murderer': 'Tanıdığı Birisi', 'Method of killing': 'Boğularak', 'Murderer status': 'Tutuklu'}
  | Target: {'Name': 'Fatima', 'Surname': 'Karaközgil', 'Age': 80, 'City': 'İstanbul', 'Date': Timestamp('2019-10-23 00:00:00'), 'Reason': 'Maddi kaynaklı', 'Relation with murderer': 'Akrabası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Fatima', 'Surname': 'Karaközgil', 'Age': 80, 'City': 'İstanbul', 'Date': Timestamp('2019-10-23 00:00:00'), 'Reason': 'Para', 'Relation with murderer': 'Tanıdığı Birisi', 'Method of killing': 'Boğularak', 'Murderer status': 'Tutuklu'}
+
+[MATCHED] Source: {'Name': 'Nuran', 'Surname': 'Gökalp', 'Age': 'Reşit', 'City': 'Tekirdağ', 'Date': Timestamp('2019-10-24 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Sevgilisi', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Tutuklu'}
+ | Target: {'Name': 'Nuran', 'Surname': 'Gökalp', 'Age': 39, 'City': 'Tekirdağ', 'Date': Timestamp('2019-10-24 00:00:00'), 'Reason': 'Aldatılma şüphesi', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+ -> Result: {'Name': 'Nuran', 'Surname': 'Gökalp', 'Age': 39, 'City': 'Tekirdağ', 'Date': Timestamp('2019-10-24 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Sevgilisi', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Tutuklu'}
 
 [MATCHED] Source: {'Name': 'Sude Naz', 'Surname': 'Atalay', 'Age': '12', 'City': 'Afyonkarahisar', 'Date': Timestamp('2019-10-26 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Abisi', 'Method of killing': 'Darp', 'Murderer status': 'Tutuklu'}
  | Target: {'Name': 'Sude Naz', 'Surname': 'Atalay', 'Age': 12, 'City': 'Afyonkarahisar', 'Date': Timestamp('2019-10-26 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Erkek kardeşi', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
