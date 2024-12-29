@@ -2010,8 +2010,6 @@ Details: {'Name': 'Fatma', 'Surname': 'Barut', 'Age': 'Reşit', 'City': 'Kocaeli
 
 Details: {'Name': 'Şule', 'Surname': 'Çet', 'Age': 'Reşit', 'City': 'Ankara', 'Date': Timestamp('2018-06-01 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tanıdığı Birisi', 'Method of killing': 'Düşme', 'Murderer status': 'Soruşturma Sürüyor'}
 
-Details: {'Name': 'Neşe', 'Surname': 'Ü.', 'Age': 'Reşit', 'City': 'Kırklareli', 'Date': Timestamp('2018-06-05 00:00:00'), 'Reason': 'Boşanma Talebi, Tartışma', 'Relation with murderer': 'Kocası', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Aranıyor'}
-
 Details: {'Name': 'Meftune', 'Surname': 'Oflaz', 'Age': 'Reşit', 'City': 'Osmaniye', 'Date': Timestamp('2018-06-05 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Method of killing': 'Tespit Edilemeyen', 'Murderer status': 'Tespit Edilemeyen'}
 
 Details: {'Name': 'İsmi', 'Surname': 'Bilinmiyor', 'Age': 'Reşit', 'City': 'Van', 'Date': Timestamp('2018-06-09 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Method of killing': 'Boğularak', 'Murderer status': 'Tespit Edilemeyen'}
@@ -8289,8 +8287,6 @@ Details: {'Name': 'Öznur', 'Surname': 'Durgun', 'Age': 43, 'City': 'Gaziantep',
 Details: {'Name': 'Ayşe', 'Surname': 'Karahan', 'Age': 41, 'City': 'Denizli', 'Date': Timestamp('2018-05-11 00:00:00'), 'Reason': 'Maddi kaynaklı', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Şule', 'Surname': 'Çet', 'Age': 23, 'City': 'Ankara', 'Date': Timestamp('2018-05-29 00:00:00'), 'Reason': 'Cinsel saldırı', 'Relation with murderer': 'Tanıdığı bir erkek', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
-
-Details: {'Name': 'Zerrin Neşe', 'Surname': 'Üçücü', 'Age': 26, 'City': 'Kırklareli', 'Date': Timestamp('2018-06-07 00:00:00'), 'Reason': 'Kadının ayrılma/ boşanma isteği', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Nur', 'Surname': 'Ş.', 'Age': 28, 'City': 'Muğla', 'Date': Timestamp('2018-06-12 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
