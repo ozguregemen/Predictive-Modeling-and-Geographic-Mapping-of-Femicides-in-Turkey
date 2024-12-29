@@ -2,6 +2,7 @@ import pandas as pd
 import sys
 import codecs
 import unicodedata
+from datetime import timedelta
 
 # UTF-8 standardını ayarladık
 try:
@@ -180,21 +181,17 @@ def split_name_column(df):
     return df
 
 def resolve_last_name(row1, row2):
-    """
-    Daha uzun karaktere sahip soyisim bilgisini seçer.
-    """
-    _, last_name1 = extract_name_parts(row1["Name"])
-    _, last_name2 = extract_name_parts(row2["Name"])
+    """Soyadı seçerken en uzun olanı veya dolu olanı tercih eder."""
+    last_name1 = row1.get("Surname", "")
+    last_name2 = row2.get("Surname", "")
 
-    if not last_name1:  # Eğer row1'de soyisim eksikse
+    if pd.isna(last_name1) or last_name1 in ["Unknown", "", None]:
         return last_name2
-    if not last_name2:  # Eğer row2'de soyisim eksikse
+    if pd.isna(last_name2) or last_name2 in ["Unknown", "", None]:
         return last_name1
 
-    # Daha uzun olanı tercih et
-    if len(last_name1) >= len(last_name2):
-        return last_name1
-    return last_name2
+    # Her ikisi de doluysa daha uzun olanı al
+    return last_name1 if len(last_name1) >= len(last_name2) else last_name2
 
 def reorder_columns(df):
     """
@@ -203,11 +200,96 @@ def reorder_columns(df):
     columns = ['Name', 'Surname', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer', 'Method of killing', 'Murderer status']
     return df[columns]
 
+# Toleranslı tarih eşleştirme
+def date_within_tolerance(date1, date2, tolerance_days=2):
+    """Tarihler arasında toleransı kontrol eder."""
+    delta = abs((date1 - date2).days)
+    return delta <= tolerance_days
+
+def names_match(name1, name2, surname1, surname2):
+    """
+    İsim ve soyisimlerin tam veya kısmi eşleşmesini kontrol eder.
+    - İsimler birebir aynıysa: Eşleşir.
+    - Soyisimlerden biri kısaltılmışsa, baş harf diğer soyadında olmalı.
+    """
+    # İsimlerin tam eşleşmesi
+    if name1 == name2:
+        # Eğer soyadlardan biri eksikse veya birebir eşleşiyorsa
+        if not surname1 or not surname2 or surname1 == surname2:
+            return True
+
+        # Soyad kısaltmasını kontrol et
+        if len(surname1) == 2 and surname1[1] == "." and surname1[0] == surname2[0]:
+            return True
+        if len(surname2) == 2 and surname2[1] == "." and surname2[0] == surname1[0]:
+            return True
+
+    return False
+
+def merge_records(df1, df2):
+    """İki DataFrame'i birleştirir ve eksik değerleri tamamlar."""
+    # Eksik veri olarak kabul edilen değerler
+    missing_values = ["Unknown", "None", "Tespit Edilemeyen", "Bilinmiyor"]
+
+    merged_records = []
+    matched_indices = set()
+
+    # İlk DataFrame'in satırlarını döngüye al
+    for idx1, row1 in df1.iterrows():
+        match_found = False
+
+        for idx2, row2 in df2.iterrows():
+            if idx2 in matched_indices:
+                continue  # Daha önce eşleşen satırları atla
+
+            # Tarihler ve isimler eşleşiyor mu?
+            date1 = pd.to_datetime(row1["Date"], format="%d/%m/%Y", errors="coerce")
+            date2 = pd.to_datetime(row2["Date"], format="%d/%m/%Y", errors="coerce")
+
+            if date_within_tolerance(date1, date2) and names_match(
+                row1["Name"], row2["Name"], row1["Surname"], row2["Surname"]
+            ):
+                # Eksik değerleri NaN'e çevir
+                row1 = row1.replace(missing_values, pd.NA)
+                row2 = row2.replace(missing_values, pd.NA)
+
+                # Satırları birleştir
+                merged_row = row1.combine_first(row2)
+
+                # Soyadı seçerken uzun olanı al
+                merged_row["Surname"] = resolve_last_name(row1, row2)
+
+                # Eksik değerleri tekrar tanımlı hale getir
+                merged_row = merged_row.fillna("Unknown")
+
+                merged_records.append(merged_row)
+                matched_indices.add(idx2)
+                match_found = True
+                break
+
+        # Eşleşme bulunamazsa, orijinal satırı ekle
+        if not match_found:
+            merged_records.append(row1)
+
+    # İkinci DataFrame'de eşleşmeyen satırları ekle
+    for idx2, row2 in df2.iterrows():
+        if idx2 not in matched_indices:
+            row2 = row2.replace(missing_values, pd.NA)  # Eksik değerleri kontrol et
+            row2 = row2.fillna("Unknown")  # Eksik olanları doldur
+            merged_records.append(row2)
+
+    # Birleştirilmiş kayıtları DataFrame olarak döndür
+    return pd.DataFrame(merged_records)
+
 # Dosya yolları
 csv_input_file_1 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\listedeneme_3.csv"
 csv_input_file_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\listedeneme_4.csv"
+csv_input_file_3 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
+csv_input_file_4 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\kadincinayetleriorg.csv"
 csv_output_file_1 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\updated_listedeneme_3.csv"
 csv_output_file_2 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\updated_listedeneme_4.csv"
+csv_output_file_3 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\updated_anitsayaci.csv"
+csv_output_file_4 = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\updated_kadincinayetleriorg.csv"
 
 # listedeneme_3.csv dosyasını yükle
 try:
@@ -279,3 +361,114 @@ try:
 except Exception as e:
     print(f"Error loading femicide data from listedeneme_4.csv: {e}")
     sys.exit(1)
+
+# anitsayaci.csv dosyasını yükle
+try:
+    anitsayaci_data = pd.read_csv(csv_input_file_3, encoding='utf-8')
+    print("Successfully loaded femicide data from anitsayaci.csv")
+
+    # Satırlardaki süslü parantez, kesme işareti vb. bilgileri kaldırma.
+    anitsayaci_data = clean_columns(anitsayaci_data)
+
+    # Name ve Surname sütunlarını ayırma.
+    anitsayaci_data = split_name_column(anitsayaci_data)
+
+    # Şehir isimlerini normalize etme.
+    anitsayaci_data = apply_normalization(anitsayaci_data, 'City')
+
+    # İstenmeyen sütunları kaldırma.
+    anitsayaci_data.drop(anitsayaci_data.columns[[6]], axis=1, inplace=True)
+
+    # Tarihe göre sıralama
+    anitsayaci_data = sort_by_date(anitsayaci_data, 'Date')
+
+    # Sütunları sıralama.
+    anitsayaci_data = reorder_columns(anitsayaci_data)
+
+    # Dosyayı kaydetme.
+    save_to_csv(anitsayaci_data, csv_output_file_3, "Updated data has been saved to updated_anitsayaci.csv")
+except Exception as e:
+    print(f"Error loading femicide data from anitsayaci.csv: {e}")
+    sys.exit(1)
+
+# kadincinayetleriorg.csv dosyasını yükle
+try:
+    kadincinayetleri_data = pd.read_csv(csv_input_file_4, encoding='utf-8')
+    print("Successfully loaded femicide data from kadincinayetleriorg.csv")
+    kadincinayetleri_data = clean_columns(kadincinayetleri_data)
+    
+    # Sütun isimlerini doğru bir şekilde ayarlıyoruz
+    kadincinayetleri_data = kadincinayetleri_data.rename(columns={
+        kadincinayetleri_data.columns[1]: 'Name',
+        kadincinayetleri_data.columns[2]: 'Age',
+        kadincinayetleri_data.columns[3]: 'Date',
+        kadincinayetleri_data.columns[4]: 'District',
+        kadincinayetleri_data.columns[5]: 'City',
+        kadincinayetleri_data.columns[6]: 'Relation with murderer',
+        kadincinayetleri_data.columns[7]: 'Reason'
+    })
+    
+    # Gereksiz sütunları kaldırma
+    kadincinayetleri_data.drop(kadincinayetleri_data.columns[[0, 4]], axis=1, inplace=True)
+
+    # Yeni sütunlar ekleme
+    kadincinayetleri_data['Method of killing'] = 'Unknown' 
+    kadincinayetleri_data['Murderer status'] = 'Unknown'
+
+    # Tarihe göre sıralama
+    kadincinayetleri_data = sort_by_date(kadincinayetleri_data, 'Date')
+
+    # Name ve Surname sütunlarını ayırma
+    kadincinayetleri_data = split_name_column(kadincinayetleri_data)
+    
+    # Şehir isimlerini normalize etme
+    kadincinayetleri_data = apply_normalization(kadincinayetleri_data, 'City')
+    
+    # Sütunları sıralama
+    kadincinayetleri_data = reorder_columns(kadincinayetleri_data)
+    
+    # Dosyayı kaydetme
+    save_to_csv(kadincinayetleri_data, csv_output_file_4, "Updated data has been saved to updated_kadincinayetleriorg.csv")
+except Exception as e:
+    print(f"Error loading femicide data from kadincinayetleriorg.csv: {e}")
+    sys.exit(1)
+
+# -------------------------------------------------------------------------------------------------------------
+
+# Dosyaları yükle
+csv_file_3 = "updated_listedeneme_3.csv"
+csv_file_4 = "updated_listedeneme_4.csv"
+
+df1 = pd.read_csv(csv_file_3)
+df2 = pd.read_csv(csv_file_4)
+
+# Birleştirme işlemi
+merged_df = merge_records(df1, df2)
+
+# Tarihe göre sıralama
+merged_df = sort_by_date(merged_df, 'Date')
+
+# Birleştirilen veriyi kaydet
+output_file = "merged_listedeneme.csv"
+merged_df.to_csv(output_file, index=False, encoding="utf-8")
+print(f"Merged data has been saved to {output_file}.")
+
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Dosyaları yükle
+csv_file_anitsayac = "updated_anitsayaci.csv"
+csv_file_kadincinayetleriorg = "updated_kadincinayetleriorg.csv"
+
+df_anitsayac = pd.read_csv(csv_file_anitsayac)
+df_kadincinayetleriorg = pd.read_csv(csv_file_kadincinayetleriorg)
+
+# Birleştirme işlemi
+merged_df_total = merge_records(df_anitsayac, df_kadincinayetleriorg)
+
+# Tarihe göre sıralama
+merged_df_total = sort_by_date(merged_df, 'Date')
+
+# Birleştirilen veriyi kaydet
+output_file_total = "merged_femicide_df_deneme.csv"
+merged_df.to_csv(output_file_total, index=False, encoding="utf-8")
+print(f"Merged data has been saved to {output_file_total}.")
