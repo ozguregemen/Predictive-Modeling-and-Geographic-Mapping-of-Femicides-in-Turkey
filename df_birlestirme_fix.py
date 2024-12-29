@@ -427,6 +427,11 @@ try:
     # Sütunları sıralama
     kadincinayetleri_data = reorder_columns(kadincinayetleri_data)
     
+    # Age sütununu integer değerlere dönüştürme
+    kadincinayetleri_data["Age"] = pd.to_numeric(kadincinayetleri_data["Age"], errors="coerce")  # Geçersizleri NaN yapar
+    kadincinayetleri_data["Age"] = kadincinayetleri_data["Age"].fillna(-1).astype(int)  # NaN olanları -1 yapar ve integer'a çevirir
+
+
     # Dosyayı kaydetme
     save_to_csv(kadincinayetleri_data, csv_output_file_4, "Updated data has been saved to updated_kadincinayetleriorg.csv")
 except Exception as e:
@@ -459,6 +464,7 @@ print(f"Merged data has been saved to {output_file}.")
 csv_file_anitsayac = "updated_anitsayaci.csv"
 csv_file_kadincinayetleriorg = "updated_kadincinayetleriorg.csv"
 
+# Dosyaları oku
 df_anitsayac = pd.read_csv(csv_file_anitsayac)
 df_kadincinayetleriorg = pd.read_csv(csv_file_kadincinayetleriorg)
 
@@ -466,9 +472,9 @@ df_kadincinayetleriorg = pd.read_csv(csv_file_kadincinayetleriorg)
 merged_df_total = merge_records(df_anitsayac, df_kadincinayetleriorg)
 
 # Tarihe göre sıralama
-merged_df_total = sort_by_date(merged_df, 'Date')
+merged_df_total = sort_by_date(merged_df_total, 'Date')
 
 # Birleştirilen veriyi kaydet
 output_file_total = "merged_femicide_df_deneme.csv"
-merged_df.to_csv(output_file_total, index=False, encoding="utf-8")
+merged_df_total.to_csv(output_file_total, index=False, encoding="utf-8")
 print(f"Merged data has been saved to {output_file_total}.")
