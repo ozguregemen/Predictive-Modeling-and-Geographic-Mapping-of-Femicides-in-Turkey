@@ -171,20 +171,41 @@ except locale.Error:
     print("Turkish locale not supported. Using fallback sorting.")
     use_locale_sorting = False
 
-# Load JSON data
-json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\iller.json"
+# # Load JSON data
+# json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\iller.json"
+
+# try:
+#     with open(json_path, "r", encoding="utf-8") as file:
+#         city_data = json.load(file)
+#         print("Successfully loaded city data from JSON.")
+    
+#     # Normalize city names while loading
+#     cities_from_json = {normalize_city_name(city['il_adi']): city for city in city_data}
+    
+#     # Extract city names directly as normalized keys
+#     all_cities = list(cities_from_json.keys())
+
+#     # Sort cities with locale or fallback
+#     sorted_cities = sorted(all_cities, key=locale.strxfrm if use_locale_sorting else turkish_sort_key)
+
+# except Exception as e:
+#     print(f"Error loading city data from JSON: {e}")
+#     sys.exit(1)
+
+json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json"
+
 try:
     with open(json_path, "r", encoding="utf-8") as file:
         city_data = json.load(file)
-        print("Successfully loaded city data from JSON.")
+        print("Successfully loaded city data from tr-cities-utf8.json.")
     
-    # Normalize city names while loading
-    cities_from_json = {normalize_city_name(city['il_adi']): city for city in city_data}
+    # 'features' içinden şehir isimlerini çıkartıyoruz
+    cities_from_json = {normalize_city_name(feature['properties']['name']): feature for feature in city_data['features']}
     
-    # Extract city names directly as normalized keys
+    # Tüm şehir isimlerini normalize edilmiş olarak anahtar listesine çeviriyoruz
     all_cities = list(cities_from_json.keys())
 
-    # Sort cities with locale or fallback
+    # Şehir isimlerini sıralıyoruz
     sorted_cities = sorted(all_cities, key=locale.strxfrm if use_locale_sorting else turkish_sort_key)
 
 except Exception as e:
@@ -194,7 +215,7 @@ except Exception as e:
 
 # Load CSV data
 try:
-    csv_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
+    csv_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_translated_femicide_df.csv"
     femicide_data = pd.read_csv(csv_path, encoding='utf-8')
     femicide_data_city = femicide_data['City'].value_counts()
     print("Successfully loaded femicide data from CSV.")
