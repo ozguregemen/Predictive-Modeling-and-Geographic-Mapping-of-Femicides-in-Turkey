@@ -2934,8 +2934,6 @@ Details: {'Name': 'İsmi', 'Surname': 'Bilinmiyor', 'Age': 'Reşit', 'City': 'Ga
 
 Details: {'Name': 'Duygu', 'Surname': 'Delen', 'Age': '17', 'City': 'Gaziantep', 'Date': Timestamp('2020-06-10 00:00:00'), 'Reason': 'Reddedilme', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Balkondan atılarak', 'Murderer status': 'Tutuklu'}
 
-Details: {'Name': 'İsmi', 'Surname': 'Bilinmiyor', 'Age': 'Reşit', 'City': 'Gaziantep', 'Date': Timestamp('2020-06-10 00:00:00'), 'Reason': 'Tespit Edilmeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Method of killing': 'Yüksekten Düşme', 'Murderer status': 'Unknown'}
-
 Details: {'Name': 'Aslıhan', 'Surname': 'Alkılınç', 'Age': 'Reşit', 'City': 'Elazığ', 'Date': Timestamp('2020-06-11 00:00:00'), 'Reason': 'Boşanma Talebi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Tutuklu'}
 
 Details: {'Name': 'Gülsüm', 'Surname': 'Taç', 'Age': 'Reşit', 'City': 'Antalya', 'Date': Timestamp('2020-06-11 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Sevgilisi', 'Method of killing': 'Boğularak', 'Murderer status': 'Tutuklu'}
