@@ -1128,8 +1128,6 @@ Details: {'Name': 'Özlem', 'Surname': 'Yıldız', 'Age': 'Unknown', 'City': 'Un
 
 Details: {'Name': 'İsmi', 'Surname': 'Bilinmiyor', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2014-12-29 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Bilinmiyor', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
 
-Details: {'Name': 'İsmi', 'Surname': 'Bilinmiyor', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2014-12-29 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Method of killing': 'Kesici Alet, Darp', 'Murderer status': 'Unknown'}
-
 Details: {'Name': 'Nurten', 'Surname': 'A.', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2014-12-29 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Eski Kocası', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'A.', 'Surname': 'Y.', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2014-12-31 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Kocası', 'Method of killing': 'Tespit Edilemeyen', 'Murderer status': 'Unknown'}
@@ -1153,8 +1151,6 @@ Details: {'Name': 'Z.', 'Surname': 'O.', 'Age': 'Unknown', 'City': 'Unknown', 'D
 Details: {'Name': 'Medine', 'Surname': 'Taşkın', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2015-01-21 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'İsmi', 'Surname': 'Bilinmiyor', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2015-01-25 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Damadı', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
-
-Details: {'Name': 'İsmi', 'Surname': 'Bilinmiyor', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2015-01-25 00:00:00'), 'Reason': 'Tartışma', 'Relation with murderer': 'Kocası', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Saniye', 'Surname': 'Ulukaya', 'Age': 'Unknown', 'City': 'Unknown', 'Date': Timestamp('2015-01-26 00:00:00'), 'Reason': 'Ayrılma Talebi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Kesici Alet', 'Murderer status': 'Unknown'}
 
