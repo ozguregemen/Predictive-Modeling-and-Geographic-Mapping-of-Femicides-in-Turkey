@@ -112,8 +112,8 @@ manual_overrides = {
 }
 
 # log file path
-matched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\matched_log.txt"
-unmatched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\unmatched_log.txt"
+matched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\log_matched.txt"
+unmatched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\log_unmatched.txt"
 
 # Log dosyalarını temizle
 with open("matched_log.txt", "w", encoding="utf-8") as file:
