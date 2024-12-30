@@ -171,27 +171,6 @@ except locale.Error:
     print("Turkish locale not supported. Using fallback sorting.")
     use_locale_sorting = False
 
-# # Load JSON data
-# json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\iller.json"
-
-# try:
-#     with open(json_path, "r", encoding="utf-8") as file:
-#         city_data = json.load(file)
-#         print("Successfully loaded city data from JSON.")
-    
-#     # Normalize city names while loading
-#     cities_from_json = {normalize_city_name(city['il_adi']): city for city in city_data}
-    
-#     # Extract city names directly as normalized keys
-#     all_cities = list(cities_from_json.keys())
-
-#     # Sort cities with locale or fallback
-#     sorted_cities = sorted(all_cities, key=locale.strxfrm if use_locale_sorting else turkish_sort_key)
-
-# except Exception as e:
-#     print(f"Error loading city data from JSON: {e}")
-#     sys.exit(1)
-
 json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json"
 
 try:
