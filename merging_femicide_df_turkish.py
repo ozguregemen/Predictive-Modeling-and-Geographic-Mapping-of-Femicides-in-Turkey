@@ -148,7 +148,7 @@ def sort_by_date(data, date_column):
         sys.exit(1)
     
     data[date_column] = pd.to_datetime(data[date_column], format='%d/%m/%Y', errors='coerce')
-    data.sort_values(by=date_column, ascending=True, inplace=True)
+    data.sort_values(by=date_column, ascending=False, inplace=True)
     data[date_column] = data[date_column].dt.strftime('%d/%m/%Y')
     return data
 
