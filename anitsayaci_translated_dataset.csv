@@ -2025,14 +2025,14 @@ Halla,Barakat,Unknown,İstanbul,22/09/2017,Argument,Acquaintance,No,"Kesici Alet
 Orouba,Barakat,Unknown,İstanbul,22/09/2017,Argument,Acquaintance,No,"Kesici Alet, Darp",Arrested
 Bahriye,Üngeç,Unknown,İzmir,23/09/2017,Argument,Acquaintance,No,Firearm,Wanted
 Sode,Çelik,Unknown,Şanlıurfa,26/09/2017,Argument,Son,No,Firearm,Arrested
-Hanım,Birgül,Unknown,Uşak,28/09/2017,Argument,Ex-Husband,No,Sharp Object,Arrested
 Pınar,Eliuz,Unknown,Denizli,28/09/2017,Argument,Boyfriend,No,Firearm,Arrested
-Dursiniye,Tunç,Unknown,Tokat,30/09/2017,Honor,Acquaintance,No,Sharp Object,Arrested
+Hanım,Birgül,Unknown,Uşak,28/09/2017,Argument,Ex-Husband,No,Sharp Object,Arrested
 Dilber,G.,Unknown,Şanlıurfa,30/09/2017,Unknown,Unknown,No,Unknown,Unknown
+Dursiniye,Tunç,Unknown,Tokat,30/09/2017,Honor,Acquaintance,No,Sharp Object,Arrested
 Gökşah,Şeylan,Unknown,İzmir,02/10/2017,Unknown,Unknown,No,Unknown,Unknown
 Naime,K.,Unknown,Kastamonu,03/10/2017,Unknown,Husband,Yes,Firearm,Arrested
-Arzu,Dikal,Unknown,Tokat,03/10/2017,Unknown,Tanıdığı\xa0Birisi,No,Firearm,Arrested
 Havva,P.,Unknown,Isparta,03/10/2017,Argument,Husband,No,Firearm,Arrested
+Arzu,Dikal,Unknown,Tokat,03/10/2017,Unknown,Tanıdığı\xa0Birisi,No,Firearm,Arrested
 Gülfidan,Gül,Unknown,Kayseri,04/10/2017,Argument,Son,No,Sharp Object,Arrested
 Fatma,Y.,Unknown,Tekirdağ,05/10/2017,Argument,Husband,No,Sharp Object,Wanted
 Gonca,Yıldız,>18,Bolu,07/10/2017,"Divorce Request, Argument",Husband,No,Sharp Object,Suicide
@@ -2119,13 +2119,13 @@ Gülüşan,Güven,>18,Kırıkkale,17/01/2018,Unknown,Unknown,No,Firearm,Investig
 Halime,Sadad,>18,Sivas,22/01/2018,Argument,Husband,No,Sharp Object,Arrested
 Neslihan,Kaya,>18,Gaziantep,22/01/2018,Argument,Husband,No,Sharp Object,Arrested
 Fatma,Khillo,>18,Bursa,22/01/2018,Money,Tanıdığı\xa0Birisi,No,Sharp Object,Arrested
-Selva Hıdır,Ali,>18,Kocaeli,23/01/2018,"Argument, Jealousy",Husband,No,Sharp Object,Arrested
 E.,A.,>18,İstanbul,23/01/2018,Argument,Husband,No,Beating,Arrested
 Bibi Halime,Sedat,>18,Sivas,23/01/2018,"Rejection, Argument",Husband,No,Sharp Object,Arrested
+Selva Hıdır,Ali,>18,Kocaeli,23/01/2018,"Argument, Jealousy",Husband,No,Sharp Object,Arrested
 Elham,Atıfı,>18,İstanbul,24/01/2018,Argument,Husband,No,Beating,Arrested
 Ummuhan,K.,>18,Manisa,25/01/2018,Unknown,Son,No,Sharp Object,Arrested
-Nigar,Akçelik,>18,Erzurum,27/01/2018,Unknown,Unknown,No,Belirtilmemiş,Investigation Ongoing
 Gülhan,Güler,>18,Hatay,27/01/2018,Unknown,Unknown,No,Sharp Object,Investigation Ongoing
+Nigar,Akçelik,>18,Erzurum,27/01/2018,Unknown,Unknown,No,Belirtilmemiş,Investigation Ongoing
 Merdiye,Palat,>18,Samsun,28/01/2018,Argument,Acquaintance,No,Firearm,Arrested
 Hürü,Sarıkaya,>18,Afyonkarahisar,29/01/2018,Hostility,Unknown,No,Firearm,Arrested
 Semre,Beyoğlu,>18,Gaziantep,30/01/2018,Divorce Request,Husband,No,Firearm,Suicide
@@ -2133,37 +2133,37 @@ E.,D.,>18,Tekirdağ,30/01/2018,Unknown,Unknown,No,Belirtilmemiş,Investigation O
 İsmi,Bilinmiyor,Unknown,Diyarbakır,31/01/2018,Unknown,Unknown,No,Firearm,Investigation Ongoing
 İsmi,Bilinmiyor,Unknown,Bursa,31/01/2018,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Altyn,Demir,>18,İstanbul,31/01/2018,Argument,Tanıdığı\xa0Birisi,No,Firearm,Arrested
+İsmi,Bilinmiyor,Unknown,Adana,01/02/2018,Unknown,Unknown,No,Bilinmiyor,Investigation Ongoing
 Serpil,K.,>18,İzmir,01/02/2018,Argument,Relative,No,Firearm,Suicide
 Esra,Dilgin,Unknown,Tekirdağ,01/02/2018,Unknown,Unknown,No,Bilinmiyor,Investigation Ongoing
-İsmi,Bilinmiyor,Unknown,Adana,01/02/2018,Unknown,Unknown,No,Bilinmiyor,Investigation Ongoing
 M.,K.,>18,Batman,03/02/2018,Argument,Husband,No,Firearm,Suicide
 Şefika,S.,>18,Iğdır,04/02/2018,Rape,Acquaintance,No,Sharp Object,Arrested
 Hanife,Turan,>18,Sakarya,05/02/2018,Unknown,Unknown,No,Unknown,Autopsy
 Leyla,Karal,>18,İstanbul,07/02/2018,Argument,Husband,No,Sharp Object,Arrested
 Asiye,Kılıçel,>18,Konya,09/02/2018,Infidelity,Husband,No,Firearm,Suicide
-Ayşe,Keltek,>18,İzmir,10/02/2018,Unknown,Unknown,No,Sharp Object,Unknown
-Fatma,P.,>18,Şanlıurfa,10/02/2018,Argument,Unknown,No,Düşme,Unknown
 Hatice,Koç,>18,Düzce,10/02/2018,Divorce Request,Husband,No,Firearm,Suicide
+Fatma,P.,>18,Şanlıurfa,10/02/2018,Argument,Unknown,No,Düşme,Unknown
+Ayşe,Keltek,>18,İzmir,10/02/2018,Unknown,Unknown,No,Sharp Object,Unknown
 Nihal,Kaya,>18,İstanbul,11/02/2018,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Nurgül,Karakoç,>18,Zonguldak,11/02/2018,Unknown,Acquaintance,No,Firearm,Arrested
 Neziha,Öktem,>18,Ankara,12/02/2018,"Argument, Jealousy",Ex-Boyfriend,No,Sharp Object,Arrested
 Hafife,Temel,>18,Van,12/02/2018,Unknown,Husband,No,Beating,Arrested
 Gizem,Eşit,>18,Kars,12/02/2018,"Argument, Divorce Request",Husband,No,Firearm,Arrested
 Zuhal,Kırlangıç,>18,Adana,13/02/2018,Rejection,Ex-Husband,No,Firearm,Suicide
-Nısrin,Kırdi,>18,İstanbul,14/02/2018,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Hülya,Tekbey,>18,İzmir,14/02/2018,Unknown,Unknown,No,Burning,Unknown
-Nurdan,Şahin,<18,Denizli,15/02/2018,Unknown,Father,Yes,Firearm,Suicide
-Ayşe,Şahin,>18,Denizli,15/02/2018,Unknown,Husband,Yes,Firearm,Suicide
+Nısrin,Kırdi,>18,İstanbul,14/02/2018,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Bahar,Kılıç,>18,Ordu,15/02/2018,Unknown,Uncle,No,"Ateşli Silah, Kesici Alet",Arrested
+Ayşe,Şahin,>18,Denizli,15/02/2018,Unknown,Husband,Yes,Firearm,Suicide
+Nurdan,Şahin,<18,Denizli,15/02/2018,Unknown,Father,Yes,Firearm,Suicide
 Nuray,Vatansever,>18,Bursa,16/02/2018,Unknown,Unknown,No,Unknown,Unknown
 Ganime,Varsak,>18,Kırıkkale,17/02/2018,Unknown,Unknown,No,Burning,Investigation
 Gülfidan,Kıvrak,>18,Balıkesir,17/02/2018,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Hürü,Temiz,>18,Osmaniye,18/02/2018,Argument,Husband,No,Firearm,Arrested
-Aysen,Kızıl,>18,Samsun,18/02/2018,Unknown,Unknown,No,By Strangulation,Investigation Ongoing
 İsmi,Bilinmiyor,>18,Kayseri,18/02/2018,Unknown,Unknown,No,Unknown,Investigation Ongoing
+Aysen,Kızıl,>18,Samsun,18/02/2018,Unknown,Unknown,No,By Strangulation,Investigation Ongoing
+Hürü,Temiz,>18,Osmaniye,18/02/2018,Argument,Husband,No,Firearm,Arrested
+H.,Y.,>18,Kocaeli,19/02/2018,Accident,Husband,No,Tazzikli Su,Investigation
 Ayşe,Başaran,>18,Isparta,19/02/2018,Argument,Ex-Husband,No,Firearm,Arrested
 C.,Ö.,>18,Ankara,19/02/2018,Jealousy,Husband,No,Firearm,Arrested
-H.,Y.,>18,Kocaeli,19/02/2018,Accident,Husband,No,Tazzikli Su,Investigation
 Fadime,Korkmaz,>18,İstanbul,20/02/2018,Argument,Husband,No,Sharp Object,Arrested
 Ebru,Çetinkaya,<18,Balıkesir,20/02/2018,Argument,Acquaintance,No,Firearm,Arrested
 Melike,Çetinkaya,>18,Balıkesir,20/02/2018,Argument,Acquaintance,No,Firearm,Arrested
@@ -2178,15 +2178,15 @@ Sevgi,Kökener,>18,Çorum,27/02/2018,Unknown,Unknown,No,Unknown,Investigation On
 Zuhal,Öcal,>18,İzmir,27/02/2018,Unknown,Unknown,No,Düşme,Investigation Ongoing
 Serpil,Halat,>18,Muğla,27/02/2018,Argument,Father-in-Law,No,Firearm,Arrested
 İsmi,Bilinmiyor,>18,Kocaeli,28/02/2018,Unknown,Unknown,No,By Strangulation,Unknown
-Gamze,Kuru,>18,Çorum,28/02/2018,Argument,Ex-Husband,No,Firearm,Wanted
 Katerina/Ekaterina,Çetin,>18,Antalya,28/02/2018,Argument,Husband's Brother,No,By Strangulation,Arrested
+Gamze,Kuru,>18,Çorum,28/02/2018,Argument,Ex-Husband,No,Firearm,Wanted
 Hatice,Öztürk,>18,İstanbul,01/03/2018,Argument,Son,No,Sharp Object,Arrested
-Kübra,Fırat,>18,Malatya,03/03/2018,Divorce Request,Husband,No,Firearm,Arrested
 Hümeyra,A.,>18,Sakarya,03/03/2018,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Gülgülizar,Ayalp,>18,Kahramanmaraş,04/03/2018,Unknown,Husband,No,Firearm,Arrested
+Kübra,Fırat,>18,Malatya,03/03/2018,Divorce Request,Husband,No,Firearm,Arrested
 Dilara,Kandak,>18,Antalya,04/03/2018,Unknown,Ex-Husband,No,Belirtilmemiş,Arrested
-Muradiye,Bektaş,>18,İstanbul,05/03/2018,Rejection,Boyfriend,No,Firearm,Suicide
+Gülgülizar,Ayalp,>18,Kahramanmaraş,04/03/2018,Unknown,Husband,No,Firearm,Arrested
 S.,D.,>18,İstanbul,05/03/2018,Argument,Husband,No,Firearm,Suicide
+Muradiye,Bektaş,>18,İstanbul,05/03/2018,Rejection,Boyfriend,No,Firearm,Suicide
 İsmi,Bilinmiyor,>18,İstanbul,08/03/2018,Hate Crime,Unknown,No,Beating,Wanted
 Ayten,Gülçınar,>18,Ankara,08/03/2018,Inheritance,Boyfriend's Son,Yes,Firearm,Wanted
 Roman,,>18,İstanbul,08/03/2018,Hate Crime,Acquaintance,No,"Kesici Alet, Boğma",Arrested
@@ -2313,8 +2313,8 @@ Leyla,Aldemir,<18,Ağrı,03/07/2018,Unknown,"Uncle, Relatives",No,Unknown,Unknow
 Zemzem,Server,>18,Şanlıurfa,03/07/2018,Argument,Husband,No,Sharp Object,Arrested
 Hatice,Uzun,>18,İstanbul,04/07/2018,Suspicion of Infidelity,Brother,No,Unknown,Arrested
 Yeşim,Sabay,>18,Bursa,09/07/2018,Argument,Acquaintance,No,Firearm,Arrested
-Rahime,Erdem,>18,Adana,11/07/2018,Unknown,Unknown,No,Unknown,Unknown
 Suna,T.,>18,Antalya,11/07/2018,Unknown,Unknown,No,Unknown,Unknown
+Rahime,Erdem,>18,Adana,11/07/2018,Unknown,Unknown,No,Unknown,Unknown
 Gülşen,Narşap,>18,İzmir,11/07/2018,Argument,Husband,No,Sharp Object,Arrested
 Zümrüthen,Kutluay,>18,Manisa,11/07/2018,Argument,Husband,No,Beating,Arrested
 Ayşe,Yardımcı,>18,Bolu,13/07/2018,Unknown,Unknown,No,Unknown,Unknown
@@ -2324,7 +2324,6 @@ Süreyya,C.,>18,Mersin,17/07/2018,Unknown,Husband,No,Yüksekten Düşme,Arrested
 Karin Ellen,Hitzel,>18,Antalya,18/07/2018,Rejection,Acquaintance,No,"Darp, Boğularak",Arrested
 Aysel,Kurt,>18,Gaziantep,19/07/2018,Argument,Boyfriend,No,Beating,Arrested
 Güneş,Karabuçan,>18,İstanbul,21/07/2018,Jealousy,Husband,No,By Strangulation,Arrested
-Nigar Tevfik,Erhalk,>18,Lefkoşa,26/07/2018,Argument,Husband,No,Firearm,Arrested
 Mercan,Okumuş,>18,İstanbul,01/08/2018,"Rejection, Divorce Request",Husband,No,Sharp Object,Arrested
 Zarına,Saıdova,>18,Samsun,02/08/2018,Unknown,Unknown,No,"Darp, Boğularak",Wanted
 Delal,Ahmet,>18,İstanbul,03/08/2018,Unknown,Relative,No,Unknown,Arrested
@@ -2333,9 +2332,9 @@ Emine,Eski,>18,Şanlıurfa,04/08/2018,Unknown,Unknown,No,Unknown,Unknown
 Semanur,A.,>18,Samsun,04/08/2018,Unknown,Unknown,No,Firearm,Investigation Ongoing
 Sıla,D.,<18,Zonguldak,06/08/2018,Hostility,Acquaintances,No,Firearm,Investigation Ongoing
 Sarıgül,Hamarat,>18,İstanbul,07/08/2018,Unknown,Unknown,No,Firearm,Unknown
-Belma,Yavuz,>18,Bursa,07/08/2018,Argument,Husband,No,Sharp Object,Arrested
-Dudu,Çeştepe,>18,Zonguldak,07/08/2018,Jealousy,Ex-Husband,No,Sharp Object,Arrested
 Hulud,Hemdos,>18,İstanbul,07/08/2018,Honor,Husband,No,Sharp Object,Wanted
+Dudu,Çeştepe,>18,Zonguldak,07/08/2018,Jealousy,Ex-Husband,No,Sharp Object,Arrested
+Belma,Yavuz,>18,Bursa,07/08/2018,Argument,Husband,No,Sharp Object,Arrested
 M.,S.,>18,Kayseri,08/08/2018,Rejection,Boyfriend,No,Firearm,Suicide
 Kübra,Oğur,>18,Batman,08/08/2018,Argument,Husband,No,Firearm,Suicide
 Esengül,Kurd,>18,Samsun,08/08/2018,Unknown,Unknown,No,Unknown,Investigation Ongoing
@@ -2488,9 +2487,9 @@ Simge,Yıldız,>18,Antalya,19/12/2018,Unknown,Ex-Fiancé,No,Firearm,Suicide
 Meral,U.,>18,Hatay,19/12/2018,Argument,Father-in-Law,No,Firearm,Arrested
 Sadiye,Andış,>18,Mardin,20/12/2018,Argument,Son-in-Law,No,Firearm,Arrested
 Lina,Halid,>18,İstanbul,20/12/2018,"Hostility, Argument",Relative,No,"Darp, Boğma, Yakma",Arrested
-Amira,Alyassouf,>18,Konya,21/12/2018,Argument,Husband's Brother,No,Sharp Object,Arrested
-Rojda,Bulga,>18,Mardin,21/12/2018,Unknown,Husband,No,Firearm,Wanted
 Sadiye,Andiç,>18,Mardin,21/12/2018,Unknown,Son-in-Law,No,Firearm,Wanted
+Rojda,Bulga,>18,Mardin,21/12/2018,Unknown,Husband,No,Firearm,Wanted
+Amira,Alyassouf,>18,Konya,21/12/2018,Argument,Husband's Brother,No,Sharp Object,Arrested
 Zuhal,Kayalp,>18,Bursa,22/12/2018,Argument,Husband,No,Sharp Object,Arrested
 Nefise,Dolapçı,>18,İstanbul,22/12/2018,Argument,Acquaintance,No,Sharp Object,Arrested
 Hatice,Bahçecioğlu,>18,Antalya,22/12/2018,Unknown,Ex-Husband,No,Firearm,Arrested
@@ -2565,8 +2564,8 @@ Esme,Aksakal,>18,İstanbul,07/02/2019,Jealousy,Husband,No,Sharp Object,Arrested
 Saja Jamel,Mansur,>18,Bursa,07/02/2019,Argument,Husband,Yes,Sharp Object,Arrested
 Masoudeh,Hashemi,>18,Burdur,08/02/2019,Rejection,Religious Spouse,No,"Darp, Kesici Alet",Arrested
 Mesude,Haşimi,>18,Burdur,09/02/2019,Unknown,Unknown,No,Tespit Edilmeyen,Unknown
-Feride,Ercan,>18,Ankara,11/02/2019,Deciding on Her Life,Boyfriend,No,Beating,Arrested
 Rabia,K.,>18,İstanbul,11/02/2019,Jealousy,Boyfriend,No,Sharp Object,Arrested
+Feride,Ercan,>18,Ankara,11/02/2019,Deciding on Her Life,Boyfriend,No,Beating,Arrested
 Sibel,Gökbulut,>18,Kırıkkale,12/02/2019,Unknown,Acquaintance,No,Beating,Arrested
 Fatma Dibes,Sezgin,>18,Çorum,12/02/2019,Unknown,Unknown,No,Sharp Object,Unknown
 Fatma,Sezgin,>18,Çorum,12/02/2019,Unknown,Unknown,No,Sharp Object,Unknown
@@ -2579,28 +2578,27 @@ Evin,Tankaş,>18,Tunceli,17/02/2019,Unknown,Unknown,No,Unknown,Unknown
 Döndü,Şengül,>18,Ankara,18/02/2019,Divorce Request,Husband,No,Firearm,Arrested
 Güllü,A.,>18,Manisa,19/02/2019,Argument,Relative,No,Firearm,Wanted
 Kadriye,San,>18,İzmir,21/02/2019,Unknown,Unknown,No,"Aç bırakılma, İltihap",Investigation Ongoing
-Ruhiye,Keser,>18,İstanbul,22/02/2019,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 H.,K.,>18,Trabzon,22/02/2019,Unknown,Unknown,No,Burning,Unknown
+Ruhiye,Keser,>18,İstanbul,22/02/2019,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 İsmi,Bilinmiyor,>18,Hatay,22/02/2019,Unknown,Unknown,No,Unknown,Unknown
 Rabia,Tümkaya,>18,Hatay,23/02/2019,Unknown,Ex-Husband,No,Firearm,Arrested
 Selin,Çulha,>18,Hatay,25/02/2019,Honor,Uncle,No,Firearm,Arrested
 Dilek,Atalay,>18,Aydın,28/02/2019,For Protecting a Girl from Harassment,Unknown Person,No,Firearm,Arrested
 Ayşe,Dayıoğlu,>18,Kocaeli,04/03/2019,While Protecting Her Daughter,Son-in-Law,No,Firearm,Suicide
-Ayyuş,Çetin,>18,İzmir,05/03/2019,Separation Request,Boyfriend,No,Firearm,Arrested
 Ayşe,Solmaz,>18,İstanbul,05/03/2019,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Kezban,Ercan,>18,İstanbul,05/03/2019,Unknown,Unknown,No,Unknown,Investigation Ongoing
+Ayyuş,Çetin,>18,İzmir,05/03/2019,Separation Request,Boyfriend,No,Firearm,Arrested
 Zehra,Demirin,>18,Antalya,06/03/2019,Rejection,Boyfriend,No,İntihar,Arrested
 Arzu,Özkan,>18,İstanbul,06/03/2019,Anger,Son,No,Beating,Arrested
 İsmi,Bilinmiyor,>18,Maltepe,07/03/2019,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Fikar,Talu,>18,Kırşehir,12/03/2019,Money,Son,No,Unknown,Wanted
 Leyli,E.,>18,Mersin,14/03/2019,Divorce Request,Husband,No,Vurucu Alet,Arrested
 Sibel,Bektaş,>18,Tunceli,16/03/2019,Unknown,Husband,No,Firearm,Suicide
-Akile Nacisoy,Akdoğan,>18,Girne,16/03/2019,Jealousy,Husband,No,Yüksekten Düşme,Arrested
+Satı,Demirci,>18,Samsun,17/03/2019,Argument,Acquaintance,No,Sharp Object,Arrested
 Fatma,Erdoğan,>18,İstanbul,17/03/2019,Divorce Request,Husband,Yes,Firearm,Arrested
 Özlem,S.,>18,İstanbul,17/03/2019,Argument,Boyfriend,No,Firearm,Suicide
-Satı,Demirci,>18,Samsun,17/03/2019,Argument,Acquaintance,No,Sharp Object,Arrested
-Birgül,Bilal,>18,İzmir,18/03/2019,Argument,Ex-Boyfriend,No,Firearm,Suicide
 Fatma,Yıldız,>18,İzmir,18/03/2019,Unknown,Brother-in-Law,No,Firearm,Suicide
+Birgül,Bilal,>18,İzmir,18/03/2019,Argument,Ex-Boyfriend,No,Firearm,Suicide
 Nihal,Işıldar,>18,Antalya,19/03/2019,Argument,Husband,No,Firearm,Wanted
 Saadet,Kocaoğlan,>18,Gaziantep,19/03/2019,Argument,Husband,No,"Darp, Boğularak",Arrested
 Mine,Topçu,>18,Tokat,20/03/2019,Argument,Boyfriend,No,Firearm,Arrested
@@ -2615,35 +2613,35 @@ Fatma,Şengül,>18,İstanbul,30/03/2019,Envy,Acquaintance,No,Firearm,Arrested
 Emine,Yıldız,>18,Kahramanmaraş,04/04/2019,Unknown,Relative,No,Firearm,Arrested
 Hamide,Gezer,>18,Aydın,04/04/2019,Separation Request,Boyfriend,No,Firearm,Arrested
 Najia,Arabzai,>18,İstanbul,05/04/2019,Rejection,Boyfriend,No,Unknown,Arrested
-Reyhan,İrketi,>18,Adana,08/04/2019,While Protecting Her Sister,Sister's Husband,No,Firearm,Arrested
-Eda,K.,>18,Mersin,08/04/2019,Unknown,Boyfriend,No,Unknown,Arrested
 Nur Muhammet,Berzo,>18,Niğde,08/04/2019,Unknown,Older Brother,No,Sharp Object,Arrested
 Ayla,Ö.,>18,Adana,08/04/2019,Divorce Request,Husband,No,Firearm,Arrested
+Eda,K.,>18,Mersin,08/04/2019,Unknown,Boyfriend,No,Unknown,Arrested
+Reyhan,İrketi,>18,Adana,08/04/2019,While Protecting Her Sister,Sister's Husband,No,Firearm,Arrested
 Hayat,Hattab,>18,Bursa,08/04/2019,Unknown,Husband,No,By Strangulation,Wanted
-Hayat,Meşail,>18,Bursa,09/04/2019,Unknown,Husband,No,By Strangulation,Arrested
-Sabah,Meşaıl,>18,Bursa,09/04/2019,Unknown,Son-in-Law,No,"Boğularak, Darp",Arrested
-Mukadder,Nogay,>18,Afyonkarahisar,09/04/2019,Argument,Boyfriend,No,Beating,Arrested
 Eda,Kaymaklı,>18,Mersin,09/04/2019,Jealousy,Boyfriend,No,Sharp Object,Arrested
+Mukadder,Nogay,>18,Afyonkarahisar,09/04/2019,Argument,Boyfriend,No,Beating,Arrested
+Sabah,Meşaıl,>18,Bursa,09/04/2019,Unknown,Son-in-Law,No,"Boğularak, Darp",Arrested
+Hayat,Meşail,>18,Bursa,09/04/2019,Unknown,Husband,No,By Strangulation,Arrested
 Özge,Y.,>18,Şanlıurfa,10/04/2019,Argument,Husband,No,Firearm,Arrested
+Gözde,Çulhaoğlu,>18,Erzurum,13/04/2019,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Aslı Yıldız,Güçlü,>18,Kahramanmaraş,13/04/2019,Unknown,Ex-Husband,No,Firearm,Arrested
 Hatice,Şahin,>18,Afyonkarahisar,13/04/2019,Unknown,Older Brother,No,Firearm,Arrested
 Aysel,Şahin,>18,Afyonkarahisar,13/04/2019,Unknown,Older Brother,No,Firearm,Arrested
-Gözde,Çulhaoğlu,>18,Erzurum,13/04/2019,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Fatma,Bayram,>18,Manisa,19/04/2019,While Protecting Her Daughter,Daughter's Ex-Boyfriend,No,Firearm,Suicide
 Rabia,Bayram,>18,Manisa,19/04/2019,"Argument, Separation Request",Ex-Boyfriend,No,Firearm,Suicide
-Arzu,Sabancaoğlu,>18,İstanbul,20/04/2019,Divorce Request,Husband,No,Firearm,Arrested
+Fatma,Bayram,>18,Manisa,19/04/2019,While Protecting Her Daughter,Daughter's Ex-Boyfriend,No,Firearm,Suicide
 Ş.,A.,>18,Malatya,20/04/2019,Unknown,Father-in-Law,No,Firearm,Arrested
-Gülsüm,Taş,>18,Tunceli,22/04/2019,Unknown,Unknown,No,Sharp Object,Unknown
+Arzu,Sabancaoğlu,>18,İstanbul,20/04/2019,Divorce Request,Husband,No,Firearm,Arrested
 Dilan,Tutucu,>18,İzmir,22/04/2019,Jealousy,Ex-Boyfriend,No,Firearm,Arrested
+Gülsüm,Taş,>18,Tunceli,22/04/2019,Unknown,Unknown,No,Sharp Object,Unknown
 Sultan,Çınkır,>18,Manisa,23/04/2019,Argument,Husband,No,Firearm,Suicide
 Esra,K.,>18,Şanlıurfa,24/04/2019,Unknown,Unknown,No,Firearm,Unknown
-Sibel,Akçalı,>18,İzmir,25/04/2019,Argument,Husband,No,Sharp Object,Arrested
 Cemile,Aydın,>18,Batman,25/04/2019,Unknown,Unknown,No,Firearm,Unknown
+Sibel,Akçalı,>18,İzmir,25/04/2019,Argument,Husband,No,Sharp Object,Arrested
+Ayşe,Hündür,>18,Samsun,27/04/2019,Being an Alzheimer's Patient,Son and Daughter-in-Law,No,Beating,Trial Ongoing
 Ayşe,İ.,>18,Şanlıurfa,27/04/2019,Argument,Husband,No,Sharp Object,Arrested
 Gamze,Ünlü,>18,Muğla,27/04/2019,Divorce Request,Husband,No,Firearm,Arrested
-Ayşe,Hündür,>18,Samsun,27/04/2019,Being an Alzheimer's Patient,Son and Daughter-in-Law,No,Beating,Trial Ongoing
-Aycan,Bozbay,>18,Sakarya,28/04/2019,Unknown,Husband,No,Firearm,Suicide
 Serra,Bozbay,<18,Sakarya,28/04/2019,Unknown,Father,No,Firearm,Suicide
+Aycan,Bozbay,>18,Sakarya,28/04/2019,Unknown,Husband,No,Firearm,Suicide
 İsmi,Bilinmiyor,Unknown,Konya,29/04/2019,Unknown,Unknown,No,Unknown,Unknown
 Hatice,Ü.,>18,İzmir,29/04/2019,Unknown,Husband,No,By Strangulation,Arrested
 İlkay,Sivaslı,>18,İstanbul,30/04/2019,For Wanting to Die,Hired Killer,No,Firearm,Arrested
@@ -2656,8 +2654,8 @@ Billur,Cucur,>18,İstanbul,07/05/2019,"Argument, Divorce Request",Husband,No,Sha
 Dilek,Zengin,>18,Adana,07/05/2019,Divorce Request,Husband,No,"Vurucu Alet, Kesici Alet",Arrested
 Songül,D.,>18,Bingöl,08/05/2019,Unknown,Husband,No,Firearm,Arrested
 Gülşen,Gündüz,>18,Sivas,09/05/2019,Money,Unknown Persons,No,Firearm,Arrested
-Gökçe,Saygı,>18,Antalya,15/05/2019,Jealousy,Acquaintance,No,Sharp Object,Arrested
 Fatma,Kalkan,>18,İzmir,15/05/2019,Unknown,Son,No,Poisoning,Arrested
+Gökçe,Saygı,>18,Antalya,15/05/2019,Jealousy,Acquaintance,No,Sharp Object,Arrested
 Ayşenur,Erçin,>18,Samsun,16/05/2019,Divorce Request,Husband,No,Firearm,Suicide
 Özgü,O.,>18,Kocaeli,18/05/2019,Jealousy,Husband,No,Sharp Object,Arrested
 Gizem,Tabak,>18,İzmir,19/05/2019,Argument,Boyfriend,No,Firearm,Suicide
@@ -2669,68 +2667,68 @@ Fındık,Ş.,>18,Niğde,21/05/2019,Argument,Husband,No,Firearm,Arrested
 Sakine,Oğuz,>18,Tunceli,21/05/2019,Unknown,Unknown Person,No,"Ateşli Silah, Darp",Arrested
 Anneliese Ilse,Gansert,>18,Antalya,21/05/2019,Unknown,Acquaintance,No,By Strangulation,Arrested
 Seher,Özer,>18,Aydın,22/05/2019,Reconciliation Request,Boyfriend,No,Firearm,Suicide
-Fehime,Küçük,>18,İstanbul,23/05/2019,Unknown,Son-in-Law,No,Firearm,Arrested
 Sevdiye,Tosun,>18,İzmir,23/05/2019,Unknown,Son,No,By Strangulation,Arrested
-Ayşegül,Ç.,>18,İstanbul,23/05/2019,Argument,Husband,No,Firearm,Arrested
+Fehime,Küçük,>18,İstanbul,23/05/2019,Unknown,Son-in-Law,No,Firearm,Arrested
 Hüsniye,Işık,>18,Tekirdağ,23/05/2019,Argument,Boyfriend,No,Yüksekten Atma,Arrested
+Ayşegül,Ç.,>18,İstanbul,23/05/2019,Argument,Husband,No,Firearm,Arrested
 Hatice,Dabaz,>18,Bartın,24/05/2019,Unknown,Son,No,Sharp Object,Arrested
 Ayşe Özlem,Bağdemir,>18,İstanbul,25/05/2019,Unknown,Ex-Husband,No,By Strangulation,Arrested
 Zeynep,Katan,>18,Kayseri,26/05/2019,Unknown,Husband,No,Firearm,Suicide
-Merve,Ünal,>18,Diyarbakır,27/05/2019,Argument,Boyfriend,No,Firearm,Arrested
 İsmi,Bilinmiyor,<18,Adana,27/05/2019,Unknown,Father,No,Beating,Arrested
+Merve,Ünal,>18,Diyarbakır,27/05/2019,Argument,Boyfriend,No,Firearm,Arrested
 Ecrin,Kurnaz,<18,Samsun,28/05/2019,Unknown,Unknown,No,Unknown,Arrested
 Tatiana,Açan,>18,İstanbul,30/05/2019,Unknown,Tanıdığı\xa0Birisi,No,Sharp Object,Arrested
 Fatma,Yılmaz,>18,Kütahya,31/05/2019,Argument,Boyfriend,No,By Strangulation,Arrested
-Şengül,G.,>18,Muğla,02/06/2019,While Protecting Her Daughter-in-Law,Acquaintance,No,Firearm,Arrested
 Aygül,Günler,>18,Diyarbakır,02/06/2019,Argument,Husband,No,Sharp Object,Arrested
+Şengül,G.,>18,Muğla,02/06/2019,While Protecting Her Daughter-in-Law,Acquaintance,No,Firearm,Arrested
 Sarantunya,Tsendsuren,>18,İstanbul,03/06/2019,Jealousy,Husband,No,Sharp Object,Arrested
 Emel,Yalçın,>18,Mersin,04/06/2019,"Argument, Reconciliation Request",Ex-Boyfriend,No,Sharp Object,Wanted
 Derya,H.,>18,Gaziantep,04/06/2019,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Remziye,Bakımlı,>18,Samsun,06/06/2019,Unknown,Acquaintance,No,Ateşl Silah,Arrested
 Fatma,Aybar,>18,Malatya,10/06/2019,Hostility,Acquaintances,No,Firearm,Arrested
 Tuğba,Ekiz,>18,Karaman,12/06/2019,"Divorce Request, Argument",Husband,No,Sharp Object,Arrested
-Vicdan,Ürgüp,>18,Yalova,13/06/2019,Argument,Daughter's Husband's Relatives,No,"Darp, Kesici Alet",Arrested
 Elif Özden,Uzun,>18,İstanbul,13/06/2019,Argument,Husband,No,Beating,Wanted
+Vicdan,Ürgüp,>18,Yalova,13/06/2019,Argument,Daughter's Husband's Relatives,No,"Darp, Kesici Alet",Arrested
 Melek,Yılmaz,>18,Batman,14/06/2019,Argument,Husband,No,Firearm,Suicide
 Fatma,Akkaya,>18,Manisa,15/06/2019,Theft,Unknown Persons,No,Beating,Arrested
 Münevver,Delibaşı,>18,Kahramanmaraş,16/06/2019,Unknown,Unknown,No,Firearm,Investigation Ongoing
 N.,S.,>18,Sakarya,16/06/2019,Unknown,Unknown,No,Firearm,Investigation Ongoing
+Derya,Yörükoğlu,>18,İstanbul,17/06/2019,Unknown,Husband,No,Sharp Object,Arrested
 Firdevs,S.,>18,İstanbul,17/06/2019,Unknown,Boyfriend,No,Firearm,Suicide
 İnayet,Ç.,>18,Tekirdağ,17/06/2019,Argument,"Son, Husband",No,Sharp Object,Arrested
-Derya,Yörükoğlu,>18,İstanbul,17/06/2019,Unknown,Husband,No,Sharp Object,Arrested
 Filiz,Sarı,>18,Mersin,18/06/2019,Argument,Ex-Husband,No,Firearm,Suicide
 Şener,Akyurt,>18,İstanbul,19/06/2019,Suspicion of Infidelity,Husband,No,Firearm,Arrested
-Nazan,Kırkgöz,>18,Bursa,19/06/2019,Unknown,Unknown,No,Firearm,Investigation Ongoing
 Fatma,Korur,>18,Bursa,19/06/2019,Argument,Husband,No,Sharp Object,Arrested
 Defne,,>18,Afyonkarahisar,19/06/2019,Hate Crime,Unknown Person,No,Sharp Object,Arrested
+Nazan,Kırkgöz,>18,Bursa,19/06/2019,Unknown,Unknown,No,Firearm,Investigation Ongoing
+Ayşe,Yalçınkaya,>18,Tekirdağ,20/06/2019,Unknown,Unknown,No,Firearm,Unknown
 Nazan,Kırkgöz,>18,Bursa,20/06/2019,Argument,Unknown Person,No,Firearm,Arrested
 Gamze,Ceylan,>18,İstanbul,20/06/2019,Unknown,Acquaintance,No,Firearm,Arrested
-Ayşe,Yalçınkaya,>18,Tekirdağ,20/06/2019,Unknown,Unknown,No,Firearm,Unknown
 Fatma,Akdağ,>18,İzmir,21/06/2019,Jealousy,Sister's Ex-Husband,No,Firearm,Arrested
 Habibe,Çevik,>18,İzmir,21/06/2019,Jealousy,Ex-Husband,No,Firearm,Arrested
 Fidan,Altundağ,>18,Ankara,21/06/2019,Argument,Acquaintance,No,Firearm,Arrested
 Ketevan Katamadze,Dönmez,>18,Antalya,21/06/2019,Argument,Acquaintance,No,By Strangulation,Arrested
 Bağdat,Dahır,>18,Adana,23/06/2019,Argument,Older Brother,No,Sharp Object,Arrested
-Kezban,Yıldız,>18,Konya,26/06/2019,Argument,Husband,No,Firearm,Suicide
 İsmi,Bilinmiyor,>18,İstanbul,26/06/2019,Unknown,Unknown,No,By Strangulation,Investigation Ongoing
 Fıruza,Akhmedova,>18,İstanbul,26/06/2019,Unknown,Unknown,No,By Strangulation,Investigation Ongoing
+Kezban,Yıldız,>18,Konya,26/06/2019,Argument,Husband,No,Firearm,Suicide
 Gülnur,Yılmaz,>18,Balıkesir,27/06/2019,While Protecting Her Mother,Father,No,Firearm,Arrested
 Filiz,Kaplan,>18,Mersin,28/06/2019,Unknown,Ex-Husband,No,Firearm,Wanted
 Derya,Oğan,>18,İstanbul,28/06/2019,Unknown,Husband,No,Firearm,Suicide
 Tuğba,Sarı,>18,Konya,28/06/2019,Unknown,Acquaintance,No,Unknown,Arrested
 Şeyma,Sarı,>18,Konya,28/06/2019,Unknown,Acquaintance,No,Unknown,Arrested
-Gökçen,Ş.,>18,Çorum,30/06/2019,Divorce Request,Husband,No,Firearm,Arrested
 Gökcen,Şişman,>18,Çorum,30/06/2019,Divorce Request,Husband,No,Firearm,Arrested
-Şükran,Cantaş,>18,İstanbul,01/07/2019,Argument,Husband,No,Firearm,Suicide
+Gökçen,Ş.,>18,Çorum,30/06/2019,Divorce Request,Husband,No,Firearm,Arrested
 Sultan,Tat,>18,Antalya,01/07/2019,Unknown,Unknown,No,Firearm,Investigation Ongoing
+Şükran,Cantaş,>18,İstanbul,01/07/2019,Argument,Husband,No,Firearm,Suicide
 Filiz,K.,>18,Bursa,03/07/2019,Argument,Husband,No,Firearm,Arrested
 Meryem,Aktan,>18,Mersin,05/07/2019,Unknown,Sibling,No,Firearm,Arrested
 Afet,Mammadli,>18,Amasya,06/07/2019,Unknown,Unknown,No,Firearm,Investigation Ongoing
 Haıyun,Chen,>18,İstanbul,08/07/2019,Unknown,Unknown Person,No,Sharp Object,Unknown
 Müberra,Kuzdan,>18,Kahramanmaraş,08/07/2019,Unknown,Husband,No,Firearm,Arrested
 A.,Ç.,>18,Hakkari,09/07/2019,Unknown,Unknown,No,Firearm,Unknown
-Büşra,Güçlü,>18,Adana,10/07/2019,Argument,Husband,No,Firearm,Arrested
 Songül,Yalçın,>18,Bursa,10/07/2019,Argument,Fiancé,No,Beating,Arrested
+Büşra,Güçlü,>18,Adana,10/07/2019,Argument,Husband,No,Firearm,Arrested
 Elif,E.,>18,Tekirdağ,11/07/2019,Jealousy,Husband,No,Ateşl Silah,Arrested
 Sevim,Koç,>18,Konya,13/07/2019,Unknown,Ex-Son-in-Law,No,Firearm,Suicide
 Ayşe,Altundaş,>18,İstanbul,18/07/2019,Forbidden Relationship,Cousin,No,Firearm,Arrested
@@ -2738,9 +2736,9 @@ Hasine,Şanlı,>18,Denizli,18/07/2019,Unknown,Boyfriend,No,Beating,Arrested
 Gülen,Pamukçu,>18,İstanbul,23/07/2019,Separation Request,Ex-Fiancé,No,Sharp Object,Wanted
 Saime,Durgel,>18,Adana,23/07/2019,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Halime,Şenal,>18,Antalya,24/07/2019,Jealousy,Boyfriend,No,Sharp Object,Arrested
-Nuray,Anar,>18,Kocaeli,25/07/2019,Unknown,Ex-Husband,No,Firearm,Suicide
-Mürvet,İ.,>18,İzmir,25/07/2019,Argument,Grandchild,No,Sharp Object,Arrested
 Fatma,Aydoğdu,>18,Çanakkale,25/07/2019,Argument,Husband,No,Firearm,Arrested
+Mürvet,İ.,>18,İzmir,25/07/2019,Argument,Grandchild,No,Sharp Object,Arrested
+Nuray,Anar,>18,Kocaeli,25/07/2019,Unknown,Ex-Husband,No,Firearm,Suicide
 Zeyneb El,Adir,>18,Konya,30/07/2019,Unknown,Husband,No,Firearm,Arrested
 Hatice,Kavak,>18,Mersin,31/07/2019,Divorce Request,Husband,No,Sharp Object,Arrested
 Gülay,Şimşek,>18,Kayseri,01/08/2019,"Argument, Separation Request",Ex-Boyfriend,No,Firearm,Arrested
@@ -2750,15 +2748,15 @@ Ayşe,Karaman,>18,Ankara,03/08/2019,Unknown,Unknown,No,İlaç,Investigation Ongo
 Özge,Sazlı,>18,Ankara,05/08/2019,Unknown,Older Brother,No,Sharp Object,Arrested
 Ülviye,İnce,>18,Eskişehir,05/08/2019,Argument,Boyfriend,No,Sharp Object,Suicide
 Meryem,D.,>18,Adana,05/08/2019,Argument,Husband,No,Firearm,Arrested
-Ulviye,İnce,>18,Eskişehir,06/08/2019,Argument,Boyfriend,No,Sharp Object,Arrested
 Nuray,Toprak,>18,Yozgat,06/08/2019,Unknown,Ex-Husband,No,Firearm,Suicide
+Ulviye,İnce,>18,Eskişehir,06/08/2019,Argument,Boyfriend,No,Sharp Object,Arrested
 İsmi,Bilinmiyor,>18,Kırıkkale,07/08/2019,Argument,Husband,No,Firearm,Suicide
 Zöhre,Sevinç,>18,Gaziantep,07/08/2019,Argument,Husband,No,Sharp Object,Arrested
 Filiz,E.,>18,Şanlıurfa,08/08/2019,Argument,Husband,No,Firearm,Arrested
 Rukiye,E.,<18,Şanlıurfa,08/08/2019,Argument,Father,No,Firearm,Arrested
 Arzu,Ertan,>18,Muğla,09/08/2019,Argument,Unknown Person,No,Firearm,Arrested
-Özge,Biraol,>18,İstanbul,09/08/2019,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 İsmi,Bilinmiyor,>18,Isparta,09/08/2019,Unknown,Acquaintance,No,"Kesici, Delici Alet",Arrested
+Özge,Biraol,>18,İstanbul,09/08/2019,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Fatma Hülya,Yıldız,>18,Ankara,10/08/2019,Divorce Request,Husband,Yes,"Kesici Alet, darp, boğma",Unknown
 İfakat,Doğan,>18,Kayseri,13/08/2019,Unknown,Son,No,Firearm,Suicide
 Kader,Ç.,>18,Antalya,14/08/2019,Honor,Older Brother,No,Sharp Object,Arrested
@@ -2767,15 +2765,15 @@ Emine,Şahin,>18,Samsun,15/08/2019,Jealousy,Husband,No,Firearm,Arrested
 Ayşe,Adıgüzel,>18,Isparta,15/08/2019,"Argument, While Protecting a Woman",Acquaintance,No,Firearm,Arrested
 Asiye,Aydoğmuş,>18,Isparta,15/08/2019,Argument,Boyfriend,No,Firearm,Arrested
 Merve,Kotan,>18,Aydın,16/08/2019,"Argument, Separation Request",Ex-Boyfriend,No,Firearm,Arrested
-Emrah,Konal,>18,Yalova,17/08/2019,Unknown,Boyfriend,No,Firearm,Suicide
 Zümrüt,Er,>18,İzmir,17/08/2019,Unknown,Ex-Husband,No,"Ateşli Silah, Darp",Arrested
+Emrah,Konal,>18,Yalova,17/08/2019,Unknown,Boyfriend,No,Firearm,Suicide
 Emine,Bulut,>18,Kırıkkale,18/08/2019,Argument,Ex-Husband,No,Sharp Object,Arrested
 Selin,Cebeci,<18,Balıkesir,19/08/2019,Stray Bullet,Tanımadığı\xa0Biri,No,Firearm,Arrested
 Kebire,Atanmaz,>18,Elazığ,20/08/2019,Argument,Acquaintance,No,Firearm,Arrested
 Emine,N.,>18,Ağrı,20/08/2019,Unknown,Husband,No,Firearm,Arrested
 Bedriye,Kangal,>18,Balıkesir,20/08/2019,Unknown,Grandchild,No,Sharp Object,Arrested
-Münevver,Narin,>18,Diyarbakır,21/08/2019,Argument,Acquaintances,No,Firearm,Arrested
 Halise,Narin,>18,Diyarbakır,21/08/2019,Argument,Acquaintances,No,Firearm,Arrested
+Münevver,Narin,>18,Diyarbakır,21/08/2019,Argument,Acquaintances,No,Firearm,Arrested
 Tuba,Erkol,>18,Konya,22/08/2019,Argument,Husband,Yes,Sharp Object,Arrested
 Emel Hac,Hüseyin,>18,Batman,23/08/2019,Unknown,Husband,No,Beating,Arrested
 Meryem,Beykoz,>18,Samsun,24/08/2019,Argument,Husband,No,Firearm,Arrested
@@ -2787,19 +2785,19 @@ Tuğba,Anlak,>18,İstanbul,27/08/2019,Theft,Acquaintances,No,Firearm,Arrested
 Meryem,K.,>18,Ordu,29/08/2019,Argument,Son,No,By Strangulation,Arrested
 Zeynep,Atagül,<18,Denizli,29/08/2019,Unknown,Boyfriend,No,Firearm,Arrested
 Maryam,Hussaını,>18,Niğde,29/08/2019,Unknown,Unknown,No,Unknown,Unknown
-Zeynep,Yavuz,>18,İstanbul,31/08/2019,Divorce Request,Husband,No,Sharp Object,Arrested
 Ebru,Tenk,>18,Kocaeli,31/08/2019,Argument,Acquaintance,No,Firearm,Arrested
+Zeynep,Yavuz,>18,İstanbul,31/08/2019,Divorce Request,Husband,No,Sharp Object,Arrested
 Melike,Baştürk,>18,Tekirdağ,31/08/2019,Divorce Request,Husband,No,Firearm,Arrested
 Sibel,Ç.,>18,Niğde,02/09/2019,Divorce Request,Husband,No,Firearm,Arrested
-Yuliia,Bilohub,>18,Antalya,03/09/2019,Unknown,Acquaintance,No,Boğulma,Arrested
 Birsen,Mıngır,>18,Konya,03/09/2019,Unknown,Husband,No,Firearm,Wanted
+Yuliia,Bilohub,>18,Antalya,03/09/2019,Unknown,Acquaintance,No,Boğulma,Arrested
 Sibel,Çetinel,>18,Niğde,03/09/2019,Divorce Request,Husband,No,Firearm,Wanted
 Gülşah,Karaduman,>18,Sinop,04/09/2019,Accident,Unknown Persons,No,Firearm,Arrested
 Türkan,Kulu,>18,Manisa,05/09/2019,Unknown,Unknown,No,Sharp Object,Unknown
 Aysun,B.,>18,Elazığ,05/09/2019,Unknown,Relative,No,Firearm,Arrested
 Hafize,Kurban,>18,Denizli,06/09/2019,Divorce Request,Husband,No,Sharp Object,Arrested
-Özlem,Sarıyıldız,>18,İzmir,07/09/2019,Argument,Husband,No,Ateşli Sialh,Suicide
 Hilal,Güneş,>18,İstanbul,07/09/2019,Unknown,Unknown,No,Yüksekten Düşme,Unknown
+Özlem,Sarıyıldız,>18,İzmir,07/09/2019,Argument,Husband,No,Ateşli Sialh,Suicide
 Ozodkhon,Abdıkarımova,>18,Zonguldak,09/09/2019,Unknown,Unknown,No,Firearm,Wanted
 Ayşen,A.,>18,Sakarya,09/09/2019,Unknown,Husband,No,Sharp Object,Arrested
 Asiye,Tatlısoy,>18,Niğde,10/09/2019,Hostility,Acquaintance,No,Firearm,Arrested
@@ -2815,28 +2813,28 @@ Zeynep,Güngör,>18,İstanbul,15/09/2019,Unknown,Boyfriend,No,Unknown,Arrested
 Bilem,Doğru,>18,Hatay,18/09/2019,Rejection,Relative,No,Firearm,Arrested
 Sultan,Biryan,>18,Zonguldak,19/09/2019,Unknown,Unknown,No,Unknown,Unknown
 Meral,G.,>18,Ankara,19/09/2019,Argument,Husband,No,Sharp Object,Arrested
-Nazlıcan,A.,<18,İstanbul,19/09/2019,Unknown,Older Brother,No,Sharp Object,Arrested
-Kader,A.,>18,İstanbul,19/09/2019,Unknown,Son,No,Firearm,Arrested
 Kerime,Afsal,>18,Hatay,19/09/2019,Argument,Acquaintance,No,Firearm,Arrested
+Kader,A.,>18,İstanbul,19/09/2019,Unknown,Son,No,Firearm,Arrested
+Nazlıcan,A.,<18,İstanbul,19/09/2019,Unknown,Older Brother,No,Sharp Object,Arrested
 Esin,Ö.,>18,Edirne,20/09/2019,Argument,Son,No,Sharp Object,Arrested
 Nazlıcan,Aydın,<18,İstanbul,21/09/2019,Unknown,Older Brother,No,Sharp Object,Arrested
 Kader,Aydın,>18,İstanbul,21/09/2019,Unknown,Son,No,Sharp Object,Arrested
 Yeter,Baysal,>18,Nevşehir,22/09/2019,Argument,Husband,No,Sharp Object,Arrested
 Hatice,Köse,>18,Bursa,23/09/2019,Unknown,Unknown,No,Unknown,Investigation Ongoing
-İnan,B.,>18,Antalya,24/09/2019,Unknown,"Brother-in-Law, Husband",No,Sharp Object,Wanted
 Suna,Özbey,>18,Isparta,24/09/2019,Unknown,Unknown,No,Unknown,Arrested
 Birgül,K.,>18,Ardahan,24/09/2019,Unknown,Unknown,No,Firearm,Investigation Ongoing
 Asiye,Güzel,>18,Antalya,24/09/2019,Unknown,Ex-Husband,No,Beating,Arrested
+İnan,B.,>18,Antalya,24/09/2019,Unknown,"Brother-in-Law, Husband",No,Sharp Object,Wanted
 Melehat,T.,>18,Nevşehir,26/09/2019,Unknown,Husband,No,Sharp Object,Arrested
 Hülya,Üstün,>18,Bursa,26/09/2019,Argument,Boyfriend,No,Sharp Object,Arrested
 Gülseren,Yılmaz,>18,Antalya,26/09/2019,Divorce Request,Husband,Yes,Sharp Object,Arrested
-Nadira,Kadirova,>18,İstanbul,27/09/2019,Unknown,Unknown,No,Firearm,Unknown
 Seher,A.,>18,Yalova,27/09/2019,"Argument, Jealousy",Husband,No,Sharp Object,Arrested
+Nadira,Kadirova,>18,İstanbul,27/09/2019,Unknown,Unknown,No,Firearm,Unknown
 Melike,Demirci,>18,Adana,28/09/2019,Separation Request,Boyfriend,No,Sharp Object,Arrested
+Rajae Ait,Lhaj,>18,Antalya,29/09/2019,"Argument, While Protecting Her Sister",Brother-in-Law,No,Sharp Object,Arrested
 A.,,>18,Sakarya,29/09/2019,Unknown,"Spouse, Acquaintances",No,Unknown,Arrested
 Tuğçe,Baran,>18,İzmir,29/09/2019,Unknown,Boyfriend,No,Firearm,Arrested
 Figen,Keremoğlu,>18,Van,29/09/2019,Unknown,Unknown,No,Firearm,Wanted
-Rajae Ait,Lhaj,>18,Antalya,29/09/2019,"Argument, While Protecting Her Sister",Brother-in-Law,No,Sharp Object,Arrested
 Hayriye,Kaya,>18,Adana,30/09/2019,Unknown,Unknown,No,By Strangulation,Investigation Ongoing
 Sibel,Köksal,>18,Ankara,02/10/2019,Unknown,Husband,No,"Darp, Boğulma, Kesici Alet",Arrested
 İsmi,Bilinmiyor,Unknown,Antalya,02/10/2019,Unknown,Unknown,No,Unknown,Investigation Ongoing
@@ -2845,12 +2843,12 @@ Adile,Güler,>18,Konya,02/10/2019,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Fadime,B.,>18,Uşak,03/10/2019,Money,Grandchild,No,Beating,Arrested
 Özlem Sancar,Er,>18,İstanbul,04/10/2019,Unknown,Ex-Husband,No,Firearm,Suicide
 Emel,Gaga,>18,Çanakkale,05/10/2019,Unknown,Husband,No,Firearm,Arrested
-Keziban,Kaya,>18,Ağrı,06/10/2019,While Protecting Her Mother,Father,No,Firearm,Arrested
 Fezile,Solmaz,>18,Ağrı,06/10/2019,For Rejecting Her Husband's Bringing a Co-Wife,Husband,No,Firearm,Arrested
+Keziban,Kaya,>18,Ağrı,06/10/2019,While Protecting Her Mother,Father,No,Firearm,Arrested
 Cevahir,Çay,>18,Kayseri,07/10/2019,Rejection,Husband,Yes,Sharp Object,Arrested
+Keziban,Kaya,>18,Ağrı,08/10/2019,While Protecting Her Mother,Father,No,Firearm,Arrested
 Saime,Solmaz,>18,Ağrı,08/10/2019,For Rejecting a Co-Wife,Husband,No,Firearm,Arrested
 Huriye,Helvacı,>18,Afyonkarahisar,08/10/2019,Money,Unknown Person,No,Beating,Arrested
-Keziban,Kaya,>18,Ağrı,08/10/2019,While Protecting Her Mother,Father,No,Firearm,Arrested
 Gizem Vural,Dik,>18,Kayseri,09/10/2019,Argument,Husband,No,Firearm,Wanted
 Nazlı,Dere,>18,İstanbul,09/10/2019,Money,Unknown,No,Sharp Object,Unknown
 Işıl,Aydın,>18,Balıkesir,11/10/2019,Argument,Husband,No,Sharp Object,Arrested
@@ -2864,8 +2862,8 @@ Fatima,Karaközgil,>18,İstanbul,23/10/2019,Money,Acquaintance,No,By Strangulati
 Nuran,Gökalp,>18,Tekirdağ,24/10/2019,Argument,Boyfriend,No,Sharp Object,Arrested
 Fatma Birgül,Yalçınkaya,>18,Kayseri,24/10/2019,For Being an Alzheimer's Patient,Husband,No,By Strangulation,Arrested
 Serap,Turhan,>18,İzmir,24/10/2019,Unknown,Unknown,No,Firearm,Investigation Ongoing
-Cansu,Güven,>18,Adıyaman,26/10/2019,Unknown,Unknown,No,Firearm,Unknown
 Sude Naz,Atalay,12,Afyonkarahisar,26/10/2019,Argument,Older Brother,No,Beating,Arrested
+Cansu,Güven,>18,Adıyaman,26/10/2019,Unknown,Unknown,No,Firearm,Unknown
 Songül,Önemli,>18,Adıyaman,26/10/2019,Unknown,Unknown,No,Firearm,Unknown
 Ümmühan,Güllü,>18,Mardin,28/10/2019,Argument,Son-in-Law,No,Firearm,Arrested
 Belma,Çınar,>18,Mardin,28/10/2019,Argument,Husband,No,Firearm,Arrested
@@ -2876,10 +2874,10 @@ Fatma,Efe,>18,Adana,30/10/2019,Unknown,Unknown,No,By Strangulation,Unknown
 Gülperi,Onur,>18,Antalya,31/10/2019,Unknown,Boyfriend,No,Yüksekten Düşme,Arrested
 Mutebar,A.,>18,Diyarbakır,03/11/2019,Argument,Husband,No,Sharp Object,Arrested
 Seda,Kurt,>18,İstanbul,04/11/2019,Argument,Husband,No,Sharp Object,Arrested
-Aysun,Yeşil,>18,Konya,05/11/2019,Argument,Friend,No,Sharp Object,Arrested
 Şafak,Bozkurt,>18,Diyarbakır,05/11/2019,Unknown,Unknown,No,İlaç,Unknown
-Melisa,K.,>18,Bilecik,06/11/2019,Unknown,Unknown,No,Firearm,Unknown
+Aysun,Yeşil,>18,Konya,05/11/2019,Argument,Friend,No,Sharp Object,Arrested
 Suriye,Soydaş,>18,Çanakkale,06/11/2019,Unknown,Unknown,No,Unknown,Unknown
+Melisa,K.,>18,Bilecik,06/11/2019,Unknown,Unknown,No,Firearm,Unknown
 İrem,Bahçe,<18,Mersin,07/11/2019,Honor,Older Brother,No,Firearm,Arrested
 Ceren,Şimşek,<18,Antalya,09/11/2019,Financial Difficulty,Father,No,Poisoning,Suicide
 Sultan,Şimşek,>18,Antalya,09/11/2019,Financial Difficulty,Husband,No,Poisoning,Suicide
@@ -2895,8 +2893,8 @@ Halidiye El,Hamit,>18,Konya,15/11/2019,Argument,Husband,No,Beating,Arrested
 Zübeyde,Delen,>18,İstanbul,16/11/2019,Unknown,Husband,No,Poisoning,Suicide
 Rabia,Yılmaz,>18,İstanbul,16/11/2019,Rejection,Tanıdığı\xa0Birisi,No,Firearm,Arrested
 Ebrü,Öztürk,>18,Isparta,17/11/2019,Argument,Sibling,No,Firearm,Arrested
-Melisa,Kalem,>18,İzmir,18/11/2019,Argument,Boyfriend,No,Firearm,Arrested
 Serpil,Sarı,>18,Osmaniye,18/11/2019,Unknown,Husband,No,By Strangulation,Arrested
+Melisa,Kalem,>18,İzmir,18/11/2019,Argument,Boyfriend,No,Firearm,Arrested
 Güleda,Cankel,>18,Isparta,19/11/2019,Argument,Boyfriend,No,"Darp, Kesici Alet",Arrested
 Saliha,Büyükkayaoğlu,>18,Kastamonu,19/11/2019,Unknown,Unknown,No,Unknown,Unknown
 Ebru,Öztürk,>18,Isparta,19/11/2019,Argument,Sibling,No,Firearm,Wanted
@@ -2907,12 +2905,12 @@ Firdus,Aliyeva,>18,Antalya,24/11/2019,Argument,Acquaintance,No,Firearm,Arrested
 Nihal,Akar,>18,İstanbul,24/11/2019,For Being Sick,Father,No,Firearm,Arrested
 Zeynep,Kurt,>18,İstanbul,25/11/2019,Threat,"Husband, Acquaintance",No,Yüksekten Düşme,Arrested
 Sevgi,Polat,>18,İzmir,26/11/2019,Argument,Husband,No,Sharp Object,Arrested
-Durdu,G.,>18,Adana,01/12/2019,Argument,Son,No,Beating,Arrested
 Fatma,Demir,>18,Mersin,01/12/2019,Argument,Husband,No,Sharp Object,Arrested
 Ceylan,Ortayayla,>18,İzmir,01/12/2019,Divorce Request,Husband,No,Sharp Object,Arrested
+Durdu,G.,>18,Adana,01/12/2019,Argument,Son,No,Beating,Arrested
 Lisha,Yu,>18,İstanbul,02/12/2019,Unknown,Tanımadığı\xa0Birileri,No,Unknown,Arrested
 Ceren,Özdemir,>18,Ordu,04/12/2019,Unknown,Unknown Person,No,Sharp Object,Arrested
-Güllü,Efe,>18,Burdur,05/12/2019,Unknown,Husband,No,Beating,Arrested
+Gül,Efe,>18,Burdur,05/12/2019,Unknown,Husband,No,Beating,Released
 Derya,Tavşan,>18,Adana,10/12/2019,Unknown,Unknown,No,Unknown,Unknown
 Didem,Mengü,>18,İstanbul,12/12/2019,Unknown,Boyfriend,No,Beating,Arrested
 Aslı,Şahin,>18,Kocaeli,12/12/2019,Jealousy,Husband,No,"Darp, Boğularak",Arrested
@@ -2939,13 +2937,13 @@ Tuğçe,Demiryaran,>18,İstanbul,17/01/2020,Unknown,Husband,No,Boğulma,Arrested
 Cennet,Mirzanlı,>18,İstanbul,18/01/2020,Unknown,Unknown,No,Unknown,Unknown
 Seyhan,Yüksekova,>18,İstanbul,19/01/2020,Unknown,Husband,No,Firearm,Arrested
 Tuğba,Açıkgöz,>18,Ankara,20/01/2020,Unknown,Unknown,No,Asılma,Unknown
-Büşra,Yubaşkul,>18,İzmir,22/01/2020,Argument,Ex-Husband,No,"Ateşli Silah, Darp",Arrested
 Alev,Ergin,>18,Kırşehir,22/01/2020,Unknown,Ex-Husband,No,Firearm,Arrested
+Büşra,Yubaşkul,>18,İzmir,22/01/2020,Argument,Ex-Husband,No,"Ateşli Silah, Darp",Arrested
 Gamze,Esen,>18,Aydın,23/01/2020,Argument,Boyfriend,No,"Darp, Yakılma",Arrested
-Şerife,Beceren,>18,Çanakkale,24/01/2020,Unknown,Boyfriend,No,Firearm,Arrested
 Şehriban,Çatı,>18,Mardin,24/01/2020,Unknown,Acquaintance,No,"Boğulma, Darp",Arrested
-Aynur,Erke,>18,İzmir,26/01/2020,Argument,Son,No,Firearm,Suicide
+Şerife,Beceren,>18,Çanakkale,24/01/2020,Unknown,Boyfriend,No,Firearm,Arrested
 Ece,Alça,>18,İstanbul,26/01/2020,Unknown,Boyfriend,No,Sharp Object,Suicide
+Aynur,Erke,>18,İzmir,26/01/2020,Argument,Son,No,Firearm,Suicide
 Fatma,Tümen,>18,Bingöl,28/01/2020,Divorce Request,Husband,Yes,Firearm,Suicide
 Zübeyde,Duran,>18,Kocaeli,29/01/2020,Argument,Boyfriend,No,Firearm,Suicide
 Irma,K.,>18,Kayseri,30/01/2020,Unknown,Unknown,No,Firearm,Unknown
@@ -2956,8 +2954,8 @@ Moreen Mikhael,Yousuf,>18,Samsun,01/02/2020,Unknown,Unknown,No,Unknown,Unknown
 Irmak,Kravishvili,>18,Kayseri,02/02/2020,Jealousy,Acquaintance,No,Firearm,Arrested
 Emine,Yıldırım,>18,Hatay,04/02/2020,Argument,Son,No,Firearm,Suicide
 Pervin,Yıldırım,>18,Hatay,04/02/2020,Argument,Husband,No,Firearm,Suicide
-Manar,Alahmad,>18,İzmir,05/02/2020,Rejection,Acquaintance,No,Sharp Object,Arrested
 Zehra,Erdem,>18,Kocaeli,05/02/2020,Argument,Husband,No,Firearm,Suicide
+Manar,Alahmad,>18,İzmir,05/02/2020,Rejection,Acquaintance,No,Sharp Object,Arrested
 Hatice,Çetinbaş,>18,Kocaeli,06/02/2020,Unknown,Acquaintances,No,"Darp, cinsel saldırı, zehirlenme",Arrested
 Sevil,Arslan,>18,Sinop,06/02/2020,Unknown,Acquaintance,No,Firearm,Arrested
 Şeyma,Yıldız,<18,Ankara,07/02/2020,Honor,Father,No,Firearm,Arrested
@@ -2989,60 +2987,60 @@ Vildan Akkaya,Yılmaz,>18,Karabük,17/03/2020,Unknown,Husband,Yes,Firearm,Arrest
 Dilek,Kaya,>18,Diyarbakır,22/03/2020,Argument,Boyfriend,No,Firearm,Arrested
 Özlem,Mutlu,>18,Bursa,23/03/2020,Rejection,Acquaintance,No,Firearm,Suicide
 Halime,Dursun,>18,Ordu,24/03/2020,Argument,Acquaintance,No,Firearm,Arrested
-Anastasiya,Yazerskaya,>18,Antalya,25/03/2020,Unknown,Acquaintance,No,Unknown,Arrested
 Safiye,Gök,>18,Gaziantep,25/03/2020,Argument,Relative,No,Firearm,Arrested
+Anastasiya,Yazerskaya,>18,Antalya,25/03/2020,Unknown,Acquaintance,No,Unknown,Arrested
 Nuray,Varol,>18,İzmir,26/03/2020,Unknown,Unknown,No,Sharp Object,Investigation Ongoing
 Hatice,Kurt,>18,Rize,27/03/2020,Unknown,Ex-Husband,No,Firearm,Arrested
-Aysim,Erülker,>18,İzmir,01/04/2020,Argument,Acquaintance,No,Sharp Object,Suicide
 Neşe,Orhan,>18,Aydın,01/04/2020,Money,Ex-Husband,No,Firearm,Arrested
 Satı,İ.,>18,Karabük,01/04/2020,Unknown,Son,No,Sharp Object,Arrested
+Aysim,Erülker,>18,İzmir,01/04/2020,Argument,Acquaintance,No,Sharp Object,Suicide
 Sıddıka,K.,>18,İstanbul,02/04/2020,Argument,Son,No,By Strangulation,Arrested
 Hacer,Metin,>18,Van,02/04/2020,Unknown,Unknown,No,Unknown,Unknown
 G.,L.,>18,Ağrı,05/04/2020,Unknown,Husband,No,Firearm,Arrested
 Gülcemal,Polat,>18,Ordu,06/04/2020,Unknown,Husband,No,Firearm,Investigation Ongoing
 Gülşen,Temir,>18,Kastamonu,07/04/2020,Argument,Acquaintance,No,Firearm,Suicide
 Esra,Kılıçaslan,>18,Tunceli,08/04/2020,Unknown,Unknown,No,Unknown,Unknown
-Eduard,Groso,>18,Aydın,09/04/2020,Unknown,Unknown,No,Sharp Object,Unknown
 Aysel,Akkurt,>18,Adana,09/04/2020,Unknown,Unknown,No,Firearm,Investigation Ongoing
-Kiraz,Yıldırım,>18,Kocaeli,10/04/2020,"Argument, Jealousy",Husband,No,Sharp Object,Arrested
+Eduard,Groso,>18,Aydın,09/04/2020,Unknown,Unknown,No,Sharp Object,Unknown
 Gül,Y.,>18,İzmir,10/04/2020,Unknown,Boyfriend,No,Firearm,Arrested
-İsmi,Bilinmiyor,<18,Antalya,14/04/2020,Unknown,Unknown,No,Unknown,Unknown
+Kiraz,Yıldırım,>18,Kocaeli,10/04/2020,"Argument, Jealousy",Husband,No,Sharp Object,Arrested
 İsmi,Bilinmiyor,>18,İstanbul,14/04/2020,Unknown,Unknown,No,Unknown,Unknown
+İsmi,Bilinmiyor,<18,Antalya,14/04/2020,Unknown,Unknown,No,Unknown,Unknown
+Bircan,Eliş,<18,Antalya,15/04/2020,Unknown,Unknown,No,"Asma, Nefessiz Kalma",Unknown
 Naziye,Oğuz,>18,Bingöl,15/04/2020,Unknown,Unknown,No,Unknown,Unknown
 Nurgül,Boz,>18,İstanbul,15/04/2020,"Argument, Jealousy",Boyfriend,No,Sharp Object,Arrested
-Bircan,Eliş,<18,Antalya,15/04/2020,Unknown,Unknown,No,"Asma, Nefessiz Kalma",Unknown
 Gamze,Pala,>18,Rize,16/04/2020,Rejection,Acquaintance,No,"Kesici Alet, Ateşli Silah",Arrested
 N.,A.,>18,Van,16/04/2020,Unknown,Unknown,No,Firearm,Unknown
 Kısmet,Demir,>18,Mersin,17/04/2020,Argument,Boyfriend,No,"Kesici Alet, Darp",Arrested
 Meral,Ahmetoğlu,>18,İstanbul,18/04/2020,Argument,Unknown Person,No,Boğulma,Arrested
 D.,A.,<18,Adıyaman,18/04/2020,Accident,Cousin,No,Firearm,Arrested
 Hicret,Beyazsu,>18,Van,20/04/2020,Unknown,Unknown,No,Unknown,Unknown
-Ceylan,Aslan,<18,Gaziantep,21/04/2020,Unknown,Father,No,Beating,Arrested
 Sylva Waltraud,Umissky,>18,Antalya,21/04/2020,Unknown,Unknown,No,Unknown,Unknown
+Ceylan,Aslan,<18,Gaziantep,21/04/2020,Unknown,Father,No,Beating,Arrested
 Rojin,Ece,<18,Mardin,23/04/2020,Unknown,Unknown,No,Firearm,Unknown
 Friba,H.,>18,İstanbul,23/04/2020,Unknown,Tanıdığı\xa0Birileri,No,By Strangulation,Arrested
 Berfin,Çalgıcı,<18,Mardin,24/04/2020,Unknown,Unknown Person,No,Firearm,Arrested
 N.,Ş.,<18,Batman,25/04/2020,Unknown,Unknown,No,Asılarak,Unknown
 Halime,Mısırlı,>18,Manisa,26/04/2020,Argument,Acquaintance,No,Firearm,Arrested
-Naime,Taş,>18,Osmaniye,28/04/2020,Argument,Husband,No,"Darp, Yüksekten Düşme",Arrested
 Ayşe,D.,>18,Konya,28/04/2020,Argument,Boyfriend,No,Sharp Object,Arrested
+Naime,Taş,>18,Osmaniye,28/04/2020,Argument,Husband,No,"Darp, Yüksekten Düşme",Arrested
 Maryam,Hussaını,>18,Niğde,29/04/2020,Unknown,Unknown,No,Unknown,Unknown
 Huriye,Karadeniz,>18,Samsun,30/04/2020,Argument,Tanıdığı\xa0Birisi,No,Firearm,Arrested
 G.,G.,>18,Çorum,02/05/2020,Unknown,Unknown,No,Unknown,Unknown
 Şerife,Dalyanoğlu,>18,Rize,03/05/2020,Argument,Relative,No,Firearm,Unknown
 Bahriye,Dalyanoğlu,>18,Rize,03/05/2020,Argument,Relative,No,Firearm,Unknown
 Zekiye,Of,>18,İstanbul,05/05/2020,Unknown,Husband,No,Unknown,Suicide
+Neslihan,Dumlupınar,>18,Denizli,07/05/2020,Unknown,Unknown,No,Unknown,Unknown
 Figen,Yakışır,>18,Diyarbakır,07/05/2020,Unknown,Unknown,No,Unknown,Unknown
 Ayşe,Savdıç,>18,Tokat,07/05/2020,Unknown,Unknown,No,Unknown,Unknown
-Neslihan,Dumlupınar,>18,Denizli,07/05/2020,Unknown,Unknown,No,Unknown,Unknown
 Münevver,Albaç,>18,Sivas,08/05/2020,Argument,Husband,No,Firearm,Arrested
 Ceren,Atlı,>18,Van,09/05/2020,Unknown,Unknown,No,Firearm,Unknown
 Hülya,Özmen,>18,Erzurum,10/05/2020,Jealousy,Relative,No,Firearm,Arrested
 Fatemeh,Alidadishamsabadi,>18,İstanbul,13/05/2020,Unknown,Son-in-Law,No,Unknown,Arrested
 Ceylan,Akpolat,>18,Kars,14/05/2020,Unknown,Unknown,No,"Darp, Asılarak",Investigation Ongoing
 Selda,Başaran,>18,İstanbul,15/05/2020,Argument,Husband,No,Sharp Object,Unknown
-İsmi,Bilinmiyor,>18,Adana,15/05/2020,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Neslihan,Çalar,>18,Batman,15/05/2020,Unknown,Unknown,No,Firearm,Investigation Ongoing
+İsmi,Bilinmiyor,>18,Adana,15/05/2020,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Mehtap,G.,>18,İstanbul,17/05/2020,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Fatma,K.,>18,Çanakkale,17/05/2020,"Argument, Divorce Request",Husband,No,Sharp Object,Unknown
 Fatma,Kökoğlu,>18,Çanakkale,18/05/2020,"Argument, Divorce Request",Husband,No,Sharp Object,Arrested
@@ -3051,41 +3049,41 @@ Pınar,Sarı,>18,Ordu,19/05/2020,Unknown,Unknown,No,Unknown,Investigation Ongoin
 Sema,Aslan,>18,Kars,20/05/2020,"Hostility, Argument",Tanıdığı\xa0Birisi,No,Firearm,Arrested
 Canan,B.,>18,Isparta,21/05/2020,Unknown,Unknown,No,By Strangulation,Unknown
 Ceren,Kultaş,>18,Manisa,22/05/2020,Unknown,Unknown Person,No,Firearm,Unknown
+Seher,A.,>18,Isparta,23/05/2020,Argument,Son,No,Sharp Object,Arrested
 Selma,Tetik,>18,Ankara,23/05/2020,Unknown,Husband,No,Firearm,Arrested
 Pakize,Öztaş,>18,Ağrı,23/05/2020,Unknown,Unknown,No,Unknown,Unknown
-Seher,A.,>18,Isparta,23/05/2020,Argument,Son,No,Sharp Object,Arrested
 Zeynep,Şenpınar,>18,Muğla,24/05/2020,Argument,Boyfriend,No,"Darp, Kesici Alet",Arrested
-M.,Ç.,<18,Bursa,25/05/2020,"Accident, Abandonment",Unknown,No,Araba Kazası,Unknown
 Selda,Geredeli,>18,Bartın,25/05/2020,Argument,Neighbor,No,Firearm,Arrested
+M.,Ç.,<18,Bursa,25/05/2020,"Accident, Abandonment",Unknown,No,Araba Kazası,Unknown
 Fatma,Günay,>18,Edirne,26/05/2020,Unknown,Son,No,Beating,Arrested
 S.,Y.,>18,Denizli,27/05/2020,Unknown,Unknown,No,Unknown,Unknown
 Hüsniye,Ummat,>18,Şanlıurfa,27/05/2020,Unknown,Unknown,No,Unknown,Unknown
 Berfin,Ep,<18,Siirt,28/05/2020,Unknown,Ex-Boyfriend,No,Firearm,Arrested
 Güzel,Koçyiğit,>18,Ağrı,28/05/2020,Unknown,Unknown,No,Unknown,Unknown
 Gülnur,Kocabaş,>18,Manisa,28/05/2020,Suspicion of Infidelity,Boyfriend,No,Firearm,Arrested
-Sevilay,Alkaç,>18,Mersin,30/05/2020,Accident,Unknown,No,Firearm,Unknown
-Rukiye,Çerman,>18,Rize,30/05/2020,Argument,Husband,No,Sharp Object,Arrested
 Nurcan,Polat,>18,Diyarbakır,30/05/2020,Unknown,Unknown,No,Firearm,Unknown
-İsmi,Bilinmiyor,<18,Konya,31/05/2020,Unknown,Unknown,No,Unknown,Unknown
+Rukiye,Çerman,>18,Rize,30/05/2020,Argument,Husband,No,Sharp Object,Arrested
+Sevilay,Alkaç,>18,Mersin,30/05/2020,Accident,Unknown,No,Firearm,Unknown
 Zehra,Yalçın,>18,Mardin,31/05/2020,Unknown,Unknown,No,Firearm,Unknown
+İsmi,Bilinmiyor,<18,Konya,31/05/2020,Unknown,Unknown,No,Unknown,Unknown
 Sabahat,Oral,>18,Mardin,01/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Sare,Gök,>18,Mardin,03/06/2020,Unknown,Unknown,No,Beating,Unknown
 Hatice,Çankaya,>18,Diyarbakır,03/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Nasiba,Mamatklova,>18,İstanbul,03/06/2020,Unknown,Husband,No,By Strangulation,Arrested
+Hatice,Batmaz,>18,Denizli,04/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Aleyna,Çakır,>18,Ankara,04/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Hülya,K.,>18,Diyarbakır,04/06/2020,Hostility,Acquaintances,No,Firearm,Unknown
-Hatice,Batmaz,>18,Denizli,04/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Ayşegül,Aktürk,>18,İstanbul,05/06/2020,Rejection,Acquaintance,No,Sharp Object,Arrested
 Zana,Polat,>18,Ağrı,05/06/2020,Unknown,Unknown,No,Firearm,Unknown
+Miray,Yılmaz,>18,İstanbul,06/06/2020,Unknown,Unknown Person,No,Firearm,Unknown
 Carmen Florentina,Aydoğan,>18,Ankara,06/06/2020,Argument,Unknown,No,Firearm,Unknown
 Nargül,Ünver,>18,Konya,06/06/2020,Jealousy,Boyfriend,No,Firearm,Arrested
-Miray,Yılmaz,>18,İstanbul,06/06/2020,Unknown,Unknown Person,No,Firearm,Unknown
 Şenaz,Ürün,>18,Mardin,07/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Gülnur,A.,>18,İzmir,07/06/2020,Argument,Husband,No,Sharp Object,Arrested
+Eda Nur,Şahin,>18,Kahramanmaraş,08/06/2020,Argument,Unknown,No,Unknown,Unknown
 Hatice,Çelik,>18,İstanbul,08/06/2020,Argument,Husband,No,Firearm,Arrested
 Türkan,A.,>18,Mersin,08/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Güler,A.,>18,İzmir,08/06/2020,Argument,Husband,No,Sharp Object,Arrested
-Eda Nur,Şahin,>18,Kahramanmaraş,08/06/2020,Argument,Unknown,No,Unknown,Unknown
 İsmi,Bilinmiyor,>18,Gaziantep,10/06/2020,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Duygu,Delen,17,Gaziantep,10/06/2020,Rejection,Ex-Boyfriend,No,by Being Thrown of the Balcony,Arrested
 Aslıhan,Alkılınç,>18,Elazığ,11/06/2020,Divorce Request,Husband,No,Sharp Object,Arrested
@@ -3096,9 +3094,9 @@ Nermin,Yumuşak,>18,İstanbul,12/06/2020,Divorce Request,Husband,No,Sharp Object
 Songül,K.,>18,Bursa,13/06/2020,Argument,Husband,No,Sharp Object,Arrested
 Serpil,Karataş,>18,Bursa,13/06/2020,"Divorce Request, Argument",Husband,No,Sharp Object,Arrested
 Nuray,Ercan,>18,Aydın,13/06/2020,Argument,Husband,No,Firearm,Suicide
+Canan,Nergiz,>18,Şırnak,15/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Sevtap,Şahin,>18,Ankara,15/06/2020,Divorce Request,Husband,Yes,By Strangulation,Arrested
 Nazmiye,Kocatürk,>18,Manisa,15/06/2020,Honor,Husband's Brother,No,Sharp Object,Arrested
-Canan,Nergiz,>18,Şırnak,15/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Zatiye,Bayrak,>18,Balıkesir,16/06/2020,Unknown,Unknown,No,Unknown,Unknown
 Merve,Konukoğlu,>18,Elazığ,17/06/2020,Argument,Father,No,Firearm,Arrested
 S.,Kaya,>18,Diyarbakır,19/06/2020,Unknown,Unknown,No,Yüksekten Düşme,Unknown
@@ -3113,8 +3111,8 @@ Saliha,Adsoy,>18,Mardin,27/06/2020,Unknown,Unknown,No,Yüksektedn Düşme,Unknow
 İlknur,Öksüz,>18,Kahramanmaraş,27/06/2020,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Kader,Cengiz,>18,Adana,30/06/2020,Unknown,Father,No,Firearm,Suicide
 Hüsne,Cengiz,>18,Adana,30/06/2020,Unknown,Father,No,Firearm,Suicide
-Gülsüm,Y.,>18,Samsun,01/07/2020,"Separation Request, Argument",Husband,No,Firearm,Arrested
 İkranur,Tirsi,<18,Giresun,01/07/2020,Unknown,Uncle,No,Unknown,Arrested
+Gülsüm,Y.,>18,Samsun,01/07/2020,"Separation Request, Argument",Husband,No,Firearm,Arrested
 Sevil,Özel,>18,Burdur,04/07/2020,Unknown,Ex-Husband,No,Sharp Object,Unknown
 Nuray,Duğrul,>18,Manisa,04/07/2020,Argument,Son,No,Beating,Arrested
 Deniz,Dal,>18,Kayseri,06/07/2020,Unknown,Boyfriend,No,Firearm,Arrested
@@ -3125,21 +3123,21 @@ Zeynep,Topal,>18,Bingöl,07/07/2020,Argument,Husband,No,Firearm,Arrested
 Zahide,Cengiz,>18,Adana,08/07/2020,Argument,Husband,No,Firearm,Suicide
 Zehra,Rahmani,>18,Konya,09/07/2020,Argument,Partner,No,Firearm,Suicide
 Melahat,Önlütürk,>18,Sakarya,11/07/2020,"Tartışma, Kızını\xa0Korurken",Son-in-Law,No,Firearm,Unknown
-Zeynep,Önlütürk,>18,Sakarya,11/07/2020,Argument,Husband,No,Firearm,Unknown
 Sema,Dağ,>18,Ordu,11/07/2020,Argument,Boyfriend,No,Firearm,Suicide
 Evin,Teker,<18,Diyarbakır,11/07/2020,Unknown,Unknown,No,Asılarak,Unknown
+Zeynep,Önlütürk,>18,Sakarya,11/07/2020,Argument,Husband,No,Firearm,Unknown
 Sabriye,Yıldız,>18,Bursa,12/07/2020,Argument,Husband,No,Firearm,Arrested
 Esila,Turan,<18,Tekirdağ,12/07/2020,Unknown,Father,No,Firearm,Suicide
 Hatice,Turan,>18,Tekirdağ,12/07/2020,Unknown,Ex-Religious Spouse,No,Firearm,Suicide
-Dilek,Yüksel,>18,İzmir,13/07/2020,"Argument, Inheritance",Boyfriend,No,Firearm,Arrested
 Hatice,Sevinç,>18,İzmir,13/07/2020,Argument,Neighbor,No,Firearm,Arrested
+Dilek,Yüksel,>18,İzmir,13/07/2020,"Argument, Inheritance",Boyfriend,No,Firearm,Arrested
 Sultan,Kaya,>18,İzmir,14/07/2020,Custody,Ex-Husband,No,Sharp Object,Arrested
 Sultan,K.,>18,İzmir,14/07/2020,"Argument, Custody Given to the Mother",Ex-Husband,No,Sharp Object,Arrested
 Enkhmunkh Erdene,Batsukh,>18,İstanbul,15/07/2020,Jealousy,Boyfriend,No,Sharp Object,Arrested
 Sonbahar,Özcan,>18,İstanbul,19/07/2020,Suspicion of Infidelity,Husband,No,Boğulma,Arrested
 Figen,Karadağ,>18,Kars,19/07/2020,Argument,Acquaintance,No,Firearm,Unknown
-Hayriye,Eroğlu,>18,Samsun,20/07/2020,Unknown,Unknown,No,Asılarak,Unknown
 Hamdiye,Şık,>18,Diyarbakır,20/07/2020,Argument,"Ex-Husband, Husband's Sons",No,Unknown,Arrested
+Hayriye,Eroğlu,>18,Samsun,20/07/2020,Unknown,Unknown,No,Asılarak,Unknown
 Pınar,Gültekin,>18,Muğla,21/07/2020,"Argument, Rejection",Ex-Boyfriend,No,"Boğularak, Darp, Yakılma",Arrested
 Seher,Fak,>18,Antalya,22/07/2020,Argument,Son,No,Firearm,Arrested
 Mücella,Demir,>18,Diyarbakır,23/07/2020,Unknown,Husband,No,Firearm,Unknown
@@ -3149,40 +3147,40 @@ Gönül,Gökçe,>18,Bartın,25/07/2020,Accident,Father-in-Law,No,Firearm,Unknown
 Sümeyya,A.,>18,Mersin,27/07/2020,Divorce Request,Husband,No,Firearm,Arrested
 Şule,Bilgin,>18,Mersin,27/07/2020,While Protecting Her Daughter,Son-in-Law,No,Firearm,Arrested
 Sümeyye,Ateş,>18,Mersin,27/07/2020,Divorce Request,Husband,No,Firearm,Arrested
-Süheyla,Yılmaz,>18,Niğde,30/07/2020,Unknown,Ex-Husband,No,Sharp Object,Unknown
-İsmi,Bilinmiyor,>18,Ankara,30/07/2020,Unknown,Unknown,No,Unknown,Unknown
 Berfin,A.,>18,Mardin,30/07/2020,Unknown,Unknown,No,Firearm,Suicide
-M.,S.,>18,Diyarbakır,30/07/2020,Unknown,Unknown,No,Unknown,Unknown
 Derya,Aslan,>18,İstanbul,30/07/2020,Divorce Request,Husband,No,Firearm,Unknown
-Döndü,Kandur,>18,Sivas,31/07/2020,While Protecting Her Daughter,Unknown Person,Yes,Firearm,Wanted
+M.,S.,>18,Diyarbakır,30/07/2020,Unknown,Unknown,No,Unknown,Unknown
+İsmi,Bilinmiyor,>18,Ankara,30/07/2020,Unknown,Unknown,No,Unknown,Unknown
+Süheyla,Yılmaz,>18,Niğde,30/07/2020,Unknown,Ex-Husband,No,Sharp Object,Unknown
 Deniz Nihan,Tamer,<18,İzmir,31/07/2020,Unknown,Father,No,Firearm,Suicide
+Döndü,Kandur,>18,Sivas,31/07/2020,While Protecting Her Daughter,Unknown Person,Yes,Firearm,Wanted
 Beyza,Kandur,>18,Sivas,31/07/2020,While Protecting a Relative,Unknown Person,Yes,Firearm,Wanted
 Sevgi,Yavuz,>18,Kahramanmaraş,02/08/2020,Argument,Husband,No,Firearm,Arrested
-N.,Y.,<18,Batman,02/08/2020,Unknown,Unknown,No,Firearm,Unknown
 Fatma,Altun,>18,İstanbul,02/08/2020,Unknown,Husband,No,Firearm,Arrested
-Hatice,Şimşek,>18,Antalya,03/08/2020,Argument,Boyfriend,No,Beating,Arrested
+N.,Y.,<18,Batman,02/08/2020,Unknown,Unknown,No,Firearm,Unknown
 Emine,Yanıkoğlu,>18,Ankara,03/08/2020,Divorce Request,Husband,No,Atesli Silah,Arrested
-Durdu,Çetinkaya,>18,Antalya,04/08/2020,Unknown,Unknown,No,Unknown,Unknown
+Hatice,Şimşek,>18,Antalya,03/08/2020,Argument,Boyfriend,No,Beating,Arrested
 Yonca,Tatarka,>18,Balıkesir,04/08/2020,Argument,Ex-Husband,No,Firearm,Arrested
+Durdu,Çetinkaya,>18,Antalya,04/08/2020,Unknown,Unknown,No,Unknown,Unknown
 Dilek,Akbulut,>18,Ankara,05/08/2020,Jealousy,Husband,No,Firearm,Arrested
 Makhfırat,Ashurova,>18,İstanbul,06/08/2020,For Insulting His Manhood,Acquaintance,No,Firearm,Arrested
 Dilan,Karataş,<18,Hatay,09/08/2020,Unknown,Father,No,Asılarak,Suicide
 Merve,Yeşiltaş,>18,Ordu,10/08/2020,Argument,Boyfriend,No,Yakılarak Öldürüldü,Suicide
 Gizem,Filiz,>18,İzmir,13/08/2020,"Threat, Grudge",Ex-Husband,Yes,By Strangulation,Arrested
 Afiyet İkbal,Polat,>18,Adana,13/08/2020,"Argument, Hostility",Son,No,Firearm,Arrested
-Halime,Yüksel,>18,Yozgat,14/08/2020,Argument,Husband,No,Firearm,Arrested
 Duygu,Delen,<18,Gaziantep,14/08/2020,Unknown,Boyfriend,No,Yüksekten Düşme,Arrested
+Halime,Yüksel,>18,Yozgat,14/08/2020,Argument,Husband,No,Firearm,Arrested
 Leyla,T.,>18,Samsun,15/08/2020,Unknown,Unknown,No,Unknown,Unknown
 Melek,Yıldız,>18,Gaziantep,16/08/2020,Unknown,Unknown,No,Firearm,Unknown
-Şahime,Erdoğan,>18,Manisa,17/08/2020,Argument,Ex-Husband,No,Firearm,Wanted
 Damla,Kiraz,>18,Ankara,17/08/2020,Manslaughter with Possible Intent,Unknown Persons,No,Uyuşturucu,Arrested
+Şahime,Erdoğan,>18,Manisa,17/08/2020,Argument,Ex-Husband,No,Firearm,Wanted
 İsmi,Bilinmiyor,>18,Mardin,17/08/2020,Unknown,Unknown,No,Unknown,Unknown
 Dudu\xa0Çağın,,>18,Antalya,18/08/2020,Argument,Husband,No,Sharp Object,Wanted
 Sarya,Ege,>18,Hakkari,19/08/2020,Unknown,Unknown,No,Unknown,Unknown
-Altue El,Hassan,>18,Kilis,20/08/2020,Money,Son-in-Law,No,By Strangulation,Arrested
-Ceyda,Yüksel,>18,İzmir,20/08/2020,Argument,Tanıdığı\xa0Birisi,No,Sharp Object,Arrested
 İpek,Er,>18,Siirt,20/08/2020,Rape,Suicide Due to Rape,No,İntihar,Arrested
+Ceyda,Yüksel,>18,İzmir,20/08/2020,Argument,Tanıdığı\xa0Birisi,No,Sharp Object,Arrested
 Gülseren,Hazır,>18,Gümüşhane,20/08/2020,Unknown,Unknown,No,Unknown,Unknown
+Altue El,Hassan,>18,Kilis,20/08/2020,Money,Son-in-Law,No,By Strangulation,Arrested
 Fatma Esra,Dirlikli,>18,Nevşehir,21/08/2020,"Separation Request, Argument",Husband,No,Firearm,Arrested
 Monna,Rai,>18,Gaziantep,21/08/2020,Unknown,Unknown,No,Asılarak,Unknown
 P.,A.,>18,Van,21/08/2020,Unknown,Unknown,No,Unknown,Unknown
@@ -3190,33 +3188,33 @@ Emir,Canım,>18,İzmir,22/08/2020,Argument,Unknown,No,Düşme,Unknown
 Süreyya Arlıcan,Çiçek,>18,İzmir,22/08/2020,Argument,Husband,No,Beating,Arrested
 Rozygul,Rejepova,>18,İstanbul,23/08/2020,Argument,Acquaintance,No,Sharp Object,Arrested
 Nurbari,Mircihan,<18,Şanlıurfa,25/08/2020,Argument,Older Brother,No,Sharp Object,Arrested
+Ebru,Tekin,>18,Batman,26/08/2020,Argument,Ex-Husband,No,Firearm,Wanted
 Beyhan,Biçer,>18,Eskişehir,26/08/2020,Suspicion of Infidelity,Husband,No,Asılarak,Arrested
 Ayşe,A.,>18,Gaziantep,26/08/2020,Unknown,Husband,No,Sharp Object,Arrested
-Ebru,Tekin,>18,Batman,26/08/2020,Argument,Ex-Husband,No,Firearm,Wanted
 Aynur,Sülükoğlu,>18,Eskişehir,28/08/2020,Argument,Husband,No,Sharp Object,Arrested
-Remziye,Yoldaş,>18,Diyarbakır,29/08/2020,Separation Request,Husband,Yes,Firearm,Wanted
 Aynur Gül,Komekova,>18,İstanbul,29/08/2020,Unknown,Boyfriend,No,Firearm,Suicide
 Naime,Caylan,>18,Denizli,29/08/2020,Unknown,Ex-Husband,No,Sharp Object,Arrested
-Meliha,Kaya,>18,Mardin,31/08/2020,Unknown,Bride's Father,No,Firearm,Wanted
+Remziye,Yoldaş,>18,Diyarbakır,29/08/2020,Separation Request,Husband,Yes,Firearm,Wanted
 Sibel,Şirin,>18,Kütahya,31/08/2020,Debt Issue,Acquaintance,No,Firearm,Arrested
-Sevim,Sökmensuer,>18,İstanbul,31/08/2020,Argument,Boyfriend,No,Sharp Object,Arrested
 Ceren,Duman,<18,İzmir,31/08/2020,Unknown,Tanıdığı\xa0Birileri,No,Unknown,Arrested
-Kanite,Akarslan,>18,Mardin,31/08/2020,Unknown,Unknown,No,Unknown,Unknown
 Dilan,Toptaş,>18,Van,31/08/2020,Argument,Acquaintance,No,Firearm,Arrested
+Kanite,Akarslan,>18,Mardin,31/08/2020,Unknown,Unknown,No,Unknown,Unknown
+Meliha,Kaya,>18,Mardin,31/08/2020,Unknown,Bride's Father,No,Firearm,Wanted
+Sevim,Sökmensuer,>18,İstanbul,31/08/2020,Argument,Boyfriend,No,Sharp Object,Arrested
 Handan,Doğru,>18,İzmir,03/09/2020,Divorce Request,Husband,No,Firearm,Suicide
 Özge,Sevinç,>18,Balıkesir,03/09/2020,Unknown,Acquaintances,No,"Darp, İşkence",Unknown
 Ayşe,Çağlar,>18,Samsun,03/09/2020,Unknown,Unknown,No,Unknown,Unknown
 Zeynep,Sarıaydın,<18,Mersin,03/09/2020,Argument,Husband,No,Firearm,Arrested
 Rabia,Çerçi,>18,Antalya,04/09/2020,Unknown,Acquaintance,No,Firearm,Arrested
+Özlem,Güneş,>18,Kocaeli,05/09/2020,Argument,Husband,No,By Strangulation,Arrested
 Sezay Koçak,Özahi,>18,Gaziantep,05/09/2020,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Sevilay,Kaya,>18,İstanbul,05/09/2020,Betrayal,Boyfriend,No,Sharp Object,Arrested
-Özlem,Güneş,>18,Kocaeli,05/09/2020,Argument,Husband,No,By Strangulation,Arrested
 Semra,A.,>18,Samsun,06/09/2020,Unknown,Unknown,No,Unknown,Unknown
 Meryem,T.,>18,İzmir,09/09/2020,Argument,Husband,No,Sharp Object,Suicide
 Meliha,Kara,>18,Van,12/09/2020,Unknown,Unknown,No,Unknown,Unknown
 Seldağ,Gildir,>18,Adana,13/09/2020,Unknown,Unknown,No,By Strangulation,Unknown
-Döndü,G.,>18,Malatya,14/09/2020,Argument,Husband,No,Sharp Object,Arrested
 İsmi,Bilinmiyor,>18,İstanbul,14/09/2020,Unknown,Unknown,No,"Darp, Kesici Alet",Unknown
+Döndü,G.,>18,Malatya,14/09/2020,Argument,Husband,No,Sharp Object,Arrested
 Sevil,Kutlu,>18,Kayseri,15/09/2020,Unknown,Boyfriend,No,Unknown,Arrested
 Larysa,Kuzkyk,>18,İstanbul,15/09/2020,Unknown,Unknown,No,Yüksekten Düşme,Investigation Ongoing
 Fatma,Altuner,>18,Konya,17/09/2020,Argument,Husband,No,Firearm,Suicide
@@ -3228,20 +3226,20 @@ Rihab,el-Rihabi,>18,Adana,22/09/2020,Unknown,Unknown,No,Firearm,Investigation On
 İpek,Harbelioğlu,>18,Hatay,24/09/2020,Unknown,Tanımadığı\xa0Birileri,No,Firearm,Wanted
 Elif,Yılmaz,>18,İstanbul,25/09/2020,Jealousy,Husband,No,Firearm,Arrested
 Mahsume,Kanbere,>18,Uşak,25/09/2020,"Argument, Rejection",Acquaintance,No,Sharp Object,Wanted
-Nuriye,Şimşek,>18,Tokat,26/09/2020,Unknown,Unknown,No,Unknown,Unknown
 N.,S.,>18,İstanbul,26/09/2020,Unknown,Unknown,No,Unknown,Investigation Ongoing
+Nuriye,Şimşek,>18,Tokat,26/09/2020,Unknown,Unknown,No,Unknown,Unknown
 Meltem,Dağ,>18,Muğla,29/09/2020,Argument,Husband,Yes,Firearm,Suicide
 Arzu Gül,Komekova,>18,İstanbul,29/09/2020,Unknown,Boyfriend,No,Firearm,Suicide
 Serap,Öner,>18,Adana,29/09/2020,Argument,Husband,Yes,Sharp Object,Wanted
-Şeyda,Yılmaz,>18,İstanbul,30/09/2020,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Cemile,Kumuz,>18,Zonguldak,30/09/2020,Hostility,Acquaintance,No,Firearm,Suicide
+Şeyda,Yılmaz,>18,İstanbul,30/09/2020,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Cansu,Y.,>18,Van,01/10/2020,Unknown,Unknown,No,Firearm,Unknown
-Emel,Orhan,>18,Muğla,02/10/2020,"Argument, Jealousy",Husband,No,Firearm,Arrested
-Seher,Öztürk,>18,Mersin,02/10/2020,Unknown,Unknown,No,Firearm,Investigation Ongoing
-Tuğba,Keleş,>18,Adana,02/10/2020,Rejection,Unknown Person,No,Firearm,Suicide
-Hatun Havva,Duran,>18,Kayseri,02/10/2020,Argument,Brother,No,Firearm,Arrested
 Seyhan,Karaca,>18,Kayseri,02/10/2020,Argument,Neighbor,No,Firearm,Arrested
+Hatun Havva,Duran,>18,Kayseri,02/10/2020,Argument,Brother,No,Firearm,Arrested
 Sinem,Kaya,>18,Aydın,02/10/2020,Rejection,Religious Spouse,No,Firearm,Arrested
+Seher,Öztürk,>18,Mersin,02/10/2020,Unknown,Unknown,No,Firearm,Investigation Ongoing
+Emel,Orhan,>18,Muğla,02/10/2020,"Argument, Jealousy",Husband,No,Firearm,Arrested
+Tuğba,Keleş,>18,Adana,02/10/2020,Rejection,Unknown Person,No,Firearm,Suicide
 Hülya,Güllüce,>18,Adana,05/10/2020,Jealousy,Religious Spouse,No,Firearm,Arrested
 Bihter,Yalçınsoy,>18,İzmir,08/10/2020,"Divorce Request, Rejection",Husband,No,Sharp Object,Arrested
 Gül,Gülsüm,>18,İstanbul,11/10/2020,Rejection,Religious Spouse,Yes,By Strangulation,Arrested
@@ -3250,8 +3248,8 @@ Makbule,Can,>18,Antalya,12/10/2020,Argument,Son-in-Law,No,Firearm,Wanted
 Gamze,Esgicioğlu,>18,Isparta,13/10/2020,Unknown,Unknown,No,Sharp Object,Unknown
 Hatice,Tusu,Re\x13şit,Aydın,16/10/2020,Rejection,Ex-Boyfriend,No,By Strangulation,Arrested
 Hazal,Tektaş,>18,İstanbul,17/10/2020,Rejection,Unknown Person,No,Firearm,Suicide
-Zülfiye,Yüksekova,>18,İstanbul,19/10/2020,Unknown,Son-in-Law,No,Firearm,Arrested
 Kumsal,Karataş,<18,Antalya,19/10/2020,Unknown,Father,No,Firearm,Arrested
+Zülfiye,Yüksekova,>18,İstanbul,19/10/2020,Unknown,Son-in-Law,No,Firearm,Arrested
 Merve,Aslan,>18,Diyarbakır,21/10/2020,Honor,Brother,No,Firearm,Arrested
 Sıdıka,Üner,>18,İstanbul,23/10/2020,Unknown,Husband,No,Sharp Object,Arrested
 Gülya,Barutçu,>18,Konya,28/10/2020,While Protecting Her Daughter,Daughter's Fiancé,No,Firearm,Suicide
@@ -3661,21 +3659,21 @@ Kamuran,Tün,>18,İstanbul,13/10/2021,Honor Killing,Son,No,Sharp Object,Arrested
 Esra,Yıldız,>18,İstanbul,15/10/2021,Unknown,Unknown,No,Sharp Object,Arrested
 Müzeyyen,Ç.,>18,Kastamonu,17/10/2021,Accident,Son,No,Firearm,Investigation Ongoing
 Hadika,Çağlar,>18,Mersin,18/10/2021,Unknown,Husband,No,Sharp Object,Suicide
-Kader,Güler,>18,İstanbul,21/10/2021,Unknown,Husband,No,Asılma,Unknown
 Yadigar,Adıgüzel,>18,Konya,21/10/2021,Unknown,Acquaintance,No,Sharp Object,Arrested
+Kader,Güler,>18,İstanbul,21/10/2021,Unknown,Husband,No,Asılma,Unknown
 Elif Hazal,Yılmaz,<18,Gaziantep,23/10/2021,For Refusing to Eat,Father,No,Beating,Arrested
 Ülker,İnal,>18,Ankara,26/10/2021,Unknown,Husband,No,Firearm,Suicide
 Behiye,Çakır,>18,Gaziantep,27/10/2021,"Divorce Request, Alimony",Husband,No,"Kesici Alet, Darp",Arrested
+Seyhan,Gözer,>18,Kocaeli,28/10/2021,Unknown,Boyfriend,No,Unknown,Arrested
 Şebnem,Şirin,>18,Denizli,28/10/2021,Rejection,Boyfriend,No,Kesici alet,Arrested
 Esra,Malgır,>18,İstanbul,28/10/2021,Unknown,Unknown,No,Unknown,Unknown
-Seyhan,Gözer,>18,Kocaeli,28/10/2021,Unknown,Boyfriend,No,Unknown,Arrested
 Meltem,Goncagül,>18,Osmaniye,29/10/2021,"Argument, Divorce Request",Husband,No,Beating,Arrested
 Nuriye,Ünver,>18,Konya,30/10/2021,Argument,Husband,No,Firearm,Arrested
 Remziye,Apaydın,>18,Elazığ,01/11/2021,Unknown,Acquaintance,No,Unknown,Arrested
 Nursel,Taşkın,>18,Malatya,01/11/2021,Argument,Husband,Yes,Sharp Object,Arrested
 Meltem,Layıkel,>18,Ankara,02/11/2021,Rejection,Ex-Husband,No,"Kesici Alet, Ateşli Silah",Arrested
-Huriye,Şentürk,>18,Aydın,03/11/2021,Argument,Ex-Husband,No,Firearm,Suicide
 Sevda,Şentürk,>18,Aydın,03/11/2021,Argument,Father,No,Firearm,Suicide
+Huriye,Şentürk,>18,Aydın,03/11/2021,Argument,Ex-Husband,No,Firearm,Suicide
 Aysel,Polat,>18,Gümüşhane,04/11/2021,Argument,Husband,No,Arabadan Atma,Arrested
 İlknur Gökay,Tuncel,>18,Kırklareli,05/11/2021,Unknown,Acquaintance,No,Sharp Object,Attempted Suicide
 Tülin,,>18,Kocaeli,06/11/2021,Hate Crime,Unknown,No,Yüksekten Düşme,Unknown
@@ -3686,15 +3684,15 @@ Müslüme,Yağal,<18,Mersin,10/11/2021,Unknown,Grandfather,No,Unknown,Arrested
 Başak,Cengiz,>18,İstanbul,10/11/2021,Unknown,Unknown Person,No,Sharp Object,Arrested
 Hanife,Demirci,>18,İstanbul,11/11/2021,"Argument, Divorce Request",Husband,No,Sharp Object,Arrested
 Leyla,Kılınç,>18,Ankara,11/11/2021,While Protecting Her Sister,Sister's Husband,No,Firearm,Arrested
-Sanem,Kafalı,>18,Hatay,12/11/2021,Argument,Husband,No,Boğulma,Arrested
-Nurdan,Budak,>18,Bursa,12/11/2021,Suspicion of Infidelity,Ex-Husband,No,Firearm,Arrested
 Selime,Pişkin,>18,Ordu,12/11/2021,Divorce Request,Husband,No,"Ezilme, Darp",Arrested
 Neslihan,Batur,>18,İstanbul,12/11/2021,Jealousy,Boyfriend,No,By Strangulation,Arrested
+Sanem,Kafalı,>18,Hatay,12/11/2021,Argument,Husband,No,Boğulma,Arrested
+Nurdan,Budak,>18,Bursa,12/11/2021,Suspicion of Infidelity,Ex-Husband,No,Firearm,Arrested
 Fatime Gül,Özyer,>18,Kilis,13/11/2021,Unknown,Husband,No,Beating,Arrested
 Gülsüm,Yarış,>18,İstanbul,13/11/2021,Unknown,Ex-Husband,No,Firearm,Wanted
 Fezile,A.,>18,Van,13/11/2021,Unknown,Unknown,No,Unknown,Unknown
-Şahinder,Karakulak,>18,Kayseri,16/11/2021,Argument,Father,No,Sharp Object,Arrested
 Sultan,Karabulut,>18,Batman,16/11/2021,While Protecting Her Sister,Acquaintance,No,Firearm,Wanted
+Şahinder,Karakulak,>18,Kayseri,16/11/2021,Argument,Father,No,Sharp Object,Arrested
 Arzu,Demirden,>18,İstanbul,16/11/2021,Unknown,Unknown,No,Asılma,Unknown
 Elif Ada,Topçu,<18,Antalya,16/11/2021,Unknown,Father,No,Beating,Arrested
 Sahra Gizem,Aksu,>18,Muğla,17/11/2021,"Argument, Jealousy",Religious Husband,No,Ezilerek,Arrested
@@ -3724,8 +3722,8 @@ Fatma,Hoşça,>18,Adana,06/12/2021,Unknown,Husband,No,Firearm,Suicide
 Gülsenem,Yılmaz,>18,Antalya,10/12/2021,Argument,Husband,No,Sharp Object,Arrested
 Garibe,Gezer,>18,Kocaeli,10/12/2021,Unknown,Unknown,No,Asılarak,Unknown
 Hörmet,Doğan,>18,Kayseri,11/12/2021,Argument,Husband,No,Sharp Object,Arrested
-Yasemin Nur,Soyak,>18,Kayseri,11/12/2021,Argument,Stepfather,No,Kesici Aelt,Arrested
 Muhsine,Y.,>18,Diyarbakır,11/12/2021,Unknown,Unknown,No,Unknown,Unknown
+Yasemin Nur,Soyak,>18,Kayseri,11/12/2021,Argument,Stepfather,No,Kesici Aelt,Arrested
 Gülderen,Çelik,>18,Antalya,12/12/2021,Inheritance,Brother,No,Firearm,Arrested
 Cahide,Can,>18,Mardin,12/12/2021,Argument,Husband,No,Firearm,Arrested
 Hatun,Moradaoğlu,>18,Trabzon,13/12/2021,Argument,Husband,No,Firearm,Arrested
@@ -3734,13 +3732,13 @@ Defne,Öztürk,<18,İstanbul,13/12/2021,Unknown,Father,No,Sharp Object,Arrested
 Nazik,Sancar,>18,Adana,13/12/2021,Argument,Husband,No,Firearm,Arrested
 Selva El,Hinedi,>18,Şanlıurfa,13/12/2021,Rejecting a Marriage Proposal,Tanıdığı\xa0Birisi,No,Sharp Object,Arrested
 Meryem,A.,>18,Siirt,14/12/2021,Unknown,Unknown,No,Firearm,Unknown
-Lola,Ibatova,>18,Kocaeli,16/12/2021,Unknown,Acquaintance,No,Beating,Arrested
 İsmi,Bilinmiyor,>18,Kocaeli,16/12/2021,Unknown,Unknown,No,Firearm,Unknown
-Hazal,K.,<18,Kırklareli,17/12/2021,While Protecting Her Father from Suicide,Father,No,Firearm,Arrested
+Lola,Ibatova,>18,Kocaeli,16/12/2021,Unknown,Acquaintance,No,Beating,Arrested
 Kezban,Meşe,>18,Kocaeli,17/12/2021,Argument,Boyfriend,No,Firearm,Arrested
-Saadet,Tutkanç,>18,Antalya,17/12/2021,Argument,Friend,No,Boğulma,Arrested
-Nebahat,Er,>18,Kocaeli,17/12/2021,Unknown,Boyfriend,No,Sharp Object,Suicide
 Feriha,Temiz,>18,Mersin,17/12/2021,Argument,Tanıdığı\xa0Birisi,No,Firearm,Suicide
+Saadet,Tutkanç,>18,Antalya,17/12/2021,Argument,Friend,No,Boğulma,Arrested
+Hazal,K.,<18,Kırklareli,17/12/2021,While Protecting Her Father from Suicide,Father,No,Firearm,Arrested
+Nebahat,Er,>18,Kocaeli,17/12/2021,Unknown,Boyfriend,No,Sharp Object,Suicide
 Kadriye,Başçı,>18,Mardin,18/12/2021,While Protecting Her Daughter from Her Son-in-Law,Son-in-Law,Yes,Firearm,Attempted Suicide
 Gülsüm,Bilgiç,>18,Antalya,18/12/2021,Argument,Husband,No,Firearm,Arrested
 Ümmügülsüm,Bilgiç,>18,Antalya,18/12/2021,Argument,Husband,No,Firearm,Arrested
@@ -4007,8 +4005,8 @@ Yasemin,Çedik,>18,Bursa,22/07/2022,While Protecting Her Brother,Unknown,No,Fire
 Elif,Gölveren,>18,Erzurum,22/07/2022,Unknown,Friends,No,Firearm,Arrested
 Birgül,Göksu,>18,Kocaeli,22/07/2022,Argument,Husband,No,Sharp Object,Arrested
 Derya,Tekin,>18,Muğla,23/07/2022,Rejection,Ex-Boyfriend,No,Firearm,Suicide
-Yasemin,Demir,>18,İstanbul,24/07/2022,Unknown,Unknown,No,Unknown,Unknown
 Güllü,Sülük,>18,Eskişehir,24/07/2022,Argument,Husband,No,Firearm,Suicide
+Yasemin,Demir,>18,İstanbul,24/07/2022,Unknown,Unknown,No,Unknown,Unknown
 Aslıhan Sinem,Çiçek,>18,İzmir,26/07/2022,Unknown,Unknown Persons,No,Nitelikli Cinsel Saldırı,Arrested
 Elif,Güneş,>18,İstanbul,26/07/2022,Rejection,Ex-Boyfriend,No,Firearm,Wanted
 Zehra,Bayır,>18,Muğla,30/07/2022,Argument,Acquaintances,No,Beating,Arrested
@@ -4037,9 +4035,9 @@ Berivan,Uslu,>18,İzmir,18/08/2022,Divorce Request,Husband,No,Firearm,Arrested
 Ayşen,Çöl,>18,Ankara,19/08/2022,Argument,Husband,No,Vurucu Alet,Arrested
 Gülten,İnan,>18,Sinop,19/08/2022,Argument,Acquaintance,No,Sharp Object,Unknown
 Dürdane,Özkan,>18,Tokat,20/08/2022,Unknown,Unknown,No,Asılarak,Unknown
-Mümine,Ersoy,>18,Antalya,21/08/2022,Argument,Boyfriend,No,Araba Kazası,Investigation Ongoing
-İsmi,Bilinmiyor,>18,Kilis,21/08/2022,Unknown,Unknown,No,Unknown,Unknown
 Firdevs,Babat,<18,Şırnak,21/08/2022,Unknown,Unknown,No,Beating,Unknown
+İsmi,Bilinmiyor,>18,Kilis,21/08/2022,Unknown,Unknown,No,Unknown,Unknown
+Mümine,Ersoy,>18,Antalya,21/08/2022,Argument,Boyfriend,No,Araba Kazası,Investigation Ongoing
 Şerife,Karaaslan,<18,Şırnak,24/08/2022,Unknown,Father,No,Firearm,Arrested
 Melek,Karaaslan,<18,Şırnak,24/08/2022,Unknown,Father,No,Firearm,Arrested
 Derya,Karaaslan,<18,Şırnak,24/08/2022,Unknown,Father,No,Firearm,Arrested
@@ -4049,8 +4047,8 @@ Sultan,Karaaslan,>18,Sinop,29/08/2022,Unknown,Acquaintance,No,Sharp Object,Arres
 Necla,Aydoğdu,>18,Aydın,01/09/2022,Argument,Husband,No,Sharp Object,Arrested
 Şermin,Sarı,>18,Adana,01/09/2022,Argument,Ex-Husband,Yes,Vurucu Alet,Arrested
 Fadime,Cuma,>18,Bursa,03/09/2022,Argument,Ex-Husband,No,Firearm,Suicide
-Arzu,Elen,>18,Şanlıurfa,04/09/2022,Rejection,Husband,No,Firearm,Arrested
 Sunay Aslan,Kaya,>18,Amasya,04/09/2022,Argument,Religious Spouse,No,Firearm,Arrested
+Arzu,Elen,>18,Şanlıurfa,04/09/2022,Rejection,Husband,No,Firearm,Arrested
 Arzı,Elen,>18,Şanlıurfa,05/09/2022,Argument,Husband,No,Firearm,Arrested
 Arzu,Ar,>18,Bartın,09/09/2022,Divorce Request,Husband,No,Sharp Object,Arrested
 Dilek,Karaman,>18,Mersin,10/09/2022,Argument,Husband,No,Firearm,Arrested
@@ -4065,31 +4063,31 @@ Buse,İlgin,>18,Tekirdağ,17/09/2022,Unknown,Unknown,No,Unknown,Unknown
 Fatma Zehra,Koyun,>18,İstanbul,17/09/2022,While Protecting Her Sister,Brother-in-Law,No,Sharp Object,Arrested
 Vildan,Boduroğlu,>18,İstanbul,17/09/2022,Argument,Husband,No,Sharp Object,Arrested
 Hatice,T.,>18,Kırşehir,18/09/2022,Divorce Request,Husband,No,Firearm,Arrested
-Damla,Çubukçu,>18,Giresun,23/09/2022,While Protecting Her Brother's Wife,Relative,No,Firearm,Attempted Suicide
-Ayşe,Kılıç,>18,Giresun,23/09/2022,While Protecting Her Sister,Brother-in-Law,No,Firearm,Attempted Suicide
 Dilek,Çamur,>18,Giresun,23/09/2022,Divorce Request,Husband,No,Firearm,Attempted Suicide
 Zeliha,Durmuş,>18,Gaziantep,23/09/2022,Argument,Husband,No,Beating,Arrested
-Aleyna,Ayas,>18,Ankara,25/09/2022,Unknown,Unknown,No,Yüksekten Düşme,Unknown
+Damla,Çubukçu,>18,Giresun,23/09/2022,While Protecting Her Brother's Wife,Relative,No,Firearm,Attempted Suicide
+Ayşe,Kılıç,>18,Giresun,23/09/2022,While Protecting Her Sister,Brother-in-Law,No,Firearm,Attempted Suicide
+Havva,Sayan,>18,İstanbul,25/09/2022,Argument,Son,No,Sharp Object,Arrested
 Berna Kargı,Bulduklu,>18,Şırnak,25/09/2022,Unknown,Husband,No,Firearm,Suicide
 Rahime,Eker,>18,Adana,25/09/2022,Unknown,Unknown Persons,No,Firearm,Wanted
-Havva,Sayan,>18,İstanbul,25/09/2022,Argument,Son,No,Sharp Object,Arrested
+Aleyna,Ayas,>18,Ankara,25/09/2022,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Havva,Dursun,>18,Samsun,26/09/2022,Argument,Husband,No,Firearm,Arrested
 Lina Nazlı,Erbay,<18,Gaziantep,30/09/2022,Unknown,Acquaintances,No,Beating,Arrested
 Kiraz,Büyüksaraç,>18,Niğde,30/09/2022,"Argument, Divorce Request",Husband,No,Sharp Object,Arrested
 Hacer,Yılmaz,>18,İstanbul,01/10/2022,Unknown,Acquaintance,Yes,Firearm,Arrested
+Şengül,Okay,>18,Diyarbakır,03/10/2022,Unknown,Unknown,No,Unknown,Unknown
 İlksen,Tüzün,>18,Ankara,03/10/2022,Argument,Husband,No,Firearm,Suicide
 Yadigar,Işık,>18,Isparta,03/10/2022,Argument,Husband,No,Firearm,Arrested
 Şevval,Koçar,<18,Ordu,03/10/2022,Accident,Older Brother,No,Firearm,Released
-Şengül,Okay,>18,Diyarbakır,03/10/2022,Unknown,Unknown,No,Unknown,Unknown
 Kibet,Erdoğan,>18,Mersin,04/10/2022,"Argument, Hostility",Relative,No,Firearm,Arrested
 Dilek,Çorap,>18,Ankara,05/10/2022,Jealousy,Husband,No,Firearm,Arrested
 Burcu,Tokaç,>18,İstanbul,06/10/2022,Rejection,Ex-Husband,No,Firearm,Arrested
-Bahtınur,Karabacak,>18,Ankara,08/10/2022,Divorce Request,Husband,No,Firearm,Suicide
 Havvanur,Karabacak,>18,Ankara,08/10/2022,Mother's Divorce Request,Father,No,Firearm,Suicide
+Bahtınur,Karabacak,>18,Ankara,08/10/2022,Divorce Request,Husband,No,Firearm,Suicide
 Zuhal,Uğur,>18,Ankara,09/10/2022,Divorce Request,Husband,No,Sharp Object,Suicide
-Zulal,Uğur,>18,Ankara,09/10/2022,"Divorce Request, Argument",Husband,Yes,Sharp Object,Suicide
-Büşra,Kabataş,>18,Kocaeli,09/10/2022,To Take Revenge on the Daughter's Mother,Acquaintance,No,"Darp, Boğularak",Arrested
 Tuğçe,Uğur,<18,Ankara,09/10/2022,Unknown,Father,Yes,Sharp Object,Suicide
+Büşra,Kabataş,>18,Kocaeli,09/10/2022,To Take Revenge on the Daughter's Mother,Acquaintance,No,"Darp, Boğularak",Arrested
+Zulal,Uğur,>18,Ankara,09/10/2022,"Divorce Request, Argument",Husband,Yes,Sharp Object,Suicide
 Duygu,Bozkurtlar,>18,Antalya,10/10/2022,Unknown,Unknown,No,Unknown,Unknown
 Dilara,Köç,>18,Erzurum,11/10/2022,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Gazele,Aktaş,>18,Antalya,12/10/2022,"Divorce, Hostility",Son-in-Law,No,Firearm,Unknown
@@ -4107,8 +4105,8 @@ Hena Şeyh,Muhammed,>18,Şanlıurfa,21/10/2022,Jealousy,Husband,No,Firearm,Arres
 Eda,Eke,>18,Ankara,22/10/2022,Divorce Request,Husband,Yes,Firearm,Suicide
 Hülya Şellavcı,Yeğin,>18,İzmir,22/10/2022,Divorce Request,Husband,Yes,Firearm,Arrested
 Sevim,Çet,>18,Muğla,23/10/2022,Argument,Husband,No,Sharp Object,Arrested
-Müzeyyen,Tekayak,>18,Adana,23/10/2022,Argument,Husband,No,Firearm,Arrested
 Mevlüde,Aluçlu,>18,İstanbul,23/10/2022,Money,Acquaintance,No,Sharp Object,Arrested
+Müzeyyen,Tekayak,>18,Adana,23/10/2022,Argument,Husband,No,Firearm,Arrested
 Huriye,Zeybek,>18,Manisa,23/10/2022,Unknown,Husband,No,Sharp Object,Arrested
 Yasemin Sarıyıldız,Kurt,>18,Erzurum,24/10/2022,Argument,Husband,No,Firearm,Arrested
 Hilal Sultan,Kırgöz,>18,Manisa,24/10/2022,Rejection,Acquaintance,No,Firearm,Arrested
@@ -4125,19 +4123,19 @@ Kudret,Karabülak,>18,İstanbul,02/11/2022,Unknown,Husband,No,Firearm,Arrested
 Neriman,Sakallı,>18,İstanbul,03/11/2022,Unknown,Boyfriend,No,Firearm,Suicide
 Aynur,Çiçek,>18,Antalya,03/11/2022,Jealousy,Boyfriend,No,By Strangulation,Arrested
 Bahar,Bengü,>18,Ankara,11/11/2022,Argument,Husband,No,Sharp Object,Arrested
-Meryem,Sevin,>18,Diyarbakır,12/11/2022,Rejection,Ex-Boyfriend,No,Firearm,Wanted
 Fidan,Tunç,<18,Hatay,12/11/2022,Unknown,Unknown,No,Asılarak,Unknown
+Meryem,Sevin,>18,Diyarbakır,12/11/2022,Rejection,Ex-Boyfriend,No,Firearm,Wanted
 Nazlı,Meral,>18,Bursa,13/11/2022,Unknown,Husband,No,Sharp Object,Arrested
 Emine,Topçu,>18,Kayseri,14/11/2022,Argument,Husband's Brother,No,Sharp Object,Arrested
 Hülya,Alkan,>18,Manisa,17/11/2022,For Planning to Marry Someone Else,Ex-Husband,No,Firearm,Arrested
-Nurten,Karabulut,>18,İstanbul,19/11/2022,Argument,Husband,No,Firearm,Suicide
 Zülfi,Çeri,>18,Ankara,19/11/2022,Argument,Husband,Yes,Sharp Object,Suicide
+Nurten,Karabulut,>18,İstanbul,19/11/2022,Argument,Husband,No,Firearm,Suicide
 Özlem,Cangöz,>18,İzmir,21/11/2022,Unknown,Ex-Boyfriend,No,"Darp, Kesici Alet",Arrested
 Fadime,Dağlı,>18,Konya,22/11/2022,Unknown,Husband,No,Firearm,Suicide
 Kader,Yiğit,>18,Ankara,22/11/2022,Unknown,Acquaintance,No,Firearm,Arrested
+Nergis,Güçlüer,>18,Manisa,24/11/2022,While Protecting Her Daughter,Son-in-Law,No,Firearm,Arrested
 Gulzo,Kamolova,>18,Denizli,24/11/2022,Argument,Husband,No,Sharp Object,Arrested
 Müzeyyen,T.,>18,Adana,24/11/2022,Argument,Husband,No,Firearm,Wanted
-Nergis,Güçlüer,>18,Manisa,24/11/2022,While Protecting Her Daughter,Son-in-Law,No,Firearm,Arrested
 Merve,Özturan,>18,İstanbul,26/11/2022,Unknown,Unknown,No,Firearm,Investigation Ongoing
 Tülay,Vural,<18,İstanbul,26/11/2022,Unknown,Unknown,No,Firearm,Investigation Ongoing
 Özlem,Eryakşi,>18,İzmir,27/11/2022,Unknown,Boyfriend,No,Firearm,Arrested
@@ -4145,8 +4143,8 @@ Tülay,Vural,<18,İstanbul,26/11/2022,Unknown,Unknown,No,Firearm,Investigation O
 Selcan,Dönmezer,>18,Bolu,27/11/2022,Argument,Ex-Boyfriend,No,Firearm,Suicide
 Hatice,Haci,>18,İstanbul,27/11/2022,Honor,Brothers,No,Firearm,Arrested
 Shakhko,Mukhtarova,>18,İstanbul,29/11/2022,Argument,Husband,No,Sharp Object,Arrested
-Elif,Irmak,>18,Denizli,30/11/2022,Argument,Husband,No,Sharp Object,Arrested
 Nurshat,Muhammedova,>18,Samsun,30/11/2022,Unknown,Boyfriend,No,Firearm,Arrested
+Elif,Irmak,>18,Denizli,30/11/2022,Argument,Husband,No,Sharp Object,Arrested
 Bahar,Hezer,>18,Şanlıurfa,03/12/2022,Unknown,Brother,No,Firearm,Arrested
 Melike,Arıbaş,<18,İstanbul,03/12/2022,Rejection,Ex-Fiancé,No,Firearm,Arrested
 Vasfiye,Çelikok,>18,Bartın,04/12/2022,Argument,Husband,No,Sharp Object,Arrested
@@ -4154,19 +4152,19 @@ Evin,Ç.,>18,Hakkari,05/12/2022,Unknown,Relative,No,Firearm,Attempted Suicide
 Tülay,Güçevin,>18,Ankara,05/12/2022,Unknown,Unknown,No,Beating,Investigation Ongoing
 Zübeyda,Tıraş,>18,Antalya,08/12/2022,Argument,Son,No,Sharp Object,Arrested
 Selver,Bulut,>18,Isparta,11/12/2022,Argument,Husband,No,Firearm,Arrested
-M.,J.,>18,İstanbul,12/12/2022,Unknown,Unknown,No,Yüksekten Düşme,Unknown
-Gülcan,Atar,>18,Diyarbakır,12/12/2022,Hostility,Acquaintance,No,Firearm,Arrested
 Gisela,Uysal,>18,Balıkesir,12/12/2022,Unknown,Ex-Boyfriend,No,Firearm,Suicide
+Gülcan,Atar,>18,Diyarbakır,12/12/2022,Hostility,Acquaintance,No,Firearm,Arrested
+M.,J.,>18,İstanbul,12/12/2022,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Saadet,Yıldız,>18,Kocaeli,15/12/2022,Unknown,Unknown,No,Asılarak,Unknown
 İsmi,Bilinmiyor,>18,Antalya,17/12/2022,Unknown,Unknown,No,Unknown,Unknown
 Ayşenur,Çolakoğlu,>18,Eskişehir,18/12/2022,Jealousy,Boyfriend,No,Firearm,Arrested
 Hülya,Tortop,>18,Denizli,18/12/2022,Jealousy,Husband,No,Sharp Object,Arrested
 Esma Nur,Bakan,>18,Kocaeli,24/12/2022,Jealousy,Ex-Husband,No,Firearm,Arrested
-Pelin,Ceylan,>18,Ankara,24/12/2022,Unknown,Ex-Husband,No,Firearm,Arrested
 Kevser El,Ahmed,<18,Konya,24/12/2022,"Argument, Honor",Father,No,Sharp Object,Arrested
-Reyhan,Subaşı,>18,Siirt,24/12/2022,Unknown,Acquaintances,No,Burning,Arrested
-Merve El,Ahmed,<18,Konya,24/12/2022,"Argument, Honor",Father,No,Sharp Object,Arrested
+Pelin,Ceylan,>18,Ankara,24/12/2022,Unknown,Ex-Husband,No,Firearm,Arrested
 Kıymet,Budak,>18,Kocaeli,24/12/2022,Suspicion of Infidelity,Husband,No,Firearm,Arrested
+Merve El,Ahmed,<18,Konya,24/12/2022,"Argument, Honor",Father,No,Sharp Object,Arrested
+Reyhan,Subaşı,>18,Siirt,24/12/2022,Unknown,Acquaintances,No,Burning,Arrested
 Tuba,Kul,>18,İzmir,26/12/2022,Argument,Boyfriend,No,Firearm,Wanted
 Nuran,Fırat,>18,İzmir,26/12/2022,Argument,Husband,No,Sharp Object,Wanted
 İclal,Şİmşek,>18,Diyarbakır,26/12/2022,Argument,Father,No,"Boğularak, Darp",Arrested
@@ -4175,13 +4173,13 @@ Mutlu,Menekşe,>18,Manisa,30/12/2022,Unknown,Religious Spouse,No,Beating,Arreste
 Ülkü Deniz,Ersöz,>18,İstanbul,03/01/2023,Rejection,Ex-Fiancé,No,Firearm,Wanted
 Ayşegül,Türün,>18,Kütahya,03/01/2023,Argument,Husband,No,Sharp Object,Arrested
 Ecem,Seçkin,>18,İzmir,04/01/2023,Hate Crime,Unknown Person,No,Sharp Object,Arrested
-Ece,Erdoğan,>18,İzmir,05/01/2023,Argument,Acquaintance,No,Sharp Object,Arrested
 Nihet,Şemiye,>18,Gaziantep,05/01/2023,Divorce Request,Husband,No,Firearm,Arrested
 Zerrin,Büyük,>18,Samsun,05/01/2023,Unknown,Son,No,Firearm,Arrested
-Nuran,Kayar,>18,Balıkesir,09/01/2023,Unknown,Unknown,No,Unknown,Unknown
+Ece,Erdoğan,>18,İzmir,05/01/2023,Argument,Acquaintance,No,Sharp Object,Arrested
 Cansu,Demirel,>18,İstanbul,09/01/2023,While Protecting Her Friend,Acquaintance,No,Sharp Object,Arrested
 Dilara,Gültay,>18,İstanbul,09/01/2023,Unknown,Ex-Boyfriend,No,Sharp Object,Arrested
 Necmiye,Vural,>18,İzmir,09/01/2023,"Rejection, Separation Request",Boyfriend,No,Firearm,Arrested
+Nuran,Kayar,>18,Balıkesir,09/01/2023,Unknown,Unknown,No,Unknown,Unknown
 Aynur,Ahnas,>18,Tekirdağ,10/01/2023,Argument,Boyfriend,No,Sharp Object,Suicide
 Tuğçe,Can,>18,Eskişehir,12/01/2023,Unknown,Boyfriend,No,Sharp Object,Investigation Ongoing
 Mine,A.,>18,Adana,16/01/2023,Argument,Son,No,Firearm,Wanted
@@ -4189,28 +4187,28 @@ Sultan,Barut,>18,İstanbul,16/01/2023,Argument,Husband,No,Sharp Object,Arrested
 Esengül,Korkmaz,>18,Malatya,17/01/2023,Argument,Husband,No,Firearm,Suicide
 Ayşenur,Akkurt,>18,Tekirdağ,19/01/2023,Unknown,Religious Spouse,No,Sharp Object,Attempted Suicide
 Yasmine,Mejri,>18,İstanbul,21/01/2023,Unknown,Unknown,No,Unknown,Unknown
-Hülya,Çetinkaya,>18,Antalya,22/01/2023,Argument,Grandchild,No,Burning,Arrested
-Sema,Dalkalem,>18,Samsun,22/01/2023,Divorce Request,Father-in-Law,No,Sharp Object,Suicide
 Aslı,Yılmaz,>18,Kırşehir,22/01/2023,Argument,Husband,No,Firearm,Attempted Suicide
 Filiz,Kaplan,>18,Antalya,22/01/2023,Argument,Niece/Nephew,No,Burning,Arrested
-Ummuhan Zerrin,Uygun,>18,Denizli,24/01/2023,Envy,Husband,No,"Kesici Alet, Darp",Arrested
-Nurcan,İnan,>18,Bursa,24/01/2023,Rejection,Acquaintance,No,Firearm,Arrested
-Fikriye,Vatansever,>18,İzmir,24/01/2023,"Argument, Hostility",Acquaintances,No,Firearm,Arrested
+Hülya,Çetinkaya,>18,Antalya,22/01/2023,Argument,Grandchild,No,Burning,Arrested
+Sema,Dalkalem,>18,Samsun,22/01/2023,Divorce Request,Father-in-Law,No,Sharp Object,Suicide
 Semiha,Sözer,>18,Yalova,24/01/2023,Unknown,Husband,No,Yüksekten Düşme,Arrested
+Nurcan,İnan,>18,Bursa,24/01/2023,Rejection,Acquaintance,No,Firearm,Arrested
+Ummuhan Zerrin,Uygun,>18,Denizli,24/01/2023,Envy,Husband,No,"Kesici Alet, Darp",Arrested
+Fikriye,Vatansever,>18,İzmir,24/01/2023,"Argument, Hostility",Acquaintances,No,Firearm,Arrested
 Efya El,Yasin,>18,Bursa,25/01/2023,Unknown,Husband,No,Sharp Object,Wanted
 Muhbet,C.,>18,Hakkari,25/01/2023,Unknown,Unknown,No,Sharp Object,Investigation Ongoing
 Şirvan,Gökser,>18,Ağrı,25/01/2023,Unknown,Husband,No,Firearm,Suicide
 Canan,Öner,>18,Muğla,26/01/2023,For Not Being Able to Care,Sibling,No,Zehirleyerek,Arrested
 Fatma,Ergüner,>18,Bursa,27/01/2023,Argument,Brother-in-Law,No,Firearm,Arrested
+Fatma,Aslan,>18,Eskişehir,28/01/2023,Argument,Husband,No,Firearm,Arrested
 E.,Y.,>18,Bursa,28/01/2023,Unknown,Unknown,No,Sharp Object,Investigation Ongoing
 Bedriye,Ergüner,>18,Bursa,28/01/2023,Family Hostility,Son,No,Firearm,Arrested
-Fatma,Aslan,>18,Eskişehir,28/01/2023,Argument,Husband,No,Firearm,Arrested
 Adara,Aslan,<18,Batman,30/01/2023,To Cause Suffering to His Wife During Divorce,Father,No,By Strangulation,Arrested
 Canan,Semiz,>18,İstanbul,30/01/2023,Rejection,Husband,Yes,Firearm,Arrested
 Sevim,Tetik,>18,Giresun,31/01/2023,Unknown,Unknown,No,Unknown,Unknown
+Zülfiye,Dopoğlu,>18,Adana,01/02/2023,Honor,Father,No,Firearm,Arrested
 Figen,Çoban,>18,Muğla,01/02/2023,Unknown,Relatives,No,Burning,Arrested
 Yeter,Zorba,>18,Aydın,01/02/2023,Argument,Ex-Husband,No,Sharp Object,Arrested
-Zülfiye,Dopoğlu,>18,Adana,01/02/2023,Honor,Father,No,Firearm,Arrested
 Leyla,Seyidova,>18,İstanbul,02/02/2023,Unknown,Acquaintances,No,Kesicİ Alet,Arrested
 Bahar,Kırbaş,>18,Manisa,04/02/2023,Rejection,Ex-Husband,No,Sharp Object,Arrested
 Zeliha Nur,Sümüş,>18,Samsun,09/02/2023,Argument,Sibling,No,Firearm,Arrested
@@ -4233,66 +4231,66 @@ Gaye,Güven,>18,Ankara,11/03/2023,Rejection,Ex-Boyfriend,No,Firearm,Suicide
 Aysel,Genç,>18,İzmir,13/03/2023,While Protecting Her Daughter,Daughter's Religious Husband,No,Firearm,Arrested
 Arzu,Tutal,>18,Denizli,13/03/2023,Argument,Husband,No,Firearm,Attempted Suicide
 Zehra,Çatal,>18,Antalya,20/03/2023,Argument,Acquaintance,No,Firearm,Wanted
-Yasemin,Özer,>18,Mersin,20/03/2023,For Refusing to Take Care of Her Mother,Husband,No,Firearm,Arrested
-Muzafer,Özer,>18,Mersin,20/03/2023,So She Doesn't Suffer,Son,No,Firearm,Arrested
 Ayşenur,Böcü,>18,Konya,20/03/2023,Unknown,Boyfriend,No,Firearm,Arrested
+Muzafer,Özer,>18,Mersin,20/03/2023,So She Doesn't Suffer,Son,No,Firearm,Arrested
+Yasemin,Özer,>18,Mersin,20/03/2023,For Refusing to Take Care of Her Mother,Husband,No,Firearm,Arrested
 Beril Yağmur,Rüzgar,<18,Kocaeli,23/03/2023,Unknown,Father,No,By Strangulation,Arrested
 Oya Van Yan,Qi,>18,İstanbul,24/03/2023,Unknown,Unknown,No,Asılarak,Unknown
 Cemile,Karataş,>18,Manisa,24/03/2023,Argument,Son,No,Sharp Object,Suicide
 Sultan,Sarıboğa,>18,Adana,24/03/2023,"Suspicion of Infidelity, Argument",Husband,No,Sharp Object,Arrested
 Umıda,Tulyaganova,>18,İstanbul,25/03/2023,Argument,Boyfriend,No,Vurucu Alet,Arrested
 Danys Dinabongho,Ibouanga,>18,Karabük,28/03/2023,Unknown,Unknown Person,No,Unknown,Arrested
-Canan,Bozkurt,>18,Artvin,29/03/2023,Argument,Husband,No,Firearm,Suicide
 Rabia,Temel,>18,Yozgat,29/03/2023,Divorce Request,Husband,No,Sharp Object,Arrested
+Canan,Bozkurt,>18,Artvin,29/03/2023,Argument,Husband,No,Firearm,Suicide
 Remziye,Fırat,>18,Elazığ,31/03/2023,Argument,Brother,No,Firearm,Suicide
 Zeynep,Fırat,>18,Elazığ,31/03/2023,Argument,Son,No,Firearm,Suicide
 Ece,Kahraman,>18,Muğla,03/04/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Roza,Göçmen,>18,Şanlıurfa,04/04/2023,Unknown,Husband,No,Firearm,Suicide
 Ebru,Gürpe,>18,Konya,04/04/2023,Argument,Husband,No,Firearm,Arrested
+Roza,Göçmen,>18,Şanlıurfa,04/04/2023,Unknown,Husband,No,Firearm,Suicide
 Ebru,Yıldız,>18,Trabzon,05/04/2023,Unknown,Ex-Husband,No,By Strangulation,Arrested
 Gina,Mercimek,<18,Kilis,06/04/2023,Unknown,Acquaintance,No,By Strangulation,Arrested
 Emine,Tunç,>18,Batman,10/04/2023,Blood Feud,Acquaintance,No,Firearm,Suicide
 Zehra,Kalmaz,>18,İzmir,11/04/2023,"Divorce Request, Argument",Husband,No,Sharp Object,Arrested
 Serap,Aydoğan,>18,Manisa,12/04/2023,Argument,Husband,No,Sharp Object,Arrested
-Emine,Ay,>18,Karaman,13/04/2023,Rejection,Cousin,No,Firearm,Arrested
 Serpil,Köşebent,>18,Erzurum,13/04/2023,Argument,Son,No,Sharp Object,Arrested
+Emine,Ay,>18,Karaman,13/04/2023,Rejection,Cousin,No,Firearm,Arrested
 Yeşim,Akbaş,>18,Manisa,18/04/2023,Unknown,Unknown,No,Firearm,Unknown
 S.,G.,>18,Ağrı,21/04/2023,Argument,Son,No,Sharp Object,Arrested
 Zekiye,Demiralay,>18,Bursa,22/04/2023,Stray Bullet,Unknown Person,No,Firearm,Arrested
 Buket,Yorgancı,>18,İstanbul,25/04/2023,Unknown,Acquaintance,No,Firearm,Suicide
 Ebru,Güneş,>18,Tokat,25/04/2023,Argument,Ex-Husband,Yes,Firearm,Suicide
 Recibe,Koluman,>18,İzmir,29/04/2023,Divorce Request,Husband,No,Firearm,Arrested
-Sümeyye,Ergin,>18,Adana,01/05/2023,While Protecting Her Sister,Sister's Ex-Husband,No,Firearm,Suicide
 Hülya,Halıcı,>18,Isparta,01/05/2023,Unknown,Unknown,No,Yüksekten Düşme,Unknown
+Ada,Uzkul,>18,İstanbul,01/05/2023,Rejection,Acquaintance,No,Firearm,Suicide
+Sümeyye,Ergin,>18,Adana,01/05/2023,While Protecting Her Sister,Sister's Ex-Husband,No,Firearm,Suicide
 Yeşim,Sönmez,>18,Zonguldak,01/05/2023,Rejection,Acquaintance,No,Firearm,Arrested
 Şerife,Yıldız,>18,Adana,01/05/2023,While Protecting Her Daughter,Daughter's Ex-Husband,No,Firearm,Suicide
-Ada,Uzkul,>18,İstanbul,01/05/2023,Rejection,Acquaintance,No,Firearm,Suicide
 Sultan,Kaya,>18,İzmir,02/05/2023,Unknown,Boyfriend,No,Firearm,Arrested
 Huri,Yoğun,>18,Antalya,02/05/2023,Unknown,Unknown,No,Unknown,Unknown
 Zeliha,Temel,>18,Malatya,03/05/2023,Argument,Boyfriend,No,Firearm,Attempted Suicide
 Fatma,S.,>18,Antalya,03/05/2023,Unknown,Son,No,Sharp Object,Arrested
-İptahal,Baba,>18,Adana,03/05/2023,Argument,Husband,No,Sharp Object,Arrested
 İnayet,Hellah,>18,Adana,03/05/2023,While Protecting Her Daughter,Son-in-Law,No,Sharp Object,Arrested
-Özge,Şahin,<18,Kütahya,04/05/2023,Jealousy,Boyfriend,No,Beating,Arrested
+İptahal,Baba,>18,Adana,03/05/2023,Argument,Husband,No,Sharp Object,Arrested
 Dilek,Kayacan,>18,İstanbul,04/05/2023,Unknown,Ex-Husband,No,Firearm,Arrested
+Özge,Şahin,<18,Kütahya,04/05/2023,Jealousy,Boyfriend,No,Beating,Arrested
 Edanur,Aslan,>18,Aydın,05/05/2023,Argument,Husband,No,By Strangulation,Arrested
 Adanur,Arslan,>18,Aydın,05/05/2023,Unknown,Husband,No,Beating,Arrested
 Özlem,Çetin,>18,Şanlıurfa,06/05/2023,Unknown,Husband,No,Araba Kazası,Arrested
 Tuba,Algül,>18,İzmir,07/05/2023,Argument,Husband,No,Firearm,Wanted
-Derya,Şengül,>18,Adana,08/05/2023,Unknown,Niece/Nephew,No,Firearm,Arrested
 Fatma,Sevinç,>18,Antalya,08/05/2023,Argument,Son,No,Sharp Object,Arrested
+Derya,Şengül,>18,Adana,08/05/2023,Unknown,Niece/Nephew,No,Firearm,Arrested
 Hanife,Burma,>18,İstanbul,09/05/2023,"Rejection, Argument",Boyfriend,No,Sharp Object,Arrested
-Saiba,Akbağ,>18,Antalya,10/05/2023,Argument,Husband,No,Sharp Object,Arrested
 Emine,Ercandoğdu,>18,Sakarya,10/05/2023,Unknown,Boyfriend,No,Firearm,Suicide
-Fincan,Kaya,>18,İstanbul,10/05/2023,Unknown,Son,No,Firearm,Suicide
-Saiba,Akdağ,>18,Antalya,10/05/2023,Argument,Husband,No,Sharp Object,Arrested
 Saibe,Akdağ,>18,Antalya,10/05/2023,Argument,Husband,No,Sharp Object,Arrested
+Fincan,Kaya,>18,İstanbul,10/05/2023,Unknown,Son,No,Firearm,Suicide
+Saiba,Akbağ,>18,Antalya,10/05/2023,Argument,Husband,No,Sharp Object,Arrested
+Saiba,Akdağ,>18,Antalya,10/05/2023,Argument,Husband,No,Sharp Object,Arrested
 Zeynep,Başaran,>18,Muğla,12/05/2023,Unknown,Boyfriend,No,Firearm,Arrested
 Türkiye,A.,>18,Adana,14/05/2023,Unknown,Son,No,Beating,Arrested
-G.,T.,>18,Kırşehir,16/05/2023,Unknown,Unknown,No,Sharp Object,Unknown
 Songül,Çakmak,>18,Adana,16/05/2023,Unknown,Unknown,No,Unknown,Unknown
 Burcu,Cöddü,>18,Adana,16/05/2023,Divorce Request,Husband,No,Firearm,Arrested
 Gülay,Taşçı,>18,İstanbul,16/05/2023,Divorce Request,Husband,No,Firearm,Suicide
+G.,T.,>18,Kırşehir,16/05/2023,Unknown,Unknown,No,Sharp Object,Unknown
 Songül,Şaşırmaz,>18,Ankara,17/05/2023,Argument,Older Brother,No,Sharp Object,Arrested
 Nisanur,Ö.,<18,Zonguldak,18/05/2023,Unknown,Acquaintance,No,Tecavüz,Arrested
 Dilek,Özdemir,>18,Gaziantep,18/05/2023,"Argument, Divorce Request",Husband,No,Firearm,Arrested
@@ -4301,24 +4299,24 @@ Sevim,Çetin,>18,İzmir,20/05/2023,Argument,Grandchild,No,Sharp Object,Arrested
 Ceylan,Sümer,>18,Antalya,21/05/2023,Argument,Husband,No,Sharp Object,Arrested
 Nisa Nur,Ö.,<18,Zonguldak,21/05/2023,Unknown,Mother's Friend,No,"Cinsel Taciz, Darp",Arrested
 Tatiana,Aksu,>18,Antalya,22/05/2023,Argument,Ex-Boyfriend,No,Firearm,Arrested
-Jiyan,B.,>18,Diyarbakır,23/05/2023,Unknown,Ex-Husband,No,Firearm,Arrested
 Saliha,Tuncel,>18,İstanbul,23/05/2023,Unknown,Unknown,No,Yüksekten Düşme,Investigation Ongoing
+Jiyan,B.,>18,Diyarbakır,23/05/2023,Unknown,Ex-Husband,No,Firearm,Arrested
 Dürdane,Kaya,>18,Kocaeli,24/05/2023,Rejection,Acquaintance,No,Firearm,Arrested
-Basra,Denizli,>18,Diyarbakır,25/05/2023,Unknown,Husband,No,Firearm,Suicide
 Vezire,Ertürk,>18,Diyarbakır,25/05/2023,Fight,Husband,No,Sharp Object,Arrested
+Basra,Denizli,>18,Diyarbakır,25/05/2023,Unknown,Husband,No,Firearm,Suicide
 Yeliz,Alacalı,>18,Kocaeli,26/05/2023,Unknown,Unknown,No,Unknown,Unknown
-Ece,Yılmaz,>18,İzmir,27/05/2023,Unknown,Unknown,No,Unknown,Unknown
 Semiha,Bağ,>18,İstanbul,27/05/2023,While Protecting a Friend,Acquaintance,No,Sharp Object,Arrested
 Esra,A.,>18,İstanbul,27/05/2023,Argument,Sibling,No,Sharp Object,Arrested
 Nazlı,A.,>18,İstanbul,27/05/2023,Argument,Son,No,Sharp Object,Arrested
 Fatma,Uğur,>18,Van,27/05/2023,Unknown,Religious Husband,No,Beating,Wanted
+Ece,Yılmaz,>18,İzmir,27/05/2023,Unknown,Unknown,No,Unknown,Unknown
 Ezgi,Güngör,>18,Ankara,28/05/2023,Argument,Ex-Husband,No,Firearm,Suicide
 Nimet,Taşkın,>18,Kocaeli,30/05/2023,Argument,Husband,No,Firearm,Attempted Suicide
 Hasret,Çakır,>18,Muğla,30/05/2023,Unknown,Ex-Boyfriend,No,Firearm,Arrested
 Miray Aksel,Ülgar,<18,Ağrı,01/06/2023,Unknown,Unknown,No,Unknown,Unknown
 Mürüvvet,Çoban,>18,Konya,02/06/2023,Unknown,Son,No,Firearm,Arrested
-İpek,Çiçek,>18,Kocaeli,06/06/2023,Argument,Relative,No,Firearm,Arrested
 Çilem Büşra,Yılmaz,>18,İstanbul,06/06/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
+İpek,Çiçek,>18,Kocaeli,06/06/2023,Argument,Relative,No,Firearm,Arrested
 Semiha,K.,>18,Isparta,07/06/2023,Unknown,Unknown,No,Unknown,Unknown
 Semiha,Karaman,>18,Isparta,07/06/2023,Unknown,Unknown,No,Unknown,Unknown
 Mohri,Ereshova,>18,İstanbul,08/06/2023,Unknown,Unknown,No,Unknown,Unknown
@@ -4329,34 +4327,34 @@ Asuman,Dertlioğlu,>18,Gaziantep,12/06/2023,Unknown,Unknown,No,Unknown,Unknown
 Melek,Bağce,>18,Antalya,13/06/2023,Argument,Husband,No,Sharp Object,Suicide
 Sabah,Azezi,>18,İstanbul,14/06/2023,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Şükran,Dalmış,>18,Manisa,15/06/2023,Argument,Ex-Husband,No,Firearm,Suicide
-Bilge,Köse,>18,Gaziantep,16/06/2023,Divorce Request,Husband,No,Firearm,Wanted
 Zeliha,Usalan,>18,Nevşehir,16/06/2023,Unknown,Unknown,No,Yüksekten Düşme,Unknown
+Bilge,Köse,>18,Gaziantep,16/06/2023,Divorce Request,Husband,No,Firearm,Wanted
 Belen Nesil,Coşğun,>18,Ankara,17/06/2023,Unknown,Boyfriend,No,Firearm,Arrested
 Zakine,Doğan,>18,İstanbul,17/06/2023,Unknown,Unknown,No,Unknown,Unknown
 Dudu,Yılmaz,>18,İzmir,18/06/2023,Argument,Husband,No,By Strangulation,Arrested
 Sinem,Albeni,>18,Antalya,18/06/2023,Argument,Husband,No,Beating,Arrested
 Sevgi,Ağı,>18,Muğla,18/06/2023,Argument,Son-in-Law,No,Sharp Object,Arrested
 Maya,K.,>18,Antalya,18/06/2023,Unknown,Unknown,No,Unknown,Unknown
-Gülkamar,Hanimova,>18,İzmir,19/06/2023,Unknown,Boyfriend,No,Unknown,Arrested
 Leyla,Geldiyazova,>18,İzmir,19/06/2023,Unknown,Mother's Boyfriend,No,Unknown,Arrested
+Gülkamar,Hanimova,>18,İzmir,19/06/2023,Unknown,Boyfriend,No,Unknown,Arrested
 Ayşe Sevim,Akarçay,>18,Aydın,19/06/2023,Unknown,Unknown,No,Unknown,Unknown
-Laçin,Geldiyazova,>18,İzmir,19/06/2023,Unknown,Mother's Boyfriend,No,Unknown,Arrested
 Bilge,Kaya,>18,Gaziantep,19/06/2023,Custody Given to the Mother,Ex-Husband,No,Firearm,Arrested
+Laçin,Geldiyazova,>18,İzmir,19/06/2023,Unknown,Mother's Boyfriend,No,Unknown,Arrested
 Beyhan,Gökçe,>18,Eskişehir,20/06/2023,Argument,Ex-Husband,No,Araçla Ezerek,Arrested
 Ebru,Tekeli,>18,Aydın,21/06/2023,Unknown,Unknown,No,Asılarak,Unknown
 Ayfer,Odabaş,>18,Samsun,23/06/2023,Unknown,Unknown,No,Asılarak,Unknown
 Sultan,Erdoğan,>18,Adana,23/06/2023,Argument,Acquaintance,No,Firearm,Suicide
 Elena,David,>18,İstanbul,23/06/2023,Unknown,Ex-Boyfriend,No,Firearm,Attempted Suicide
+Şengül,Keleş,>18,İstanbul,26/06/2023,Unknown,Stepson,No,By Strangulation,Arrested
 Saide,Gören,>18,Muş,26/06/2023,Argument,Stepson,No,Firearm,Arrested
 Özlem,Yıldız,>18,İstanbul,26/06/2023,Unknown,Unknown,No,Unknown,Unknown
-Şengül,Keleş,>18,İstanbul,26/06/2023,Unknown,Stepson,No,By Strangulation,Arrested
 Zeliha,Yağmur,>18,Ankara,27/06/2023,Argument,Son,No,Sharp Object,Arrested
 Gözde,Vural,>18,Kocaeli,27/06/2023,Argument,Boyfriend,No,Firearm,Suicide
 Larysa,Sancaklı,>18,İstanbul,27/06/2023,Unknown,Unknown,No,Unknown,Unknown
 Zeliha,Y.,>18,Ankara,27/06/2023,Argument,Son,Yes,Sharp Object,Arrested
 Sevinç,Akdoğan,>18,İstanbul,28/06/2023,Argument,Husband,No,Sharp Object,Attempted Suicide
-Malgorzata Bogumila,Olejniczak,>18,Antalya,29/06/2023,Unknown,Unknown,No,Unknown,Unknown
 Esra Asena,Temir,>18,Mersin,29/06/2023,Argument,Boyfriend,No,Beating,Arrested
+Malgorzata Bogumila,Olejniczak,>18,Antalya,29/06/2023,Unknown,Unknown,No,Unknown,Unknown
 Nuriye,Arslan,>18,Adana,30/06/2023,"Divorce Request, Argument",Husband,No,Firearm,Suicide
 Karbeyaz,Çimen,>18,Karabük,30/06/2023,"Argument, Hostility",Father-in-Law,No,Firearm,Arrested
 D.,K.,>18,Mersin,30/06/2023,Unknown,Acquaintance,No,Unknown,Arrested
@@ -4365,10 +4363,10 @@ Fidan,Bahçecioğlu,>18,İzmir,30/06/2023,Argument,Boyfriend,No,Firearm,Arrested
 Aynur,Babacan,>18,Bursa,01/07/2023,Unknown,Son,No,Sharp Object,Arrested
 Döndü Satılmış,Ünal,>18,Ankara,03/07/2023,"Suspicion of Cheating, Argument",Husband,No,Firearm,Attempted Suicide
 Döndü,Ünal,>18,Ankara,03/07/2023,Argument,Husband,No,Firearm,Suicide
+Evgeniva,Timoshenko,>18,Çanakkale,04/07/2023,Unknown,Unknown,No,Unknown,Unknown
 Güler,Gökgöz,>18,İstanbul,04/07/2023,"Argument, Jealousy",Boyfriend,No,Firearm,Arrested
 Esra Asena,Temir,>18,Mersin,04/07/2023,Argument,Boyfriend,No,Beating,Arrested
 Beyaz,Urhan,>18,Manisa,04/07/2023,Argument,Son,No,Firearm,Arrested
-Evgeniva,Timoshenko,>18,Çanakkale,04/07/2023,Unknown,Unknown,No,Unknown,Unknown
 Gamze,Durmuş,>18,Nevşehir,06/07/2023,"Argument, Divorce Request",Husband,No,By Strangulation,Arrested
 Yeşim,Demir,>18,Çanakkale,07/07/2023,Unknown,Boyfriend,No,Yüksekten Düşme,Arrested
 Salime,Şahin,>18,İstanbul,07/07/2023,"Argument, While Protecting Her Daughter",Son-in-Law,No,Firearm,Suicide
@@ -4377,72 +4375,72 @@ Aysel,Ekici,>18,Batman,08/07/2023,Argument,Husband,No,Firearm,Arrested
 Fatma Sema,Çalışkan,>18,Karaman,10/07/2023,"Rejection, Abandonment",Boyfriend,No,Firearm,Arrested
 Hedra,A.,>18,Mardin,12/07/2023,Unknown,Unknown,No,Firearm,Unknown
 Fatma,Aktaş,>18,İstanbul,12/07/2023,Unknown,Son,No,Sharp Object,Arrested
-Zeliha,Ay,>18,İzmir,13/07/2023,Unknown,Unknown,No,Firearm,Unknown
 Kübra,Ö.,>18,İzmir,13/07/2023,Argument,Ex-Husband,No,Firearm,Suicide
+Zeliha,Ay,>18,İzmir,13/07/2023,Unknown,Unknown,No,Firearm,Unknown
 Fatma,Danacı,>18,Sinop,14/07/2023,Unknown,Unknown,No,Burning,Unknown
 A.,B.,>18,Mersin,16/07/2023,Unknown,Unknown,No,By Strangulation,Arrested
 Toprak,Ç.,<18,Antalya,18/07/2023,Unknown,Mother's Boyfriend,No,Beating,Arrested
 Dilan,Yaman,>18,Mersin,18/07/2023,Unknown,Boyfriend,No,Firearm,Arrested
 Cavide Sevgi,Arapoğlu,>18,İstanbul,19/07/2023,Unknown,Boyfriend,No,Firearm,Suicide
-Hatice,Timur,<18,Nevşehir,22/07/2023,Mother's Divorce Request,Father,No,Sharp Object,Arrested
-Zübeyde,Timur,>18,Nevşehir,22/07/2023,Divorce Request,Husband,No,Sharp Object,Arrested
 Zehra Aysel,Çatal,>18,Hatay,22/07/2023,Argument,Ex-Husband,No,Firearm,Unknown
+Zübeyde,Timur,>18,Nevşehir,22/07/2023,Divorce Request,Husband,No,Sharp Object,Arrested
+Hatice,Timur,<18,Nevşehir,22/07/2023,Mother's Divorce Request,Father,No,Sharp Object,Arrested
 Semra,Elmas,>18,Bursa,23/07/2023,Unknown,Acquaintance,No,By Strangulation,Arrested
 Serpil,Temiz,>18,Gaziantep,24/07/2023,Argument,Unknown Person,No,Firearm,Arrested
 Büşra,Alper,>18,Malatya,25/07/2023,Argument,Husband,No,Sharp Object,Arrested
 Marilyn Carino,Esen,>18,İstanbul,26/07/2023,Unknown,Unknown,No,Unknown,Unknown
 Kader,Akşan,>18,Sakarya,27/07/2023,Unknown,Boyfriend,No,Firearm,Arrested
-Melek,Baştürk,>18,Samsun,29/07/2023,Argument,Son,No,Firearm,Arrested
 Tuğçe,Boylu,>18,Karaman,29/07/2023,Unknown,Unknown,No,Unknown,Unknown
 Suzan,Çalık,>18,Ankara,29/07/2023,"Divorce Request, Argument",Husband,No,Sharp Object,Arrested
-Gönül,Er,>18,İstanbul,30/07/2023,Separation Request,Fiancé,No,Sharp Object,Arrested
+Melek,Baştürk,>18,Samsun,29/07/2023,Argument,Son,No,Firearm,Arrested
 Ayyüce Dilşat,Çalışkan,>18,Kayseri,30/07/2023,Unknown,Unknown,No,Yüksekten Düşme,Investigation Ongoing
 Merve,Girişmek,>18,Antalya,30/07/2023,Argument,Boyfriend,No,Firearm,Suicide
-Gülten,Ataklı,>18,Çorum,31/07/2023,Divorce Request,Suspicious Husband,No,Firearm,Investigation Ongoing
+Gönül,Er,>18,İstanbul,30/07/2023,Separation Request,Fiancé,No,Sharp Object,Arrested
 Sultan,Zencirci,>18,Manisa,31/07/2023,Argument,Acquaintance,No,Firearm,Arrested
+Gülten,Ataklı,>18,Çorum,31/07/2023,Divorce Request,Suspicious Husband,No,Firearm,Investigation Ongoing
 Fatma,Sağlık,>18,Giresun,03/08/2023,Unknown,Husband,No,Firearm,Suicide
+Selda,Karaca,>18,Sivas,05/08/2023,Unknown,Acquaintance,No,Firearm,Suicide
 İsmi,Bilinmiyor,>18,İstanbul,05/08/2023,Unknown,Unknown,No,Asılarak,Investigation Ongoing
 Nazlı,Duman,>18,İstanbul,05/08/2023,Unknown,Boyfriend,No,Sharp Object,Suicide
-Selda,Karaca,>18,Sivas,05/08/2023,Unknown,Acquaintance,No,Firearm,Suicide
-Esma,Kalenderli,>18,Şanlıurfa,06/08/2023,Argument,Ex-Husband,No,Firearm,Arrested
 Derin,S.,>18,Ankara,06/08/2023,Hate Crime,Boyfriend,No,Sharp Object,Arrested
+Esma,Kalenderli,>18,Şanlıurfa,06/08/2023,Argument,Ex-Husband,No,Firearm,Arrested
 Havva,Gökçi,>18,Samsun,09/08/2023,Unknown,Unknown,No,Firearm,Unknown
 Eilf,Bayat,>18,Antalya,10/08/2023,Unknown,Husband,No,Firearm,Suicide
 Ayla,O.,>18,Adıyaman,10/08/2023,Argument,Husband,No,Sharp Object,Arrested
 Arzu,Toker,>18,Adana,10/08/2023,Unknown,Unknown,No,Unknown,Unknown
 Derya,Pas,>18,Bursa,12/08/2023,Argument,Ex-Boyfriend,Yes,Sharp Object,Arrested
 Rahşan,Dursun,>18,Adana,12/08/2023,Unknown,Unknown,No,Unknown,Unknown
-Damla,Evren,>18,İzmir,13/08/2023,Unknown,Unknown,No,Unknown,Unknown
 Gamze,Akar,>18,İstanbul,13/08/2023,Argument,Boyfriend,No,Sharp Object,Attempted Suicide
-Fatma Duygu,Özkan,>18,İstanbul,15/08/2023,Unknown,Acquaintance,No,Yüksekten Düşme,Arrested
+Damla,Evren,>18,İzmir,13/08/2023,Unknown,Unknown,No,Unknown,Unknown
 Gülfidan,Öztürk,>18,Zonguldak,15/08/2023,Unknown,Unknown,No,Unknown,Unknown
+Fatma Duygu,Özkan,>18,İstanbul,15/08/2023,Unknown,Acquaintance,No,Yüksekten Düşme,Arrested
 Züleyha,Adıgüzel,>18,Tekirdağ,16/08/2023,Separation Request,Boyfriend,No,By Strangulation,Arrested
 Melek,Yavuz,>18,Kastamonu,18/08/2023,Divorce Request,Husband,No,Sharp Object,Suicide
 Fouza,Lounici,>18,İstanbul,18/08/2023,Argument,Acquaintance,No,Yüksekten Düşme,Arrested
 Gizem,Kılınç,>18,Zonguldak,18/08/2023,Unknown,Unknown,No,Yüksekten Düşme,Investigation Ongoing
 Havva,Altınöz,>18,Balıkesir,18/08/2023,Divorce Request,Husband,Yes,Ateşli Slah,Arrested
-Ebru,K.,>18,İstanbul,19/08/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Deniz,Suna,>18,Adana,19/08/2023,Argument,Husband,No,Sharp Object,Arrested
 Efsane,T.,>18,Zonguldak,19/08/2023,Unknown,Unknown,No,Yüksekten Düşme,Unknown
+Deniz,Suna,>18,Adana,19/08/2023,Argument,Husband,No,Sharp Object,Arrested
+Ebru,K.,>18,İstanbul,19/08/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Merve,Acar,>18,Denizli,20/08/2023,While Protecting Someone,Unknown Person,No,Firearm,Arrested
-İvanna,C.,>18,İstanbul,21/08/2023,Argument,Husband's Son,No,Sharp Object,Arrested
 Nuket,Gezererkaya,>18,Niğde,21/08/2023,Argument,Husband,No,Firearm,Arrested
+İvanna,C.,>18,İstanbul,21/08/2023,Argument,Husband's Son,No,Sharp Object,Arrested
 Yasemin,Ünlü,>18,Hatay,22/08/2023,Unknown,Unknown,No,Asılarak,Investigation Ongoing
 İsmi,Bilinmiyor,>18,İstanbul,23/08/2023,Argument,Husband,No,Firearm,Wanted
 Sümeyye,Yavlak,>18,Antalya,23/08/2023,Argument,Husband,No,Sharp Object,Arrested
 Meryem,Çap,>18,İstanbul,23/08/2023,Argument,Husband,No,Firearm,Wanted
 Hacer,Karaçor,>18,Ankara,23/08/2023,Argument,Husband,No,Sharp Object,Arrested
-Safa,Razzuk,>18,Konya,26/08/2023,Argument,Husband,No,Sharp Object,Arrested
-Yıldız,Çınar,>18,Kocaeli,26/08/2023,Unknown,Acquaintance,No,Firearm,Suicide
 Hindirin,Aydoğan,>18,Mardin,26/08/2023,Argument,Husband,No,Firearm,Wanted
+Yıldız,Çınar,>18,Kocaeli,26/08/2023,Unknown,Acquaintance,No,Firearm,Suicide
+Safa,Razzuk,>18,Konya,26/08/2023,Argument,Husband,No,Sharp Object,Arrested
 Hacer,Büyükkülekçi,>18,Artvin,28/08/2023,Accident,Son,No,Firearm,Investigation Ongoing
 İklime,Başkaya,>18,Konya,28/08/2023,Argument,Husband,No,Firearm,Arrested
 Naile,Sarı,>18,Adana,29/08/2023,Argument,Husband,No,Firearm,Arrested
 Yasemin Cemre,İçlikan,<18,Bursa,29/08/2023,Argument,Boyfriend,No,Yüksekten Düşme,Arrested
-Binnaz,Demir,>18,İstanbul,29/08/2023,Unknown,Husband,No,Firearm,Suicide
 Fatma,Taştan,>18,Şanlıurfa,29/08/2023,Unknown,Unknown,No,Firearm,Unknown
 Uygun,İncirli,>18,Nevşehir,29/08/2023,Argument,Husband,No,Ateşli Slah,Suicide
 Ayşe,Çetin,>18,Ordu,29/08/2023,Argument,Ex-Husband,No,Beating,Arrested
+Binnaz,Demir,>18,İstanbul,29/08/2023,Unknown,Husband,No,Firearm,Suicide
 Şerife,Başaran,>18,Ankara,30/08/2023,"Argument, Divorce Request",Husband,No,Firearm,Suicide
 Zeliha,Akbulut,>18,Konya,31/08/2023,Argument,Husband,No,Firearm,Arrested
 Zeynep,Sevcenko,>18,Samsun,01/09/2023,Unknown,Unknown,No,Unknown,Unknown
@@ -4455,52 +4453,52 @@ Kızhanım,Dündar,>18,Ankara,05/09/2023,While Trying to Stop Her Husband,Husban
 Özlem,Yürük,>18,Kırklareli,05/09/2023,Unknown,Boyfriend,No,Unknown,Arrested
 Elif,Yalçınkaya,<18,Adana,05/09/2023,Argument,Uncle,No,Firearm,Suicide
 Yağmur,Yalçınkaya,<18,Adana,05/09/2023,Argument,Uncle,No,Firearm,Suicide
-Büşra,Akpınar,>18,Denizli,07/09/2023,Argument,Husband,No,Sharp Object,Arrested
 Rebia Gül,Arı,>18,İstanbul,07/09/2023,Argument,Older Brother,No,Sharp Object,Attempted Suicide
 Bahar,Keskin,>18,Sakarya,07/09/2023,Unknown,Unknown,No,Unknown,Unknown
-Yeliz,Keleş,>18,İstanbul,10/09/2023,Jealousy,Husband,No,Firearm,Arrested
+Büşra,Akpınar,>18,Denizli,07/09/2023,Argument,Husband,No,Sharp Object,Arrested
 Emine,Yüsel,>18,Ankara,10/09/2023,"Divorce Request, Argument",Husband,No,Firearm,Suicide
+Yeliz,Keleş,>18,İstanbul,10/09/2023,Jealousy,Husband,No,Firearm,Arrested
 Çiğdem,Demir,>18,Ankara,11/09/2023,While Protecting Her Sister,Brother-in-Law,No,Firearm,Suicide
 Emine,Başbuğ,>18,Ankara,11/09/2023,Divorce Request,Husband,No,Firearm,Suicide
 Kader,Dal,>18,Aydın,12/09/2023,Unknown,Unknown,No,Firearm,Unknown
 Gizem,Özdemirci,>18,İstanbul,13/09/2023,Unknown,Unknown,No,Unknown,Unknown
-Esma Deniz Dellal,Erkutlu,>18,Tekirdağ,14/09/2023,Unknown,Husband,No,Trafik Kazası,Arrested
-Edanur,Çoban,>18,Kayseri,14/09/2023,Separation Request,Ex-Boyfriend,No,Firearm,Arrested
+Damla,Dakım,>18,Konya,14/09/2023,Argument,Religious Spouse,No,Sharp Object,Arrested
 Ezgi,Gülizar,>18,İzmir,14/09/2023,Argument,Ex-Husband,No,Firearm,Arrested
 Safiye,Vardar,>18,Bursa,14/09/2023,For Not Giving Pocket Money,Niece/Nephew,No,Sharp Object,Wanted
-Damla,Dakım,>18,Konya,14/09/2023,Argument,Religious Spouse,No,Sharp Object,Arrested
 Sıddıka,Aysay,>18,Afyonkarahisar,14/09/2023,Unknown,Husband,No,Sharp Object,Arrested
+Esma Deniz Dellal,Erkutlu,>18,Tekirdağ,14/09/2023,Unknown,Husband,No,Trafik Kazası,Arrested
+Edanur,Çoban,>18,Kayseri,14/09/2023,Separation Request,Ex-Boyfriend,No,Firearm,Arrested
 Damla,Dakın,>18,Konya,15/09/2023,Suspicion of Infidelity,Husband,No,Sharp Object,Wanted
 Leyla,Koca,>18,Bursa,15/09/2023,Argument,Husband,No,Sharp Object,Arrested
-Nurgül,Demir,>18,Bursa,16/09/2023,Argument,Boyfriend,No,Firearm,Suicide
-Ayşe,Altan,>18,Diyarbakır,16/09/2023,Unknown,Husband,No,Firearm,Arrested
 İsmi,Bilinmiyor,>18,Kocaeli,16/09/2023,Unknown,Unknown,No,Unknown,Unknown
+Ayşe,Altan,>18,Diyarbakır,16/09/2023,Unknown,Husband,No,Firearm,Arrested
+Nurgül,Demir,>18,Bursa,16/09/2023,Argument,Boyfriend,No,Firearm,Suicide
 Gülseren,Gökdemir,>18,Kocaeli,17/09/2023,"Argument, Divorce Request",Husband,No,Sharp Object,Attempted Suicide
-Fatoş,Çetin,>18,İstanbul,19/09/2023,Rejection,Religious Spouse,No,Sharp Object,Arrested
 Peri,Dağlar,>18,İstanbul,19/09/2023,Argument,Husband,No,Sharp Object,Arrested
+Fatoş,Çetin,>18,İstanbul,19/09/2023,Rejection,Religious Spouse,No,Sharp Object,Arrested
 Nadire,Gözelçolak,>18,Antalya,19/09/2023,"Conflict, Jealousy",Husband,No,Firearm,Arrested
 Sehliye,Ö.,>18,İzmir,21/09/2023,Argument,Husband,No,Firearm,Arrested
-Adılova,Barno,>18,Düzce,22/09/2023,Argument,Religious Spouse,No,Sharp Object,Arrested
 Sehliye,Özel,>18,İzmir,22/09/2023,Argument,Husband,No,Firearm,Arrested
 Fatma,Özer,>18,İstanbul,22/09/2023,Unknown,Husband,No,Firearm,Suicide
+Adılova,Barno,>18,Düzce,22/09/2023,Argument,Religious Spouse,No,Sharp Object,Arrested
 Berno,Adiova,>18,Düzce,23/09/2023,"Argument, Suspicion of Cheating",Husband,No,Sharp Object,Arrested
 Damira,Kozhogulova,>18,Antalya,25/09/2023,Unknown,Acquaintance,No,Unknown,Arrested
 Hatice,Öğüt,>18,Muğla,25/09/2023,Hostility,Father-in-Law,No,Firearm,Arrested
 Kübra,Çoban,>18,Şanlıurfa,25/09/2023,Stray Bullet,Unknown,No,Firearm,Unknown
 Anastasia,Emelianova,>18,Erzurum,26/09/2023,Argument,Boyfriend,No,Sharp Object,Arrested
-Açelya,Yıldırım,<18,Sakarya,28/09/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Cemile,Güllü,>18,Mersin,28/09/2023,Unknown,Unknown,No,Sharp Object,Unknown
+Sezen,Alkan,>18,İstanbul,28/09/2023,Unknown,Unknown,No,Unknown,Unknown
 Zehra,Gümüş,>18,Çorum,28/09/2023,Argument,Ex-Husband,No,Sharp Object,Arrested
 Medine,Yavuz,>18,Gaziantep,28/09/2023,"Argument, Divorce Request",Husband,No,Firearm,Suicide
+Açelya,Yıldırım,<18,Sakarya,28/09/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Z.,G.,>18,Çorum,28/09/2023,Argument,Ex-Husband,No,Sharp Object,Arrested
-Sezen,Alkan,>18,İstanbul,28/09/2023,Unknown,Unknown,No,Unknown,Unknown
-Medine,Yavuz,>18,Gaziantep,29/09/2023,"Argument, Divorce Request",Husband,No,Firearm,Suicide
+Cemile,Güllü,>18,Mersin,28/09/2023,Unknown,Unknown,No,Sharp Object,Unknown
 Ayfer,Akbay,>18,Konya,29/09/2023,Argument,Son,No,Firearm,Arrested
+Medine,Yavuz,>18,Gaziantep,29/09/2023,"Argument, Divorce Request",Husband,No,Firearm,Suicide
 Hatice,Abdullah,>18,Şanlıurfa,01/10/2023,Unknown,Religious Spouse,No,Sharp Object,Arrested
 Semra,Durak,>18,Mardin,02/10/2023,Argument,Husband,Yes,Firearm,Suicide
 Elvin,Özütaştan,>18,İzmir,03/10/2023,Argument,Ex-Boyfriend,No,Firearm,Suicide
-Güneş,Yaşaroğlu,>18,Bursa,05/10/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Tansu,Akcan,>18,Sakarya,05/10/2023,Suspicion of Infidelity,Husband,No,Firearm,Arrested
+Güneş,Yaşaroğlu,>18,Bursa,05/10/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Elena,Samsanova,>18,Eskişehir,06/10/2023,"Argument, Jealousy",Husband,No,Sharp Object,Arrested
 Fulya,Aslan,>18,Gaziantep,08/10/2023,"Rejection, Argument",Ex-Boyfriend,No,Firearm,Suicide
 Nihal,Babayiğit,>18,Antalya,09/10/2023,Unknown,Religious Spouse,No,Beating,Arrested
@@ -4509,10 +4507,10 @@ Vildan,Kıraç,>18,Isparta,10/10/2023,Argument,Acquaintance,No,Firearm,Investiga
 Zübeyde,Tıraş,>18,Antalya,11/10/2023,Argument,Son,No,Sharp Object,Arrested
 Bahriye,Ş.,>18,Edirne,13/10/2023,Argument,Son,No,Sharp Object,Arrested
 Dilan,Türk,>18,Ağrı,17/10/2023,Argument,Father,No,Firearm,Arrested
-Münevver,Ayan,>18,Ankara,19/10/2023,Argument,Husband,No,By Strangulation,Arrested
-Banesha,Mamisheva,>18,Trabzon,19/10/2023,Argument,Acquaintance,No,Beating,Arrested
 Beyza Nur,Kaya,>18,Ankara,19/10/2023,Argument,Boyfriend,No,Firearm,Arrested
 Nevrigül,Alan,>18,Bursa,19/10/2023,Unknown,Unknown,No,Unknown,Unknown
+Banesha,Mamisheva,>18,Trabzon,19/10/2023,Argument,Acquaintance,No,Beating,Arrested
+Münevver,Ayan,>18,Ankara,19/10/2023,Argument,Husband,No,By Strangulation,Arrested
 Beyzanur,Kaya,>18,Ankara,20/10/2023,Argument,Boyfriend,No,Firearm,Arrested
 Seda,Ergül,>18,Adana,26/10/2023,Argument,Husband,No,Firearm,Arrested
 Züleyha,Acar,>18,Kocaeli,26/10/2023,Divorce,Ex-Husband,No,Firearm,Suicide
@@ -4532,14 +4530,14 @@ Selin,Akçay,<18,İstanbul,08/11/2023,While Protecting Her Mother,Mother's Ex-Bo
 Filiz,Çilingir,>18,İstanbul,08/11/2023,Rejection,Ex-Boyfriend,No,Firearm,Suicide
 Lina,Tubol,>18,Antalya,09/11/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Ayşe,Doğan,>18,Çankırı,10/11/2023,Unknown,"Acquaintances, Husband",No,Unknown,Arrested
-Nebihe Muhammed,Taha,>18,Bursa,11/11/2023,Being Pregnant,Religious Spouse,No,By Strangulation,Arrested
 Işıl Deniz,Palabıyıklar,>18,İstanbul,11/11/2023,Hostility,Sibling,No,Firearm,Arrested
+Nebihe Muhammed,Taha,>18,Bursa,11/11/2023,Being Pregnant,Religious Spouse,No,By Strangulation,Arrested
 Sevilay,Nayman,>18,İstanbul,12/11/2023,Argument,Husband,No,Firearm,Attempted Suicide
 Pınar,Bektaş,>18,İstanbul,13/11/2023,Argument,Ex-Husband,No,Firearm,Arrested
 Hasibe,Soykuk,>18,Kayseri,13/11/2023,Theft,"Acquaintance, Neighbor",No,Sharp Object,Arrested
 Eslem Zehra,Kızıltuna,>18,Antalya,14/11/2023,Unknown,Unknown,No,Asılarak,Unknown
-Ayan Mohomed,Dhoba,>18,İstanbul,15/11/2023,Argument,Husband,No,Delici Alet,Arrested
 İsmi,Bilinmiyor,>18,Osmaniye,15/11/2023,Unknown,Unknown,No,Unknown,Unknown
+Ayan Mohomed,Dhoba,>18,İstanbul,15/11/2023,Argument,Husband,No,Delici Alet,Arrested
 Fidda,Uzun,>18,Şanlıurfa,16/11/2023,"Argument, Witchcraft",Husband,No,Firearm,Arrested
 Ayşe,Acar,>18,Balıkesir,17/11/2023,Not Accepting Divorce,Ex-Husband,Yes,Sharp Object,Arrested
 Zekiye,Ertuğrul,>18,Konya,17/11/2023,Rejection,Husband,No,Firearm,Arrested
@@ -4548,20 +4546,20 @@ Doğa,Etyemez,>18,Manisa,19/11/2023,"Rejection, Argument",Acquaintance,No,By Str
 Devrim,Güler,>18,Manisa,19/11/2023,"Rejection, Argument",Acquaintance,No,By Strangulation,Arrested
 Sevgi,Taşkan,>18,Tekirdağ,20/11/2023,Unknown,Unknown,No,Firearm,Investigation Ongoing
 Kezban,Göksu,>18,Kocaeli,21/11/2023,Argument,Husband,No,Firearm,Wanted
-Hürü,Babat,>18,Adana,22/11/2023,Argument,Stepson,No,Firearm,Arrested
-Şadumane,Temuçin,>18,İstanbul,22/11/2023,Argument,Acquaintance,No,Firearm,Suicide
 Aleyna,Dayıoğlu,>18,İstanbul,22/11/2023,Argument,Acquaintance,No,Firearm,Suicide
+Şadumane,Temuçin,>18,İstanbul,22/11/2023,Argument,Acquaintance,No,Firearm,Suicide
+Hürü,Babat,>18,Adana,22/11/2023,Argument,Stepson,No,Firearm,Arrested
 Ajda,Yatar,>18,Kocaeli,23/11/2023,Not Accepting Divorce,Ex-Husband,No,Firearm,Wanted
 Gülcan,Yeşilmen,>18,Mardin,23/11/2023,Unknown,Unknown,No,Firearm,Investigation Ongoing
 İpek,L.,>18,İstanbul,24/11/2023,Argument,Husband,No,Firearm,Arrested
-Yaşar,Ş.,>18,Antalya,25/11/2023,Unknown,Unknown,No,Firearm,Investigation Ongoing
-Kezban,G.,>18,Çankırı,25/11/2023,Argument,Husband,No,Sharp Object,Arrested
 Figen,Bezmez,>18,Muğla,25/11/2023,Argument,Son,No,Sharp Object,Arrested
+Kezban,G.,>18,Çankırı,25/11/2023,Argument,Husband,No,Sharp Object,Arrested
+Yaşar,Ş.,>18,Antalya,25/11/2023,Unknown,Unknown,No,Firearm,Investigation Ongoing
 Halime,Kaya,>18,Adana,26/11/2023,Argument,Husband,No,Firearm,Wanted
 A.,,>18,Ankara,27/11/2023,Unknown,Husband,No,Firearm,Suicide
-Ayşe,Öner,>18,Konya,29/11/2023,Argument,Husband,No,Vurucu Alet,Arrested
-Irina,Dvizova,>18,Muğla,29/11/2023,Unknown,Ex-Husband,No,Unknown,Wanted
 Dayana,Dvizova,>18,Muğla,29/11/2023,Unknown,Father,No,Unknown,Wanted
+Irina,Dvizova,>18,Muğla,29/11/2023,Unknown,Ex-Husband,No,Unknown,Wanted
+Ayşe,Öner,>18,Konya,29/11/2023,Argument,Husband,No,Vurucu Alet,Arrested
 Melike,Arbaş,<18,Aksaray,03/12/2023,Rejection,Ex-Fiancé,No,Firearm,Arrested
 Ayşe,Duman,>18,İstanbul,03/12/2023,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Sibel,Kayman,>18,İstanbul,06/12/2023,Argument,Friend,No,Firearm,Arrested
@@ -4571,18 +4569,18 @@ Fazile,Ç.,>18,İzmir,11/12/2023,Unknown,Son,No,Vurucu Alet,Arrested
 Nursena,Kozan,>18,Ankara,15/12/2023,Argument,Ex-Husband,No,Firearm,Arrested
 Medine,Polat,>18,Diyarbakır,16/12/2023,Unknown,Unknown Person,No,Firearm,Investigation Ongoing
 Burcu,Ayda,>18,Bursa,17/12/2023,Unknown,Husband,No,Sharp Object,Wanted
-Emine,Tanış,>18,Afyonkarahisar,20/12/2023,While Protecting Her Grandchild,Ex-Son-in-Law,No,Firearm,Wanted
-Cemile,Şenol,>18,Afyonkarahisar,20/12/2023,While Protecting Her Daughter,Ex-Son-in-Law,No,Firearm,Wanted
 Havva,Şenol,>18,Afyonkarahisar,20/12/2023,Argument,Ex-Husband,No,Firearm,Wanted
 Burcu,Erdanlı,>18,Bursa,20/12/2023,Argument,Husband,No,Sharp Object,Arrested
+Emine,Tanış,>18,Afyonkarahisar,20/12/2023,While Protecting Her Grandchild,Ex-Son-in-Law,No,Firearm,Wanted
+Cemile,Şenol,>18,Afyonkarahisar,20/12/2023,While Protecting Her Daughter,Ex-Son-in-Law,No,Firearm,Wanted
 Gözde,Karamuş,>18,İzmir,21/12/2023,"Divorce Request, Argument",Husband,Yes,Firearm,Arrested
 Sultan,Başer,>18,Ankara,25/12/2023,"Argument, Jealousy",Husband,No,Firearm,Arrested
 Zehra,Barbak,>18,İzmir,25/12/2023,Argument,Husband,No,Sharp Object,Arrested
-Dudu,Uslu,>18,Mersin,26/12/2023,Argument,Sibling,No,Firearm,Suicide
 Filiz,Çankıroğlu,41,Bayburt,26/12/2023,Argument,Eski iş arkadaşı,No,Boğma,Arrested
+Dudu,Uslu,>18,Mersin,26/12/2023,Argument,Sibling,No,Firearm,Suicide
 Yeliz,Yolcuoğlu,>18,Zonguldak,28/12/2023,Argument,Religious Spouse,No,Firearm,Arrested
-Zeynep Gül,Kuşçu,>18,Mardin,29/12/2023,Infidelity,Ex-Husband,No,Firearm,Arrested
 Derya,Demir,>18,Ankara,29/12/2023,Unknown,Father-in-Law,No,Firearm,Arrested
+Zeynep Gül,Kuşçu,>18,Mardin,29/12/2023,Infidelity,Ex-Husband,No,Firearm,Arrested
 Büşra,Polat,<18,İstanbul,30/12/2023,Caught in Conflict,Unknown Persons,No,Firearm,Investigation Ongoing
 Hediye,Koyuncu,>18,Osmaniye,30/12/2023,Argument,Husband,No,Sharp Object,Attempted Suicide
 Gözde Nur,Doğan,<18,Konya,30/12/2023,While Protecting Her Mother,Father,No,Firearm,Arrested
@@ -4601,44 +4599,44 @@ Petek,Akçağır,>18,Bursa,12/01/2024,Jealousy,Husband,No,Sharp Object,Arrested
 Şengül,Yeşilkaya,>18,Giresun,14/01/2024,Argument,Acquaintance,No,By Strangulation,Arrested
 Kader,İrgören,>18,İstanbul,15/01/2024,Rejection,Acquaintance,No,Firearm,Suicide
 Burcu,Gezersoy,>18,Antalya,16/01/2024,Argument,Husband,No,Sharp Object,Attempted Suicide
-Fahriye,Kaya,>18,Adana,19/01/2024,Betrayal,Son,No,Firearm,Arrested
-Melike,Akpınar,>18,Manisa,19/01/2024,Argument,Boyfriend,No,Firearm,Suicide
 Hicret,Can,>18,Şanlıurfa,19/01/2024,Argument,Unknown,No,Firearm,Investigation Ongoing
 Ayşegül,Oğuz,>18,Sakarya,19/01/2024,Argument,Father,No,Firearm,Suicide
 Nesrin,Ünal,>18,Sakarya,19/01/2024,"Divorce Request, Argument",Husband,No,Firearm,Suicide
+Melike,Akpınar,>18,Manisa,19/01/2024,Argument,Boyfriend,No,Firearm,Suicide
+Fahriye,Kaya,>18,Adana,19/01/2024,Betrayal,Son,No,Firearm,Arrested
 Nazlı,Elmas,>18,İstanbul,20/01/2024,Unknown,Boyfriend,No,Firearm,Arrested
 Vatfa,Ecevit,>18,Mardin,22/01/2024,Argument,Husband,No,Sharp Object,Arrested
-Shakhnoza,Kurbonova,>18,İstanbul,24/01/2024,Argument,Unknown,No,Sharp Object,Wanted
 Safinaz,Ayten,>18,Eskişehir,24/01/2024,Unknown,Unknown,No,Beating,Investigation Ongoing
+Shakhnoza,Kurbonova,>18,İstanbul,24/01/2024,Argument,Unknown,No,Sharp Object,Wanted
 Dilek,Uzelli,>18,İzmir,24/01/2024,While Protecting Her Grandchild and Daughter,Son-in-Law,No,Firearm,Suicide
 Linda,Yılmaz,<18,İzmir,24/01/2024,Unknown,Father,No,Firearm,Suicide
 Behiye,Ediz,<18,İzmir,24/01/2024,Unknown,Unknown Person,No,Sharp Object,Wanted
 Muradiye,A.,>18,İstanbul,25/01/2024,Unknown,Ex-Husband,No,Sharp Object,Suicide
-Şafiye,Buraklar,>18,Bursa,27/01/2024,Unknown,Son,No,Sharp Object,Arrested
 Ayşegül,Çınar,>18,Ankara,27/01/2024,Rejection,Ex-Boyfriend,No,Firearm,Wanted
+Şafiye,Buraklar,>18,Bursa,27/01/2024,Unknown,Son,No,Sharp Object,Arrested
 İsmi,Bilinmiyor,>18,Düzce,28/01/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Yüksel,Çağlar,>18,Gaziantep,29/01/2024,Divorce Request,Husband,No,Firearm,Suicide
 Seher,Kındaç,>18,Bursa,29/01/2024,Argument,Husband,No,Unknown,Wanted
 Zeynep Ece,Aksay,>18,Antalya,29/01/2024,Unknown,Brother-in-Law,No,Unknown,Arrested
-Bahar,Kanyılmaz,>18,Zonguldak,29/01/2024,"Argument, Divorce Request",Husband,No,Firearm,Arrested
 Adile,Oymak,>18,Gaziantep,29/01/2024,While Protecting a Relative,Brother-in-Law,No,Firearm,Suicide
+Bahar,Kanyılmaz,>18,Zonguldak,29/01/2024,"Argument, Divorce Request",Husband,No,Firearm,Arrested
 Semra,Kocaman,>18,Aydın,02/02/2024,Theft,Daughter's Boyfriend,No,Sharp Object,Arrested
 Katie,Erorbay,>18,İstanbul,02/02/2024,Unknown,Acquaintance,No,Firearm,Attempted Suicide
 Sevda,Timur,>18,Sakarya,02/02/2024,"Argument, Jealousy",Boyfriend,No,Firearm,Arrested
 Zeynep Bilici,Pehlivanlıoğlu,>18,İstanbul,03/02/2024,Unknown,Husband,No,Firearm,Arrested
-Muradiye,Terzi,>18,Samsun,06/02/2024,Unknown,Boyfriend,No,Firearm,Wanted
 N.,T.,>18,Bursa,06/02/2024,Unknown,Unknown Person,No,"Tecavüz, Travma",Arrested
+Muradiye,Terzi,>18,Samsun,06/02/2024,Unknown,Boyfriend,No,Firearm,Wanted
 Hatice,Alay,>18,Bartın,07/02/2024,Argument,Son,No,Firearm,Arrested
 Burcu,Demir,>18,Elazığ,08/02/2024,Argument,Husband,No,Firearm,Arrested
-Zozan,Yayaşit,>18,Bursa,09/02/2024,Argument,Son,No,Firearm,Arrested
 Özlem,Şımarık,>18,Burdur,09/02/2024,Jealousy,Ex-Husband,No,Firearm,Arrested
+Zozan,Yayaşit,>18,Bursa,09/02/2024,Argument,Son,No,Firearm,Arrested
 Selma,Abacı,>18,Hatay,11/02/2024,Unknown,Acquaintance,No,Unknown,Arrested
 Sebahat,G.,>18,İstanbul,12/02/2024,Unknown,Son,No,Sharp Object,Arrested
 Rojvelat,Kızmaz,>18,Batman,13/02/2024,Unknown,Unknown,No,By Strangulation,Unknown
 Beste Ayşegül,Yeşilyurt,>18,İstanbul,13/02/2024,Argument,Ex-Husband,No,Kesici Aşet,Arrested
 Gülhan,Korkmaz,>18,Gaziantep,13/02/2024,Argument,Religious Spouse,No,Firearm,Arrested
-İpek,Akgül,>18,Adana,15/02/2024,Argument,Boyfriend,No,Firearm,Arrested
 Arzu,G.,>18,Düzce,15/02/2024,Argument,Husband,No,Firearm,Died
+İpek,Akgül,>18,Adana,15/02/2024,Argument,Boyfriend,No,Firearm,Arrested
 Saliha,Gizem,>18,Çanakkale,19/02/2024,Argument,Husband,No,By Strangulation,Arrested
 Suna,Gül,>18,Şanlıurfa,19/02/2024,Argument,Ex-Husband,No,Firearm,Suicide
 Banu,Uzun,>18,Antalya,20/02/2024,Unknown,Ex-Husband,No,Firearm,Arrested
@@ -4647,35 +4645,35 @@ Miney,Güney,>18,İstanbul,24/02/2024,Argument,Father,No,Firearm,Arrested
 Zeliha,Güney,>18,İstanbul,24/02/2024,Argument,Father,No,Firearm,Arrested
 Yasemin,Ünlü,>18,İstanbul,24/02/2024,Argument,Religious Husband,No,Firearm,Arrested
 Dilan,Özdemir,>18,Adana,26/02/2024,Argument,Father,No,Sharp Object,Arrested
-Emine Ülkü,Araz,>18,İstanbul,27/02/2024,Argument,Husband,No,Firearm,Arrested
-Sevilay,Karlı,>18,İstanbul,27/02/2024,Argument,Ex-Husband,Yes,Sharp Object,Arrested
-Tuba,Ateşçi,>18,Bursa,27/02/2024,"Argument, Jealousy",Ex-Husband,No,Firearm,Suicide
-Hatun Ekrem,Aslan,>18,Sakarya,27/02/2024,Divorce Request,Husband,No,Firearm,Suicide
-Özlem,Çankaya,>18,İzmir,27/02/2024,Rejection,Husband,No,Sharp Object,Arrested
 Elif,Saydam,>18,Erzurum,27/02/2024,Rejection,Husband,No,Firearm,Arrested
+Özlem,Çankaya,>18,İzmir,27/02/2024,Rejection,Husband,No,Sharp Object,Arrested
+Hatun Ekrem,Aslan,>18,Sakarya,27/02/2024,Divorce Request,Husband,No,Firearm,Suicide
+Sevilay,Karlı,>18,İstanbul,27/02/2024,Argument,Ex-Husband,Yes,Sharp Object,Arrested
 Nasim Gol,Karımı,>18,Denizli,27/02/2024,Argument,Husband,No,Sharp Object,Arrested
+Tuba,Ateşçi,>18,Bursa,27/02/2024,"Argument, Jealousy",Ex-Husband,No,Firearm,Suicide
+Emine Ülkü,Araz,>18,İstanbul,27/02/2024,Argument,Husband,No,Firearm,Arrested
 Leyla,Demir,>18,Sakarya,28/02/2024,Unknown,Son,No,Unknown,Arrested
-Ayşe,Dilek,>18,Antalya,04/03/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Hande,Ciğeroğlu,>18,Karabük,04/03/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Sabiha,Çimen,>18,Ankara,04/03/2024,Argument,Husband,No,Firearm,Arrested
+Hande,Ciğeroğlu,>18,Karabük,04/03/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
+Ayşe,Dilek,>18,Antalya,04/03/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Mervegül,Bayer,>18,Mersin,07/03/2024,Argument,Ex-Husband,No,Firearm,Suicide
 Rukiye,Angi,>18,İstanbul,08/03/2024,Unknown,Unknown,No,Firearm,Investigation Ongoing
-Ayşe,İnceyol,>18,Bitlis,09/03/2024,Rejection,Acquaintance,No,Firearm,Wanted
 İlayda,Alkan,>18,İzmir,09/03/2024,Argument,Unknown Person,No,Sharp Object,Investigation Ongoing
+Ayşe,İnceyol,>18,Bitlis,09/03/2024,Rejection,Acquaintance,No,Firearm,Wanted
 Feray,Balkan,>18,Adana,10/03/2024,Unknown,Ex-Husband,No,Firearm,Arrested
 Zeynep,Bedir,>18,İstanbul,10/03/2024,"Rejection, Argument",Husband,Yes,Firearm,Arrested
-Melek,Saltan,>18,Şanlıurfa,11/03/2024,Unknown,Unknown,No,Unknown,Unknown
-Naile,Y.,>18,Adıyaman,11/03/2024,Argument,Husband,No,Sharp Object,Arrested
 Salıma,Omarova,>18,Antalya,11/03/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Havva,Sönmez,>18,Antalya,11/03/2024,Unknown,Unknown,No,Unknown,Unknown
-Zahide,Yurtkal,>18,İzmir,12/03/2024,Argument,Husband,Yes,Firearm,Suicide
+Melek,Saltan,>18,Şanlıurfa,11/03/2024,Unknown,Unknown,No,Unknown,Unknown
+Naile,Y.,>18,Adıyaman,11/03/2024,Argument,Husband,No,Sharp Object,Arrested
 Songül,Kurt,>18,İstanbul,12/03/2024,Unknown,Unknown,No,Darbe,Investigation Ongoing
+Zahide,Yurtkal,>18,İzmir,12/03/2024,Argument,Husband,Yes,Firearm,Suicide
 Canan,Kabil,>18,Çanakkale,12/03/2024,Argument,Son,No,Sharp Object,Arrested
 Duygu,Can,>18,İstanbul,12/03/2024,Argument,Husband,No,Firearm,Arrested
 Hamide,Urkapu,>18,Samsun,13/03/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Asude Helen,Böçkün,>18,Erzurum,14/03/2024,While Protecting Her Mother,Father,No,Sharp Object,Arrested
 Kadriye,Böçkün,>18,Erzurum,14/03/2024,Jealousy,Husband,No,Sharp Object,Arrested
 Ömür,Arslan,<18,Aydın,14/03/2024,Rejection,Ex-Boyfriend,No,Firearm,Suicide
+Asude Helen,Böçkün,>18,Erzurum,14/03/2024,While Protecting Her Mother,Father,No,Sharp Object,Arrested
 Esra,Yılmaz,>18,Batman,17/03/2024,Argument,Religious Spouse,No,Firearm,Arrested
 Gülhan,Esen,>18,Kocaeli,17/03/2024,Rejection,Ex-Boyfriend,No,Firearm,Arrested
 Seyide,Cirit,>18,Antalya,19/03/2024,Unknown,Unknown,No,Unknown,Unknown
@@ -4687,14 +4685,14 @@ Emine,Öztürk,>18,İstanbul,29/03/2024,Argument,Husband,Yes,Sharp Object,Arrest
 Neşe,G.,>18,Muğla,29/03/2024,"Divorce Request, Argument",Husband,No,Firearm,Arrested
 Naciye,Cengiz,>18,Gaziantep,29/03/2024,Unknown,Unknown,No,Firearm,Unknown
 Tuğçe,A.,<18,İzmir,02/04/2024,Mother Rejecting Father,Father,No,Firearm,Attempted Suicide
-Sevda,Meşe,>18,Diyarbakır,03/04/2024,Unknown,Ex-Husband,No,Firearm,Arrested
 Gülseren,Yıldırım,>18,Karabük,03/04/2024,Argument,Neighbor,No,Firearm,Arrested
+Sevda,Meşe,>18,Diyarbakır,03/04/2024,Unknown,Ex-Husband,No,Firearm,Arrested
 Selma,Çiftçi,>18,Mersin,04/04/2024,Argument,Son,No,"Kesic Alet, Ateşli Silah",Arrested
-Selda,D.,>18,Kocaeli,08/04/2024,Unknown,Unknown,No,Unknown,Unknown
 Besra,Kırmızı,>18,Mersin,08/04/2024,Honor,Older Brother,No,Firearm,Wanted
+Selda,D.,>18,Kocaeli,08/04/2024,Unknown,Unknown,No,Unknown,Unknown
 Yıldız,Yılmaz,>18,Samsun,09/04/2024,Divorce Request,Husband,No,Firearm,Arrested
-Gaye,Kayan,>18,Bursa,12/04/2024,Unknown,Unknown,No,Unknown,Unknown
 Semanur,Çakır,>18,Çankırı,12/04/2024,"Divorce Request, Argument",Husband,No,Firearm,Arrested
+Gaye,Kayan,>18,Bursa,12/04/2024,Unknown,Unknown,No,Unknown,Unknown
 Petek,Aksak,>18,Edirne,14/04/2024,"Argument, Divorce Request",Husband,No,Firearm,Arrested
 Esma,İşik,>18,Ağrı,15/04/2024,Unknown,Husband,No,Sharp Object,Arrested
 Ayşe,Tek,>18,İzmir,15/04/2024,Unknown,Unknown,No,Yüksekten Asma,Unknown
@@ -4702,58 +4700,58 @@ Sevgi Eren,Koç,>18,İstanbul,16/04/2024,Unknown,Unknown,No,Firearm,Investigatio
 Kübra,Kanat,>18,Balıkesir,16/04/2024,Argument,Husband,No,Firearm,Attempted Suicide
 Türkan,Abay,>18,Antalya,16/04/2024,Argument,Husband,No,Sharp Object,Arrested
 Nursel,Yılmaz,>18,Antalya,16/04/2024,"Divorce Request, Rejection",Husband,No,Firearm,Suicide
-Emine,Boynueğri,>18,Kahramanmaraş,17/04/2024,Argument,Husband,No,Firearm,Suicide
 Buse Ateş,Suna,>18,Tekirdağ,17/04/2024,Unknown,Husband,No,Beating,Arrested
 Asya,Can,>18,İstanbul,17/04/2024,Argument,Husband,No,Firearm,Attempted Suicide
-Sahure Dudu,Bahçeci,>18,Konya,19/04/2024,Argument,Grandchild,No,Beating,Arrested
-Meltem,Zengin,>18,Bolu,19/04/2024,Argument,Husband,No,Sharp Object,Arrested
+Emine,Boynueğri,>18,Kahramanmaraş,17/04/2024,Argument,Husband,No,Firearm,Suicide
 Yonca Kazan,Çoşkun,>18,Ankara,19/04/2024,Divorce Request,Husband,No,"Kesici Alet, Tecavüz",Arrested
+Meltem,Zengin,>18,Bolu,19/04/2024,Argument,Husband,No,Sharp Object,Arrested
+Sahure Dudu,Bahçeci,>18,Konya,19/04/2024,Argument,Grandchild,No,Beating,Arrested
 Betül,Kurt,>18,Sakarya,24/04/2024,Unknown,Acquaintances,No,Unknown,Arrested
 F.,C.,>18,Kırıkkale,24/04/2024,Argument,Boyfriend,No,Sharp Object,Arrested
-Selin,Yalın,>18,İstanbul,24/04/2024,Argument,Religious Husband,No,Firearm,Arrested
 Sultan,Akgül,<18,Kahramanmaraş,24/04/2024,Unknown,Cousin,No,Sharp Object,Arrested
 Yaren,Küçük,>18,Kahramanmaraş,24/04/2024,Unknown,Unknown Person,No,Firearm,Suicide
+Selin,Yalın,>18,İstanbul,24/04/2024,Argument,Religious Husband,No,Firearm,Arrested
 Fatma,D.,>18,Antalya,25/04/2024,Unknown,Unknown,No,Firearm,Investigation Ongoing
 İlknur,Çetin,>18,Muğla,25/04/2024,Argument,Boyfriend,No,Sharp Object,Arrested
 N.,A.,>18,İstanbul,27/04/2024,Hostility,Uncle,No,Unknown,Arrested
 Aysel,Aslan,>18,Uşak,28/04/2024,Unknown,Unknown,No,Unknown,Unknown
 Leyla,Akyol,>18,İzmir,29/04/2024,Unknown,Unknown,No,Yüksekten Düşme,Investigation Ongoing
 A.,K.,>18,Aydın,29/04/2024,Divorce Request,Husband,No,Sharp Object,Wanted
-Gözde,Yılmaz,>18,Manisa,30/04/2024,Argument,Boyfriend,No,Firearm,Attempted Suicide
 Nazlı,Tepedir,>18,Kahramanmaraş,30/04/2024,Argument,Husband,No,Sharp Object,Arrested
 Buse,Demirkıran,>18,Manisa,30/04/2024,Unknown,Husband,No,Firearm,Suicide
-Tülay,Tolu,>18,Kayseri,30/04/2024,Unknown,Husband,No,Yüksekten Düşme,Arrested
 Emine,Derviş,>18,İstanbul,30/04/2024,Extortion,Husband's Nephew,No,By Strangulation,Arrested
 Esra,Y.,>18,Adıyaman,30/04/2024,Argument,Husband,No,Sharp Object,Arrested
-Minenur,Ala,>18,Ankara,01/05/2024,Divorce Request,Husband,Yes,Sharp Object,Arrested
+Gözde,Yılmaz,>18,Manisa,30/04/2024,Argument,Boyfriend,No,Firearm,Attempted Suicide
+Tülay,Tolu,>18,Kayseri,30/04/2024,Unknown,Husband,No,Yüksekten Düşme,Arrested
 Gülcan,Güneş,>18,Samsun,01/05/2024,Argument,Boyfriend,No,Firearm,Arrested
+Minenur,Ala,>18,Ankara,01/05/2024,Divorce Request,Husband,Yes,Sharp Object,Arrested
 Hivda,Temel,>18,İstanbul,02/05/2024,"Divorce Request, Argument",Husband,No,By Strangulation,Arrested
 Ashfaq Ahmad,Qureshi,>18,Antalya,03/05/2024,Unknown,Unknown,No,Sharp Object,Investigation Ongoing
 Saadet,Yürektürk,>18,Zonguldak,04/05/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Hayriye,Derin,>18,Adana,05/05/2024,Stray Bullet,Unknown Persons,No,Firearm,Wanted
 Edanur,K.,>18,Ankara,05/05/2024,Argument,Unknown,No,Sharp Object,Arrested
+Hayriye,Derin,>18,Adana,05/05/2024,Stray Bullet,Unknown Persons,No,Firearm,Wanted
 Gülay,Akça,>18,İstanbul,05/05/2024,Argument,Acquaintance,No,Firearm,Attempted Suicide
 B.,S.,>18,Samsun,06/05/2024,Unknown,Unknown,No,Asılarak,Investigation Ongoing
 Dilara,Günana,>18,Mersin,06/05/2024,"Argument, Rejection",Acquaintances,No,Firearm,Arrested
-Saadet,Çay,>18,Samsun,07/05/2024,Divorce Request,Husband,No,Firearm,Arrested
-Duygu,Şirin,>18,Tekirdağ,07/05/2024,Argument,Husband,No,Firearm,Suicide
+Buse,Erkin,>18,Kayseri,07/05/2024,Argument,Father,Yes,Sharp Object,Arrested
 B.,,<18,Ankara,07/05/2024,Argument,Younger Sibling,No,Sharp Object,Arrested
 Emine,Kuvara,<18,Kilis,07/05/2024,Unknown,Father,No,By Strangulation,Suicide
-Buse,Erkin,>18,Kayseri,07/05/2024,Argument,Father,Yes,Sharp Object,Arrested
 Merve,Kuvara,>18,Kilis,07/05/2024,Unknown,Husband,No,By Strangulation,Suicide
+Saadet,Çay,>18,Samsun,07/05/2024,Divorce Request,Husband,No,Firearm,Arrested
+Duygu,Şirin,>18,Tekirdağ,07/05/2024,Argument,Husband,No,Firearm,Suicide
 Hatice,E.,>18,Manisa,09/05/2024,Argument,Husband,No,Sharp Object,Arrested
 İnaye,Hellak,>18,Adana,09/05/2024,Argument,Son-in-Law,No,Sharp Object,Arrested
 İptihel,Baba,>18,Adana,09/05/2024,Argument,Husband,No,Sharp Object,Arrested
 Zeynep,Özdemir,>18,Gaziantep,13/05/2024,Argument,Husband,No,Firearm,Arrested
-Hasret,Öztürk,>18,Ankara,13/05/2024,Argument,Husband,No,Firearm,Suicide
 Zemzem,Özdemir,>18,Gaziantep,13/05/2024,Stray Bullet,Acquaintances,No,Firearm,Arrested
-Nisanur,Öztürk,<18,Ankara,14/05/2024,Argument,Father,No,Firearm,Suicide
+Hasret,Öztürk,>18,Ankara,13/05/2024,Argument,Husband,No,Firearm,Suicide
 Sevim,Duman,>18,İzmir,14/05/2024,Argument,Ex-Husband,No,Firearm,Suicide
+Nisanur,Öztürk,<18,Ankara,14/05/2024,Argument,Father,No,Firearm,Suicide
 Aylin,Pekin,>18,Aydın,15/05/2024,Rejection,Unknown Person,Yes,Firearm,Arrested
 Bahar,Kaban,>18,İstanbul,16/05/2024,Argument,Ex-Fiancé,Yes,Firearm,Wanted
+Nazegül,Orhan,>18,Çorum,17/05/2024,Divorce Request,Husband,No,Firearm,Suicide
 Selen,Bilgin,>18,İstanbul,17/05/2024,Unknown,Unknown,No,İlaç,Unknown
 Meryem,Karakoçak,>18,Çorum,17/05/2024,While Protecting a Relative,Brother-in-Law,No,Firearm,Suicide
-Nazegül,Orhan,>18,Çorum,17/05/2024,Divorce Request,Husband,No,Firearm,Suicide
 Hanife,Yılmaz,>18,Muğla,19/05/2024,Argument,Husband,No,Burning,Arrested
 İrem,Er,>18,Bartın,20/05/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Nazlı,Akdoğan,>18,Konya,20/05/2024,Unknown,Unknown,No,Yüksekten Düşme,Investigation Ongoing
@@ -4767,17 +4765,17 @@ Fatma,Can,>18,Manisa,27/05/2024,Argument,Son,No,Sharp Object,Arrested
 Nagihan,Can,>18,Manisa,27/05/2024,Argument,Ex-Husband,No,Sharp Object,Arrested
 Zahra,Nojioua,>18,İstanbul,28/05/2024,Argument,Husband,No,Sharp Object,Wanted
 Ceylan,Demir,>18,Antalya,29/05/2024,Unknown,Unknown,No,Unknown,Unknown
+Sevilay,Yılmaz,>18,İzmir,30/05/2024,Argument,Son,No,Firearm,Attempted Suicide
 İsmi,Bilinmiyor,>18,İstanbul,30/05/2024,Unknown,Unknown,No,Firearm,Attempted Suicide
 Başak,Tekin,>18,İstanbul,30/05/2024,Reddedilme/Saplantı,Ex-Boyfriend,No,Firearm,Suicide
-Sevilay,Yılmaz,>18,İzmir,30/05/2024,Argument,Son,No,Firearm,Attempted Suicide
+Serap,Doğan,>18,Ankara,01/06/2024,Rejection,Ex-Boyfriend,Yes,Firearm,Suicide
 Aslı,Kılıç,<18,Bursa,01/06/2024,Due to Husband's Protection Order,Father,No,Sharp Object,Arrested
 Zeynep,Kılıç,<18,Bursa,01/06/2024,Due to Husband's Protection Order,Father,No,Sharp Object,Arrested
-Serap,Doğan,>18,Ankara,01/06/2024,Rejection,Ex-Boyfriend,Yes,Firearm,Suicide
 Şule Özlem,Ural,>18,Mersin,04/06/2024,Money,Acquaintance,No,By Strangulation,Arrested
 Esma,Şimşek,>18,Ankara,04/06/2024,Jealousy,Husband,No,Sharp Object,Suicide
 Nur El,Süleyman,>18,Şanlıurfa,08/06/2024,Money,Neighbor,No,Sharp Object,Arrested
-Saniye,Arslan,>18,Adana,08/06/2024,Argument,Ex-Husband,No,Firearm,Suicide
 Hediye,Kocatürk,>18,Konya,08/06/2024,Unknown,Husband,No,Firearm,Arrested
+Saniye,Arslan,>18,Adana,08/06/2024,Argument,Ex-Husband,No,Firearm,Suicide
 Sedef,Güler,>18,İstanbul,09/06/2024,Unknown,Acquaintances,No,By Strangulation,Arrested
 Gülşen,Çalışkan,>18,Mardin,10/06/2024,Argument,Acquaintances,No,Darbe,Unspecified
 Lale,Polat,>18,Ankara,11/06/2024,Divorce Request,Husband,No,Sharp Object,Wanted
@@ -4796,8 +4794,8 @@ Leyla,Erat,>18,Adana,22/06/2024,While Protecting Her Daughter,Son-in-Law,No,Fire
 Hilal,Kar,>18,Diyarbakır,23/06/2024,Unknown,Unknown,No,Firearm,Wanted
 Fatma,Kahraman,>18,İzmir,23/06/2024,Rejection,Husband,No,Firearm,Arrested
 Gizem Nazife,Türk,<18,Niğde,24/06/2024,Argument,Relative,No,Firearm,Suicide
-Ümmü,Döğer,>18,Konya,24/06/2024,Rejection,Ex-Boyfriend,No,Firearm,Suicide
 Semiha,Türk,>18,Niğde,24/06/2024,Argument,Relative,No,Firearm,Suicide
+Ümmü,Döğer,>18,Konya,24/06/2024,Rejection,Ex-Boyfriend,No,Firearm,Suicide
 Nurcan,Tekdemir,>18,İstanbul,25/06/2024,Unknown,Unknown,No,Unknown,Unknown
 Selen,Akpolat,>18,Elazığ,25/06/2024,Argument,Boyfriend,No,Firearm,Suicide
 Antika,Ayer,>18,Antalya,26/06/2024,Argument,Husband,No,Sharp Object,Arrested
@@ -4805,9 +4803,9 @@ Hatice,Çelik,>18,Adana,28/06/2024,"Divorce Request, Argument",Husband,No,Firear
 Hatice,Usalan,>18,Eskişehir,30/06/2024,Rejection,Acquaintance,No,Firearm,Suicide
 Yüsra Binnaz,Çimtay,>18,Elazığ,01/07/2024,Argument,Ex-Husband,No,Sharp Object,Arrested
 Sevgi,Koçer,>18,Kütahya,02/07/2024,Argument,Son,No,Firearm,Arrested
-İklim,Altınsoy,>18,Adana,03/07/2024,Argument,Ex-Husband,No,Firearm,Suicide
-Pera,Balabıyık,<18,Aydın,03/07/2024,Stray Bullet,Unknown Person,No,Firearm,Arrested
 Doğa,Keklik,>18,Ankara,03/07/2024,Blackmail Against Mother,Father,No,Firearm,Suicide
+Pera,Balabıyık,<18,Aydın,03/07/2024,Stray Bullet,Unknown Person,No,Firearm,Arrested
+İklim,Altınsoy,>18,Adana,03/07/2024,Argument,Ex-Husband,No,Firearm,Suicide
 Safiye,Bıçak,>18,İstanbul,04/07/2024,Divorce Request,Husband,No,Firearm,Arrested
 Rukiye,Yıldırım,>18,Elazığ,05/07/2024,Unknown,Boyfriend,No,Firearm,Suicide
 Cansu,Aslan,>18,Malatya,07/07/2024,Argument,Father,No,Firearm,Attempted Suicide
@@ -4815,46 +4813,46 @@ Songül,Budak,>18,Malatya,07/07/2024,Argument,Husband,No,Firearm,Attempted Suici
 Seher,İşler,>18,Karaman,11/07/2024,"Argument, Jealousy",Ex-Boyfriend,No,Sharp Object,Arrested
 Merve,K.,>18,İstanbul,11/07/2024,Argument,Sibling,No,Sharp Object,Arrested
 Erva Raziye,Asar,>18,İstanbul,12/07/2024,Unknown,Unknown Person,No,By Strangulation,Arrested
-Esma,Biçer,>18,Adıyaman,19/07/2024,Unknown,Husband,No,By Strangulation,Arrested
 Saliha,K.,>18,İstanbul,19/07/2024,Unknown,Acquaintance,No,Unknown,Investigation Ongoing
+Esma,Biçer,>18,Adıyaman,19/07/2024,Unknown,Husband,No,By Strangulation,Arrested
 Elif,Avcı,>18,Mersin,25/07/2024,While Protecting Her Daughter,Son-in-Law,No,Firearm,Arrested
 Fatma,Ö.,>18,Mersin,25/07/2024,Divorce Request,Husband,No,Firearm,Arrested
 Nurten,Yapıcıoğlu,>18,Gümüşhane,26/07/2024,Unknown,Relative,No,Firearm,Arrested
 Cansu,Tarak,>18,Edirne,26/07/2024,Argument,Husband,No,Sharp Object,Arrested
 Sözen,Tutci,>18,Kocaeli,28/07/2024,Unknown,Ex-Husband,Yes,Firearm,Arrested
-Gülhan,Baytok,>18,Malatya,30/07/2024,Argument,Son,No,Firearm,Arrested
 Nuray,Dabaz,>18,Kayseri,30/07/2024,Argument,Acquaintances,No,Firearm,Arrested
+Gülhan,Baytok,>18,Malatya,30/07/2024,Argument,Son,No,Firearm,Arrested
 Hanife,Y.,>18,Giresun,31/07/2024,Argument,Husband,No,Firearm,Arrested
 Müge,Elbeli,>18,Denizli,01/08/2024,Suspicion of Infidelity,Husband,No,"Darp, İşkence",Arrested
 S.,K.,>18,Siirt,01/08/2024,Argument,Ex-Husband,No,Sharp Object,Attempted Suicide
 Aynur,Çilli,>18,Antalya,01/08/2024,Argument,Boyfriend,No,Beating,Arrested
 Leyla,Çetiner,>18,Ankara,01/08/2024,Unknown,Grandchild,No,Firearm,Investigation Ongoing
-Arife,Öz,>18,Konya,02/08/2024,Unknown,Ex-Husband,No,Firearm,Arrested
 Sultan,Tosun,>18,Afyonkarahisar,02/08/2024,Unknown,Unknown,No,By Strangulation,Investigation Ongoing
 Fatma,Demir,>18,Samsun,02/08/2024,Argument,Brother-in-Law,No,Sharp Object,Arrested
+Arife,Öz,>18,Konya,02/08/2024,Unknown,Ex-Husband,No,Firearm,Arrested
 Vesile,Akgün,>18,Konya,03/08/2024,Argument,Ex-Son-in-Law,No,Firearm,Wanted
 Hilmiye Tuğba,Esgin,>18,İzmir,07/08/2024,Unknown,Acquaintance,No,By Strangulation,Arrested
 Serpil,Gül,>18,İstanbul,10/08/2024,Divorce Request,Husband,No,Firearm,Arrested
 Sedef,Çınar,>18,Tekirdağ,12/08/2024,Argument,Boyfriend,No,Firearm,Suicide
 Kıymet,Çetinkaya,>18,İstanbul,15/08/2024,Jealousy,Husband,No,Sharp Object,Arrested
+Sinem,Çinğiloğlu,>18,Eskişehir,15/08/2024,Unknown,Boyfriend,No,Asılarak,Arrested
 Zülbiye,Bahadır,>18,Ankara,15/08/2024,"Divorce Request, Argument",Husband,No,Firearm,Suicide
 Öznur,Akkaya,>18,İstanbul,15/08/2024,Rejection,Husband,No,Sharp Object,Arrested
-Sinem,Çinğiloğlu,>18,Eskişehir,15/08/2024,Unknown,Boyfriend,No,Asılarak,Arrested
 Duru,Pakarda,>18,Edirne,17/08/2024,Stray Bullet,Unknown Person,No,Firearm,Arrested
 Sezen,Sarısaray,>18,Giresun,17/08/2024,Unknown,Unknown Persons,No,Darbe,Arrested
 Nuhbe,Yılmaz,>18,Kocaeli,19/08/2024,Argument,Boyfriend,No,By Strangulation,Arrested
 A.,Ö.,<18,Manisa,20/08/2024,Unknown,Father,No,By Strangulation,Suicide
 Gülizar,Çolak,>18,Şanlıurfa,22/08/2024,Unknown,Husband,No,Firearm,Arrested
-Gülizar,Altuntaş,>18,Trabzon,22/08/2024,Hostility,Relatives,No,Sharp Object,Arrested
 Elif,Durmaz,>18,Konya,22/08/2024,Argument,Husband,No,Sharp Object,Arrested
+Gülizar,Altuntaş,>18,Trabzon,22/08/2024,Hostility,Relatives,No,Sharp Object,Arrested
 Elif,Dim,>18,Tekirdağ,24/08/2024,Argument,Husband,No,Beating,Arrested
 Eylem,Sevilen,>18,Balıkesir,26/08/2024,Argument,Father,No,By Strangulation,Arrested
 Derya,Demir,>18,Mersin,26/08/2024,Separation Request,Boyfriend,No,Sharp Object,Arrested
 Senem,Kıvrık,>18,Muğla,26/08/2024,Divorce Request,Husband,Yes,"Darp, Kecici Alet",Arrested
-Ceylin,Şimşek,<18,İzmir,27/08/2024,Unknown,Father,No,Firearm,Attempted Suicide
-Nira,Şimşek,<18,İzmir,27/08/2024,Unknown,Father,No,Firearm,Attempted Suicide
 Cemre,Şİmşek,<18,İzmir,27/08/2024,Unknown,Father,No,Firearm,Attempted Suicide
 Emine,Sezer,>18,Zonguldak,27/08/2024,Argument,Sibling,No,Sharp Object,Arrested
+Ceylin,Şimşek,<18,İzmir,27/08/2024,Unknown,Father,No,Firearm,Attempted Suicide
+Nira,Şimşek,<18,İzmir,27/08/2024,Unknown,Father,No,Firearm,Attempted Suicide
 Ebru,Duvar,>18,İzmir,29/08/2024,While Protecting a Friend,Friend's Husband,No,Sharp Object,Suicide
 Ayşe,Dürüst,>18,Adana,30/08/2024,Rejection,Husband,No,Beating,Arrested
 Meve,Daşcan,>18,Adıyaman,01/09/2024,Unknown,Husband,No,Firearm,Suicide
@@ -4863,19 +4861,19 @@ Nurcan,Burak,>18,Mardin,03/09/2024,Unknown,Unknown,No,Yüksekten Düşme,Unknown
 Nebahat,Yükçü,>18,Aydın,03/09/2024,Unknown,Ex-Husband,No,Firearm,Wanted
 Tuğba,Koç,>18,Eskişehir,04/09/2024,Unknown,Unknown,No,Sharp Object,Unknown
 Gülizar,Çolak,>18,Şanlıurfa,05/09/2024,Argument,Husband,No,Firearm,Arrested
-Hatice,Gül,>18,Kayseri,06/09/2024,Argument,Friend,No,Firearm,Wanted
 Dursine,Canbazoğlu,>18,Kocaeli,06/09/2024,Unknown,Husband,No,Firearm,Suicide
-Feriye,Gözüala,>18,Mersin,08/09/2024,While Protecting a Friend,Rejection,No,Firearm,Suicide
-Sehle,Gündüz,>18,Sakarya,08/09/2024,Argument,Boyfriend,No,Firearm,Arrested
+Hatice,Gül,>18,Kayseri,06/09/2024,Argument,Friend,No,Firearm,Wanted
 Narin,Güran,<18,Diyarbakır,08/09/2024,Unknown,Unknown,No,By Strangulation,Unknown
+Sehle,Gündüz,>18,Sakarya,08/09/2024,Argument,Boyfriend,No,Firearm,Arrested
+Feriye,Gözüala,>18,Mersin,08/09/2024,While Protecting a Friend,Rejection,No,Firearm,Suicide
 Hamiyet Çetin,Görmezer,>18,Mersin,10/09/2024,Argument,Ex-Boyfriend,No,Firearm,Suicide
 Elif Ceren,Arslan,>18,Konya,10/09/2024,Rejection,Ex-Boyfriend,Yes,Sharp Object,Arrested
 Maia,A,>18,İstanbul,10/09/2024,Argument,Boyfriend,No,Beating,Arrested
 Havva,Kılıç,>18,İstanbul,10/09/2024,Argument,Husband,No,By Strangulation,Suicide
 Hatice,Rençber,>18,Gaziantep,11/09/2024,Argument,Father,No,Firearm,Arrested
-Hacer,Ozan,>18,Samsun,12/09/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
-Çiğdem,Eskidemirci,>18,Konya,12/09/2024,Argument,Unknown Person,No,Sharp Object,Arrested
 Fadim,Temirhanoğulları,>18,Antalya,12/09/2024,Divorce Request,Ex-Husband,Yes,Firearm,Wanted
+Çiğdem,Eskidemirci,>18,Konya,12/09/2024,Argument,Unknown Person,No,Sharp Object,Arrested
+Hacer,Ozan,>18,Samsun,12/09/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Döne,Bozdemir,>18,Ankara,14/09/2024,Divorce Request,Husband,No,Firearm,Arrested
 Zebiniso,Dayıyavora,>18,İstanbul,14/09/2024,Suspicion of Infidelity,Boyfriend,No,Sharp Object,Arrested
 Aysel,Yıldız,>18,İstanbul,14/09/2024,Unknown,Son,No,"Boğularak, Kesici Alet",Arrested
@@ -4891,16 +4889,16 @@ Dilan,Yıldırım,>18,Erzurum,20/09/2024,Unknown,Unknown,No,Unknown,Unknown
 Esra,Boğurcu,>18,Mardin,21/09/2024,Accident While Playing with a Gun,Unknown,No,Firearm,Unknown
 Selda,Eller,>18,Manisa,23/09/2024,Argument,Husband,Yes,By Strangulation,Arrested
 Ebru,Öcal,>18,Aydın,23/09/2024,Argument,Ex-Boyfriend,No,Sharp Object,Wanted
-Nuran,Karayiğit,>18,Malatya,24/09/2024,"Divorce Request, Argument",Husband,No,Firearm,Arrested
 Berrin,Yılmaz,>18,İzmir,24/09/2024,Argument,Ex-Boyfriend,No,Firearm,Suicide
+Nuran,Karayiğit,>18,Malatya,24/09/2024,"Divorce Request, Argument",Husband,No,Firearm,Arrested
 Devrim,Emir,>18,Mersin,25/09/2024,Unknown,Unknown,No,Sharp Object,Investigation Ongoing
 Dilek,A.,>18,İstanbul,26/09/2024,Unknown,Unknown,No,Unknown,Unknown
 Esin,Karabıyık,>18,Ankara,26/09/2024,Divorce Request,Husband,No,Sharp Object,Suicide
 Özge Hançer,Girgiç,>18,İzmir,28/09/2024,Unknown,Unknown,No,Unknown,Unknown
 Zeliha,Kılavuz,>18,Adıyaman,29/09/2024,Argument,Husband,No,Firearm,Suicide
 Hazal,Gencer,>18,Ankara,29/09/2024,Argument,Acquaintance,No,Sharp Object,Arrested
-Zehra,K.,>18,Van,30/09/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Gülsiye,Ortakcı,>18,Karabük,30/09/2024,Unknown,Brother-in-Law,No,Firearm,Suicide
+Zehra,K.,>18,Van,30/09/2024,Unknown,Unknown,No,Unknown,Investigation Ongoing
 Sıla,M.,>18,Kars,30/09/2024,Argument,Husband,No,Firearm,Arrested
 Satı,Aktan,>18,Afyonkarahisar,30/09/2024,Argument,Husband,No,Firearm,Suicide
 Sibel,Aygan,>18,Aydın,01/10/2024,Divorce Request,Husband,No,Firearm,Wanted
