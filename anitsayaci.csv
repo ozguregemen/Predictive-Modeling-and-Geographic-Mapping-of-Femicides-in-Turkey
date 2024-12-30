@@ -2655,7 +2655,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Delal Ahmet'},{'Reşit'},{'İstanbul'},{'03/08/2018'},{'Tespit Edilemeyen'},{'Akrabası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Zarına Saıdova'},{'Reşit'},{'Samsun'},{'02/08/2018'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},"{'Darp, Boğularak'}",{'Aranıyor'}
 {'Mercan Okumuş'},{'Reşit'},{'İstanbul'},{'01/08/2018'},"{'Reddedilme,Boşanma Talebi'}",{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Nigar Tevfik Erhalk'},{'Reşit'},{'Lefkoşa'},{'26/07/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Güneş Karabuçan'},{'Reşit'},{'İstanbul'},{'21/07/2018'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Aysel Kurt'},{'Reşit'},{'Gaziantep'},{'19/07/2018'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Karin Ellen Hitzel'},{'Reşit'},{'Antalya'},{'18/07/2018'},{'Reddedilme'},{'Tanıdığı Birisi'},{'Yok'},"{'Darp, Boğularak'}",{'Tutuklu'}
@@ -3221,7 +3220,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Ülfet Şenkaya'},{None},{'Eskişehir'},{'02/01/2017'},{'Gasp'},{'Tanımadığı Birileri'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Şadiye Yılmaz'},{None},{'Çanakkale'},{'02/01/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Pelda Karaduman'},{'Reşit Değil'},{'Diyarbakır'},{'01/01/2017'},{'Aldatma'},{'Sevgilisi'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
-{'Akile Nacisoy Akdoğan'},{'Reşit'},{'Girne'},{'16/03/2019'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Yüksekten Düşme'},{'Tutuklu'}
 {'Kübra Hıracı'},{'Reşit'},{'İstanbul'},{'23/12/2016'},{'Tespit Edilemeyen'},"{'Sevgilsi, Tanıdığı Birileri'}",{'Yok'},"{'Tecavüz, Yardım etmeme'}",{'Tutuklu'}
 {'İsmi Bilinmiyor'},{None},{'Ağrı'},{'18/12/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Kader Korkmaz'},{None},{'İzmir'},{'18/12/2016'},{'Tartışma'},{'Kocası'},{'Yok'},"{'Boğma, Kesici Alet'}",{'Firarı'}
