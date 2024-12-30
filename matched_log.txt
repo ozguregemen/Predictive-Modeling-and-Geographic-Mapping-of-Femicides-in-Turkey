@@ -228,9 +228,9 @@
  | Target: {'Name': 'Özlem', 'Surname': 'Özden', 'Age': 24, 'City': 'Karaman', 'Date': Timestamp('2010-07-11 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Eski kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
  -> Result: {'Name': 'Özlem', 'Surname': 'Özden', 'Age': 24, 'City': 'Karaman', 'Date': Timestamp('2010-07-11 00:00:00'), 'Reason': 'Ayrılık', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Ateşli Silah', 'Murderer status': 'Unknown'}
 
-[MATCHED] Source: {'Name': 'Aslı', 'Surname': 'Kaya', 'Age': '24', 'City': 'İstanbul', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Para', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Boğma', 'Murderer status': 'Unknown'}
+[MATCHED] Source: {'Name': 'Aslı', 'Surname': 'Kaya', 'Age': '24', 'City': 'İstanbul', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Boşanma Talebi', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Boğma', 'Murderer status': 'Unknown'}
  | Target: {'Name': 'Ayten', 'Surname': 'Kıvılcım', 'Age': 17, 'City': 'Muğla', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Bilinmiyor', 'Relation with murderer': 'Eski erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
- -> Result: {'Name': 'Aslı', 'Surname': 'Kaya', 'Age': 24, 'City': 'İstanbul', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Para', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Boğma', 'Murderer status': 'Unknown'}
+ -> Result: {'Name': 'Aslı', 'Surname': 'Kaya', 'Age': 24, 'City': 'İstanbul', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Boşanma Talebi', 'Relation with murderer': 'Eski Sevgilisi', 'Method of killing': 'Boğma', 'Murderer status': 'Unknown'}
 
 [MATCHED] Source: {'Name': 'Şenay', 'Surname': 'Gör', 'Age': '43', 'City': 'Ankara', 'Date': Timestamp('2010-07-15 00:00:00'), 'Reason': 'Kıskançlık', 'Relation with murderer': 'Kocası', 'Method of killing': 'İşkence', 'Murderer status': 'Unknown'}
  | Target: {'Name': 'Şenay', 'Surname': 'Gör', 'Age': 43, 'City': 'Ankara', 'Date': Timestamp('2010-07-14 00:00:00'), 'Reason': 'Aldatılma şüphesi', 'Relation with murderer': 'Kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
