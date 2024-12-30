@@ -82,7 +82,7 @@ for form in forms:
             name , age ,city ,date ,reason , Relation_with_murderer , Request_for_protection ,  Method_of_killing , Murderer_status = result
 
             try:
-                with open('anitsayaci.csv', 'a', newline='', encoding='utf-8') as csvfile:
+                with open('anitsayac.csv', 'a', newline='', encoding='utf-8') as csvfile:
                     fieldnames = ['Name', 'Age', 'City','Date', 'Reason', 'Relation with murderer','Request for protection','Method of killing', 'Murderer status']
                     writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
                     # We verified whether the file is empty. If it is, we added the header row.
@@ -96,35 +96,3 @@ for form in forms:
             except:
                 pass
 
-
-translation_dict = {
-    "Reşit": "Adult",
-    "Reşit Değil": "Minor",
-    "Boşanma Talebi": "Divorce Request",
-    "Tartışma": "Argument",
-    "Kocası": "Husband",
-    "Tanımadığı Birisi": "Unknown Person",
-    "Tespit Edilemeyen": "Not Identifiable",
-    "Ateşli Silah": "Firearm",
-    "Kesici Alet": "Sharp Object",
-    "Boğularak": "Strangulation",
-    "İntihar": "Suicide",
-    "Tutuklu": "Arrested",
-    "Nefret Suçu": "Hate Crime",
-    "Reddedilme": "Rejection",
-    "Akrabasını Korumaya Çalışırken":"While Trying to Save Her Relative",
-    "Maganda Kurşunu": "Stray Bullet",
-    "Kıskançlık" : "Jealousy",
-    "Eski Sevgilisi" : "Her Ex-Boyfriend",
-    "Eski Dini Nikahlı Eşi" : "Her Ex-Husband",
-    "Darp": "Battery",
-    "Yüksek Düşme": "Fall Off",
-    "Asılarak" : "By Hanging",
-    "İntihara Teşebbüs": "Suicide Attempt",
-    "Cinsel İstismar" : "Sexual Abuse",
-    "Abisini Korumaya Çalışırken" : "While Trying To Protect Her Brother",
-    "Acı Çekmesin Diye" : "To End Her Pain",
-    "Akrabasını Korumaya Çalışırken" : "While Trying To Protect Her Relative",
-    "Ailesinden İzinsiz Evlendiği İçin" : "Marriage Without The Approval Of The Family",
-    "Ailevi Nedenler" : "Familial Reasons",
-}
