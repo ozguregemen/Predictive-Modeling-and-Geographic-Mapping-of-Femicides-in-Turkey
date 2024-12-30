@@ -2067,7 +2067,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Aslı Şahin'},{'Reşit'},{'Kocaeli'},{'12/12/2019'},{'Kıskançlık'},{'Kocası'},{'Yok'},"{'Darp, Boğularak'}",{'Tutuklu'}
 {'Didem Mengü'},{'Reşit'},{'İstanbul'},{'12/12/2019'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Derya Tavşan'},{'Reşit'},{'Adana'},{'10/12/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Güllü Efe'},{'Reşit'},{'Burdur'},{'05/12/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Gül Efe'},{'38'},{'Burdur'},{'05/12/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Darp'},{'Serbest'}
 {'Ceren Özdemir'},{'Reşit'},{'Ordu'},{'04/12/2019'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Lisha Yu'},{'Reşit'},{'İstanbul'},{'02/12/2019'},{'Tespit Edilemeyen'},{'Tanımadığı\xa0Birileri'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Durdu G.'},{'Reşit'},{'Adana'},{'01/12/2019'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Darp'},{'Tutuklu'}
