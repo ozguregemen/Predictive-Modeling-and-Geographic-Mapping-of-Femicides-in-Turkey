@@ -116,11 +116,11 @@ matched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\log_mat
 unmatched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\log_unmatched.txt"
 
 # Log dosyalarını temizle
-with open("matched_log.txt", "w", encoding="utf-8") as file:
+with open("log_matched.txt", "w", encoding="utf-8") as file:
     file.write("[INFO] Matched records log initialized.\n")
     file.write("\n")
 
-with open("unmatched_log.txt", "w", encoding="utf-8") as file:
+with open("log_unmatched.txt", "w", encoding="utf-8") as file:
     file.write("[INFO] Unmatched records log initialized.\n")
     file.write("\n")
 
