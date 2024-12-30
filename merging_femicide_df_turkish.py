@@ -232,7 +232,7 @@ def reorder_columns(df):
     """
     DataFrame sütunlarını yeniden sıralar.
     """
-    columns = ['Name', 'Surname', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer', 'Method of killing', 'Murderer status']
+    columns = ['Name', 'Surname', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer', 'Request for protection' ,'Method of killing', 'Murderer status']
     return df[columns]
 
 def date_within_tolerance_vectorized(df1, df2, date_column, tolerance_days=2):
@@ -430,8 +430,6 @@ def remove_duplicate_matches(df, similar_columns):
 
     return pd.DataFrame(unique_rows)
 
-
-
 # Dosya yolları
 csv_input_file_anitsayaci = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
 csv_input_file_kadincinayetleriorg = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\kadincinayetleriorg.csv"
@@ -452,8 +450,8 @@ try:
     # Şehir isimlerini normalize etme.
     anitsayaci_data = apply_normalization(anitsayaci_data, 'City')
 
-    # İstenmeyen sütunları kaldırma.
-    anitsayaci_data.drop(anitsayaci_data.columns[[6]], axis=1, inplace=True)
+    # # İstenmeyen sütunları kaldırma.
+    # anitsayaci_data.drop(anitsayaci_data.columns[[6]], axis=1, inplace=True)
 
     # Tarihe göre sıralama
     anitsayaci_data = sort_by_date(anitsayaci_data, 'Date')
@@ -492,6 +490,7 @@ try:
     kadincinayetleri_data.drop(kadincinayetleri_data.columns[[0, 4]], axis=1, inplace=True)
 
     # Yeni sütunlar ekleme
+    kadincinayetleri_data['Request for protection'] = 'Unknown'
     kadincinayetleri_data['Method of killing'] = 'Unknown' 
     kadincinayetleri_data['Murderer status'] = 'Unknown'
 
