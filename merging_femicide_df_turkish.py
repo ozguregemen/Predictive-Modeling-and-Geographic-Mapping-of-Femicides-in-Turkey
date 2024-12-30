@@ -57,7 +57,7 @@ manual_overrides = {
     'gaziantep': 'Gaziantep', 'Gaziantep': 'Gaziantep', 'Gazianteop': 'Gaziantep',
     'giresun': 'Giresun', 'Giresun': 'Giresun',
     'gümüşhane': 'Gümüşhane', 'Gümüşhane': 'Gümüşhane', 'Gumushane': 'Gümüşhane', 'Gümüshane' : 'Gümüşhane',
-    'hakkari': 'Hakkari', 'Hakkari': 'Hakkari',
+    'hakkari': 'Hakkari', 'Hakkari': 'Hakkari', 'Hakkâri' : 'Hakkari',
     'hatay': 'Hatay', 'Hatay': 'Hatay',
     'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır', 'İğdır':'Iğdır', 'Iğdır' : 'Iğdır',
     'ısparta': 'Isparta', 'Isparta': 'Isparta', 'İsparta' : 'Isparta', 'Eğirdir' : 'Isparta',
