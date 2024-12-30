@@ -4710,7 +4710,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Songül Acar'},{44},{İzmir},{'20/07/2010'},{'kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'Kesici Alet'},{None}
 {'Kardelen Ateş'},{10},{İstanbul},{'18/07/2010'},{'Miras'},{'Amcası'},{'yok'},{'Ateşli Silah'},{None}
 {'Şenay Gör'},{43},{Ankara},{'15/07/2010'},{'Kıskançlık'},{'Kocası'},{'Tespit Edilemeyen'},{'İşkence'},{None}
-{'Aslı Kaya'},{24},{İstanbul},{'13/07/2010'},{'Para'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Boğma'},{None}
+{'Aslı Kaya'},{24},{İstanbul},{'13/07/2010'},{'Boşanma Talebi'},{'Eski Sevgilisi'},{'Tespit Edilemeyen'},{'Boğma'},{None}
 {'Özlem Özden'},{24},{Karaman},{'11/07/2010'},{'Ayrılık'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
 {'Gülser Ergün'},{53},{Ankara},{'10/07/2010'},{'Kredi Kartı Borcu'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
 {'Özlem Ergün'},{34},{Ankara},{'10/07/2010'},{'Kredi Kartı Borcu'},{'Babası'},{'Yok'},{'Ateşli Silah'},{None}
