@@ -213,7 +213,7 @@ except Exception as e:
     sys.exit(1)
 
 
-# Load CSV data
+# Load merged_translated_femicide_df.csv data
 try:
     csv_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_translated_femicide_df.csv"
     femicide_data = pd.read_csv(csv_path, encoding='utf-8')
