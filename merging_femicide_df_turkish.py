@@ -464,7 +464,7 @@ try:
     similar_columns = ["Name", "Surname", "Age", "Date", "City", "Reason"]  # Benzerlik aranacak sütunlar
     threshold = 6  # En az 6 sütunun aynı olması gerekiyor
     anitsayaci_data = remove_duplicate_matches(anitsayaci_data, similar_columns, threshold)
-    
+
     # Dosyayı kaydetme.
     save_to_csv(anitsayaci_data, csv_output_file_anitsayaci, "Updated data has been saved to updated_anitsayaci.csv")
 except Exception as e:
@@ -511,6 +511,10 @@ try:
     kadincinayetleri_data["Age"] = pd.to_numeric(kadincinayetleri_data["Age"], errors="coerce")  # Geçersizleri NaN yapar
     kadincinayetleri_data["Age"] = kadincinayetleri_data["Age"].fillna(-1).astype(int)  # NaN olanları -1 yapar ve integer'a çevirir
 
+    # Benzer satırların kaldırılması
+    similar_columns = ["Name", "Surname", "Age", "Date", "City", "Reason"]  # Benzerlik aranacak sütunlar
+    threshold = 6  # En az 6 sütunun aynı olması gerekiyor
+    kadincinayetleri_data = remove_duplicate_matches(kadincinayetleri_data, similar_columns, threshold)
 
     # Dosyayı kaydetme
     save_to_csv(kadincinayetleri_data, csv_output_file_kadincinayetleriorg, "Updated data has been saved to updated_kadincinayetleriorg.csv")
