@@ -513,3 +513,56 @@ merged_df_total.to_csv(output_file_total, index=False, encoding="utf-8")
 end_time = time.time()
 print(f"Merged data saved to {output_file_total}. Time taken: {end_time - start_time} seconds")
 
+import pandas as pd
+import numpy as np
+
+def find_similar_rows_fast(df, columns_to_compare, threshold=5):
+    """
+    En az belirli bir sayıda (threshold) sütunları aynı olan satır çiftlerini hızlıca bulur.
+    Belirli sütunlar üzerinde benzerlik kontrolü yapılır.
+    """
+    df_values = df[columns_to_compare].to_numpy(dtype=str)  # Sadece belirtilen sütunları kontrol et
+    similar_rows = []
+
+    num_rows = len(df_values)
+
+    # Satır çiftlerini karşılaştır
+    for i in range(num_rows):
+        # Diğer satırlarla kıyaslama
+        matches = (df_values[i] == df_values).sum(axis=1)  # Her satır için eşleşen sütun sayısını hesapla
+        for j in range(i + 1, num_rows):  # Kendisiyle kıyaslamamak için j = i+1
+            if matches[j] >= threshold:
+                similar_rows.append((i, j, matches[j]))
+
+    return similar_rows
+
+def save_similar_rows_to_csv(df, similar_pairs, output_file="similar_rows.csv"):
+    """
+    Eşleşen satır çiftlerini bir CSV dosyasına kaydeder.
+    """
+    rows_to_save = []
+    for pair in similar_pairs:
+        row1 = df.iloc[pair[0]].to_dict()
+        row2 = df.iloc[pair[1]].to_dict()
+        rows_to_save.append({
+            "Row1_Index": pair[0],
+            "Row2_Index": pair[1],
+            "Matching_Columns": pair[2],
+            "Row1_Details": row1,
+            "Row2_Details": row2
+        })
+    pd.DataFrame(rows_to_save).to_csv(output_file, index=False, encoding="utf-8")
+    print(f"Similar rows have been saved to {output_file}")
+
+# Veriyi yükleyin
+output_file_total = "merged_femicide_df_fixed_turkish.csv"
+df5 = pd.read_csv(output_file_total)
+
+# Benzerlik aranacak sütunlar
+columns_to_compare = ["Name", "Surname", "Age", "Date", "City"]
+
+# En az 5 sütunu aynı olan satırları bulun
+similar_pairs = find_similar_rows_fast(df5, columns_to_compare, threshold=5)
+
+# Sonuçları bir CSV dosyasına kaydedin
+save_similar_rows_to_csv(df5, similar_pairs, output_file="similar_rows_output.csv")
