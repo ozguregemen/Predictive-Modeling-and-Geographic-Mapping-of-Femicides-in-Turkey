@@ -1891,7 +1891,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Gülsüm Taç'},{'Reşit'},{'Antalya'},{'11/06/2020'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Aslıhan Alkılınç'},{'Reşit'},{'Elazığ'},{'11/06/2020'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'İsmi Bilinmiyor'},{'Reşit'},{'Gaziantep'},{'10/06/2020'},{'Tespit Edilmeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{None}
-{'İsmi Bilinmiyor'},{'Reşit Değil'},{'Gaziantep'},{'10/06/2020'},{'Tespit Edilemeyen'},{'Tespit Edilmeyen'},{'Yok'},{'Yüksekten Düşme'},{None}
+{'Duygu Delen'},{'17'},{'Gaziantep'},{'10/06/2020'},{'Reddedilme'},{'Eski Sevgilisi'},{'Yok'},{'Balkondan atılarak'},{Tutuklu}
 {'İsmi Bilinmiyor'},{'Reşit'},{'Gaziantep'},{'10/06/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{None}
 {'Eda Nur Şahin'},{'Reşit'},{'Kahramanmaraş'},{'08/06/2020'},{'Tartşma'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{None}
 {'Güler A.'},{'Reşit'},{'İzmir'},{'08/06/2020'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
@@ -4747,7 +4747,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Aynur Kaçar'},{None},{İstanbul},{'20/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{None}
 {'Oya Karginer'},{35},{Gaziantep},{'19/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Bilinmiyor'},{'Bilinmiyor'},{None}
 {'Nazire Ekberova'},{38},{Iğdır},{'09/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'yok'},{'İşkence'},{None}
-{'Güler Koca'},{32},{Muğla},{'09/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{None}
+{'Güler Koca'},{32},{Muğla},{'09/04/2010'},{'Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle'},{'Kocası'},{'Tespit Edilemeyen'},{'Bıçaklama'},{Tutuklu}
 {'Aysun Uslu'},{25},{Aydın},{'06/04/2010'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{Tutuklu}
 {'Aysel Uslu'},{50},{Aydın},{'06/04/2010'},{'Tespit Edilemeyen'},{'Eski Damadı'},{'Tespit Edilemeyen'},{'Ateşli Silah'},{Tutuklu}
 {'Aslıhan Yılmaz'},{25},{Mersin},{'05/04/2010'},"{'Tartışma, Kendi hayatına karar verme'}",{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
