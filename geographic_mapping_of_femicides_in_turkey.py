@@ -525,7 +525,7 @@ except Exception as e:
 
 # Load population and femicide data
 population_file_path = "population_2008_2023_cleaned.csv"
-femicide_file_path = "femicide_rates_by_city_all_years.csv"
+femicide_file_path = "femicide_count_by_city_all_years.csv"
 
 population_data = pd.read_csv(population_file_path, encoding='utf-8')
 femicide_data = pd.read_csv(femicide_file_path, encoding='utf-8')
