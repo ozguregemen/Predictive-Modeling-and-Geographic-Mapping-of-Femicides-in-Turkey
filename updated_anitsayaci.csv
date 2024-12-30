@@ -242,7 +242,7 @@ Hafize,Topluca,27,Aydın,03/04/2010,Kıskançlık,Kocası,Ateşli Silah,None
 Aslıhan,Yılmaz,25,Mersin,05/04/2010,"Tartışma, Kendi hayatına karar verme",Sevgilisi,Ateşli Silah,None
 Aysel,Uslu,50,Aydın,06/04/2010,Tespit Edilemeyen,Eski Damadı,Ateşli Silah,Tutuklu
 Aysun,Uslu,25,Aydın,06/04/2010,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,Tutuklu
-Güler,Koca,32,Muğla,09/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Bıçaklama,None
+Güler,Koca,32,Muğla,09/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Bıçaklama,Tutuklu
 Nazire,Ekberova,38,Iğdır,09/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,İşkence,None
 Oya,Karginer,35,Gaziantep,19/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Bilinmiyor,None
 Aynur,Kaçar,None,İstanbul,20/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Eski Kocası,Ateşli Silah,None
@@ -3094,7 +3094,7 @@ Eda Nur,Şahin,Reşit,Kahramanmaraş,08/06/2020,Tartşma,Tespit Edilemeyen,Tespi
 Türkan,A.,Reşit,Mersin,08/06/2020,Tespit Edilemeyen,Tespit Edilemeyen,Tespit Edilemeyen,None
 Hatice,Çelik,Reşit,İstanbul,08/06/2020,Tartışma,Kocası,Ateşli Silah,Tutuklu
 İsmi,Bilinmiyor,Reşit,Gaziantep,10/06/2020,Tespit Edilemeyen,Tespit Edilemeyen,Yüksekten Düşme,None
-İsmi,Bilinmiyor,Reşit Değil,Gaziantep,10/06/2020,Tespit Edilemeyen,Tespit Edilmeyen,Yüksekten Düşme,None
+Duygu,Delen,17,Gaziantep,10/06/2020,Reddedilme,Eski Sevgilisi,Balkondan atılarak,Tutuklu
 İsmi,Bilinmiyor,Reşit,Gaziantep,10/06/2020,Tespit Edilmeyen,Tespit Edilemeyen,Yüksekten Düşme,None
 Aslıhan,Alkılınç,Reşit,Elazığ,11/06/2020,Boşanma Talebi,Kocası,Kesici Alet,Tutuklu
 Gülsüm,Taç,Reşit,Antalya,11/06/2020,Tespit Edilemeyen,Sevgilisi,Boğularak,Tutuklu
