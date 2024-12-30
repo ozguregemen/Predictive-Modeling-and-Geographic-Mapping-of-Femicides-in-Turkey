@@ -499,12 +499,12 @@ merged_df_total = merged_df_total[~(merged_df_total.eq("Unknown").all(axis=1))]
 # Son satırı kaldır
 merged_df_total = merged_df_total.iloc[:-1]
 
-# Birebir aynı değerlere sahip satırları bulalım
-duplicated_rows = merged_df_total[merged_df_total.duplicated(keep=False)]
+# # Birebir aynı değerlere sahip satırları bulalım
+# duplicated_rows = merged_df_total[merged_df_total.duplicated(keep=False)]
 
-# Bulunan satırları kullanıcıya göstermek için bir dosyaya kaydedelim
-output_path = "duplicated_rows.csv"
-duplicated_rows.to_csv(output_path, index=False)
+# # Bulunan satırları kullanıcıya göstermek için bir dosyaya kaydedelim
+# output_path = "duplicated_rows.csv"
+# duplicated_rows.to_csv(output_path, index=False)
 
 # Birleştirilen veriyi kaydet ve ne kadar sürdüğünü ekrana yazdır.
 output_file_total = "merged_femicide_df_fixed_turkish.csv"
