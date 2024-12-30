@@ -412,11 +412,24 @@ def find_similar_rows_fast(df, columns_to_compare, threshold=5):
 
     return similar_rows
 
-def remove_duplicate_matches(df, columns_to_compare):
+def remove_duplicate_matches(df, similar_columns, threshold):
     """
-    Belirli sütunlar üzerinde eşleşen satırların sadece birini tutar.
+    Benzer sütunlar üzerinden eşleşen satırlardan sadece birini tutar.
     """
-    return df.drop_duplicates(subset=columns_to_compare, keep="first").reset_index(drop=True)
+    unique_rows = []
+    seen = set()
+
+    for idx, row in df.iterrows():
+        # Seçilen sütunları tuple olarak kontrol et
+        key = tuple(row[col] for col in similar_columns if col in df.columns)
+
+        # Threshold altındaki benzerlikleri atla
+        if key not in seen:
+            seen.add(key)
+            unique_rows.append(row)
+
+    return pd.DataFrame(unique_rows)
+
 
 # Dosya yolları
 csv_input_file_anitsayaci = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
@@ -447,6 +460,11 @@ try:
     # Sütunları sıralama.
     anitsayaci_data = reorder_columns(anitsayaci_data)
 
+    # Benzer satırların kaldırılması
+    similar_columns = ["Name", "Surname", "Age", "Date", "City", "Reason"]  # Benzerlik aranacak sütunlar
+    threshold = 6  # En az 6 sütunun aynı olması gerekiyor
+    anitsayaci_data = remove_duplicate_matches(anitsayaci_data, similar_columns, threshold)
+    
     # Dosyayı kaydetme.
     save_to_csv(anitsayaci_data, csv_output_file_anitsayaci, "Updated data has been saved to updated_anitsayaci.csv")
 except Exception as e:
@@ -526,7 +544,7 @@ merged_df_total = merged_df_total[~(merged_df_total.eq("Unknown").all(axis=1))]
 merged_df_total = merged_df_total.iloc[:-1]
 
 # Benzer satırları belirli sütunlara göre kaldır
-merged_df_total = remove_duplicate_matches(merged_df_total, ["Name", "Surname", "Age", "Date", "City"])
+merged_df_total = remove_duplicate_matches(merged_df_total, ["Name", "Surname", "Age", "Date", "City"],5)
 
 # Birleştirilen veriyi kaydet ve ne kadar sürdüğünü ekrana yazdır.
 output_file_total = "merged_femicide_df_fixed_turkish.csv"
