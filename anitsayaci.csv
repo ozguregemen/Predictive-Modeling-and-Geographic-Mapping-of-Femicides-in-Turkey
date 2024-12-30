@@ -108,7 +108,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Hatice Rençber'},{'Reşit'},{'Gaziantep'},{'11/09/2024'},{'Tartışma'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Havva Kılıç'},{'Reşit'},{'İstanbul'},{'10/09/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Boğularak'},{'İntihar'}
 {'Maia A'},{'Reşit'},{'İstanbul'},{'10/09/2024'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Darp'},{'Tutuklu'}
-{'Maıa A.'},{'Reşit'},{'İstanbul'},{'10/09/2024'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Elif Ceren Arslan'},{'Reşit'},{'Konya'},{'10/09/2024'},{'Reddedilme'},{'Eski Sevgilisi'},{'Var (Uzaklaştırma Kararı)'},{'Kesici Alet'},{'Tutuklu'}
 {'Hamiyet Çetin Görmezer'},{'Reşit'},{'Mersin'},{'10/09/2024'},{'Tartışma'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Narin Güran'},{'Reşit Değil'},{'Diyarbakır'},{'08/09/2024'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Boğularak'},{'Tespit Edilemeyen'}
@@ -274,9 +273,8 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Sahure Dudu Bahçeci'},{'Reşit'},{'Konya'},{'19/04/2024'},{'Tartışma'},{'Torunu'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Meltem Zengin'},{'Reşit'},{'Bolu'},{'19/04/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Yonca Kazan Çoşkun'},{'Reşit'},{'Ankara'},{'19/04/2024'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},"{'Kesici Alet, Tecavüz'}",{'Tutuklu'}
-{'Asya Can'},{'Reşit'},{'İstanbul'},{'18/04/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihara Teşebbüs'}
 {'Emine Boynueğri'},{'Reşit'},{'Kahramanmaraş'},{'17/04/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Asya C.'},{'Reşit'},{'İstanbul'},{'17/04/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihara Teşebbüs'}
+{'Asya Can'},{'Reşit'},{'İstanbul'},{'17/04/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihara Teşebbüs'}
 {'Buse Ateş Suna'},{'Reşit'},{'Tekirdağ'},{'17/04/2024'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Nursel Yılmaz'},{'Reşit'},{'Antalya'},{'16/04/2024'},"{'Boşanma Talebi, Reddedilme'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Türkan Abay'},{'Reşit'},{'Antalya'},{'16/04/2024'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
@@ -383,7 +381,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Kader İrgören'},{'Reşit'},{'İstanbul'},{'15/01/2024'},{'Reddedilme'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Şengül Yeşilkaya'},{'Reşit'},{'Giresun'},{'14/01/2024'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Petek Akçağır'},{'Reşit'},{'Bursa'},{'12/01/2024'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Melek Nur Özgener'},{'Reşit'},{'İstanbul'},{'11/01/2024'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Özge Gülenyüz'},{'Reşit'},{'Manisa'},{'10/01/2024'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Şule Karamercan'},{'Reşit'},{'Aydın'},{'10/01/2024'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihara Teşebbüs'}
 {'Ulviye Eskici'},{'Reşit'},{'Manisa'},{'08/01/2024'},{'Para'},{'Tanıdığı Birisi'},{'Yok'},"{'Kesici Alet, Darp'}",{'Tutuklu'}
@@ -908,7 +905,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Kiraz Büyüksaraç'},{'Reşit'},{'Niğde'},{'30/09/2022'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Lina Nazlı Erbay'},{'Reşit Değil'},{'Gaziantep'},{'30/09/2022'},{'Tespit Edilemeyen'},{'Tanıdığı Birileri'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Havva Dursun'},{'Reşit'},{'Samsun'},{'26/09/2022'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Hava Sayan'},{'Reşit'},{'İstanbul'},{'26/09/2022'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Aleyna Ayas'},{'Reşit'},{'Ankara'},{'25/09/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{'Tespit Edilemeyen'}
 {'Rahime Eker'},{'Reşit'},{'Adana'},{'25/09/2022'},{'Tespit Edilemeyen'},{'Tanımadığı Birileri'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Berna Kargı Bulduklu'},{'Reşit'},{'Şırnak'},{'25/09/2022'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
@@ -1083,7 +1079,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Ayla Kartal'},{'Reşit'},{'İstanbul'},{'11/05/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{'Tespit Edilemeyen'}
 {'Hülya Elkoca'},{'Reşit'},{'Şanlıurfa'},{'09/05/2022'},{'Ayrılma Talebi'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Sojıda Kalandorova'},{'Reşit'},{'Denizli'},{'09/05/2022'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Kimyasal Madde'},{'Tutuklu'}
-{'Sema Kılıç'},{'Reşit'},{'İstanbul'},{'07/05/2022'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Selma Kılıç'},{'Reşit'},{'İstanbul'},{'06/05/2022'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Asiye Nur Atalay'},{'Reşit'},{'İstanbul'},{'05/05/2022'},"{'Tartışma, Reddedilme'}",{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Sultan Irmak'},{'Reşit'},{'Ankara'},{'05/05/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Tespit Edilemeyen'}
@@ -1666,7 +1661,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Arzu Aygün'},{'Reşit'},{'Samsun'},{'17/12/2020'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'İsmi Bilinmiyor'},{'Reşit'},{'İzmir'},{'17/12/2020'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Sadife Y.'},{'Reşit'},{'Konya'},{'16/12/2020'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Seher Ç.'},{'Reşit'},{'İstanbul'},{'15/12/2020'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesivci Alet'},{'Aranıyor'}
 {'Karina Demchenko'},{'Reşit'},{'Antalya'},{'15/12/2020'},{'Kıskançlık'},{'Sevgilisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Seher Çatalca'},{'Reşit'},{'İstanbul'},{'15/12/2020'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Çiğdem Kırtay'},{'Reşit'},{'Balıkesir'},{'15/12/2020'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
@@ -1783,11 +1777,10 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Özge Sevinç'},{'Reşit'},{'Balıkesir'},{'03/09/2020'},{'Tespit Edilemeyen'},{'Tanıdıği Birileri'},{'Yok'},"{'Darp, İşkence'}",{None}
 {'Handan Doğru'},{'Reşit'},{'İzmir'},{'03/09/2020'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Ceren Duman'},{'Reşit Değil'},{'İzmir'},{'31/08/2020'},{'Tespit Edilemeyen'},{'Tanıdığı\xa0Birileri'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
-{'Sevim Sökmensuer'},{'Reşit'},{'İstanbul'},{'31/08/2020'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Sevim Sökmensuer'},{'37'},{'İstanbul'},{'31/08/2020'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Sibel Şirin'},{'Reşit'},{'Kütahya'},{'31/08/2020'},{'Alacak Meselesi'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Meliha Kaya'},{'Reşit'},{'Mardin'},{'31/08/2020'},{'Tespit Edilemeyen'},{'Gelininin Babası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Dilan Toptaş'},{'Reşit'},{'Van'},{'31/08/2020'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Sevim Sökmensürer'},{'Reşit'},{'İstanbul'},{'31/08/2020'},{'Ayrılma Talebi'},{'Sevgilisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Kanite Akarslan'},{'Reşit'},{'Mardin'},{'31/08/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Remziye Yoldaş'},{'Reşit'},{'Diyarbakır'},{'29/08/2020'},{'Ayrılma Talebi'},{'Kocası'},{'Var'},{'Ateşli Silah'},{'Aranıyor'}
 {'Naime Caylan'},{'Reşit'},{'Denizli'},{'29/08/2020'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
@@ -1940,13 +1933,10 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Canan B.'},{'Reşit'},{'Isparta'},{'21/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Boğularak'},{None}
 {'Sema Aslan'},{'Reşit'},{'Kars'},{'20/05/2020'},"{'Husumet, Tartışma'}",{'Tanıdığı\xa0Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Pınar Sarı'},{'Reşit'},{'Ordu'},{'19/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
-{'Gül Karadağ'},{'Reşit'},{'İstanbul'},{'18/05/2020'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Gül Karadağ'},{'Reşit'},{'İstanbul'},{'18/05/2020'},{'Kocasını Korumaya Çalışırken'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Fatma Kökoğlu'},{'Reşit'},{'Çanakkale'},{'18/05/2020'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Gül K.'},{'Reşit'},{'İstanbul'},{'18/05/2020'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{None}
-{'G.K.'},{'Reşit'},{'İstanbul'},{'18/05/2020'},{'Kocasını Korumaya Çalışırken'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Fatma K.'},{'Reşit'},{'Çanakkale'},{'17/05/2020'},"{'Tartışma, Boşanma Talebi'}",{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
 {'Mehtap G.'},{'Reşit'},{'İstanbul'},{'17/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{'Tespit Edilemeyen'}
-{'Selda B.'},{'Reşit'},{'İstanbul'},{'15/05/2020'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
 {'İsmi Bilinmiyor'},{'Reşit'},{'Adana'},{'15/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
 {'Neslihan Çalar'},{'Reşit'},{'Batman'},{'15/05/2020'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Soruşturma Sürüyor'}
 {'Selda Başaran'},{'Reşit'},{'İstanbul'},{'15/05/2020'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
@@ -2097,9 +2087,9 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Melisa Kalem'},{'Reşit'},{'İzmir'},{'18/11/2019'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Serpil Sarı'},{'Reşit'},{'Osmaniye'},{'18/11/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Ebrü Öztürk'},{'Reşit'},{'Isparta'},{'17/11/2019'},{'Tartışma'},{'Kardeşi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Zübeyde Delen'},{'Reşit'},{'İstanbul'},{'16/11/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Zehirlenme'},{'İntihar'}
+{'Zübeyde Delen'},{'38'},{'İstanbul'},{'16/11/2019'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Zehirlenme'},{'İntihar'}
 {'Rabia Yılmaz'},{'Reşit'},{'İstanbul'},{'16/11/2019'},{'Reddedilme'},{'Tanıdığı\xa0Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Halidiye El Hamit'},{'Re\x01şit'},{'Konya'},{'15/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
+{'Halidiye El Hamit'},{'Reşit'},{'Konya'},{'15/11/2019'},{'Tartışma'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'N.Y.'},{'Reşit'},{'Manisa'},{'15/11/2019'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Sultan Kütük'},{'Reşit'},{'Tekirdağ'},{'13/11/2019'},{'Evden Kaçma'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Sosin Küçükgüven'},{'Reşit'},{'Bursa'},{'13/11/2019'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
@@ -2641,7 +2631,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Nuriye Cingöz'},{'Reşit'},{'Adıyaman'},{'20/08/2018'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{'Tespite Edilemeye'}
 {'Gülümser Bulut'},{'Reşit'},{'İzmir'},{'20/08/2018'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Yıdız Yeşilyurt'},{'Reşit'},{'Safranbolu'},{'19/08/2018'},{'Tespit Edilmeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'Bahar Saluğu'},{'Reşit'},{'İstanbul'},{'19/08/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Bahar Saluğu'},{'Reşit'},{'İstanbul'},{'18/08/2018'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Şennur Elğün'},{'Reşit'},{'İzmir'},{'17/08/2018'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
 {'Cemile Uygur'},{'Reşit'},{'Adıyaman'},{'13/08/2018'},{'Tespite Edilemeyen'},{'Kocası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
@@ -2782,8 +2771,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Ömriye Karadeniz'},{'Reşit'},{'Bursa'},{'08/04/2018'},{'Tespit Edilemeyen'},{'Tespite Edilemeyen'},{'Yok'},{'Boğularak'},{'Tespit Edilemeyen'}
 {'Elif Eşim'},{'Reşit'},{'Mersin'},{'07/04/2018'},{'İntihar'},{'Kenidisi'},{'Yok'},{'Boğularak'},{'-'}
 {'Halime S.'},{'Reşit'},{'Gaziantep'},{'06/04/2018'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
-{'Sibel Yıkılmaz'},{'Reşit'},{'Niğde'},{'02/04/2018'},{'Reddedilme'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Sibel Y.'},{'Reşit'},{'Niğde'},{'02/04/2018'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Sibel Yıkılmaz'},{'Reşit'},{'Niğde'},{'02/04/2018'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Alara Karademir'},{'Reşit'},{'Ankara'},{'29/03/2018'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Darp'},{'Soruşturma Sürüyor'}
 {'Gül Gülizar'},{'Reşit'},{'Kahramanmaraş'},{'28/03/2018'},{'Bilinmiyor'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Bahar Karabağ'},{'Reşit'},{'Afyonkarahisar'},{'28/03/2018'},{'Husumet'},{'Tanıdıği Birisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
@@ -2814,7 +2802,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Gülgülizar Ayalp'},{'Reşit'},{'Kahramanmaraş'},{'04/03/2018'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Hümeyra A.'},{'Reşit'},{'Sakarya'},{'03/03/2018'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
 {'Kübra Fırat'},{'Reşit'},{'Malatya'},{'03/03/2018'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Hatice Ö.'},{'Reşit'},{'İstanbul'},{'01/03/2018'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Soruşturma Sürüyor'}
 {'Hatice Öztürk'},{'Reşit'},{'İstanbul'},{'01/03/2018'},{'Tartışma'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'İsmi Bilinmiyor'},{'Reşit'},{'İzmit'},{'28/02/2018'},{'Bilinmiyor'},{'Bilinmiyor'},{'Bilinmiyor'},{'Boğularak'},{'Tespit Edilemeyen'}
 {'Katerina/Ekaterina Çetin'},{'Reşit'},{'Antalya'},{'28/02/2018'},{'Tartışma'},{'Kocasının Kardeşi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
@@ -2881,14 +2868,13 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Neslihan Kaya'},{'Reşit'},{'Gaziantep'},{'22/01/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Halime Sadad'},{'Reşit'},{'Sivas'},{'22/01/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Gülüşan Güven'},{'Reşit'},{'Kırııkkale'},{'17/01/2018'},{'Bilinmiyor'},{'Bilinmiyor'},{'Yok'},{'Ateşli Silah'},{'Soruşturma Sürüyor'}
-{'Fatma Beygözlü/Fatma Baygözlü'},{'Reşit'},{'Kahramanmaraş'},{'10/01/2018'},{'Bilinmiyor'},{'Oğlu'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Fatma Beygözlü'},{'60'},{'Kahramanmaraş'},{'10/01/2018'},{'Mental disorder'},{'Oğlu'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'İsmi Bilinmiyor'},{'Reşit'},{'Kilis'},{'08/01/2018'},{'Bilinmiyor'},{'Bilinmiyor'},{'Bilinmiyor'},{'Bilinmiyor'},{'Soruşturma Sürüyor'}
 {'Zeynep Fedakar'},{'Reşit'},{'Bilecik'},{'07/01/2018'},{'Tartışma'},{'Kocası'},{'Yok'},{'Vurucu Alet'},{'Tutuklu'}
 {'Şükran Orhan'},{'Reşit'},{'Samsun'},{'06/01/2018'},{'Bilinmiyor'},{'Bilinmiyor'},{'Yok'},{'Bilinmiyor'},{'Soruşturma Sürüyor'}
 {'Mediha Akdağ'},{'Reşit'},{'Aksaray'},{'06/01/2018'},"{'Boşanma Talebi, Kendi hayatına karar vermek istemesiReşit'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Havva Baştürk'},{'Reşit'},{'Kütahya'},{'05/01/2018'},{'Bilinmiyor'},{'Bilinmiyor'},{'Yok'},{'Bilinmiyor'},{'Soruşturma Sürüyor'}
 {'Ecem Balcı'},{'Reşit Değil'},{'Kocaeli'},{'05/01/2018'},{'Belirtilmemiş'},{'Tanıdığı Birisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
-{'Ceyda Aycan'},{'Reşit'},{'Karaman'},{'03/01/2018'},{'Reddedilme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Ceyda Aycan'},{'Reşit'},{'Karaman'},{'03/01/2018'},{'Reddedilme'},{'Eski Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Elif Mina Yardım'},{'Reşit Değil'},{'İstanbul'},{'02/01/2018'},{'Annesinin Boşanma Talebi'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Miray Hira Yardım'},{'Reşit Değil'},{'İstanbul'},{'02/01/2018'},{'Annesinin Boşanma Talebi'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
@@ -2928,11 +2914,9 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'S.K.'},{None},{'Batman'},{'05/12/2017'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Sultan Uluışık'},{None},{'Antalya'},{'05/12/2017'},"{'Ayrılma Talebi, Kıskançlık'}",{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Gülseven D.'},{None},{'Diyarbakır'},{'02/12/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Ateşli Silah'},{'Tespit Edilemeyen'}
-{'Gülay Gökdemir'},{'Reşit'},{'Zonguldak'},{'02/12/2017'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Betül Kaçar'},{'Reşit Değil'},{'Zonguldak'},{'02/12/2017'},{'Tartışma'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Aleyna Can'},{None},{'İstanbul'},{'01/12/2017'},{'Ayrılma Talebi'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
-{'Gülay G.'},{None},{'Zonguldak'},{'01/12/2017'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Betül K.'},{'Reşit Değil'},{'Zonguldak'},{'01/12/2017'},{'Tartışma'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Gülay Gökdemir'},{39},{'Zonguldak'},{'01/12/2017'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Betül Kaçar'},{'11'},{'Zonguldak'},{'01/12/2017'},{'Tartışma'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Dilek Diner'},{'Reşit'},{'Bolu'},{'01/12/2017'},{'Tartışma'},{'Sevgilisi'},{'Yok'},"{'Boğulma, Darp'}",{'Tutuklu'}
 {'Güneş Yıldıztan'},{'Reşit'},{'Kocaeli'},{'01/12/2017'},{'Namus'},{'Aile Meclisi'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Gülseven Diken'},{'Reşit'},{'Diyarbakır'},{'30/11/2017'},{'Tespit Edilemeyen'},{'Amcası'},{'Yok'},{'Tespit Edilemeyen'},{'Soruşturma Sürüyor'}
@@ -2942,7 +2926,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Dilek İ.'},{None},{'İstanbul'},{'27/11/2017'},"{'Tartışma, Ayrılma Talebi'}",{'Sevgilisi'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Belkıs Varlık'},{'Reşit'},{'Urfa'},{'26/11/2017'},{'Tartışma'},{'Babası'},{'Yok'},{'Boğularak'},{'Tutuklu'}
 {'Ümmügül M.'},{'Reşit'},{'Adapazarı'},{'22/11/2017'},{'Tartışma'},{'Babası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
-{'Selda Karaçelik'},{'Reşit'},{'İstanbul'},{'14/11/2017'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Selda Çelik'},{'Reşit'},{'İstanbul'},{'14/11/2017'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Merve Rençber'},{'Reşit'},{'Sakarya'},{'11/11/2017'},{'Boşanmayı Sindirememesi'},{'Eski Kocası'},{'Var'},{'Ateşli Silah'},{'Aranıyor'}
 {'Manolya Sarı'},{None},{'Adana'},{'10/11/2017'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
@@ -3117,9 +3100,8 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Rabiya San'},{None},{'Kayseri'},{'19/05/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Balkondan Düşme'},{'Tespit Edilemeyen'}
 {'Seher K.'},{None},{'Samsun'},{'18/05/2017'},{'Tespit Edilemeyen'},{'Oğlu'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Nurcan Demiröz'},{None},{'Antalya'},{'18/05/2017'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
-{'Fatma Yıldız'},{None},{'Konya'},{'17/05/2017'},{'Kızını\xa0Korurken'},{'Eski Damadı'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
-{'Yasemin Yıldız'},{'Reşit'},{'Konya'},{'17/05/2017'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Fatma Yıldız'},{'Reşit'},{'Konya'},{'17/05/2017'},{'Kızını\xa0Korurken'},{'Eski Damadı'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Yasemin Yıldız'},{'41'},{'Konya'},{'17/05/2017'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
+{'Fatma Yıldız'},{'59'},{'Konya'},{'17/05/2017'},{'Kızını\xa0Korurken'},{'Eski Damadı'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Işık İkizoğlu'},{None},{'İzmir'},{'16/05/2017'},{'Tartışµa'},{'Eski Kocası'},{'Yok'},{'Vurucu Alet'},{'Tutuklu'}
 {'Birice Dölek'},{None},{'Mardin'},{'15/05/2017'},{'Kaza'},{'Üvey oğlu'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Neşe Karaca'},{None},{'İzmir'},{'13/05/2017'},{'Kaza'},{'Tanımadığı Birileri'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
@@ -3163,12 +3145,12 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Serap T.'},{None},{'Çorum'},{'01/04/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Nuriye Karaoğlan'},{None},{'Ağrı'},{'01/04/2017'},{'Tespit Edilemeyen'},{'Oğlu'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Ruşen Güngör'},{None},{'Bursa'},{'31/03/2017'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Amelia B.'},{None},{'İstanbul'},{'29/03/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
-{'Hatice K.'},{None},{'İstanbul'},{'29/03/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
+{'Amelia B.'},{44},{'İstanbul'},{'29/03/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
+{'Hatice K.'},{48},{'İstanbul'},{'29/03/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
 {'İsmi Bilinmiyor'},{None},{'Adana'},{'28/03/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Gamze K.'},{None},{'Manisa'},{'28/03/2017'},{'Kıskançlık'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Esra Yalçın'},{None},{'Hatay'},{'28/03/2017'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
-{'Hatice Kemal'},{None},{'İstanbul'},{'27/03/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
+{'Hatice Kemal'},{24},{'İstanbul'},{'27/03/2017'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Ebru Dere/Gürpınar'},{None},{'Afyonkarahisar'},{'26/03/2017'},{'Tartışma'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Şermin Aslan'},{None},{'Ankara'},{'22/03/2017'},{'Tartışma'},{'Eski Kocası'},{'Yok'},"{'Ateşli Silah, Kesici Alet'}",{'İntihar'}
 {'Fulya Gülmez'},{None},{'İzmir'},{'21/03/2017'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
@@ -3333,7 +3315,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Türkan Mavi'},{None},{'Mersin'},{'19/09/2016'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Semra Ezel'},{None},{'Mersin'},{'18/09/2016'},{'Tartışma'},{'Kayınbiraderi'},{'Yok'},{'Kesici Alet'},{'Kaçak'}
 {'Yeliz Y.'},{None},{'Ankara'},{'18/09/2016'},"{'Boşanma Talebi, Tartışma'}",{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
-{'Asma Bouchane'},{None},{'İstanbul'},{'17/09/2016'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'Asma Bobdione'},{35},{'İstanbul'},{'17/09/2016'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Ebru Kaya'},{None},{'Ankara'},{'17/09/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Alev Karaduman'},{None},{'Bursa'},{'17/09/2016'},{'Reddetme'},{'Tanıdığı Birisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Mühtez Acunaş'},{None},{'Bodrum'},{'15/09/2016'},{'Tespit Edilemeyen'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
@@ -3446,7 +3428,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Fatma Karaciğa'},{None},{'Şanlıurfa'},{'14/04/2016'},{'Tespit Edilemeyen'},{'Üvey Oğlu'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Gülcan Demir'},{None},{'Elazığ'},{'13/04/2016'},{'Tartışma'},{'Kocası'},{'Yok'},{'Kesici Alet'},{'Aranıyor'}
 {'Filiz Çoşkun'},{None},{'Gaziantep'},{'11/04/2016'},{'Boşanma Talebi'},{'Kocası'},{'Var'},{'Kesici Alet'},{'Tutuklu'}
-{'E.A.'},{None},{'İstanbul'},{'09/04/2016'},{'İntikam'},{'Akrabası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
+{'E.A.'},{6},{'İstanbul'},{'09/04/2016'},{'Mental Disorder'},{'Akrabası'},{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Havva Alireisoğlu'},{None},{'Giresun'},{'09/04/2016'},{'Tartışma'},{'Abisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Serap Demir'},{33},{'Mersin'},{'09/04/2016'},{'Tartışma'},{'Eski Sevgilisi'},{'Var'},{'Ateşli Silah'},{'İntihar'}
 {'Melek Şengönül'},{None},{'Tekirdağ'},{'06/04/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
@@ -3703,7 +3685,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Ayşe Pınar'},{None},{None},{'22/05/2015'},{'Tartışma'},{'Abisi'},{'Yok'},{'Darp'},{None}
 {'Hacer Aladağ'},{None},{None},{'21/05/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Boğma'},{None}
 {'Hacer Aladak'},{None},{None},{'21/05/2015'},{'Şiddet Görme'},{'Kocası'},{'Yok'},{'Boğma'},{None}
-{'E.F.G.'},{None},{None},{'18/05/2015'},{'Tartışma'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{None}
+{'E.F.G.'},{None},{Ankara},{'18/05/2015'},{'Tartışma'},{'Eski kocası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
 {'Filiz Kaymaz'},{None},{None},{'18/05/2015'},{'Tespit Edilemeyen'},{'Eski Kocası'},{'Yok'},{'Ateşli Silah'},{None}
 {'Fatma Duhan'},{None},{None},{'15/05/2015'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Ateşli Silah'},{None}
 {'Nargiza Tairova'},{None},{None},{'15/05/2015'},{'Tespit Edilemeyen'},{'Sevgilisi'},{'Yok'},{'Boğma'},{None}
@@ -4619,7 +4601,7 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Zelal Ş.'},{'16'},{'Iğdır'},{'02/01/2011'},{'Namus'},{'Aile Meclisi - Babası'},{'Yok'},{'Kesici Alet'},{None}
 {'Merve Koçer'},{None},{'Kayseri'},{'01/01/2011'},{'Tespit Edilemeyen'},{'Tanıdığı\xa0Birileri'},{'Yok'},{'Tespit Edilemeyen'},{None}
 {'Leyla Ganigülü'},{None},{'Gaziantep'},{'01/01/2011'},{'Tespit Edilemeyen'},{'Tanımadığı Birisi'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
-{'Mine Elagöz'},{'40'},{'İstanbul'},{'28/12/2009'},{'Seri Cinayet'},{'Seri Katil - 3 Kadın ölümü'},{'Yok'},{'İşkence'},{None}
+{'Mine Elagöz'},{'41'},{'İstanbul'},{'28/12/2009'},{'Seri Cinayet'},{'Seri Katil - 3 Kadın ölümü'},{'Yok'},{'İşkence'},{None}
 {'Züleyha B.'},{'32'},{'Mersin'},{'08/09/2011'},{'Kriz ve İşsizlik'},{'Kocası'},{'yok'},{'İşkence'},{None}
 {'Hanife Yıldız'},{42},{Sakarya},{'30/12/2010'},{'Anlaşmazlık'},{'Eşinin abisi'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
 {'Özlem Yıldız'},{18},{Sakarya},{'30/12/2010'},{'Anlaşmazlık'},{'Amcası'},{'Yok'},{'Ateşli Silah'},{Tutuklu}
@@ -4822,7 +4804,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Mürüvvet Yaradılmış'},{55},{'İzmir'},{'01/01/2010'},{'Para'},{'Tanımadığı Birisi'},{'Yok'},{'Belirtilmemiş'},{'Tutuklu'}
 {'Zehra Özkan'},{34},{'Konya'},{'01/01/2010'},{'Tartışma'},"{'Sevgilisi, Akrabası'}",{'Yok'},{'Kesici Alet'},{'Tutuklu'}
 {'Hatice Taptık'},{30},{Iğdır},{'30/12/2009'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Bıçaklama'},{None}
-{'Mine Alagöz'},{41},{İstanbul},{'28/12/2009'},{'Tespit Edilemeyen'},{'Bilinmiyor'},{'Yok'},{'Tespit Edilemeyen'},{None}
 {'Gülseren Serin'},{45},{İstanbul},{'26/12/2009'},{'Boşanma'},{'Kocası'},{'Yok'},{'Vurucu Silah'},{None}
 {'Necmiye Cankut'},{24},{İstanbul},{'26/12/2009'},{'Şiddeti Reddetme'},{'Kocası'},{'Yok'},{'Kesici Alet'},{None}
 {'Gülfem Kukuk'},{54},{İstanbul},{'22/12/2009'},{'Ayrılık'},{'Akraba'},{'Yok'},{'Ateşli Silah'},{None}
