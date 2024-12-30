@@ -186,11 +186,9 @@ try:
 
     # Şehir isimlerini sıralıyoruz
     sorted_cities = sorted(all_cities, key=locale.strxfrm if use_locale_sorting else turkish_sort_key)
-
 except Exception as e:
     print(f"Error loading city data from JSON: {e}")
     sys.exit(1)
-
 
 # Load merged_translated_femicide_df.csv data
 try:
