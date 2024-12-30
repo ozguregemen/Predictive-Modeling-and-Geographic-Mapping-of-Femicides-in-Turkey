@@ -446,7 +446,7 @@ for year in range(2008, 2024):  # Iterate through the years 2008–2023
     except Exception as e:
         print(f"Error processing data for the year {year}: {e}")
 
-output_combined_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\femicide_rates_by_city_all_years.csv"
+output_combined_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\femicide_count_by_city_all_years.csv"
 all_years_data.to_csv(output_combined_file, index=False, encoding='utf-8')
 # print(f"Combined data for all years saved to {output_combined_file}")
 
