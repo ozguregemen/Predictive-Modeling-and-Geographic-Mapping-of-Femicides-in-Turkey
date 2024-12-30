@@ -267,7 +267,7 @@ Aslıhan,Yılmaz,25,Mersin,05/04/2010,"Tartışma, Kendi hayatına karar verme",
 Aysel,Uslu,50,Aydın,06/04/2010,Tespit Edilemeyen,Eski Damadı,Ateşli Silah,Tutuklu
 Aysun,Uslu,25,Aydın,06/04/2010,Tespit Edilemeyen,Eski Kocası,Ateşli Silah,Tutuklu
 Sedanur,Akbaşak,6,İzmir,07/04/2010,Maddi kaynaklı,Babası,Unknown,Unknown
-Güler,Koca,32,Muğla,09/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Bıçaklama,Unknown
+Güler,Koca,32,Muğla,09/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,Bıçaklama,Tutuklu
 Nazire,Ekberova,38,Iğdır,09/04/2010,Erkeğin istediği bir şeyin gerçekleşmemesi sebebiyle,Kocası,İşkence,Unknown
 Güler,Koca,32,Muğla,09/04/2010,Diğer,Kocası,Unknown,Unknown
 Gülşen,U.,37,Kocaeli,12/04/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown
@@ -3894,7 +3894,7 @@ Türkan,A.,Reşit,Mersin,08/06/2020,Tespit Edilemeyen,Tespit Edilemeyen,Tespit E
 Eda Nur,Şahin,Reşit,Kahramanmaraş,08/06/2020,Tartşma,Tespit Edilemeyen,Tespit Edilemeyen,Unknown
 Güler,A.,Reşit,İzmir,08/06/2020,Tartışma,Kocası,Kesici Alet,Tutuklu
 İsmi,Bilinmiyor,Reşit,Gaziantep,10/06/2020,Tespit Edilemeyen,Tespit Edilemeyen,Yüksekten Düşme,Unknown
-İsmi,Bilinmiyor,Reşit Değil,Gaziantep,10/06/2020,Tespit Edilemeyen,Tespit Edilmeyen,Yüksekten Düşme,Unknown
+Duygu,Delen,17,Gaziantep,10/06/2020,Reddedilme,Eski Sevgilisi,Balkondan atılarak,Tutuklu
 İsmi,Bilinmiyor,Reşit,Gaziantep,10/06/2020,Tespit Edilmeyen,Tespit Edilemeyen,Yüksekten Düşme,Unknown
 Aslıhan,Alkılınç,Reşit,Elazığ,11/06/2020,Boşanma Talebi,Kocası,Kesici Alet,Tutuklu
 Gülsüm,Taç,Reşit,Antalya,11/06/2020,Tespit Edilemeyen,Sevgilisi,Boğularak,Tutuklu
