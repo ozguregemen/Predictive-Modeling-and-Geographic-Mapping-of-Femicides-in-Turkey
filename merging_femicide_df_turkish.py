@@ -431,48 +431,48 @@ def remove_duplicate_matches(df, similar_columns):
     return pd.DataFrame(unique_rows)
 
 # Dosya yolları
-csv_input_file_anitsayaci = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayaci.csv"
-csv_input_file_kadincinayetleriorg = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\kadincinayetleriorg.csv"
-csv_output_file_anitsayaci = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\updated_anitsayaci.csv"
+csv_input_file_anitsayac = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayac_revised.csv"
+csv_input_file_kadincinayetleriorg = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\kadincinayetleriorg_revised.csv"
+csv_output_file_anitsayac = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\updated_anitsayac.csv"
 csv_output_file_kadincinayetleriorg = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\updated_kadincinayetleriorg.csv"
 
 # anitsayaci.csv dosyasını yükle
 try:
-    anitsayaci_data = pd.read_csv(csv_input_file_anitsayaci, encoding='utf-8')
-    print("Successfully loaded femicide data from anitsayaci.csv")
+    anitsayac_data = pd.read_csv(csv_input_file_anitsayac, encoding='utf-8')
+    print("Successfully loaded femicide data from anitsayac_revised.csv")
 
     # Satırlardaki süslü parantez, kesme işareti vb. bilgileri kaldırma.
-    anitsayaci_data = clean_columns(anitsayaci_data)
+    anitsayac_data = clean_columns(anitsayac_data)
 
     # Name ve Surname sütunlarını ayırma.
-    anitsayaci_data = split_name_column(anitsayaci_data)
+    anitsayac_data = split_name_column(anitsayac_data)
 
     # Şehir isimlerini normalize etme.
-    anitsayaci_data = apply_normalization(anitsayaci_data, 'City')
+    anitsayac_data = apply_normalization(anitsayac_data, 'City')
 
     # # İstenmeyen sütunları kaldırma.
     # anitsayaci_data.drop(anitsayaci_data.columns[[6]], axis=1, inplace=True)
 
     # Tarihe göre sıralama
-    anitsayaci_data = sort_by_date(anitsayaci_data, 'Date')
+    anitsayaci_data = sort_by_date(anitsayac_data, 'Date')
 
     # Sütunları sıralama.
-    anitsayaci_data = reorder_columns(anitsayaci_data)
+    anitsayac_data = reorder_columns(anitsayac_data)
 
     # Benzer satırların kaldırılması
     similar_columns = ["Name", "Surname", "Age", "Date", "City"]  # Benzerlik aranacak sütunlar
-    anitsayaci_data = remove_duplicate_matches(anitsayaci_data, similar_columns)
+    anitsayac_data = remove_duplicate_matches(anitsayac_data, similar_columns)
 
     # Dosyayı kaydetme.
-    save_to_csv(anitsayaci_data, csv_output_file_anitsayaci, "Updated data has been saved to updated_anitsayaci.csv")
+    save_to_csv(anitsayac_data, csv_output_file_anitsayac, "Updated data has been saved to updated_anitsayac.csv")
 except Exception as e:
-    print(f"Error loading femicide data from anitsayaci.csv: {e}")
+    print(f"Error loading femicide data from anitsayac_revised.csv: {e}")
     sys.exit(1)
 
 # kadincinayetleriorg.csv dosyasını yükle
 try:
     kadincinayetleri_data = pd.read_csv(csv_input_file_kadincinayetleriorg, encoding='utf-8')
-    print("Successfully loaded femicide data from kadincinayetleriorg.csv")
+    print("Successfully loaded femicide data from kadincinayetleriorg_revised.csv")
     kadincinayetleri_data = clean_columns(kadincinayetleri_data)
     
     # Sütun isimlerini doğru bir şekilde ayarlıyoruz
@@ -521,7 +521,7 @@ except Exception as e:
     sys.exit(1)
 
 # Dosyaları yükle
-csv_file_anitsayac = "updated_anitsayaci.csv"
+csv_file_anitsayac = "updated_anitsayac.csv"
 csv_file_kadincinayetleriorg = "updated_kadincinayetleriorg.csv"
 
 # Dosyaları oku
