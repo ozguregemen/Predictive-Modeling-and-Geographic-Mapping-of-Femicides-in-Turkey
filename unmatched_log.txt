@@ -6846,7 +6846,7 @@ Details: {'Name': 'Makbule', 'Surname': 'Aksoy', 'Age': 30, 'City': 'Bursa', 'Da
 
 Details: {'Name': 'E.', 'Surname': 'F.', 'Age': 2, 'City': 'Amasya', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Cinsel saldırı', 'Relation with murderer': 'Saldırgan', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
-Details: {'Name': 'Aslı', 'Surname': 'Kaya', 'Age': 24, 'City': 'İstanbul', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Kadının ayrılma/ boşanma isteği', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
+Details: {'Name': 'Aslı', 'Surname': 'Kaya', 'Age': 24, 'City': 'İstanbul', 'Date': Timestamp('2010-07-13 00:00:00'), 'Reason': 'Boşanma Talebi', 'Relation with murderer': 'Erkek arkadaşı', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
 Details: {'Name': 'Hacer', 'Surname': 'Gündoğdu', 'Age': 48, 'City': 'İstanbul', 'Date': Timestamp('2010-07-16 00:00:00'), 'Reason': 'Erkeğin barışma isteğinin reddedilmesi', 'Relation with murderer': 'Eski kocası', 'Method of killing': 'Unknown', 'Murderer status': 'Unknown'}
 
