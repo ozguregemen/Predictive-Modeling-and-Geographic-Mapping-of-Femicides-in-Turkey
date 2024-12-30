@@ -940,7 +940,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Şerife Karaaslan'},{'Reşit Değil'},{'Şırnak'},{'24/08/2022'},{'Tespit Edilemeyen'},{'Babası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Firdevs Babat'},{'Reşit Değil'},{'Şırnak'},{'21/08/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Darp'},{'Tespit Edilemeyen'}
 {'İsmi Bilinmiyor'},{'Reşit'},{'Kilis'},{'21/08/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'İsmi Bilinmiyor'},{'Reşit'},{'Kilis'},{'21/08/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Mümine Ersoy'},{'Reşit'},{'Antalya'},{'21/08/2022'},{'Tartışma'},{'Sevgilisi'},{'Yok'},{'Araba Kazası'},{'Soruşturma Sürüyor'}
 {'Dürdane Özkan'},{'Reşit'},{'Tokat'},{'20/08/2022'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Asılarak'},{'Tespit Edilemeyen'}
 {'Gülten İnan'},{'Reşit'},{'Sinop'},{'19/08/2022'},{'Tartışma'},{'Tanıdığı Birisi'},{'Yok'},{'Kesici Alet'},{'Tespit Edilemeyen'}
@@ -2398,8 +2397,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'H.K.'},{'Reşit'},{'Trabzon'},{'22/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yakılarak'},{'Tespit Edilemeyen'}
 {'Ruhiye Keser'},{'Reşit'},{'İstanbul'},{'22/02/2019'},{'Tespit Edilmeyen'},{'Tespit Edilemeyen'},{'Yok'},{'Yüksekten Düşme'},{'Tespit Edilemeyen'}
 {'İsmi Bilinmiyor'},{'Reşit'},{'Hatay'},{'22/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'İsmi Bilinmiyor'},{'Reşit'},{'Hatay'},{'22/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilmeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
-{'İsmi Bilinmiyor'},{'Reşit'},{'Hatay'},{'22/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Kadriye San'},{'Reşit'},{'İzmir'},{'21/02/2019'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Yok'},"{'Aç bırakılma, İltihap'}",{'Soruşturma Sürüyor'}
 {'Güllü A.'},{'Reşit'},{'Saruhan'},{'19/02/2019'},{'Tartışma'},{'Akrabası'},{'Yok'},{'Ateşli Silah'},{'Aranıyor'}
 {'Döndü Şengül'},{'Reşit'},{'Ankara'},{'18/02/2019'},{'Boşanma Talebi'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
@@ -3228,7 +3225,6 @@ Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method o
 {'Pelda Karaduman'},{'Reşit Değil'},{'Diyarbakır'},{'01/01/2017'},{'Aldatma'},{'Sevgilisi'},{'Yok'},{'Tespit Edilemeyen'},{'Tutuklu'}
 {'Akile Nacisoy Akdoğan'},{'Reşit'},{'Girne'},{'16/03/2019'},{'Kıskançlık'},{'Kocası'},{'Yok'},{'Yüksekten Düşme'},{'Tutuklu'}
 {'Kübra Hıracı'},{'Reşit'},{'İstanbul'},{'23/12/2016'},{'Tespit Edilemeyen'},"{'Sevgilsi, Tanıdığı Birileri'}",{'Yok'},"{'Tecavüz, Yardım etmeme'}",{'Tutuklu'}
-{'İsmi Bilinmiyor'},{None},{'Ağrı'},{'18/12/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'İsmi Bilinmiyor'},{None},{'Ağrı'},{'18/12/2016'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'},{'Tespit Edilemeyen'}
 {'Kader Korkmaz'},{None},{'İzmir'},{'18/12/2016'},{'Tartışma'},{'Kocası'},{'Yok'},"{'Boğma, Kesici Alet'}",{'Firarı'}
 {'Gamze T.'},{None},{'Antalya'},{'17/12/2016'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Ateşli Silah'},{'Gözaltı'}
