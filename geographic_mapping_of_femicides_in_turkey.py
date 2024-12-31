@@ -333,15 +333,18 @@ except Exception as e:
 #------------------------------------ Reading and Classification of Date Data --------------------------------------------
 
 try:
-    # Convert 'Date' to datetime format
-    femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
+    # # Convert 'Date' to datetime format
+    # femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
 
-    # Extract the 'Year' column from the 'Date' column
-    femicide_data['Year'] = femicide_data['Date'].dt.year
+    # # Extract the 'Year' column from the 'Date' column
+    # femicide_data['Year'] = femicide_data['Date'].dt.year
 
-    # Remove rows with invalid or missing years
-    femicide_data = femicide_data.dropna(subset=['Year'])
-    femicide_data['Year'] = femicide_data['Year'].astype(int)
+    # # Remove rows with invalid or missing years
+    # femicide_data = femicide_data.dropna(subset=['Year'])
+    # femicide_data['Year'] = femicide_data['Year'].astype(int)
+
+    femicide_data = process_dates(femicide_data, 'Date')
+
 
 except Exception as e:
     print(f"Error processing 'Date' column to extract 'Year': {e}")
