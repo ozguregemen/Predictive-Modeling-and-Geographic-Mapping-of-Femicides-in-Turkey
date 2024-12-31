@@ -92,7 +92,7 @@
 90,Zeynep Yavuz,35,31/08/2019,Sultanbeyli,Istanbul,Kocası,Bilinmiyor
 91,Zeynep Atagül,15,30/08/2019,Honaz,Denizli,Tanıdığı bir erkek,Kaza iddiası
 92,Meryem Köken,50,29/08/2019,Merkez,Ordu,Oğlu,Bilinmiyor
-93,Kebire Atamaz,48,28/08/2019,Merkez,Elazığ,Tanıdığı bir erkek,Bilinmiyor
+93,Kebire Atamaz,48,20/08/2019,Merkez,Elazığ,Tanıdığı bir erkek,Bilinmiyor
 94,Ayşe Gür,49,28/08/2019,Erdemli,Mersin,Kocası,Bilinmiyor
 95,Tuğba Anlak,30,27/08/2019,Arnavutköy,Istanbul,Tanıdığı bir erkek,Hırsızlık
 96,Gülsüm Karasu,41,27/08/2019,Ereğli,Konya,Kocası,Kadının ayrılma/ boşanma isteği
@@ -202,7 +202,7 @@
 200,Dilek Zengin,41,06/05/2019,Kadirli,Osmaniye,Kocası,Kadının ayrılma/ boşanma isteği
 201,Billur Cucur,40,06/05/2019,Kadıköy,Istanbul,Kocası,Bilinmiyor
 202,Gülhanım Doğu,46,04/05/2019,Muratpaşa,Antalya,Eski kocası,Kıskançlık
-203,Ayşe Zeynep Paşaoğlu,48,03/05/2019,Merkez,Iğdır,Kocası,Bilinmiyor
+203,Ayşe Zeynep Paşaoğlu,48,02/05/2019,Merkez,Iğdır,Kocası,Bilinmiyor
 204,Dilek Ö.,41,30/04/2019,Darıca,Kocaeli,Oğlu,Gündelik hayata dair
 205,Naciye Saygın,72,30/04/2019,Merkez,Tekirdağ,Tanıdığı bir erkek,Gündelik hayata dair
 206,Hatice Ü.,24,29/04/2019,Tire,İzmir,Kocası,Bilinmiyor
@@ -865,7 +865,7 @@
 863,Alev K.,18,18/09/2016,Nilüfer,Bursa,Tanıdığı bir erkek,Erkeğin reddedilmesi
 864,Ebru K.,27,17/09/2016,Polatlı,Ankara,Kocası,Bilinmiyor
 865,Fatma Alp,39,14/09/2016,Kemer,Antalya,Eski erkek arkadaşı,Erkeğin barışma isteğinin reddedilmesi
-866,Sema Acar,30,12/09/2016,Siverek,Şanlıurfa,Kocası,Kadının ayrılma/ boşanma isteği
+866,Sema Acar,30,07/09/2016,Siverek,Şanlıurfa,Kocası,Kadının ayrılma/ boşanma isteği
 867,Esen Yaman,29,09/09/2016,Gaziemir,İzmir,Erkek arkadaşı,Bilinmiyor
 868,Suphiye Avşar,34,04/09/2016,Yenişehir,Mersin,Erkek kardeşi,Bilinmiyor
 869,Fatmagül Karakaş,60,02/09/2016,Enez,Edirne,Tanıdığı bir erkek,Gündelik hayata dair
@@ -2368,7 +2368,7 @@
 2366,Gülşen U.,37,12/04/2010,Karamürsel,Kocaeli,Kocası,Aldatılma şüphesi
 2367,Güler Koca,32,09/04/2010,Fethiye,Muğla,Kocası,Diğer
 2368,Nazire Ekberova,38,08/04/2010,Merkez,Iğdır,Kocası,Bilinmiyor
-2369,Gülistan Kaya,28,08/04/2010,Çermik,Diyarbakır,Kocası,Gündelik hayata dair
+2369,Gülistan Kaya,28,01/04/2010,Çermik,Diyarbakır,Kocası,Gündelik hayata dair
 2370,Sedanur Akbaşak,6,07/04/2010,Gaziemir,İzmir,Babası,Maddi kaynaklı
 2371,Aysun Uslu,25,06/04/2010,Çine,Aydın,Eski kocası,Diğer
 2372,Aysel Uslu,50,06/04/2010,Çine,Aydın,Akrabası,Dolaylı
@@ -2419,7 +2419,7 @@
 2417,Aliye Sultan Şen,4,03/02/2010,Şahinbey,Gaziantep,Akrabası,Diğer
 2418,Emine Arslan,34,28/01/2010,Şahinbey,Gaziantep,Kocası,Bilinmiyor
 2419,Elif Şişman,29,28/01/2010,İzmit,Kocaeli,Tanıdığı bir erkek,Bilinmiyor
-2420,Z.u.,20,17/01/2010,Ergani,Diyarbakır,Dini nikahlı kocası,Bilinmiyor
+2420,Z.U.,20,17/01/2010,Ergani,Diyarbakır,Dini nikahlı kocası,Bilinmiyor
 2421,Pervin T.,24,14/01/2010,Mamak,Ankara,Akrabası,Diğer
 2422,Derya Boğa,34,12/01/2010,Seyhan,Adana,Tanıdığı bir erkek,Erkeğin reddedilmesi
 2423,Alime İşlek,57,12/01/2010,Merkez,Kütahya,Erkek kardeşi,Bilinmiyor
