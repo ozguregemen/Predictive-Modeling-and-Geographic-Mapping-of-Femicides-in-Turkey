@@ -334,9 +334,6 @@ except Exception as e:
 #------------------------------------ Reading and Classification of Date Data --------------------------------------------
 
 try:
-    # # Clean and standardize the 'Date' column
-    # femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
-    
     # Convert 'Date' to datetime format
     femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
 
@@ -347,22 +344,14 @@ try:
     femicide_data = femicide_data.dropna(subset=['Year'])
     femicide_data['Year'] = femicide_data['Year'].astype(int)
 
-    # Debug: Print the first few rows to verify
-    # print("Processed 'Year' column successfully:")
-    # print(femicide_data[['Date', 'Year']].head())
 except Exception as e:
     print(f"Error processing 'Date' column to extract 'Year': {e}")
     exit()
 
-# print(femicide_data[['Year']].drop_duplicates().sort_values(by='Year'))
-
 # Count the number of femicides per year
 femicide_per_year = femicide_data['Year'].value_counts().sort_index()
 
-# # Display the counts
-# print(femicide_per_year)
-
-# ----------------------------------------------- Femicide Rates by per City for All Years -------------------------------------------
+# ----------------------------------------------- Femicide Count by per City for All Years -------------------------------------------
 
 for year in range(2008, 2024):  # Iterate through the years 2008–2023
     # print(f"Processing femicide data for the year {year}...")
@@ -480,10 +469,6 @@ population_data['Nufus'] = (
     .str.replace(r'\D', '', regex=True)  # Remove non-numeric characters
     .astype(float)  # Convert to numeric
 )
-# population_data['City'] = population_data['City'].str.strip().str.title()
-
-# # Normalize femicide data
-# femicide_data['City'] = femicide_data['City'].str.strip().str.title()
 
 # Merge population and femicide data
 merged_data = pd.merge(
