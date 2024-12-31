@@ -136,10 +136,10 @@ def process_dates(data, date_col, format='%d/%m/%Y'):
 
 # -------------------------------------------- Load Data -----------------------------------------------------
 
-json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json"
+geojson_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json"
 
 try:
-    with open(json_path, "r", encoding="utf-8") as file:
+    with open(geojson_path, "r", encoding="utf-8") as file:
         city_data = json.load(file)
         print("Successfully loaded city data from tr-cities-utf8.json.")
     
@@ -262,24 +262,15 @@ try:
     # Close any existing figures to avoid duplicates
     plt.close('all')
 
-    # Load the shapefile
-    shapefile_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\TUR_adm\TUR_adm1.shp"
-    turkey_map = gpd.read_file(shapefile_path)
+    # Read the GeoJSON file to apply geographic coordinates.
+    turkey_map = gpd.read_file(geojson_path)
 
-    # Normalize city names in shapefile data and apply manual overrides
-    turkey_map['NAME_1'] = turkey_map['NAME_1'].replace(city_mapping)
+    # Normalize city names in GeoJSON data
+    turkey_map['City'] = turkey_map['name'].replace(city_mapping)
 
-    # Debugging: Check unmatched cities between shapefile and result
-    unmatched_shapefile = set(turkey_map['NAME_1']) - set(result['Original City'])
-    unmatched_result = set(result['Original City']) - set(turkey_map['NAME_1'])
+    # Merge the GeoJSON data with the results
+    merged_data = turkey_map.merge(result, left_on='City', right_on='Original City', how='left')
 
-    if unmatched_shapefile:
-        print("Cities in shapefile not matched in result:", unmatched_shapefile)
-    if unmatched_result:
-        print("Cities in result not matched in shapefile:", unmatched_result)
-
-    # Merge the shapefile data with the results
-    merged_data = turkey_map.merge(result, left_on='NAME_1', right_on='Original City', how='left')
 
     # Fill missing counts with zero
     merged_data['Count'] = merged_data['Count'].fillna(0).astype(int)
@@ -532,3 +523,4 @@ output_map_path = "mean_femicide_rate_map_turkey.png"
 plt.savefig(output_map_path, dpi=300)
 plt.show()
 
+# ----------------------------------
