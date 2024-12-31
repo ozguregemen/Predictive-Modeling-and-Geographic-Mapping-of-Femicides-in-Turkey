@@ -79,13 +79,13 @@ city_mapping = {
     'gaziantep': 'Gaziantep', 'Gaziantep': 'Gaziantep', 'Gazianteop': 'Gaziantep',
     'giresun': 'Giresun', 'Giresun': 'Giresun',
     'gümüşhane': 'Gümüşhane', 'Gümüşhane': 'Gümüşhane', 'Gumushane': 'Gümüşhane', 'Gümüshane' : 'Gümüşhane',
-    'hakkari': 'Hakkari', 'Hakkari': 'Hakkari',
+    'hakkari': 'Hakkari', 'Hakkari': 'Hakkari', 'Hakkâri' : 'Hakkari',
     'hatay': 'Hatay', 'Hatay': 'Hatay',
     'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır', 'İğdır':'Iğdır', 'Iğdır' : 'Iğdır',
     'ısparta': 'Isparta', 'Isparta': 'Isparta', 'İsparta' : 'Isparta', 'Eğirdir' : 'Isparta',
     'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul', 'Tuzla': 'İstanbul',
     'İsstanbul' : 'İstanbul', 'Küçükçekmece': 'İstanbul', 'Arnavutköy' : 'İstanbul', 'Silivri' : 'İstanbul', 'Maltepe' : 'İstanbul',
-    'İzmir':'İzmir','izmir': 'İzmir', 'Izmir': 'İzmir', 'Çiğli' : 'İzmir', 'Torbalı' : 'İzmir', 'Buca' : 'İzmir', 
+    'izmir': 'İzmir', 'Izmir': 'İzmir', 'Çiğli' : 'İzmir', 'Torbalı' : 'İzmir', 'Buca' : 'İzmir', 
     'Ödemiş' : 'İzmir', 'İzmi̇R' : 'İzmir', "'İzmi̇r'" : 'İzmir',
     'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 
     'K. Maras': 'Kahramanmaraş', 'Kahrmanmaraş' : 'Kahramanmaraş',
@@ -182,8 +182,8 @@ except Exception as e:
 
 # ---------------------------------------------- Normalize City Names ---------------------------------------
 
-# Apply manual overrides to map cleaned city names
-femicide_data['City'] = femicide_data['City'].replace(city_mapping)
+# # Apply manual overrides to map cleaned city names
+# femicide_data['City'] = femicide_data['City'].replace(city_mapping)
 
 # Debug unmatched cities after applying overrides
 unmatched_cities = set(femicide_data['City']) - set(city_mapping.values())
