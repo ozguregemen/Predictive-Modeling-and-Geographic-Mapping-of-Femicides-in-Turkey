@@ -20,22 +20,6 @@ except AttributeError:
 
 # ---------------------------------------------- Utility Functions -------------------------------------------
 
-def normalize_city_name(city):
-    """Normalize city names to prepare them for manual overrides."""
-    if not isinstance(city, str):
-        return ""
-    
-    # Strip unnecessary characters and normalize Unicode (e.g., remove combining marks)
-    city = city.strip("{}").strip("'").strip()
-    city = unicodedata.normalize('NFKC', city)
-
-    # Standardize capitalization (e.g., "iSTANBUL" -> "Istanbul")
-    city = city.title()
-
-    # Return the city name as-is to be handled by manual_overrides
-    return city
-
-
 # Refine fuzzy matching function
 def get_fuzzy_match(city, choices, scorer=fuzz.WRatio, cutoff=60):
     # Use multiple fuzzy scorers to improve accuracy
@@ -51,7 +35,7 @@ def get_fuzzy_match(city, choices, scorer=fuzz.WRatio, cutoff=60):
 
 # ---------------------------------------------- Data Loading -----------------------------------------------
 
-manual_overrides = {
+city_mapping = {
     # Standard mappings (existing)
     'adana': 'Adana', 'Adana': 'Adana',
     'adıyaman': 'Adıyaman', 'Adıyaman': 'Adıyaman', 'Adiyaman': 'Adıyaman',
@@ -100,9 +84,9 @@ manual_overrides = {
     'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır', 'İğdır':'Iğdır', 'Iğdır' : 'Iğdır',
     'ısparta': 'Isparta', 'Isparta': 'Isparta', 'İsparta' : 'Isparta', 'Eğirdir' : 'Isparta',
     'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul', 'Tuzla': 'İstanbul',
-    'İsstanbul' : 'İstanbul', 'Küçükçekmece': 'İstanbul', 'Arnavutköy' : 'İstanbul', 'Silivri' : 'İstanbul',
+    'İsstanbul' : 'İstanbul', 'Küçükçekmece': 'İstanbul', 'Arnavutköy' : 'İstanbul', 'Silivri' : 'İstanbul', 'Maltepe' : 'İstanbul',
     'İzmir':'İzmir','izmir': 'İzmir', 'Izmir': 'İzmir', 'Çiğli' : 'İzmir', 'Torbalı' : 'İzmir', 'Buca' : 'İzmir', 
-    'Ödemiş' : 'İzmir', 'İzmi̇R' : 'İzmir',
+    'Ödemiş' : 'İzmir', 'İzmi̇R' : 'İzmir', "'İzmi̇r'" : 'İzmir',
     'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 
     'K. Maras': 'Kahramanmaraş', 'Kahrmanmaraş' : 'Kahramanmaraş',
     'karabük': 'Karabük', 'Karabük': 'Karabük', 'Karabuk': 'Karabük', 'Safranbolu' : 'Karabük',
@@ -149,11 +133,7 @@ manual_overrides = {
     'Devrek' : 'Zonguldak'
 }
 
-# Normalize manual overrides
-manual_overrides = {
-    normalize_city_name(k): normalize_city_name(v) for k, v in manual_overrides.items()
-}
-
+city_mappping = {k: v for k, v in city_mapping.items()}
 
 # Turkish alphabet for fallback sorting
 TURKISH_ALPHABET = "AaBbCcÇçDdEeFfGgĞğHhIıİiJjKkLlMmNnOoÖöPpRrSsŞşTtUuÜüVvYyZz"
@@ -178,8 +158,8 @@ try:
         city_data = json.load(file)
         print("Successfully loaded city data from tr-cities-utf8.json.")
     
-    # 'features' içinden şehir isimlerini çıkartıyoruz
-    cities_from_json = {normalize_city_name(feature['properties']['name']): feature for feature in city_data['features']}
+   # Yeni hali
+    cities_from_json = {feature['properties']['name']: feature for feature in city_data['features']}
     
     # Tüm şehir isimlerini normalize edilmiş olarak anahtar listesine çeviriyoruz
     all_cities = list(cities_from_json.keys())
@@ -202,14 +182,11 @@ except Exception as e:
 
 # ---------------------------------------------- Normalize City Names ---------------------------------------
 
-# Normalize city names in the data
-femicide_data['City'] = femicide_data['City'].apply(normalize_city_name)
-
 # Apply manual overrides to map cleaned city names
-femicide_data['City'] = femicide_data['City'].replace(manual_overrides)
+femicide_data['City'] = femicide_data['City'].replace(city_mapping)
 
 # Debug unmatched cities after applying overrides
-unmatched_cities = set(femicide_data['City']) - set(manual_overrides.values())
+unmatched_cities = set(femicide_data['City']) - set(city_mapping.values())
 if unmatched_cities:
     print(f"Unmatched cities after applying overrides ({len(unmatched_cities)}): {unmatched_cities}")
 
@@ -223,7 +200,7 @@ femicide_data_city.columns = ['City', 'Count']  # Rename columns for clarity
 # ---------------------------------------------- Data Processing -------------------------------------------------
 
 # Normalize the city list from JSON for matching
-capitalized_city_series = pd.Series(sorted_cities).map(normalize_city_name)
+capitalized_city_series = pd.Series(sorted_cities)
 
 # Match normalized city names with femicide_data_city
 result = pd.DataFrame({'Original City': capitalized_city_series})
@@ -252,7 +229,7 @@ result = result[['Original City', 'Count', 'Matched City']]
 # ---------------------------------------------- Handle Unmatched Cities ------------------------------------------
 
 # Apply manual overrides again for unmatched cities
-result['Matched City'] = result['Matched City'].fillna(result['Original City'].map(manual_overrides))
+result['Matched City'] = result['Matched City'].fillna(result['Original City'].map(city_mapping))
 
 # Debug: Verify any remaining unmatched cities
 remaining_unmatched = result[result['Matched City'].isnull()]
@@ -322,10 +299,7 @@ try:
     turkey_map = gpd.read_file(shapefile_path)
 
     # Normalize city names in shapefile data and apply manual overrides
-    turkey_map['NAME_1'] = turkey_map['NAME_1'].map(normalize_city_name).replace(manual_overrides)
-
-    # Normalize city names in the result DataFrame for consistent matching
-    result['Original City'] = result['Original City'].map(normalize_city_name)
+    turkey_map['NAME_1'] = turkey_map['NAME_1'].replace(city_mapping)
 
     # Debugging: Check unmatched cities between shapefile and result
     unmatched_shapefile = set(turkey_map['NAME_1']) - set(result['Original City'])
