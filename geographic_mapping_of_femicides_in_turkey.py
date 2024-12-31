@@ -16,25 +16,22 @@ except AttributeError:
     import codecs
     sys.stdout = codecs.getwriter('utf-8')(sys.stdout.buffer, 'strict')
 
+TURKISH_ALPHABET = "AaBbCcÇçDdEeFfGgĞğHhIıİiJjKkLlMmNnOoÖöPpRrSsŞşTtUuÜüVvYyZz"
 
+def turkish_sort_key(word):
+    """Generate a sorting key for Turkish alphabet order."""
+    alphabet_dict = {char: index for index, char in enumerate(TURKISH_ALPHABET)}
+    return [alphabet_dict.get(char, -1) for char in word]
 
-# ---------------------------------------------- Utility Functions -------------------------------------------
+# Set Turkish locale for sorting or use fallback
+try:
+    locale.setlocale(locale.LC_ALL, 'tr_TR.UTF-8')
+    use_locale_sorting = True
+except locale.Error:
+    print("Turkish locale not supported. Using fallback sorting.")
+    use_locale_sorting = False
 
-# Refine fuzzy matching function
-def get_fuzzy_match(city, choices, scorer=fuzz.WRatio, cutoff=60):
-    # Use multiple fuzzy scorers to improve accuracy
-    match = process.extractOne(city, choices, scorer=scorer)
-    if match and match[1] >= cutoff:  # Check if match score exceeds cutoff
-        return match[0]  # Return the matched city
-    # As a fallback, use partial ratio for looser matching
-    match = process.extractOne(city, choices, scorer=fuzz.partial_ratio)
-    if match and match[1] >= cutoff:
-        return match[0]
-    return None  # Return None if no match found
-
-
-# ---------------------------------------------- Data Loading -----------------------------------------------
-
+# ------------------------------------------- City Mapping -------------------------------------------------------
 city_mapping = {
     # Standard mappings (existing)
     'adana': 'Adana', 'Adana': 'Adana',
@@ -86,7 +83,7 @@ city_mapping = {
     'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul', 'Tuzla': 'İstanbul',
     'İsstanbul' : 'İstanbul', 'Küçükçekmece': 'İstanbul', 'Arnavutköy' : 'İstanbul', 'Silivri' : 'İstanbul', 'Maltepe' : 'İstanbul',
     'izmir': 'İzmir', 'Izmir': 'İzmir', 'Çiğli' : 'İzmir', 'Torbalı' : 'İzmir', 'Buca' : 'İzmir', 
-    'Ödemiş' : 'İzmir', 'İzmi̇R' : 'İzmir', "'İzmi̇r'" : 'İzmir',
+    'Ödemiş' : 'İzmir', 'İzmi̇R' : 'İzmir', "'İzmi̇r'" : 'İzmir', 'İzmir' : 'İzmir',
     'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 
     'K. Maras': 'Kahramanmaraş', 'Kahrmanmaraş' : 'Kahramanmaraş',
     'karabük': 'Karabük', 'Karabük': 'Karabük', 'Karabuk': 'Karabük', 'Safranbolu' : 'Karabük',
@@ -135,21 +132,10 @@ city_mapping = {
 
 city_mappping = {k: v for k, v in city_mapping.items()}
 
-# Turkish alphabet for fallback sorting
-TURKISH_ALPHABET = "AaBbCcÇçDdEeFfGgĞğHhIıİiJjKkLlMmNnOoÖöPpRrSsŞşTtUuÜüVvYyZz"
+# -------------------------------------- Defining the Necessary Functions ----------------------------------
 
-def turkish_sort_key(word):
-    """Generate a sorting key for Turkish alphabet order."""
-    alphabet_dict = {char: index for index, char in enumerate(TURKISH_ALPHABET)}
-    return [alphabet_dict.get(char, -1) for char in word]
 
-# Set Turkish locale for sorting or use fallback
-try:
-    locale.setlocale(locale.LC_ALL, 'tr_TR.UTF-8')
-    use_locale_sorting = True
-except locale.Error:
-    print("Turkish locale not supported. Using fallback sorting.")
-    use_locale_sorting = False
+# -------------------------------------------- Load Data -----------------------------------------------------
 
 json_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json"
 
@@ -164,8 +150,8 @@ try:
     # Tüm şehir isimlerini normalize edilmiş olarak anahtar listesine çeviriyoruz
     all_cities = list(cities_from_json.keys())
 
-    # Şehir isimlerini sıralıyoruz
-    sorted_cities = sorted(all_cities, key=locale.strxfrm if use_locale_sorting else turkish_sort_key)
+    # # Şehir isimlerini sıralıyoruz
+    # sorted_cities = sorted(all_cities, key=locale.strxfrm if use_locale_sorting else turkish_sort_key)
 except Exception as e:
     print(f"Error loading city data from JSON: {e}")
     sys.exit(1)
@@ -181,15 +167,10 @@ except Exception as e:
     sys.exit(1)
 
 # ---------------------------------------------- Normalize City Names ---------------------------------------
-
-# # Apply manual overrides to map cleaned city names
-# femicide_data['City'] = femicide_data['City'].replace(city_mapping)
-
-# Debug unmatched cities after applying overrides
+# Debug unmatched cities after applying city_mapping
 unmatched_cities = set(femicide_data['City']) - set(city_mapping.values())
 if unmatched_cities:
     print(f"Unmatched cities after applying overrides ({len(unmatched_cities)}): {unmatched_cities}")
-
 
 # Group and count cities after normalization
 femicide_data_city = femicide_data['City'].value_counts().reset_index()
@@ -199,19 +180,8 @@ femicide_data_city.columns = ['City', 'Count']  # Rename columns for clarity
 
 # ---------------------------------------------- Data Processing -------------------------------------------------
 
-# Normalize the city list from JSON for matching
-capitalized_city_series = pd.Series(sorted_cities)
-
-# Match normalized city names with femicide_data_city
-result = pd.DataFrame({'Original City': capitalized_city_series})
-result['Matched City'] = result['Original City'].apply(
-    lambda city: get_fuzzy_match(city, femicide_data_city['City'].tolist())
-)
-
-# Debug: Check unmatched cities in the result
-unmatched_result_cities = result[result['Matched City'].isnull()]
-if not unmatched_result_cities.empty:
-    print("Unmatched cities in result after fuzzy matching:", unmatched_result_cities)
+result = pd.DataFrame({'Original City': all_cities})
+result['Matched City'] = result['Original City']
 
 # Merge counts into the result DataFrame
 result = result.merge(
@@ -228,17 +198,16 @@ result = result[['Original City', 'Count', 'Matched City']]
 
 # ---------------------------------------------- Handle Unmatched Cities ------------------------------------------
 
-# Apply manual overrides again for unmatched cities
+# Apply city_mapping again for unmatched cities
 result['Matched City'] = result['Matched City'].fillna(result['Original City'].map(city_mapping))
 
 # Debug: Verify any remaining unmatched cities
 remaining_unmatched = result[result['Matched City'].isnull()]
 if not remaining_unmatched.empty:
-    print("Remaining unmatched cities after applying manual overrides:", remaining_unmatched)
+    print("Remaining unmatched cities after applying city_mapping:", remaining_unmatched)
 
 
 # -------------------------------------------- Data Visualization ---------------------------------------------------------
-
 
 # Sort the data by count for better visualization
 result_sorted = result.sort_values(by="Count", ascending=False)
@@ -365,8 +334,8 @@ except Exception as e:
 #------------------------------------ Reading and Classification of Date Data --------------------------------------------
 
 try:
-    # Clean and standardize the 'Date' column
-    femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
+    # # Clean and standardize the 'Date' column
+    # femicide_data['Date'] = femicide_data['Date'].str.strip("{}").str.strip("'")
     
     # Convert 'Date' to datetime format
     femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
@@ -511,10 +480,10 @@ population_data['Nufus'] = (
     .str.replace(r'\D', '', regex=True)  # Remove non-numeric characters
     .astype(float)  # Convert to numeric
 )
-population_data['City'] = population_data['City'].str.strip().str.title()
+# population_data['City'] = population_data['City'].str.strip().str.title()
 
-# Normalize femicide data
-femicide_data['City'] = femicide_data['City'].str.strip().str.title()
+# # Normalize femicide data
+# femicide_data['City'] = femicide_data['City'].str.strip().str.title()
 
 # Merge population and femicide data
 merged_data = pd.merge(
