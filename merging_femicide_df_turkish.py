@@ -12,8 +12,8 @@ try:
 except AttributeError:
     sys.stdout = codecs.getwriter('utf-8')(sys.stdout.buffer, 'strict')
 
-# Manual overrides for city normalization
-manual_overrides = {
+# city_mapping for city normalization
+city_mapping = {
     # Standard mappings (existing)
     'adana': 'Adana', 'Adana': 'Adana',
     'adıyaman': 'Adıyaman', 'Adıyaman': 'Adıyaman', 'Adiyaman': 'Adıyaman',
@@ -61,9 +61,9 @@ manual_overrides = {
     'hatay': 'Hatay', 'Hatay': 'Hatay',
     'ığdır': 'Iğdır', 'Iğdır': 'Iğdır', 'Igdir': 'Iğdır', 'İğdır':'Iğdır', 'Iğdır' : 'Iğdır',
     'ısparta': 'Isparta', 'Isparta': 'Isparta', 'İsparta' : 'Isparta', 'Eğirdir' : 'Isparta',
-    'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul', 'Tuzla': 'İstanbul',
+    'istanbul': 'İstanbul', 'Istanbul': 'İstanbul', 'Sultangazi': 'İstanbul', 'Tuzla': 'İstanbul', 'Maltepe' : 'İstanbul',
     'İsstanbul' : 'İstanbul', 'Küçükçekmece': 'İstanbul', 'Arnavutköy' : 'İstanbul', 'Silivri' : 'İstanbul',
-    'İzmir':'İzmir','izmir': 'İzmir', 'Izmir': 'İzmir', 'Çiğli' : 'İzmir', 'Torbalı' : 'İzmir', 'Buca' : 'İzmir', 
+    'izmir': 'İzmir', 'Izmir': 'İzmir', 'Çiğli' : 'İzmir', 'Torbalı' : 'İzmir', 'Buca' : 'İzmir', 
     'Ödemiş' : 'İzmir', 'İzmi̇R' : 'İzmir',
     'kahramanmaraş': 'Kahramanmaraş', 'Kahramanmaraş': 'Kahramanmaraş', 
     'K. Maras': 'Kahramanmaraş', 'Kahrmanmaraş' : 'Kahramanmaraş',
@@ -161,12 +161,12 @@ def normalize_city_name(city):
     city = city.strip("{}' ").strip()
     city = unicodedata.normalize('NFKC', city).title()
     
-    # Eşleştirme için manual_overrides kontrolü
-    normalized_city = manual_overrides.get(city, manual_overrides.get(city.lower(), city))
+    # Eşleştirme için city_mapping kontrolü
+    normalized_city = city_mapping.get(city, city_mapping.get(city.lower(), city))
     return normalized_city
 
 def apply_normalization(df, column_name='City'):
-    """Apply normalization and manual overrides to a DataFrame."""
+    """Apply normalization and city_map to a DataFrame."""
     df[column_name] = df[column_name].apply(normalize_city_name)
     return df
 
