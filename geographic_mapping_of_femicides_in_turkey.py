@@ -18,11 +18,6 @@ except AttributeError:
 
 TURKISH_ALPHABET = "AaBbCcÇçDdEeFfGgĞğHhIıİiJjKkLlMmNnOoÖöPpRrSsŞşTtUuÜüVvYyZz"
 
-def turkish_sort_key(word):
-    """Generate a sorting key for Turkish alphabet order."""
-    alphabet_dict = {char: index for index, char in enumerate(TURKISH_ALPHABET)}
-    return [alphabet_dict.get(char, -1) for char in word]
-
 # Set Turkish locale for sorting or use fallback
 try:
     locale.setlocale(locale.LC_ALL, 'tr_TR.UTF-8')
@@ -134,6 +129,10 @@ city_mappping = {k: v for k, v in city_mapping.items()}
 
 # -------------------------------------- Defining the Necessary Functions ----------------------------------
 
+def process_dates(data, date_col, format='%d/%m/%Y'):
+    data[date_col] = pd.to_datetime(data[date_col], format=format, errors='coerce')
+    data['Year'] = data[date_col].dt.year
+    return data.dropna(subset=['Year']).astype({'Year': int})
 
 # -------------------------------------------- Load Data -----------------------------------------------------
 
