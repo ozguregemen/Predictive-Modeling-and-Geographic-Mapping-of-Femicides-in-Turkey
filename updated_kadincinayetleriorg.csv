@@ -77,31 +77,31 @@ Gamze,Kurt,18,Manisa,14/09/2019,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unk
 İrem,Ayrancı,30,Eskişehir,14/09/2019,Hırsızlık,Saldırgan,Unknown,Unknown,Unknown
 Naciye,Torunoğlu,57,İstanbul,13/09/2019,Maddi kaynaklı,Oğlu,Unknown,Unknown,Unknown
 Türkan,K.,26,Manisa,13/09/2019,Maddi kaynaklı,Erkek arkadaşı,Unknown,Unknown,Unknown
-Sultan,Bilen,34,Adana,12/09/2019,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown,Unknown
 Lütfiye,Yüksel,45,Adana,12/09/2019,Gündelik hayata dair,Eski kocası,Unknown,Unknown,Unknown
 Tülin,Beygirci,48,Bursa,12/09/2019,Gündelik hayata dair,Oğlu,Unknown,Unknown,Unknown
+Sultan,Bilen,34,Adana,12/09/2019,Maddi kaynaklı,Erkek kardeşi,Unknown,Unknown,Unknown
 Asiye,Tatlısoy,53,Niğde,11/09/2019,Diğer,Akrabası,Unknown,Unknown,Unknown
 Ozodkhon,Abdıkarımova,24,Zonguldak,09/09/2019,Kadının ayrılma/ boşanma isteği,Erkek arkadaşı,Unknown,Unknown,Unknown
 Ayten,A.,53,Sakarya,09/09/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Hafize,Kurban,23,Denizli,04/09/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
-Sibel,Köksal,38,Ankara,03/09/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown,Unknown
 Birsen,Mıngır,48,Konya,03/09/2019,Namus/ töre,Kocası,Unknown,Unknown,Unknown
 Yuliia,Bilohub,42,Antalya,03/09/2019,Cinsel saldırı,Tanıdığı bir erkek,Unknown,Unknown,Unknown
+Sibel,Köksal,38,Ankara,03/09/2019,Aldatılma şüphesi,Kocası,Unknown,Unknown,Unknown
 Sibel,Çetinel,36,Niğde,02/09/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Melike,Baştürk,42,Tekirdağ,31/08/2019,Kıskançlık,Eski kocası,Unknown,Unknown,Unknown
 Zeynep,Yavuz,35,İstanbul,31/08/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Zeynep,Atagül,15,Denizli,30/08/2019,Kaza iddiası,Tanıdığı bir erkek,Unknown,Unknown,Unknown
 Meryem,Köken,50,Ordu,29/08/2019,Bilinmiyor,Oğlu,Unknown,Unknown,Unknown
-Kebire,Atamaz,48,Elazığ,28/08/2019,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown,Unknown
 Ayşe,Gür,49,Mersin,28/08/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Gülsüm,Karasu,41,Konya,27/08/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown,Unknown
 Tuğba,Anlak,30,İstanbul,27/08/2019,Hırsızlık,Tanıdığı bir erkek,Unknown,Unknown,Unknown
-Tuba,Erkol,37,Konya,24/08/2019,Namus/ töre,Kocası,Unknown,Unknown,Unknown
-Emine,B.,35,Samsun,24/08/2019,Bilinmiyor,Babası,Unknown,Unknown,Unknown
 Meryem,B.,60,Samsun,24/08/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
+Emine,B.,35,Samsun,24/08/2019,Bilinmiyor,Babası,Unknown,Unknown,Unknown
+Tuba,Erkol,37,Konya,24/08/2019,Namus/ töre,Kocası,Unknown,Unknown,Unknown
 Emel Hac,Hüseyin,35,Batman,23/08/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Emine,Nuyan,35,Ağrı,21/08/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Halise,Narin,32,Diyarbakır,21/08/2019,Dolaylı,Tanıdığı bir erkek,Unknown,Unknown,Unknown
+Kebire,Atamaz,48,Elazığ,20/08/2019,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown,Unknown
 Bedriye,Kangal,80,Balıkesir,20/08/2019,Maddi kaynaklı,Akrabası,Unknown,Unknown,Unknown
 Sultan,Ünlükıraner,52,Adana,19/08/2019,Dolaylı,Damadı,Unknown,Unknown,Unknown
 Burcu,B.,31,Kütahya,18/08/2019,Bilinmiyor,Kayınpederi,Unknown,Unknown,Unknown
@@ -202,7 +202,7 @@ Songül,Dinler,24,Bingöl,08/05/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Dilek,Zengin,41,Osmaniye,06/05/2019,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown,Unknown
 Billur,Cucur,40,İstanbul,06/05/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Gülhanım,Doğu,46,Antalya,04/05/2019,Kıskançlık,Eski kocası,Unknown,Unknown,Unknown
-Ayşe Zeynep,Paşaoğlu,48,Iğdır,03/05/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
+Ayşe Zeynep,Paşaoğlu,48,Iğdır,02/05/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Dilek,Ö.,41,Kocaeli,30/04/2019,Gündelik hayata dair,Oğlu,Unknown,Unknown,Unknown
 Naciye,Saygın,72,Tekirdağ,30/04/2019,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown,Unknown
 Hatice,Ü.,24,İzmir,29/04/2019,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
@@ -865,8 +865,8 @@ Alev,K.,18,Bursa,18/09/2016,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown
 Asma,Bobdione,35,İstanbul,17/09/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown,Unknown
 Ebru,K.,27,Ankara,17/09/2016,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Fatma,Alp,39,Antalya,14/09/2016,Erkeğin barışma isteğinin reddedilmesi,Eski erkek arkadaşı,Unknown,Unknown,Unknown
-Sema,Acar,30,Şanlıurfa,12/09/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown,Unknown
 Esen,Yaman,29,İzmir,09/09/2016,Bilinmiyor,Erkek arkadaşı,Unknown,Unknown,Unknown
+Sema,Acar,30,Şanlıurfa,07/09/2016,Kadının ayrılma/ boşanma isteği,Kocası,Unknown,Unknown,Unknown
 Suphiye,Avşar,34,Mersin,04/09/2016,Bilinmiyor,Erkek kardeşi,Unknown,Unknown,Unknown
 Fatmagül,Karakaş,60,Edirne,02/09/2016,Gündelik hayata dair,Tanıdığı bir erkek,Unknown,Unknown,Unknown
 Çiğdem,Pala,24,Diyarbakır,30/08/2016,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
@@ -2368,11 +2368,11 @@ Meral,Kaz,36,Gaziantep,15/04/2010,Bilinmiyor,Eski kocası,Unknown,Unknown,Unknow
 Gülşen,U.,37,Kocaeli,12/04/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown,Unknown
 Güler,Koca,32,Muğla,09/04/2010,Diğer,Kocası,Unknown,Unknown,Unknown
 Nazire,Ekberova,38,Iğdır,08/04/2010,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
-Gülistan,Kaya,28,Diyarbakır,08/04/2010,Gündelik hayata dair,Kocası,Unknown,Unknown,Unknown
 Sedanur,Akbaşak,6,İzmir,07/04/2010,Maddi kaynaklı,Babası,Unknown,Unknown,Unknown
 Aysun,Uslu,25,Aydın,06/04/2010,Diğer,Eski kocası,Unknown,Unknown,Unknown
 Aysel,Uslu,50,Aydın,06/04/2010,Dolaylı,Akrabası,Unknown,Unknown,Unknown
 Hafize,Topluca,33,Aydın,03/04/2010,Aldatılma şüphesi,Kocası,Unknown,Unknown,Unknown
+Gülistan,Kaya,28,Diyarbakır,01/04/2010,Gündelik hayata dair,Kocası,Unknown,Unknown,Unknown
 Songül Selen,Elönü,18,İstanbul,01/04/2010,Hırsızlık,Saldırgan,Unknown,Unknown,Unknown
 Lütfiye,Dümen,41,Tekirdağ,01/04/2010,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Firdevs,Aydoğdu,30,Çankırı,30/03/2010,Bilinmiyor,Eski kocası,Unknown,Unknown,Unknown
@@ -2419,7 +2419,7 @@ Ebru,Şahin,23,Adana,06/02/2010,Kadının ayrılma/ boşanma isteği,Kocası,Unk
 Aliye Sultan,Şen,4,Gaziantep,03/02/2010,Diğer,Akrabası,Unknown,Unknown,Unknown
 Emine,Arslan,34,Gaziantep,28/01/2010,Bilinmiyor,Kocası,Unknown,Unknown,Unknown
 Elif,Şişman,29,Kocaeli,28/01/2010,Bilinmiyor,Tanıdığı bir erkek,Unknown,Unknown,Unknown
-Z.,u.,20,Diyarbakır,17/01/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown,Unknown
+Z.,U.,20,Diyarbakır,17/01/2010,Bilinmiyor,Dini nikahlı kocası,Unknown,Unknown,Unknown
 Pervin,T.,24,Ankara,14/01/2010,Diğer,Akrabası,Unknown,Unknown,Unknown
 Derya,Boğa,34,Adana,12/01/2010,Erkeğin reddedilmesi,Tanıdığı bir erkek,Unknown,Unknown,Unknown
 Alime,İşlek,57,Kütahya,12/01/2010,Bilinmiyor,Erkek kardeşi,Unknown,Unknown,Unknown
