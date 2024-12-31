@@ -482,15 +482,15 @@ except Exception as e:
 
 # ------------------------------- Geopmapping of Mean Femicide Rates in Turkey (2008-2023) --------------------
 
-# Load the shapefile for Turkey map
-shapefile_path = "TUR_adm/TUR_adm1.shp"
-turkey_map = gpd.read_file(shapefile_path)
+# Load the GeoJSON file for Turkey map
+geojson_path = "tr-cities-utf8.json"
+turkey_map = gpd.read_file(geojson_path)
 
-# Normalize city names in the shapefile for consistent merging
-turkey_map['NAME_1'] = turkey_map['NAME_1'].str.strip().str.title()
+# Normalize city names in the GeoJSON for consistent merging
+turkey_map['City'] = turkey_map['name'].str.strip().str.title()
 
 # Merge the map data with mean femicide rates
-map_data = turkey_map.merge(mean_femicide_rates, left_on='NAME_1', right_on='City', how='left')
+map_data = turkey_map.merge(mean_femicide_rates, left_on='City', right_on='City', how='left')
 
 # Fill missing values for visualization
 map_data['Mean Femicide Rate'] = map_data['Mean Femicide Rate'].fillna(0)
@@ -522,5 +522,6 @@ plt.tight_layout()
 output_map_path = "mean_femicide_rate_map_turkey.png"
 plt.savefig(output_map_path, dpi=300)
 plt.show()
+
 
 # ----------------------------------
