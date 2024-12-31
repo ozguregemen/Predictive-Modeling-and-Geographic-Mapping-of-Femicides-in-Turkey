@@ -4360,7 +4360,7 @@ Details: {'Name': 'Özlem', 'Surname': 'S.', 'Age': 'Reşit', 'City': 'İstanbul
 
 Details: {'Name': 'Fikar', 'Surname': 'Talu', 'Age': 'Reşit', 'City': 'Kırşehir', 'Date': Timestamp('2019-03-12 00:00:00'), 'Reason': 'Para', 'Relation with murderer': 'Oğlu', 'Request for protection': 'Yok', 'Method of killing': 'Tespit Edilemeyen', 'Murderer status': 'Aranıyor'}
 
-Details: {'Name': 'İsmi', 'Surname': 'Bilinmiyor', 'Age': 'Reşit', 'City': 'Maltepe', 'Date': Timestamp('2019-03-07 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Request for protection': 'Yok', 'Method of killing': 'Tespit Edilemeyen', 'Murderer status': 'Soruşturma Sürüyor'}
+Details: {'Name': 'İsmi', 'Surname': 'Bilinmiyor', 'Age': 'Reşit', 'City': 'İstanbul', 'Date': Timestamp('2019-03-07 00:00:00'), 'Reason': 'Tespit Edilemeyen', 'Relation with murderer': 'Tespit Edilemeyen', 'Request for protection': 'Yok', 'Method of killing': 'Tespit Edilemeyen', 'Murderer status': 'Soruşturma Sürüyor'}
 
 Details: {'Name': 'Zehra', 'Surname': 'Demirin', 'Age': 'Reşit', 'City': 'Antalya', 'Date': Timestamp('2019-03-06 00:00:00'), 'Reason': 'Reddedilme', 'Relation with murderer': 'Sevgilisi', 'Request for protection': 'Yok', 'Method of killing': 'İntihar', 'Murderer status': 'Tutuklu'}
 
