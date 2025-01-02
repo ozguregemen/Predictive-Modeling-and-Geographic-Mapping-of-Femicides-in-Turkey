@@ -394,7 +394,7 @@ plt.savefig('femicide_yearly_distribution_with_annotations.png', dpi=300, bbox_i
 
 # Population data source: TUIK
 # Load the population data from the Excel file. 
-population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\nufus_2008-2023.csv"
+population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tuik_population_data_2008-2023.csv"
 
 try:
     # Read the file with the correct delimiter and skip metadata rows
@@ -426,7 +426,7 @@ try:
     population_filtered.reset_index(drop=True, inplace=True)
     population_filtered.rename(columns={'Yıl Year': 'Year', 'İl Provinces': 'City', 'Toplam Total': 'Nufus'}, inplace=True)
     # Save the cleaned and filtered dataset to a CSV file
-    output_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_2008_2023_cleaned.csv"
+    output_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_data_2008-2023_cleaned.csv"
     population_filtered.to_csv(output_file, index=False, encoding='utf-8')
 
     # print(f"Population data for all cities between 2008-2023 saved to {output_file}")
@@ -436,7 +436,7 @@ except Exception as e:
 
 
 # Load population and femicide data
-population_file_path = "population_2008_2023_cleaned.csv"
+population_file_path = "population_data_2008-2023_cleaned.csv"
 femicide_file_path = "femicide_count_by_city_all_years.csv"
 
 population_data = pd.read_csv(population_file_path, encoding='utf-8')
