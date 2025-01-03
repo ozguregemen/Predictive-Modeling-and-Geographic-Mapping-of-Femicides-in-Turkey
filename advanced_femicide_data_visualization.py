@@ -308,7 +308,8 @@ app.layout = html.Div([
                 'overflowY': 'auto',
                 'backgroundColor': '#f9f9f9',
                 'margin': '0',  # Ekstra boşlukları kaldır
-                'boxSizing': 'border-box'  # Padding ve border'ı hesaba kat
+                'boxSizing': 'border-box',  # Padding ve border'ı hesaba kat
+                'textAlign': 'center'  # Yazıları ortalamak
             })
         ], style={'flex': '1.5', 'height': '80vh', 'overflow': 'hidden'}),  # Genişliği artırıldı
 
