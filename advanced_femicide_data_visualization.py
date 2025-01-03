@@ -551,90 +551,49 @@ def update_pie_chart(selected_year):
 
     return pie_chart
 
-# @app.callback(
-#     [Output('fig_categorized_ages', 'figure'),
-#      Output('fig_age_classes', 'figure'),
-#      Output('age_distribution_title', 'children')],     # Added a new Output for title update
-#     [Input('year_selector', 'value')]
-# )
-# def update_age_distribution(selected_year):
-#     if selected_year:
-#         # Filter data based on the selected year or use all data if no year is selected
-#         filtered_data = femicide_data[femicide_data['Year'] == selected_year]  # Filter data for the selected year.
-#         title_text = f"Femicide Age Class Distribution in {selected_year}"     # Set title dynamically for the selected year.
-#     else:
-#         # Use all data for all years.
-#         filtered_data = femicide_data
-#         title_text = "Femicide Age Class Distribution in 2008-2024"            # Set default title.
-
-#     # Generate updated data for age ranges.
-#     age_ranges = group_ages(filtered_data['Age'])       # Group age data into predefined categories.
-#     age_range_counts = age_ranges.value_counts()        # Count occurrences in each category.
-
-#     # Generate updated data for Minor/Adult categories, excluding "Unknown".
-#     filtered_age_classes = filtered_data[filtered_data['Age Class'].isin(['Minor', 'Adult'])]
-#     age_class_counts = filtered_age_classes['Age Class'].value_counts()     # Count occurrences for Minor and Adult categories.
-
-#     # Create updated pie chart for categorized age distribution.
-#     fig_categorized_ages = px.pie(
-#         values=age_range_counts.values,         # Values for the pie chart.
-#         names=age_range_counts.index,           # Labels for each category.
-#         title="Categorized Age Distribution",   # Chart title.
-#         hole=0.4                                # Donut chart with 40% hole.
-#     )
-#     fig_categorized_ages.update_traces(textposition="inside", hovertemplate='%{label}<br>%{value} Women')
-#     # Create updated pie chart for Minor/Adult age class distribution.
-#     fig_age_classes = px.pie(
-#         values=age_class_counts.values,                 # Values for the pie chart.
-#         names=age_class_counts.index,                   # Labels for each category.
-#         title="Age Class Distribution (Minor/Adult)",   # Chart title.
-#         hole=0.4                                        # Donut chart with 40% hole.
-#     )
-#     fig_age_classes.update_traces(textposition="inside", hovertemplate='%{label}<br>%{value} Women')
-    
-#     # Return the updated figures and the dynamically generated title
-#     return fig_categorized_ages, fig_age_classes, title_text 
-
 @app.callback(
     [Output('fig_categorized_ages', 'figure'),
      Output('fig_age_classes', 'figure'),
-     Output('age_distribution_title', 'children')],
+     Output('age_distribution_title', 'children')],     # Added a new Output for title update
     [Input('year_selector', 'value')]
 )
 def update_age_distribution(selected_year):
     if selected_year:
-        filtered_data = femicide_data[femicide_data['Year'] == selected_year]
-        title_text = f"Femicide Age Class Distribution in {selected_year}"
+        # Filter data based on the selected year or use all data if no year is selected
+        filtered_data = femicide_data[femicide_data['Year'] == selected_year]   # Filter data for the selected year.
+        title_text = f"Femicide Age Class Distribution in {selected_year}"      # Set title dynamically for the selected year.
     else:
+        # Use all data for all years.
         filtered_data = femicide_data
-        title_text = "Femicide Age Class Distribution in 2008-2024"
+        title_text = "Femicide Age Class Distribution in 2008-2024"             # Set default title.
 
-    # Recompute age ranges
-    age_ranges = group_ages(filtered_data['Age'])
-    age_range_counts = age_ranges.value_counts()
+    # Generate updated data for age ranges.
+    age_ranges = group_ages(filtered_data['Age'])       # Group age data into predefined categories.
+    age_range_counts = age_ranges.value_counts()        # Count occurrences in each category.
 
-    # Recompute Minor/Adult categories
+    # Generate updated data for Minor/Adult categories, excluding "Unknown".
     filtered_age_classes = filtered_data[filtered_data['Age Class'].isin(['Minor', 'Adult'])]
-    age_class_counts = filtered_age_classes['Age Class'].value_counts()
+    age_class_counts = filtered_age_classes['Age Class'].value_counts()     # Count occurrences for Minor and Adult categories.
 
-    # Update categorized age distribution figure
+    # Create updated pie chart for categorized age distribution.
     fig_categorized_ages = px.pie(
-        values=age_range_counts.values,
-        names=age_range_counts.index,
-        title="Categorized Age Distribution",
-        hole=0.4
+        values=age_range_counts.values,         # Values for the pie chart.
+        names=age_range_counts.index,           # Labels for each category.
+        title="Categorized Age Distribution",   # Chart title.
+        hole=0.4                                # Donut chart with 40% hole.
     )
     fig_categorized_ages.update_traces(textposition="inside", hovertemplate='%{label}<br>%{value} Women')
 
     # Update Minor/Adult age class distribution figure
     fig_age_classes = px.pie(
-        values=age_class_counts.values,
-        names=age_class_counts.index,
-        title="Age Class Distribution (Minor/Adult)",
-        hole=0.4
+        values=age_class_counts.values,                 # Values for the pie chart.
+        names=age_class_counts.index,                   # Labels for each category.
+        title="Age Class Distribution (Minor/Adult)",   # Chart title.
+        hole=0.4                                        # Donut chart with 40% hole.
     )
     fig_age_classes.update_traces(textposition="inside", hovertemplate='%{label}<br>%{value} Women')
-
+    
+    # Return the updated figures and the dynamically generated title
     return fig_categorized_ages, fig_age_classes, title_text
 
 
