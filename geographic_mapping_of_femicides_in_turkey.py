@@ -135,41 +135,48 @@ def process_dates(data, date_col, format='%d/%m/%Y'):
     return data.dropna(subset=['Year']).astype({'Year': int})
 
 # -------------------------------------------- Load Data -----------------------------------------------------
-
+# Define the path to the GeoJSON file containing city data.
 geojson_path = "tr-cities-utf8.json"
 
 try:
+    # Open and read the GeoJSON file to load city data.
     with open(geojson_path, "r", encoding="utf-8") as file:
-        city_data = json.load(file)
+        city_data = json.load(file)     # Parse the JSON data.
         print("Successfully loaded city data from tr-cities-utf8.json.")
     
-   # Yeni hali
+    # Create a dictionary of city names mapped to their respective GeoJSON features.
     cities_from_json = {feature['properties']['name']: feature for feature in city_data['features']}
     
-    # Tüm şehir isimlerini normalize edilmiş olarak anahtar listesine çeviriyoruz
+    # Extract and normalize all city names into a list of keys.
     all_cities = list(cities_from_json.keys())
-
-    # # Şehir isimlerini sıralıyoruz
-    # sorted_cities = sorted(all_cities, key=locale.strxfrm if use_locale_sorting else turkish_sort_key)
 except Exception as e:
+    # Handle errors that occur during file reading or parsing.
     print(f"Error loading city data from JSON: {e}")
-    sys.exit(1)
+    sys.exit(1)     # Exit the program if an error occurs.
 
 # Load merged_translated_femicide_df.csv data
 try:
-    csv_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_translated_femicide_df.csv"
+    # Define the path to the CSV file.
+    csv_path = "merged_translated_femicide_df.csv"
+
+    # Read the CSV file into a DataFrame with UTF-8 encoding.
     femicide_data = pd.read_csv(csv_path, encoding='utf-8')
+
+    # Count the occurrences of each city in the "City" column for analysis.
     femicide_data_city = femicide_data['City'].value_counts()
+
+    # Confirm successful loading of the data.
     print("Successfully loaded femicide data from CSV.")
 except Exception as e:
+    # Handle errors during file reading, such as missing file or encoding issues.
     print(f"Error loading femicide data from CSV: {e}")
-    sys.exit(1)
+    sys.exit(1)     # Exit the program if an error occurs.
 
 # ---------------------------------------------- Normalize City Names ---------------------------------------
 # Debug unmatched cities after applying city_mapping
 unmatched_cities = set(femicide_data['City']) - set(city_mapping.values())
 if unmatched_cities:
-    print(f"Unmatched cities after applying overrides ({len(unmatched_cities)}): {unmatched_cities}")
+    print(f"Unmatched cities after applying city_mapping ({len(unmatched_cities)}): {unmatched_cities}")
 
 # Group and count cities after normalization
 femicide_data_city = femicide_data['City'].value_counts().reset_index()
@@ -271,7 +278,6 @@ try:
     # Merge the GeoJSON data with the results
     merged_data = turkey_map.merge(result, left_on='City', right_on='Original City', how='left')
 
-
     # Fill missing counts with zero
     merged_data['Count'] = merged_data['Count'].fillna(0).astype(int)
 
@@ -315,20 +321,19 @@ try:
 
     # Show the map
     # plt.show()
-
 except Exception as e:
     print(f"Error loading shapefile file: {e}")
     sys.exit(1)
-
 #------------------------------------ Reading and Classification of Date Data --------------------------------------------
-
 try:
+    # Process the 'Date' column to extract the 'Year' information.
     femicide_data = process_dates(femicide_data, 'Date')
 except Exception as e:
+    # Handle errors that occur during the processing of the 'Date' column.
     print(f"Error processing 'Date' column to extract 'Year': {e}")
-    exit()
+    exit()  # Exit the program if an error occurs.
 
-# Count the number of femicides per year
+# Count the number of femicide cases for each year and sort the results by year.
 femicide_per_year = femicide_data['Year'].value_counts().sort_index()
 
 # ----------------------------------------------- Femicide Count by per City for All Years -------------------------------------------
@@ -358,7 +363,7 @@ for year in range(2008, 2024):  # Iterate through the years 2008–2023
     except Exception as e:
         print(f"Error processing data for the year {year}: {e}")
 
-output_combined_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\femicide_count_by_city_all_years.csv"
+output_combined_file = "femicide_count_by_city_all_years.csv"
 all_years_data.to_csv(output_combined_file, index=False, encoding='utf-8')
 # print(f"Combined data for all years saved to {output_combined_file}")
 
@@ -426,7 +431,7 @@ try:
     population_filtered.reset_index(drop=True, inplace=True)
     population_filtered.rename(columns={'Yıl Year': 'Year', 'İl Provinces': 'City', 'Toplam Total': 'Nufus'}, inplace=True)
     # Save the cleaned and filtered dataset to a CSV file
-    output_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\population_data_2008-2023_cleaned.csv"
+    output_file = "population_data_2008-2023_cleaned.csv"
     population_filtered.to_csv(output_file, index=False, encoding='utf-8')
 
     # print(f"Population data for all cities between 2008-2023 saved to {output_file}")
@@ -481,7 +486,6 @@ except Exception as e:
 # print(mean_femicide_rates)
 
 # ------------------------------- Geopmapping of Mean Femicide Rates in Turkey (2008-2023) --------------------
-
 # Load the GeoJSON file for Turkey map
 geojson_path = "tr-cities-utf8.json"
 turkey_map = gpd.read_file(geojson_path)
@@ -522,6 +526,4 @@ plt.tight_layout()
 output_map_path = "mean_femicide_rate_map_turkey.png"
 plt.savefig(output_map_path, dpi=300)
 plt.show()
-
-
 # ----------------------------------
