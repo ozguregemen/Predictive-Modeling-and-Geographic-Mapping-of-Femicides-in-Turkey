@@ -56,8 +56,3 @@ fig.update_layout(
 
 # Render the visualization in the browser
 fig.show()
-
-# Save the figure as a PNG file
-output_path = 'top_10_city_method_of_killing.png'
-fig.write_image(output_path, format='png', scale=2)
-print(f"Plot saved as PNG at {output_path}")
