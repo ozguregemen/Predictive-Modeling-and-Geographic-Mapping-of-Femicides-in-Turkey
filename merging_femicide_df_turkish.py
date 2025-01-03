@@ -1,20 +1,20 @@
-import pandas as pd
-import sys
-import codecs
-import unicodedata
-from datetime import timedelta
-import time
-from difflib import SequenceMatcher
+import pandas as pd                  # Import the pandas library for data manipulation and analysis.
+import sys                           # Import the sys library to handle system-specific parameters and functions.
+import codecs                        # Import the codecs library for handling file encoding and decoding.
+import unicodedata                   # Import the unicodedata library to normalize and manage Unicode strings.
+from datetime import timedelta       # Import the timedelta class from the datetime module for date arithmetic and time differences.
+import time                          # Import the time module to measure execution time and add time-based functionality.
+from difflib import SequenceMatcher  # Import SequenceMatcher from the difflib module to compare sequences and measure similarity.
 
-# UTF-8 standardını ayarladık
+# We have setted up the UTF-8 standard.
 try:
     sys.stdout.reconfigure(encoding='utf-8')  
 except AttributeError:
     sys.stdout = codecs.getwriter('utf-8')(sys.stdout.buffer, 'strict')
 
-# city_mapping for city normalization
+# city_mapping dictionary for city name normalization.
 city_mapping = {
-    # Standard mappings (existing)
+    # Standard city mappings 
     'adana': 'Adana', 'Adana': 'Adana',
     'adıyaman': 'Adıyaman', 'Adıyaman': 'Adıyaman', 'Adiyaman': 'Adıyaman',
     'afyon': 'Afyonkarahisar', 'Afyon': 'Afyonkarahisar',
@@ -111,11 +111,11 @@ city_mapping = {
     'Devrek' : 'Zonguldak'
 }
 
-# log file path
+# Log file path to see the matching results.
 matched_log_file = "log_matched.txt"
 unmatched_log_file = "log_unmatched.txt"
 
-# Log dosyalarını temizle
+# Cleaning the log file for every restart of the code.
 with open("log_matched.txt", "w", encoding="utf-8") as file:
     file.write("[INFO] Matched records log initialized.\n")
     file.write("\n")
@@ -124,87 +124,95 @@ with open("log_unmatched.txt", "w", encoding="utf-8") as file:
     file.write("[INFO] Unmatched records log initialized.\n")
     file.write("\n")
 
-# Fonksiyonlar
+# The Necessary Functions
+
 def clean_columns(data):
+    # Cleans the columns of a DataFrame by removing unwanted characters and formatting the data.
     for col in data.columns:
+        # Convert all column values to strings for uniform processing.
         data[col] = (
             data[col]
-            .astype(str)
-            .str.replace('{', '', regex=False)
-            .str.replace('}', '', regex=False)
-            .str.replace('{None}', '', regex=False)
-            .str.replace("'", '', regex=False)
-            .str.strip()
+            .astype(str)                             # Ensure all values are treated as strings.
+            .str.replace('{', '', regex=False)       # Remove opening curly braces.
+            .str.replace('}', '', regex=False)       # Remove closing curly braces.
+            .str.replace('{None}', '', regex=False)  # Remove '{None}' placeholders.
+            .str.replace("'", '', regex=False)       # Remove single quotes from values.
+            .str.strip()                             # Trim leading and trailing whitespace.
         )
     return data
 
 def save_to_csv(data, path, message):
+    # Save the DataFrame to the specified CSV file with UTF-8 encoding.
     data.to_csv(path, index=False, encoding='utf-8')
+    # Print the provided confirmation message.
     print(message)
 
 def sort_by_date(data, date_column):
+    # Check if the specified date column exists in the DataFrame.
     if date_column not in data.columns:
         print(f"Error: '{date_column}' column is missing in the data.")
-        sys.exit(1)
+        sys.exit(1)     # Exit the program if the column is not found.
     
+    # Convert the date column to datetime format, handling invalid formats as NaT.
     data[date_column] = pd.to_datetime(data[date_column], format='%d/%m/%Y', errors='coerce')
+
+    # Sort the DataFrame in descending order by the date column.
     data.sort_values(by=date_column, ascending=False, inplace=True)
+
+    # Reformat the date column back to the original string format (DD/MM/YYYY).
     data[date_column] = data[date_column].dt.strftime('%d/%m/%Y')
+    
     return data
 
 def normalize_city_name(city):
-    """Normalize city names."""
+    # Normalize the city names.
     if not isinstance(city, str) or city.lower() in ["none", "null", "nan", ""]:
         return "Unknown"
     
-    # Şehir adını normalize et
+    # Normalize the city names.
     city = city.strip("{}' ").strip()
     city = unicodedata.normalize('NFKC', city).title()
     
-    # Eşleştirme için city_mapping kontrolü
+    # city_mapping control for the normalization process.
     normalized_city = city_mapping.get(city, city_mapping.get(city.lower(), city))
     return normalized_city
 
 def apply_normalization(df, column_name='City'):
-    """Apply normalization and city_map to a DataFrame."""
+    # Apply normalization and city_map to a DataFrame.
     df[column_name] = df[column_name].apply(normalize_city_name)
     return df
 
 def extract_name_parts(name):
-    """
-    Name sütunundan isim ve soyisim bilgilerini ayırır.
-    """
+    # Splits the Name column into first name and last name.
     if not isinstance(name, str) or name.strip() == "":
-        return "", ""  # Geçersiz isim varsa boş döner
+        return "", ""  # Returns empty values if the name is invalid.
     
     parts = name.split()
     if len(parts) > 1:
-        first_name = " ".join(parts[:-1])  # Son kelime hariç tümü isim
-        last_name = parts[-1]  # Son kelime soyisim
+        first_name = " ".join(parts[:-1])  # All except the last word are considered the first name.
+        last_name = parts[-1]              # The last word is considered the last name
     else:
-        first_name = parts[0]  # Tek kelime varsa isim olarak kabul edilir
-        last_name = ""  # Soyisim yok
+        first_name = parts[0]              # If only one word exists, it is considered the first name
+        last_name = ""                     # No last name
     return first_name.strip(), last_name.strip()
 
 def split_name_column(df):
-    """
-    Name sütununu Name ve Surname sütunlarına ayırır.
-    Kısaltmalar durumunda Name ve Surname'i doğru şekilde işler.
-    """
+    # Splits the Name column into Name and Surname columns.
+    # Handles Name and Surname appropriately in cases of abbreviations.
     def process_name(name):
         if not isinstance(name, str) or name.strip() == "":
-            return "", ""  # Geçersiz isim varsa boş döner
+            return "", ""  # Returns empty values if the name is invalid
         
         parts = name.split()
-        if len(parts) == 1 and '.' in parts[0]:  # Eğer tek bir kısaltma varsa
+        if len(parts) == 1 and '.' in parts[0]:             # Returns empty values if the name is invalid
             initials = parts[0].split('.')
-            initials = [i + "." for i in initials if i]  # Her harfin yanına nokta ekle
+            initials = [i + "." for i in initials if i]     # Add a dot to each letter
             if len(initials) == 2:
                 return initials[0], initials[1]
             return initials[0], ""
         elif len(parts) > 1:
-            first_name = " ".join(parts[:-1])  # Son kelime hariç tümü isim
-            last_name = parts[-1]  # Son kelime soyisim
+            first_name = " ".join(parts[:-1])               # All except the last word are considered the first name
+            last_name = parts[-1]                           # The last word is considered the surname
         else:
             first_name = parts[0]
             last_name = ""
@@ -216,7 +224,7 @@ def split_name_column(df):
     return df
 
 def resolve_last_name(row1, row2):
-    """Soyadı seçerken en uzun olanı veya dolu olanı tercih eder."""
+    # Chooses the last name by preferring the longer or non-empty one.
     last_name1 = row1.get("Surname", "")
     last_name2 = row2.get("Surname", "")
 
@@ -225,18 +233,17 @@ def resolve_last_name(row1, row2):
     if pd.isna(last_name2) or last_name2 in ["Unknown", "", None]:
         return last_name1
 
-    # Her ikisi de doluysa daha uzun olanı al
+    # If both are non-empty, choose the longer one
     return last_name1 if len(last_name1) >= len(last_name2) else last_name2
 
 def reorder_columns(df):
-    """
-    DataFrame sütunlarını yeniden sıralar.
-    """
+
+    # Reorders the columns of the DataFrame for consistent organization.
     columns = ['Name', 'Surname', 'Age', 'City', 'Date', 'Reason', 'Relation with murderer', 'Request for protection' ,'Method of killing', 'Murderer status']
     return df[columns]
 
 def date_within_tolerance_vectorized(df1, df2, date_column, tolerance_days=2):
-    """Vektörel tarih toleransı kontrolü."""
+    # Performs a vectorized date tolerance check.
     df1[date_column] = pd.to_datetime(df1[date_column], format="%d/%m/%Y", errors="coerce")
     df2[date_column] = pd.to_datetime(df2[date_column], format="%d/%m/%Y", errors="coerce")
     
@@ -247,12 +254,12 @@ def date_within_tolerance_vectorized(df1, df2, date_column, tolerance_days=2):
 
 def is_similar(a, b, threshold=0.8):
     """Check if two strings are similar using SequenceMatcher."""
-    if not a or not b:  # Boş değerler için False döndür
+    if not a or not b:  # Return False for empty values.
         return False
     return SequenceMatcher(None, a.lower(), b.lower()).ratio() > threshold
 
 def normalize_text(text):
-    """Türkçe karakterleri normalize eder."""
+    # Normalize the Turkish unique characters.
     if not isinstance(text, str):
         return text
     text = text.strip().lower()
@@ -260,67 +267,68 @@ def normalize_text(text):
     return text.translate(translation_table)
 
 def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname"):
-    """
-    İsim ve soyisim eşleşmesini vektörel olarak kontrol eder.
-    """
+
+    # Performs a vectorized check for first and last name matches.
+
+    # Standardize and clean the names and surnames in both dataframes
     df1_names = df1[name_column].str.lower().str.strip().fillna("")
     df2_names = df2[name_column].str.lower().str.strip().fillna("")
     
     df1_surnames = df1[surname_column].str.lower().str.strip().fillna("")
     df2_surnames = df2[surname_column].str.lower().str.strip().fillna("")
     
-    # İsim baş harfi ve tam eşleşme kontrolü
+    # Check for exact or initial-based matches for first names.
     name_matches = (df1_names.values[:, None] == df2_names.values) | \
                    (df1_names.str[0].values[:, None] == df2_names.str[0].values)
     
-    # Soyisim için tam eşleşme ve kısaltma kontrolü
+    # Check for exact, abbreviation-based, or initial-based matches for surnames.
     surname_matches = (df1_surnames.values[:, None] == df2_surnames.values) | \
                       (df1_surnames.str[0].values[:, None] == df2_surnames.str[0].values) | \
                       (df1_surnames.str.len().values[:, None] == 2) & \
                       (df1_surnames.str[1].values[:, None] == ".") & \
                       (df1_surnames.str[0].values[:, None] == df2_surnames.str[0].values)
-
+    
+    # Combine the results for first and last name matches
     return name_matches & surname_matches
 
 def resolve_age(age1, age2):
-    """
-    Yaş değerlerini karşılaştırır ve en doğru olanı seçer.
-    - Öncelik sırasına göre: Geçerli olan sayısal değer, ardından dolu string değer.
-    """
-    # Eğer age1 geçerli değilse veya "Reşit" ya da "Reşit Değil" ise, age2'yi döndür
+    # Compares age values and selects the most accurate one.
+    
+    # Priority order: A valid numerical value, followed by a non-empty string value.
+
+    # If age1 is invalid or contains labels like "Unknown", "Minor", or "Adult", return age2.
     if pd.isna(age1) or age1 in ["Unknown", "", None, "Reşit", "Reşit Değil"]:
         return age2
-    # Eğer age2 geçerli değilse, age1'i döndür
+    # If age2 is invalid, return age1.
     if pd.isna(age2) or age2 in ["Unknown", "", None, "Reşit", "Reşit Değil"]:
         return age1
-    # Her ikisi de doluysa, sayısal olanı tercih et
+    # If both are valid, prioritize the numerical value.
     try:
         age1 = int(age1)
         age2 = int(age2)
-        return max(age1, age2)  # İkisi de sayısalsa daha büyük olanı al
+        return max(age1, age2)  # If both are numeric, return the larger value.
     except ValueError:
-        return age1  # Sayıya çevrilemeyen varsa age1'i döndür
+        return age1  # If non-numeric, return age1.
 
 def resolve_city(city1, city2):
-    """
-    Şehirleri birleştirirken daha doğru olanı seçer.
-    """
-    # Eğer city1 geçersizse, city2'yi döndür
+    # Selects the most accurate city value when merging records.
+
+    # If city1 is invalid, return city2.
     if pd.isna(city1) or city1 in ["Unknown", "", None]:
         return city2
-    # Eğer city2 geçersizse, city1'i döndür
+    # If city2 is invalid, return city1.
     if pd.isna(city2) or city2 in ["Unknown", "", None]:
         return city1
-    # Her iki şehir de geçerliyse, daha anlamlı olanı döndür
+    # If both cities are valid, prioritize the more meaningful value.
     return city1 if city1 != "Unknown" else city2
 
 def write_log(log_file, message, stage="INFO"):
-    """Log dosyasına bilgi yazar."""
+    # Writes a message to the log file.
     with open(log_file, "a", encoding="utf-8") as file:
         file.write(f"[{stage}] {message}\n")
 
 def log_matched_records(log_file, source_row, target_row, result_row):
-    """Eşleşen kayıtları logla."""
+    # Log matched records.
     with open(log_file, "a", encoding="utf-8") as file:
         file.write("[MATCHED] Source: ")
         file.write(str(source_row))
@@ -334,148 +342,151 @@ def log_matched_records(log_file, source_row, target_row, result_row):
         file.write("\n")
 
 def log_unmatched_records(log_file, unmatched_row):
-    """Eşleşmeyen kayıtları logla."""
+    # Log unmatched records.
     with open(log_file, "a", encoding="utf-8") as file:
         file.write(f"Details: {unmatched_row}\n")
         file.write("\n")
 
 def merge_records_vectorized(df1, df2, date_column="Date"):
-    """Optimize edilmiş birleştirme işlemi."""
+    # Optimized record merging process.
 
+    # Define date ranges with tolerance.
     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
     
-    name_matches = names_match_vectorized(df1, df2)  # İsim eşleşmeleri
+    # Check for name matches.
+    name_matches = names_match_vectorized(df1, df2) 
 
     merged_records = []
     matched_indices = set()
     matched_count = 0
     for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
+        # Check for date matches within the defined range.
         date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
         matches = df2[date_matches & name_matches[idx1]]
 
         if not matches.empty:
-            matched_count += len(matches)  # Eşleşen kayıt sayısını artır
+            matched_count += len(matches)  # Increment matched record count.
             for idx2, row2 in matches.iterrows():
                 if idx2 not in matched_indices:
+                    # Merge records prioritizing the first dataset.
                     merged_row = df1.iloc[idx1].combine_first(row2)
                     
-                    # Yaş karşılaştırma ve doğru değeri seçme
+                    # Resolve age discrepancies.
                     merged_row["Age"] = resolve_age(merged_row["Age"], row2["Age"])
 
-                    # City sütununu güncelle
+                    # Update City column with the most accurate value.
                     merged_row["City"] = resolve_city(df1.iloc[idx1]["City"], row2["City"])
                     
-                     # Eşleşen kayıtları logla
+                    # Log the matched records.
                     log_matched_records(matched_log_file, df1.iloc[idx1].to_dict(), row2.to_dict(), merged_row.to_dict())
 
                     merged_records.append(merged_row)
                     matched_indices.add(idx2)
                     break
         else:
+            # If no match, retain the original record and log it as unmatched.
             merged_records.append(df1.iloc[idx1])
             log_unmatched_records(unmatched_log_file, df1.iloc[idx1].to_dict())
 
     for idx2, row2 in df2.iterrows():
         if idx2 not in matched_indices:
-
+            # Log unmatched records from the second dataset.
             log_unmatched_records(unmatched_log_file, row2.to_dict())
 
-            # Eksik yaşı tamamla ve kaydı ekle
-            row2["Age"] = resolve_age("Unknown", row2["Age"])  # Eksik değeri tamamla
+            # Resolve missing age and append the record.
+            row2["Age"] = resolve_age("Unknown", row2["Age"]) 
             merged_records.append(row2)
 
     return pd.DataFrame(merged_records)
 
 def fill_missing_values(df):
-    """
-    DataFrame'deki tüm eksik veya boş değerleri 'Unknown' ile doldurur.
-    """
+    #  Fills all missing or empty values in the DataFrame with 'Unknown'.
     return df.fillna("Unknown").replace(["", "None"], "Unknown")
 
 def find_similar_rows_fast(df, columns_to_compare, threshold=5):
-    """
-    En az belirli bir sayıda (threshold) sütunları aynı olan satır çiftlerini hızlıca bulur.
-    Belirli sütunlar üzerinde benzerlik kontrolü yapılır.
-    """
-    df_values = df[columns_to_compare].to_numpy(dtype=str)  # Sadece belirtilen sütunları kontrol et
+    # Quickly identifies pairs of rows that have at least a specified number (threshold) of matching columns.
+    # Similarity is checked based on the specified columns.
+
+    df_values = df[columns_to_compare].to_numpy(dtype=str)  # Compare only the specified columns
     similar_rows = []
 
     num_rows = len(df_values)
 
-    # Satır çiftlerini karşılaştır
+    # Compare row pairs
     for i in range(num_rows):
-        # Diğer satırlarla kıyaslama
-        matches = (df_values[i] == df_values).sum(axis=1)  # Her satır için eşleşen sütun sayısını hesapla
-        for j in range(i + 1, num_rows):  # Kendisiyle kıyaslamamak için j = i+1
+        # Calculate the number of matching columns for each row
+        matches = (df_values[i] == df_values).sum(axis=1) 
+        for j in range(i + 1, num_rows):  # Avoid self-comparison by starting from j = i+1
             if matches[j] >= threshold:
                 similar_rows.append((i, j, matches[j]))
 
     return similar_rows
 
 def remove_duplicate_matches(df, similar_columns):
-    """
-    Benzer sütunlar üzerinden eşleşen satırlardan sadece birini tutar.
-    """
+    # Retains only one of the rows that match on specified columns.
+
     unique_rows = []
     seen = set()
 
     for idx, row in df.iterrows():
-        # Seçilen sütunları tuple olarak kontrol et
+       # Create a tuple of values from the specified columns for comparison.
         key = tuple(row[col] for col in similar_columns if col in df.columns)
 
-        # Daha önce görmediğimiz bir key ise ekle
+        # Add the row if the key has not been encountered before.
         if key not in seen:
             seen.add(key)
             unique_rows.append(row)
 
     return pd.DataFrame(unique_rows)
 
-# Dosya yolları
-csv_input_file_anitsayac = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\anitsayac_revised.csv"
-csv_input_file_kadincinayetleriorg = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\kadincinayetleriorg_revised.csv"
-csv_output_file_anitsayac = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\updated_anitsayac.csv"
-csv_output_file_kadincinayetleriorg = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\updated_kadincinayetleriorg.csv"
+# File paths.
+csv_input_file_anitsayac = "anitsayac_revised.csv"
+csv_input_file_kadincinayetleriorg = "kadincinayetleriorg_revised.csv"
+csv_output_file_anitsayac = "updated_anitsayac.csv"
+csv_output_file_kadincinayetleriorg = "updated_kadincinayetleriorg.csv"
 
-# anitsayaci.csv dosyasını yükle
+# Load the anitsayaci_revised.csv file. 
 try:
+    # Load the CSV file into a DataFrame.
     anitsayac_data = pd.read_csv(csv_input_file_anitsayac, encoding='utf-8')
     print("Successfully loaded femicide data from anitsayac_revised.csv")
 
-    # Satırlardaki süslü parantez, kesme işareti vb. bilgileri kaldırma.
+    # Clean special characters like curly braces or apostrophes from the rows.
     anitsayac_data = clean_columns(anitsayac_data)
 
-    # Name ve Surname sütunlarını ayırma.
+    # Split the 'Name' column into 'Name' and 'Surname' columns.
     anitsayac_data = split_name_column(anitsayac_data)
 
-    # Şehir isimlerini normalize etme.
+    # Normalize city names for consistency.
     anitsayac_data = apply_normalization(anitsayac_data, 'City')
 
-    # # İstenmeyen sütunları kaldırma.
-    # anitsayaci_data.drop(anitsayaci_data.columns[[6]], axis=1, inplace=True)
-
-    # Tarihe göre sıralama
+    # Sort rows based on the 'Date' column.
     anitsayaci_data = sort_by_date(anitsayac_data, 'Date')
 
-    # Sütunları sıralama.
+    # Reorder the columns for standardized output.
     anitsayac_data = reorder_columns(anitsayac_data)
 
-    # Benzer satırların kaldırılması
-    similar_columns = ["Name", "Surname", "Age", "Date", "City"]  # Benzerlik aranacak sütunlar
+    # Remove duplicate rows based on similarity in specified columns.
+    similar_columns = ["Name", "Surname", "Age", "Date", "City"]  # Columns to check for similarity
     anitsayac_data = remove_duplicate_matches(anitsayac_data, similar_columns)
 
-    # Dosyayı kaydetme.
+    # Save the updated DataFrame to a new CSV file.
     save_to_csv(anitsayac_data, csv_output_file_anitsayac, "Updated data has been saved to updated_anitsayac.csv")
 except Exception as e:
+    # Handle exceptions and exit if an error occurs during file processing
     print(f"Error loading femicide data from anitsayac_revised.csv: {e}")
     sys.exit(1)
 
-# kadincinayetleriorg.csv dosyasını yükle
+# Load the kadincinayetleriorg_revised.csv file.
 try:
+    # Load the CSV file into a DataFrame.
     kadincinayetleri_data = pd.read_csv(csv_input_file_kadincinayetleriorg, encoding='utf-8')
     print("Successfully loaded femicide data from kadincinayetleriorg_revised.csv")
+    
+    # Clean special characters from the columns.
     kadincinayetleri_data = clean_columns(kadincinayetleri_data)
     
-    # Sütun isimlerini doğru bir şekilde ayarlıyoruz
+    # Rename columns to standardize naming.
     kadincinayetleri_data = kadincinayetleri_data.rename(columns={
         kadincinayetleri_data.columns[1]: 'Name',
         kadincinayetleri_data.columns[2]: 'Age',
@@ -486,72 +497,73 @@ try:
         kadincinayetleri_data.columns[7]: 'Reason'
     })
     
-    # Gereksiz sütunları kaldırma
+    # Remove unnecessary columns.
     kadincinayetleri_data.drop(kadincinayetleri_data.columns[[0, 4]], axis=1, inplace=True)
 
-    # Yeni sütunlar ekleme
+    # Add new columns with default values.
     kadincinayetleri_data['Request for protection'] = 'Unknown'
     kadincinayetleri_data['Method of killing'] = 'Unknown' 
     kadincinayetleri_data['Murderer status'] = 'Unknown'
 
-    # Tarihe göre sıralama
+    # Sort data by the 'Date' column.
     kadincinayetleri_data = sort_by_date(kadincinayetleri_data, 'Date')
 
-    # Name ve Surname sütunlarını ayırma
+    # Split the 'Name' column into 'Name' and 'Surname' columns.
     kadincinayetleri_data = split_name_column(kadincinayetleri_data)
     
-    # Şehir isimlerini normalize etme
+    # Normalize city names for consistency.
     kadincinayetleri_data = apply_normalization(kadincinayetleri_data, 'City')
     
-    # Sütunları sıralama
+    # Reorder columns for better structure.
     kadincinayetleri_data = reorder_columns(kadincinayetleri_data)
     
-    # Age sütununu integer değerlere dönüştürme
-    kadincinayetleri_data["Age"] = pd.to_numeric(kadincinayetleri_data["Age"], errors="coerce")  # Geçersizleri NaN yapar
-    kadincinayetleri_data["Age"] = kadincinayetleri_data["Age"].fillna(-1).astype(int)  # NaN olanları -1 yapar ve integer'a çevirir
+    # Convert the 'Age' column to integer values.
+    kadincinayetleri_data["Age"] = pd.to_numeric(kadincinayetleri_data["Age"], errors="coerce")  # Convert invalid values to NaN.
+    kadincinayetleri_data["Age"] = kadincinayetleri_data["Age"].fillna(-1).astype(int)  # Replace NaN with -1 and convert to integer.
 
-    # Benzer satırların kaldırılması
-    similar_columns = ["Name", "Surname", "Age", "Date", "City", "Reason"]  # Benzerlik aranacak sütunlar
+    # Remove duplicate rows based on similarity in specified columns.
+    similar_columns = ["Name", "Surname", "Age", "Date", "City", "Reason"]  
     kadincinayetleri_data = remove_duplicate_matches(kadincinayetleri_data, similar_columns)
 
-    # Dosyayı kaydetme
+    # Save the updated DataFrame to a new CSV file
     save_to_csv(kadincinayetleri_data, csv_output_file_kadincinayetleriorg, "Updated data has been saved to updated_kadincinayetleriorg.csv")
 except Exception as e:
+    # Handle exceptions and exit gracefully
     print(f"Error loading femicide data from kadincinayetleriorg.csv: {e}")
     sys.exit(1)
 
-# Dosyaları yükle
+# Define the updated file path.
 csv_file_anitsayac = "updated_anitsayac.csv"
 csv_file_kadincinayetleriorg = "updated_kadincinayetleriorg.csv"
 
-# Dosyaları oku
+# Read the updated files.
 df_anitsayac = pd.read_csv(csv_file_anitsayac)
 df_kadincinayetleriorg = pd.read_csv(csv_file_kadincinayetleriorg)
 
-# Eksik değerleri doldurma
+# Fill missing values.
 df_anitsayac = fill_missing_values(df_anitsayac)
 df_kadincinayetleriorg = fill_missing_values(df_kadincinayetleriorg)
 
-# Birleştirme işlemi
+# Merge record process.
 merged_df_total = merge_records_vectorized(df_anitsayac, df_kadincinayetleriorg)
 
-# Tarihe göre sıralama
+# Sorting Date column again.
 merged_df_total = sort_by_date(merged_df_total, 'Date')
 
-# Tüm sütunları "Unknown" olan satırları kaldır
-merged_df_total = merged_df_total.dropna(how="all")  # Tüm sütunları boş olan satırları kaldır
-merged_df_total = merged_df_total[~(merged_df_total.eq("Unknown").all(axis=1))]
+# Remove rows where all columns contain "Unknown" values.
+merged_df_total = merged_df_total.dropna(how="all")                                 # Remove rows with all empty columns.
+merged_df_total = merged_df_total[~(merged_df_total.eq("Unknown").all(axis=1))]     # Remove rows where all values are "Unknown".
 
-# Son satırı kaldır
+# Remove the last row of the DataFrame for clean-up purposes.
 merged_df_total = merged_df_total.iloc[:-1]
 
-# Benzer satırları belirli sütunlara göre kaldır
-similar_columns = ["Name", "Surname", "Age", "Date", "City"]  # Benzerlik aranacak sütunlar
+# Remove duplicate rows based on specified columns.
+similar_columns = ["Name", "Surname", "Age", "Date", "City"]   # Columns used for identifying duplicates.
 merged_df_total = remove_duplicate_matches(merged_df_total,similar_columns)
 
-# Birleştirilen veriyi kaydet ve ne kadar sürdüğünü ekrana yazdır.
+# Save the cleaned and merged dataset to a CSV file and log the execution time.
 output_file_total = "merged_femicide_df_fixed_turkish.csv"
-start_time = time.time()
-merged_df_total.to_csv(output_file_total, index=False, encoding="utf-8")
-end_time = time.time()
+start_time = time.time()    # Record the start time.
+merged_df_total.to_csv(output_file_total, index=False, encoding="utf-8")    # Save the DataFrame to a CSV file.
+end_time = time.time()      # Record the end time.
 print(f"Merged data saved to {output_file_total}. Time taken: {end_time - start_time} seconds")
