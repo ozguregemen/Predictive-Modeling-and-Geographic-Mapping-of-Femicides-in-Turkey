@@ -1,31 +1,35 @@
-import geopandas as gpd
-import pandas as pd
-import matplotlib.pyplot as plt
-import json
-from rapidfuzz import process, fuzz
-import sys
-import locale
-import unicodedata
-import seaborn as sns
+# Importing necessary libraries for data analysis, visualization, and processing.
+
+import geopandas as gpd                 # For working with geospatial data and performing geographic operations.
+import pandas as pd                     # For data manipulation and analysis.
+import matplotlib.pyplot as plt         # For creating static, interactive, and animated visualizations.
+import json                             # For handling JSON data structures.
+from rapidfuzz import process, fuzz     # For performing fast and efficient string matching and similarity comparisons.
+import sys                              # For performing fast and efficient string matching and similarity comparisons.
+import locale                           # For localization and formatting settings (e.g., numbers, currencies, and dates).
+import seaborn as sns                   # For creating attractive and informative statistical graphics.
 
 # ----------------------------------------------- Encoding UTF-8 ---------------------------------------------
-
+# Configure the standard output to support UTF-8 encoding.
+# This ensures correct display of characters like Turkish letters.
 try:
     sys.stdout.reconfigure(encoding='utf-8')  
 except AttributeError:
+    # Fallback for Python versions that do not support reconfigure.
     import codecs
     sys.stdout = codecs.getwriter('utf-8')(sys.stdout.buffer, 'strict')
 
+# Define the Turkish alphabet for custom operations such as sorting or filtering.
 TURKISH_ALPHABET = "AaBbCcÇçDdEeFfGgĞğHhIıİiJjKkLlMmNnOoÖöPpRrSsŞşTtUuÜüVvYyZz"
 
 # Set Turkish locale for sorting or use fallback
 try:
-    locale.setlocale(locale.LC_ALL, 'tr_TR.UTF-8')
-    use_locale_sorting = True
+    locale.setlocale(locale.LC_ALL, 'tr_TR.UTF-8')      # Set Turkish locale.
+    use_locale_sorting = True                           # Indicate that locale-based sorting is enabled.
 except locale.Error:
+    # If Turkish locale is not supported, fall back to default sorting behavior.
     print("Turkish locale not supported. Using fallback sorting.")
-    use_locale_sorting = False
-
+    use_locale_sorting = False                          # Indicate that locale-based sorting is disabled.
 # ------------------------------------------- City Mapping -------------------------------------------------------
 city_mapping = {
     # Standard city mappings 
@@ -126,14 +130,11 @@ city_mapping = {
 }
 
 city_mappping = {k: v for k, v in city_mapping.items()}
-
 # -------------------------------------- Defining the Necessary Functions ----------------------------------
-
 def process_dates(data, date_col, format='%d/%m/%Y'):
     data[date_col] = pd.to_datetime(data[date_col], format=format, errors='coerce')
     data['Year'] = data[date_col].dt.year
     return data.dropna(subset=['Year']).astype({'Year': int})
-
 # -------------------------------------------- Load Data -----------------------------------------------------
 # Define the path to the GeoJSON file containing city data.
 geojson_path = "tr-cities-utf8.json"
@@ -201,7 +202,6 @@ result = result.merge(
 result = result[['Original City', 'Count', 'Matched City']]
 # print("Final result with normalized cities and counts:")
 # print(result.head())
-
 # ---------------------------------------------- Handle Unmatched Cities ------------------------------------------
 
 # Apply city_mapping again for unmatched cities
@@ -211,8 +211,6 @@ result['Matched City'] = result['Matched City'].fillna(result['Original City'].m
 remaining_unmatched = result[result['Matched City'].isnull()]
 if not remaining_unmatched.empty:
     print("Remaining unmatched cities after applying city_mapping:", remaining_unmatched)
-
-
 # -------------------------------------------- Data Visualization ---------------------------------------------------------
 
 # Sort the data by count for better visualization
@@ -263,7 +261,6 @@ except Exception as e:
     sys.exit(1)
 
 # plt.show()
-
 # -------------------------------------------- Geomapping with Geopandas ------------------------------------------
 try:
     # Close any existing figures to avoid duplicates
@@ -335,7 +332,6 @@ except Exception as e:
 
 # Count the number of femicide cases for each year and sort the results by year.
 femicide_per_year = femicide_data['Year'].value_counts().sort_index()
-
 # ----------------------------------------------- Femicide Count by per City for All Years -------------------------------------------
 
 for year in range(2008, 2024):  # Iterate through the years 2008–2023
@@ -366,7 +362,6 @@ for year in range(2008, 2024):  # Iterate through the years 2008–2023
 output_combined_file = "femicide_count_by_city_all_years.csv"
 all_years_data.to_csv(output_combined_file, index=False, encoding='utf-8')
 # print(f"Combined data for all years saved to {output_combined_file}")
-
 # #----------------------------------- Data Visualization of Femicide Rate of per City Year by Year ------------------------------ 
 
 # Plot the yearly distribution of femicides
@@ -394,7 +389,6 @@ plt.savefig('femicide_yearly_distribution_with_annotations.png', dpi=300, bbox_i
 
 # Show the plot
 # plt.show()
-
 # --------------------------------- Load Population Data ---------------------------------
 
 # Population data source: TUIK
@@ -484,8 +478,8 @@ except Exception as e:
 
 # Display results
 # print(mean_femicide_rates)
-
 # ------------------------------- Geopmapping of Mean Femicide Rates in Turkey (2008-2023) --------------------
+
 # Load the GeoJSON file for Turkey map
 geojson_path = "tr-cities-utf8.json"
 turkey_map = gpd.read_file(geojson_path)
@@ -526,4 +520,4 @@ plt.tight_layout()
 output_map_path = "mean_femicide_rate_map_turkey.png"
 plt.savefig(output_map_path, dpi=300)
 plt.show()
-# ----------------------------------
+# --------------------------------------------------------------------------------------------------------
