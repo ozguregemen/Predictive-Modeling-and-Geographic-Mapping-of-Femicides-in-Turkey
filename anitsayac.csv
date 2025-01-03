@@ -1,5 +1,6 @@
 Name,Age,City,Date,Reason,Relation with murderer,Request for protection,Method of killing,Murderer status
 {None},{None},{None},{None},{None},{None},{None},{None},{None}
+{'Fatma Türk'},{'Reşit'},{'Giresun'},{'31/12/2024'},{'Tespit Edilemeyen'},{'Abisi'},{'Yok'},{'Ateşli Silah'},{'Tutuklu'}
 {'Gonca Özdemir'},{'Reşit'},{'Sivas'},{'24/12/2024'},{'Tespit Edilemeyen'},{'Kocası'},{'Yok'},{'Darp'},{'Tutuklu'}
 {'Arzu Açıkgöz'},{'Reşit'},{'Samsun'},{'21/12/2024'},{'Tartışma'},{'Kızının Sevgilisi'},{'Yok'},{'Ateşli Silah'},{'İntihar'}
 {'Mehtap Yerbağ'},{'Reşit'},{'Manisa'},{'20/12/2024'},{'Boşanma Talebi'},{'Kocası'},{'Var (Uzaklaştırma Kararı)'},{'Ateşli Silah'},{'Tutuklu'}
