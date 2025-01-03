@@ -112,8 +112,8 @@ city_mapping = {
 }
 
 # log file path
-matched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\log_matched.txt"
-unmatched_log_file = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\log_unmatched.txt"
+matched_log_file = "log_matched.txt"
+unmatched_log_file = "log_unmatched.txt"
 
 # Log dosyalarını temizle
 with open("log_matched.txt", "w", encoding="utf-8") as file:
