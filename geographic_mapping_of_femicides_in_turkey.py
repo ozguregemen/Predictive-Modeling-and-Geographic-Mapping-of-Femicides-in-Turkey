@@ -28,7 +28,7 @@ except locale.Error:
 
 # ------------------------------------------- City Mapping -------------------------------------------------------
 city_mapping = {
-    # Standard mappings (existing)
+    # Standard city mappings 
     'adana': 'Adana', 'Adana': 'Adana',
     'adıyaman': 'Adıyaman', 'Adıyaman': 'Adıyaman', 'Adiyaman': 'Adıyaman',
     'afyon': 'Afyonkarahisar', 'Afyon': 'Afyonkarahisar',
@@ -136,7 +136,7 @@ def process_dates(data, date_col, format='%d/%m/%Y'):
 
 # -------------------------------------------- Load Data -----------------------------------------------------
 
-geojson_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json"
+geojson_path = "tr-cities-utf8.json"
 
 try:
     with open(geojson_path, "r", encoding="utf-8") as file:
