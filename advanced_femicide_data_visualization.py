@@ -1,36 +1,38 @@
-from dash import Dash, dcc, html, Input, Output
-import json
-import pandas as pd
-import plotly.express as px
+from dash import Dash, dcc, html, Input, Output     # Import core Dash components and callback functions.
+import json                                         # Import JSON library for handling GeoJSON or similar data formats.
+import pandas as pd                                 # Import pandas for data manipulation and analysis.
+import plotly.express as px                         # Import Plotly Express for creating visualizations.
 
-# Veri setini yükleyin
+# Preparing the dataset by loading the required data to perform analysis on femicide trends in Türkiye.
 femicide_data = pd.read_excel(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_translated_femicide_df.xlsx')
 
-# Şehir bazında toplam cinayet sayılarını hesaplayın ve detayları ekleyin
+# Aggregating the number of femicides per city to visualize regional differences effectively.
 femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
 femicide_data['Year'] = femicide_data['Date'].dt.year
 femicide_data['Full_Name'] = femicide_data['Name'] + ' ' + femicide_data['Surname']
 
 city_counts = femicide_data.groupby('City').agg(
-    Victim_List=('Full_Name', list),  # Ölen kadınların tam isimlerini listele
-    Cause_List=('Reason', list),      # Öldürülme şekillerini listele
-    Date_List=('Date', list),         # Cinayet tarihlerini listele
-    Femicide_Count=('Full_Name', 'count')  # Öldürülen kişi sayısı
+    Victim_List=('Full_Name', list),       # Displaying the detailed names of femicide victims for transparency in data representation.
+    Cause_List=('Reason', list),           # Categorizing and presenting the methods or causes associated with femicides for statistical purposes.
+    Date_List=('Date', list),              # Highlighting the timeline of incidents to allow temporal analysis.
+    Femicide_Count=('Full_Name', 'count')  # Summarizing the total number of victims for an overview.
 ).reset_index()
 
 # ---------------------------------------- Age Class Distribution ----------------------------------------------
-# Veriyi işlemek
-# Yaş sütununu temizle ve sayısal değerlere dönüştür
+
+# Cleaning and organizing the dataset for visualization and analysis.
+# Ensuring the age field is numeric for accurate grouping and calculation.
+
 def preprocess_age_column(age_column):
-    # Reşit/Reşit değil gibi değerleri NaN yap
+    # Removing ambiguous or non-numeric values to standardize the dataset.
     age_column = age_column.replace(['Reşit', 'Reşit değil', 'Reşit Değil', 'Unknown'], None)
-    # Sayısal değerlere dönüştür
+    # Preparing the dataset for numerical computations.
     return pd.to_numeric(age_column, errors='coerce')
 
-# Yaş sütununu işleme
+# Processing the Age Column
 femicide_data['Age'] = preprocess_age_column(femicide_data['Age'])
 
-# Yaş aralıklarını gruplandır
+# Dividing ages into categories for simplified visualizations and analysis.
 def group_ages(age_series):
     bins = [-1, 17, 25, 35, 45, 55, float('inf')]
     labels = ['Minor (<18)', 'Young Adult (18-25)', 'Early Middle Age (26-35)',
@@ -38,11 +40,11 @@ def group_ages(age_series):
     categorized = pd.cut(age_series, bins=bins, labels=labels, right=False)
     return categorized
 
-# Yaş grupları ve kategoriler
+# Structuring age data into meaningful classifications, such as young adults and seniors.
 age_ranges = group_ages(femicide_data['Age'])
 age_range_counts = age_ranges.value_counts()
 
-# Minor/Adult kategorileri
+# Separating data into two major age-based groups for focused analysis.
 def classify_minor_adult(age):
     if age < 18:
         return 'Minor'
@@ -54,11 +56,11 @@ def classify_minor_adult(age):
 femicide_data['Age Class'] = femicide_data['Age'].apply(classify_minor_adult)
 age_class_counts = femicide_data['Age Class'].value_counts()
 
-# Minor ve Adult kategorilerini filtrele (Unknown olanları çıkar)
+# Eliminating entries with unknown age classifications to avoid skewing results.
 filtered_age_classes = femicide_data[femicide_data['Age Class'].isin(['Minor', 'Adult'])]
 filtered_age_class_counts = filtered_age_classes['Age Class'].value_counts()
 
-# Categorized Age Distribution grafiği
+# Categorized Age Distribution Chart
 fig_categorized_ages = px.pie(
     values=age_range_counts.values,
     names=age_range_counts.index,
@@ -83,8 +85,7 @@ fig_categorized_ages.update_traces(
     hovertemplate='%{label}<br>%{value} Women'
 )
 
-
-# Minor/Adult Age Class Distribution grafiği
+# Minor/Adult Age Class Distribution Chart
 fig_age_classes = px.pie(
     values=filtered_age_class_counts.values,
     names=filtered_age_class_counts.index,
@@ -110,22 +111,21 @@ fig_age_classes.update_traces(
     marker=dict(colors=["#636EFA", "#EF553B"])  # Örnek renk düzenlemesi
 )
 
-
 # --------------------------------------------------------------------------------------------------------------
 
-# GeoJSON dosyasını yükleyin
+# Importing geographic boundaries to enable spatial visualizations on the map.
 geojson_path = r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json'
 with open(geojson_path, 'r', encoding='utf-8') as file:
     turkey_geojson = json.load(file)
 
 
-# Dash uygulaması oluştur
+# Initializing the application for interactive data visualization and user interaction.
 app = Dash(
     __name__,
     external_stylesheets=['assets/style.css']
 )
 
-# Haritayı oluşturun
+# Building an interactive map to visualize femicide incidents geographically.
 map_fig = px.choropleth(
     city_counts,
     geojson=turkey_geojson,
@@ -136,7 +136,7 @@ map_fig = px.choropleth(
     custom_data=['Femicide_Count', 'Victim_List', 'Cause_List', 'Date_List']
 )
 
-# Hover özelliğini iyileştirin
+# Enhancing usability by displaying detailed information when users hover over regions.
 map_fig.update_traces(
     marker_line_width=2,
     marker_line_color='black',
@@ -147,13 +147,13 @@ map_fig.update_traces(
     )
 )
 
-# Harita ayarlarını Türkiye ile sınırlayın
+# Restricting the map's focus to Turkey for region-specific analysis.
 map_fig.update_geos(
     fitbounds="locations",
     visible=False
 )
 
-# Scatter plot oluşturun
+# Developing a scatter plot to display temporal and geographic trends of femicides.
 city_order = [
     'İstanbul', 'Ankara', 'İzmir', 'Bursa', 'Antalya', 'Konya', 'Adana', 'Şanlıurfa', 'Gaziantep', 'Kocaeli'
 ]
@@ -205,7 +205,7 @@ scatter_fig.update_layout(
 )
 
 
-# Pie chart'ı başlatırken tüm verilerle başlatın
+# Starting the pie chart visualization with the entire dataset for a comprehensive view.
 pie_chart = {
     'data': [{
         "labels": femicide_data['Method of killing'],
@@ -217,19 +217,19 @@ pie_chart = {
         "textinfo": "percent",
         "textfont": {
             "size": 14,
-            "family": "Lato, sans-serif"  # Font ailesi eklendi
+            "family": "Lato, sans-serif"  # Font 
         },
         "textposition": "inside"
     }],
     "layout": {
         "title": {
             "text": "Methods of the Killings in 2008-2024",
-            "x": 0.5,  # Ortalı yapmak için
+            "x": 0.5,  
             "xanchor": "center",
             "yanchor": "top",
             "font": {
                 "size": 24,
-                "family": "Lato, sans-serif",  # Font ailesi eklendi
+                "family": "Lato, sans-serif",  # Font 
                 "color": "black",
                 "weight": "bold"
             }
@@ -239,7 +239,7 @@ pie_chart = {
                 "text": "Method of the Killing",
                 "font": {
                     "size": 16,
-                    "family": "Lato, sans-serif"  # Font ailesi eklendi
+                    "family": "Lato, sans-serif"  # Font 
                 }
             },
             "x": 1,
@@ -249,7 +249,7 @@ pie_chart = {
             {
                 "font": {
                     "size": 20,
-                    "family": "Lato, sans-serif"  # Font ailesi eklendi
+                    "family": "Lato, sans-serif"  # Font
                 },
                 "showarrow": False,
                 "text": "",
@@ -261,7 +261,7 @@ pie_chart = {
 }
 
 
-# Yeni bir dropdown bileşeni ekleyelim ve arayüz layoutuna dahil edelim.
+# Introducing a year selection tool to filter and interact with the data dynamically.
 year_selector = dcc.Dropdown(
     id='year_selector',
     options=[
@@ -273,66 +273,66 @@ year_selector = dcc.Dropdown(
     persistence=True,
     persistence_type='session',
     style={
-        'margin': '0',  # Fazladan boşlukları kaldır
-        'width': '200px',  # Genişlik
-        'textAlign': 'center',  # Metni ortala
+        'margin': '0',  
+        'width': '200px',  
+        'textAlign': 'center',  
         'fontFamily': 'Lato, sans-serif'
     },
 )
 
-# Dash uygulaması için layout
+# Layout for the Dash Application
 app.layout = html.Div([
     html.H1('Türkiye Femicide Map and Analysis', style={'textAlign': 'center', 'marginBottom': '20px', 'fontFamily': 'Lato, sans-serif'}),
 
-    # Yıl Seçici
+    # Allowing users to choose a specific year for focused data exploration.
     html.Div([
         year_selector
     ], style={
-        'position': 'absolute',  # Sağ üst köşeye sabitlemek için
-        'top': '10px',  # Üstten boşluk
-        'right': '10px',  # Sağdan boşluk
-        'zIndex': 1000  # Diğer içeriklerin üstünde görünmesi için
+        'position': 'absolute',  
+        'top': '10px',  
+        'right': '10px',  
+        'zIndex': 1000  
     }),
 
-    # Tek Çerçeve İçerisinde Detay ve Harita
+    # Structuring the interface to display detailed information and a map side by side.
     html.Div([
-        # Detay Panosu
+        # A dedicated section to present specific details about femicide cases.
         html.Div([
             dcc.Markdown(id='details', style={
                 'padding': '20px',
-                'borderRight': '1px solid #ddd',  # Harita ile ayırıcı çizgi
+                'borderRight': '1px solid #ddd',  # Adding a visual separator between the details panel and the map.
                 'fontFamily': 'Lato, sans-serif',
                 'fontSize': '16px',
                 'lineHeight': '1.5',
-                'height': '100%',  # Çerçeveye uyumlu
+                'height': '100%',  
                 'overflowY': 'auto',
                 'backgroundColor': '#f9f9f9',
-                'margin': '0',  # Ekstra boşlukları kaldır
-                'boxSizing': 'border-box',  # Padding ve border'ı hesaba kat
-                'textAlign': 'center'  # Yazıları ortalamak
+                'margin': '0',  
+                'boxSizing': 'border-box',  
+                'textAlign': 'center'  
             })
-        ], style={'flex': '1.5', 'height': '80vh', 'overflow': 'hidden'}),  # Genişliği artırıldı
+        ], style={'flex': '1.5', 'height': '80vh', 'overflow': 'hidden'}),
 
-        # Harita
+        # Map
         html.Div([
             dcc.Graph(id='map', figure=map_fig, style={
-                'height': '100%',  # Tam yükseklik
-                'width': '100%',  # Tam genişlik
-                'margin': '0',  # Ekstra boşlukları kaldır
-                'boxSizing': 'border-box'  # Padding ve border'ı hesaba kat
+                'height': '100%',  
+                'width': '100%',  
+                'margin': '0',  
+                'boxSizing': 'border-box'  
             })
         ], style={'flex': '3.3', 'height': '80vh', 'overflow': 'hidden'})
     ], style={
         'display': 'flex',
-        'border': '1px solid #ddd',  # Ortak çerçeve sınırı
+        'border': '1px solid #ddd',  
         'borderRadius': '5px',
         'boxShadow': '0px 4px 12px rgba(0, 0, 0, 0.1)',
         'overflow': 'hidden',
-        'margin': '0 auto 40px auto',  # Alt kısma boşluk eklendi
-        'width': '90%'  # Çerçeve genişliği
+        'margin': '0 auto 40px auto',  
+        'width': '90%'  
     }),
 
-    # Alt Görseller (Scatter ve Pie Chart)
+    # Bottom Visuals (Scatter and Pie Chart)
     html.Div([
         dcc.Graph(id='scatter', figure=scatter_fig, style={
             'height': '60vh',
@@ -355,8 +355,7 @@ app.layout = html.Div([
         )
     ], style={'margin': '0 auto', 'width': '90%'}),
 
-    # Yeni Bölüm: Yaş Dağılımı
-    # Yaş Dağılımı Paneli
+    # Age Distribution Panel
     html.Div([
         html.H2(id='age_distribution_title', style={
             'textAlign': 'center',
@@ -369,24 +368,21 @@ app.layout = html.Div([
             dcc.Graph(id='fig_categorized_ages', style={
                 'flex': '1',
                 'padding': '10px',
-                # 'margin': '0'
             }),
             dcc.Graph(id='fig_age_classes', style={
                 'flex': '1',
                 'padding': '10px',
-                # 'margin': '0'
             }),
         ], style={
             'display': 'flex',
             'justifyContent': 'space-between',
             'alignItems': 'center',
-            # 'width': '100%'  # Grafiklerin genişliği eşitlendi
         }),
     ], style={
-        'margin': '0 auto',  # Ortalamayı sağlamak için
-        'marginLeft': '5%',  # Sol boşluğu artırarak hizalama
-        'marginRight': '6.5%',  # Sağ boşluğu artırarak hizalama
-        'width': '88.5%',  # Diğer panellerle uyumlu genişlik
+        'margin': '0 auto',  
+        'marginLeft': '5%', 
+        'marginRight': '6.5%',  
+        'width': '88.5%',  
         'border': '1px solid #ddd',
         'borderRadius': '5px',
         'padding': '10px',
@@ -394,7 +390,7 @@ app.layout = html.Div([
     })
 ])
 
-# Detaylar için callback
+# Functionality to dynamically update the details panel based on user interaction.
 def format_details(victim_list, cause_list, date_list):
     details = "**Details**\n\n"
     details += "Victim          | Cause            | Date\n"
@@ -415,7 +411,7 @@ def display_details(click_data, selected_year):
 
     city = click_data['points'][0]['location']
 
-    # Seçilen yıl için filtreleme yap
+    # Narrowing down the dataset to a specific year based on the user's selection.
     if selected_year:
         selected_data = femicide_data[(femicide_data['City'] == city) & (femicide_data['Year'] == selected_year)]
     else:
@@ -424,7 +420,7 @@ def display_details(click_data, selected_year):
     if selected_data.empty:
         return f"**No data available for {city} in {selected_year if selected_year else 'all years'}.**"
 
-    # Detayları oluştur
+    # Producing detailed textual information about femicides based on the filtered dataset.
     details = f"**City: {city}**\n\n**Details**\n\n"
     details += "Victim          | Cause            | Date\n"
     details += "--------------- | ---------------- | ----------\n"
@@ -439,11 +435,11 @@ def display_details(click_data, selected_year):
     Input('year_selector', 'value')
 )
 def update_map(selected_year):
-    # Eğer yıl seçilmemişse tüm veriyi göster
+    # If no year is selected, display all data.
     if not selected_year:
         filtered_data = city_counts
     else:
-        # Seçilen yıla göre veriyi filtrele
+        # Dynamically filtering the dataset based on the year input.
         filtered_data = femicide_data[femicide_data['Year'] == selected_year].groupby('City').agg(
             Victim_List=('Full_Name', list),
             Cause_List=('Reason', list),
@@ -451,15 +447,15 @@ def update_map(selected_year):
             Femicide_Count=('Full_Name', 'count')
         ).reset_index()
 
-        # Eksik şehirleri tamamlama
-        all_cities = pd.DataFrame({'City': city_counts['City']})  # Tüm şehirleri al
-        filtered_data = pd.merge(all_cities, filtered_data, on='City', how='left')  # Şehirleri birleştir
-        filtered_data['Femicide_Count'] = filtered_data['Femicide_Count'].fillna(0)  # Eksik değerleri 0 ile doldur
+        # Completing Missing Cities
+        all_cities = pd.DataFrame({'City': city_counts['City']})  # # Retrieve all cities
+        filtered_data = pd.merge(all_cities, filtered_data, on='City', how='left')  # Merge cities with filtered data
+        filtered_data['Femicide_Count'] = filtered_data['Femicide_Count'].fillna(0)  # Replace missing values with 0
         filtered_data['Victim_List'] = filtered_data['Victim_List'].fillna('').apply(list)
         filtered_data['Cause_List'] = filtered_data['Cause_List'].fillna('').apply(list)
         filtered_data['Date_List'] = filtered_data['Date_List'].fillna('').apply(list)
 
-    # Haritayı yeniden oluştur
+    # Refreshing the map visualization to reflect the filtered dataset.
     updated_map_fig = px.choropleth(
         filtered_data,
         geojson=turkey_geojson,
@@ -470,7 +466,7 @@ def update_map(selected_year):
         custom_data=['Femicide_Count', 'Victim_List', 'Cause_List', 'Date_List']
     )
 
-    # Harita düzenlemelerini güncelle
+    # Adjusting the visual settings of the map for clarity and user focus.
     updated_map_fig.update_traces(
         marker_line_width=2,
         marker_line_color='black',
@@ -490,61 +486,63 @@ def update_map(selected_year):
 
 @app.callback(
     Output('pie_chart', 'figure'),
-    Input('year_selector', 'value')  # Yıl seçiciye bağlı olarak güncellenecek
+    Input('year_selector', 'value')  # Will be updated based on the year selector.
 )
 def update_pie_chart(selected_year):
-    # Seçilen yıla göre veriyi filtrele
+    # Filter data based on the selected year.
     if selected_year:
         femicide_data_filtered = femicide_data[femicide_data['Year'] == selected_year]
     else:
         femicide_data_filtered = femicide_data
 
-    # Verileri gruplandır ve say
+    # Group and count data by the method of killing.
     method_counts = femicide_data_filtered['Method of killing'].value_counts()
 
-    # Yüzde hesaplamak için toplam sayıyı al
+    # Calculate the total number of cases to determine percentages.
     total_count = method_counts.sum()
 
-    # Hover bilgisi için "%52.8 Firearm, 205 Women" formatında metinler oluştur
+    # Create hover texts in the format "%52.8 Firearm, 205 Women".
     hover_texts = [
         f"{(count / total_count * 100):.1f}% {method}<br>{count} Women"
         for method, count in zip(method_counts.index, method_counts.values)
     ]
 
-    # Pie chart için veri hazırla
+    # Prepare data for the pie chart
     pie_chart = {
         'data': [dict(
-            labels=method_counts.index,
-            values=method_counts.values,
-            type='pie',
-            hole=0.3,
-            textinfo='label+percent',
-            textposition='inside',
-            hoverinfo='text',
-            text=hover_texts  # Özel hover metni burada kullanılıyor
+            labels=method_counts.index,     # Prepare data for the pie chart.
+            values=method_counts.values,    # Values corresponding to each method.
+            type='pie',                     # Define chart type as pie.
+            hole=0.3,                       # Create a donut chart with a 30% hole.
+            textinfo='label+percent',       # Show labels and percentages inside the pie chart.
+            textposition='inside',          # Position text inside the chart.
+            hoverinfo='text',               # Use custom hover text for better user experience.
+            text=hover_texts                # Custom hover text with percentage and counts.
         )],
         'layout': dict(
+            # Define the chart title dynamically based on the selected year.
             title={
                 'text': f"Methods of the Killings in {selected_year if selected_year else '2008-2024'}",
-                'x': 0.5,
-                'xanchor': 'center',
+                'x': 0.5,                           # Center align the title
+                'xanchor': 'center',    
                 'font': {
-                    'size': 24,  # Başlık yazı boyutu
-                    'family': 'Lato, sans-serif',  # Font ailesi
-                    'weight': 'bold'  # Yazı kalınlığı
+                    'size': 24,                     # Title font size.
+                    'family': 'Lato, sans-serif',   # Font family for consistency.
+                    'weight': 'bold'                # Make the title bold.
                 }
             },
+            # Configure the legend for the chart.
             legend=dict(
                 title={
-                    'text': "Method of Killing",
+                    'text': "Method of Killing",       # Legend title.
                     'font': {
-                        'size': 16,  # Legend başlık yazı boyutu
-                        'family': 'Lato, sans-serif',  # Font ailesi
-                        'weight': 'normal'  # Yazı kalınlığı
+                        'size': 16,                    # Legend title font size.
+                        'family': 'Lato, sans-serif',  # Font family for legend.
+                        'weight': 'normal'             # Normal font weight for readability.
                     }
                 },
-                x=1,
-                y=0.5
+                x=1,     # Normal font weight for readability.
+                y=0.5    # Align the legend vertically in the middle.
             )
         )
 
@@ -555,46 +553,47 @@ def update_pie_chart(selected_year):
 @app.callback(
     [Output('fig_categorized_ages', 'figure'),
      Output('fig_age_classes', 'figure'),
-     Output('age_distribution_title', 'children')],  # Yeni Output eklendi
+     Output('age_distribution_title', 'children')],     # Added a new Output for title update
     [Input('year_selector', 'value')]
 )
 def update_age_distribution(selected_year):
     if selected_year:
-        # Seçilen yıla göre veri süzme
-        filtered_data = femicide_data[femicide_data['Year'] == selected_year]
-        title_text = f"Femicide Age Class Distribution in {selected_year}"
+        # Filter data based on the selected year or use all data if no year is selected
+        filtered_data = femicide_data[femicide_data['Year'] == selected_year]  # Filter data for the selected year.
+        title_text = f"Femicide Age Class Distribution in {selected_year}"     # Set title dynamically for the selected year.
     else:
-        # Tüm yılları kullan
+        # Use all data for all years.
         filtered_data = femicide_data
-        title_text = "Femicide Age Class Distribution in 2008-2024"
+        title_text = "Femicide Age Class Distribution in 2008-2024"            # Set default title.
 
-    # Yaş aralıkları için güncellenmiş veri
-    age_ranges = group_ages(filtered_data['Age'])
-    age_range_counts = age_ranges.value_counts()
+    # Generate updated data for age ranges.
+    age_ranges = group_ages(filtered_data['Age'])       # Group age data into predefined categories.
+    age_range_counts = age_ranges.value_counts()        # Count occurrences in each category.
 
-    # Minor/Adult kategorileri için güncellenmiş veri
+    # Generate updated data for Minor/Adult categories, excluding "Unknown".
     filtered_age_classes = filtered_data[filtered_data['Age Class'].isin(['Minor', 'Adult'])]
-    age_class_counts = filtered_age_classes['Age Class'].value_counts()
+    age_class_counts = filtered_age_classes['Age Class'].value_counts()     # Count occurrences for Minor and Adult categories.
 
-    # Güncellenmiş grafikleri oluşturma
+    # Create updated pie chart for categorized age distribution.
     fig_categorized_ages = px.pie(
-        values=age_range_counts.values,
-        names=age_range_counts.index,
-        title="Categorized Age Distribution",
-        hole=0.4
+        values=age_range_counts.values,         # Values for the pie chart.
+        names=age_range_counts.index,           # Labels for each category.
+        title="Categorized Age Distribution",   # Chart title.
+        hole=0.4                                # Donut chart with 40% hole.
     )
     fig_categorized_ages.update_traces(textposition="inside", hovertemplate='%{label}<br>%{value} Women')
-
+    # Create updated pie chart for Minor/Adult age class distribution.
     fig_age_classes = px.pie(
-        values=age_class_counts.values,
-        names=age_class_counts.index,
-        title="Age Class Distribution (Minor/Adult)",
-        hole=0.4
+        values=age_class_counts.values,                 # Values for the pie chart.
+        names=age_class_counts.index,                   # Labels for each category.
+        title="Age Class Distribution (Minor/Adult)",   # Chart title.
+        hole=0.4                                        # Donut chart with 40% hole.
     )
     fig_age_classes.update_traces(textposition="inside", hovertemplate='%{label}<br>%{value} Women')
+    
+    # Return the updated figures and the dynamically generated title
+    return fig_categorized_ages, fig_age_classes, title_text 
 
-    return fig_categorized_ages, fig_age_classes, title_text  # Yeni başlık döndürülüyor
 
-
-if __name__ == '__main__':
-    app.run_server(debug=True)
+if __name__ == '__main__':          # Ensure the script runs only when executed directly.
+    app.run_server(debug=True)      # Start the Dash server in debug mode for development.
