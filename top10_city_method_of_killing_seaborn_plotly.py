@@ -12,7 +12,7 @@ import plotly.io as pio
 pio.renderers.default = 'browser'
 
 # Load the dataset into a pandas DataFrame
-femicide_data = pd.read_excel(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_translated_femicide_df.xlsx')
+femicide_data = pd.read_excel('merged_translated_femicide_df.xlsx')
 # Print dataset information for a quick overview
 print(femicide_data.info())
 
