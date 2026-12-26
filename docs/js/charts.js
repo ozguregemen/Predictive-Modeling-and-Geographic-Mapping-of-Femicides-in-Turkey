@@ -66,7 +66,7 @@ export function series(id, names, metric = 'count', kind = 'line', mini = false,
       }
     }),
   )
-  const peak = Math.max(1, ...sets.flat().map((d) => d.value || 0))
+  const peak = Math.max(rate ? 0.1 : 1, ...sets.flat().map((d) => d.value || 0))
   const unit = rate ? 0.1 : peak > 150 ? 25 : peak > 30 ? 5 : 1
   const max = Math.ceil(peak / steps / unit) * steps * unit
   const x = (i) => left + (span * (i + 0.5)) / visible.length,
@@ -144,7 +144,7 @@ export function trend() {
         ['bar', t('Sütun', 'Bar'), 'bars'],
       ],
     )}${png('trendSvg')}</div></div>
-  <p>${t('Kaynakların kapsamı yıllar içinde değişti. Kayıtlardaki artış, olayların aynı oranda arttığını tek başına göstermez.', 'Source coverage varied by year. An increase in records alone does not establish a corresponding increase in incidents.')}</p>
+  <p>${t('Kaynakların kapsamı yıllar içinde değişti. Kayıtlardaki artış, olayların aynı oranda arttığını tek başına göstermez.', 'Source coverage varied by year. An increase in records alone does not establish a corresponding increase in incidents.')}${s.city === 'TR' ? '' : ' ' + t('Grafik yalnızca seçilen ili gösterir. Türkiye geneli aşağıdaki tabloda.', 'The chart shows the selected province only. National figures are in the table below.')}</p>
   <div id="trend" class="plot"></div><details><summary>${t('Yıllık sayılar ve önceki yıla göre değişim', 'Annual counts and year-on-year changes')}</summary>
   <div class="scroll" tabindex="0" role="region" aria-label="${t('Veri tablosu', 'Data table')}"><table><thead><tr><th>${yearLabel()}</th>${names.map((c) => `<th>${c === 'TR' ? 'Türkiye' : c}</th><th>${t('Değişim', 'Change')}</th>`).join('')}</tr></thead>
   <tbody>${range()
@@ -159,7 +159,8 @@ export function trend() {
           .join('')}</tr>`,
     )
     .join('')}</tbody></table></div></details>`
-  series('trend', names, 'count', s.kind)
+  // A province is drawn on its own scale; next to the national line it would be flat.  
+  series('trend', s.city === 'TR' ? ['TR'] : [s.city], 'count', s.kind)
 }
 const split = (a, b) => t(a, b).split('|')
 function categories() {
