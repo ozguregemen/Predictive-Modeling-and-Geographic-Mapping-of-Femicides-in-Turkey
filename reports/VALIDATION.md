@@ -1,15 +1,15 @@
 # Veri doğrulama raporu
 
-Kaynak `merged_femicide_df_fixed_turkish.csv`. 5757 kayıt, 17 yıl, 81 il. Haritada 5456, il bilgisi eksik 301. Yıllık ortalama 338,65.
+Kaynak `merged_femicide_df_fixed_turkish.csv`. 5825 kayıt, 17 yıl, 81 il. Haritada 5495, il bilgisi eksik 330. Yıllık ortalama 342,65.
 
 ## Kaynaklar arası kontroller
 
-- Birleşik tabloda eksik veya bozuk tarih yok. Noktalı harf normalizasyonuyla eşleşen satırlar {'İzmir': 1}. Eşleşmeyen bilinen il yok.
-- Birebir yinelenen fazla satır 0. Ad, soyad, yaş, il ve tarih anahtarında tekrar 0. Aynı normalleştirilmiş ad ve soyad (her biri en az üç karakter), aynı bilinen il ve en çok iki gün farkla 6 aday çift. Bu tarama kesin kimlik tespiti sağlamaz. Satır silinmedi.
-- Özgün eşleştirme günlüğünde 1582 kaynak çifti var. İki dolu il alanı farklı olan 39, iki sayısal yaş farklı olan 38, tarihleri farklı olan 572 çift var. Farklılıklar tek başına hatalı eşleşme kanıtı değildir.
-- Eski il tablosu 2008–2023 döneminde. Normalleştirme sonrası bu yıllarda farklı il-yıl hücresi sayısı 0.
-- İngilizce CSV ile tarih ve il sıralaması uyumlu. İngilizce No iken açık Yok olmayan kayıt sayısı 297.
-- Geçersiz −1 yaş sayısı 1. Sayısal sıfır geçerli yaş kabul edildi. Yaş bilgisi belirsiz 572.
+- Birleşik tabloda eksik veya bozuk tarih yok. Noktalı harf normalizasyonuyla eşleşen satırlar {}. Eşleşmeyen bilinen il yok.
+- Birebir yinelenen fazla satır 0. Ad, soyad, yaş, il ve tarih anahtarında tekrar 0. Aynı normalleştirilmiş ad ve soyad (her biri en az üç karakter), aynı bilinen il ve en çok iki gün farkla 9 aday çift. Bu tarama kesin kimlik tespiti sağlamaz. Satır silinmedi.
+- Özgün eşleştirme günlüğünde 1572 kaynak çifti var. İki dolu il alanı farklı olan 20, iki sayısal yaş farklı olan 30, tarihleri farklı olan 557 çift var. Farklılıklar tek başına hatalı eşleşme kanıtı değildir.
+- Eski il tablosu 2008–2023 döneminde. Normalleştirme sonrası bu yıllarda farklı il-yıl hücresi sayısı 57.
+- İngilizce CSV ile tarih ve il sıralaması uyumsuz. İngilizce No iken açık Yok olmayan kayıt sayısı satır sırası farklı.
+- Geçersiz −1 yaş sayısı 0. Sayısal sıfır geçerli yaş kabul edildi. Yaş bilgisi belirsiz 612.
 - TÜİK ham CSV ile temiz serinin ortak analiz dönemindeki tüm nüfusları karşılaştırıldı. 1312 il/ülke-yıl girdisi. Her yıl il toplamı ülke nüfusuyla eşit.
 
 ## Yıllık denge
@@ -18,16 +18,16 @@ Kaynak `merged_femicide_df_fixed_turkish.csv`. 5757 kayıt, 17 yıl, 81 il. Hari
 |---|---:|---:|---:|---:|
 | 2008 | 68 | 68 | 0 | 71517100 |
 | 2009 | 120 | 119 | 1 | 72561312 |
-| 2010 | 325 | 321 | 4 | 73722988 |
-| 2011 | 268 | 261 | 7 | 74724269 |
-| 2012 | 245 | 186 | 59 | 75627384 |
-| 2013 | 302 | 211 | 91 | 76667864 |
-| 2014 | 347 | 259 | 88 | 77695904 |
-| 2015 | 350 | 299 | 51 | 78741053 |
-| 2016 | 360 | 360 | 0 | 79814871 |
-| 2017 | 413 | 413 | 0 | 80810525 |
-| 2018 | 440 | 440 | 0 | 82003882 |
-| 2019 | 468 | 468 | 0 | 83154997 |
+| 2010 | 328 | 324 | 4 | 73722988 |
+| 2011 | 269 | 262 | 7 | 74724269 |
+| 2012 | 250 | 186 | 64 | 75627384 |
+| 2013 | 306 | 211 | 95 | 76667864 |
+| 2014 | 357 | 259 | 98 | 77695904 |
+| 2015 | 359 | 300 | 59 | 78741053 |
+| 2016 | 368 | 367 | 1 | 79814871 |
+| 2017 | 420 | 419 | 1 | 80810525 |
+| 2018 | 450 | 450 | 0 | 82003882 |
+| 2019 | 479 | 479 | 0 | 83154997 |
 | 2020 | 401 | 401 | 0 | 83614362 |
 | 2021 | 423 | 423 | 0 | 84680273 |
 | 2022 | 398 | 398 | 0 | 85279553 |
@@ -40,11 +40,11 @@ Her dağılımın yayımlanan satırlarında ve yıllar genelinden çıkarılara
 
 | Dağılım | Saklanan yıl sayısı | Tüm dönem grup toplamları (arayüz sırası) |
 |---|---:|---|
-| age | 10 | 345, 620, 765, 615, 290, 275, 2275, 572 |
-| adult | 10 | 345, 4840, 572 |
-| relation | 2 | 2492, 498, 937, 527, 473, 830 |
-| protection | 4 | 181, 4404, 1172 |
-| status | 12 | 1984, 211, 223, 534, 117, 2688 |
-| reason | 4 | 1264, 473, 344, 224, 1308, 2144 |
-| month | 2 | 469, 452, 462, 442, 520, 473, 443, 539, 543, 472, 453, 489 |
-| season | 2 | 1410, 1424, 1455, 1468 |
+| age | 10 | 347, 624, 766, 617, 290, 275, 2294, 612 |
+| adult | 10 | 347, 4866, 612 |
+| relation | 2 | 2544, 505, 960, 546, 489, 781 |
+| protection | 4 | 182, 4457, 1186 |
+| status | 12 | 2011, 215, 225, 537, 117, 2720 |
+| reason | 3 | 1276, 496, 373, 244, 1441, 1995 |
+| month | 2 | 473, 462, 465, 449, 525, 481, 446, 541, 553, 476, 458, 496 |
+| season | 2 | 1431, 1439, 1468, 1487 |
