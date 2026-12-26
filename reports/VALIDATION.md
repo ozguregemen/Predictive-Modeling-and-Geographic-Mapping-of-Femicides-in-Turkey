@@ -8,7 +8,7 @@ Kaynak `merged_femicide_df_fixed_turkish.csv`. 5825 kayıt, 17 yıl, 81 il. Hari
 - Birebir yinelenen fazla satır 0. Ad, soyad, yaş, il ve tarih anahtarında tekrar 0. Aynı normalleştirilmiş ad ve soyad (her biri en az üç karakter), aynı bilinen il ve en çok iki gün farkla 9 aday çift. Bu tarama kesin kimlik tespiti sağlamaz. Satır silinmedi.
 - Özgün eşleştirme günlüğünde 1572 kaynak çifti var. İki dolu il alanı farklı olan 20, iki sayısal yaş farklı olan 30, tarihleri farklı olan 557 çift var. Farklılıklar tek başına hatalı eşleşme kanıtı değildir.
 - Eski il tablosu 2008–2023 döneminde. Normalleştirme sonrası bu yıllarda farklı il-yıl hücresi sayısı 0.
-- İngilizce CSV ile tarih ve il sıralaması uyumsuz. İngilizce No iken açık Yok olmayan kayıt sayısı satır sırası farklı.
+- İngilizce CSV ile tarih ve il sıralaması uyumlu. İngilizce No iken açık Yok olmayan kayıt sayısı 34.
 - Geçersiz −1 yaş sayısı 0. Sayısal sıfır geçerli yaş kabul edildi. Yaş bilgisi belirsiz 612.
 - TÜİK ham CSV ile temiz serinin ortak analiz dönemindeki tüm nüfusları karşılaştırıldı. 1312 il/ülke-yıl girdisi. Her yıl il toplamı ülke nüfusuyla eşit.
 
