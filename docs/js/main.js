@@ -9,6 +9,9 @@ import {
   defaults,
   updateUrl,
   populationPeriod,
+  allTime,
+  summary,
+  period,
 } from './data.js'
 import { header, intro, info, help, sections } from './content.js'
 import { drawMap, mapLayout, changeZoom } from './map.js'
@@ -171,6 +174,7 @@ async function action(e) {
     refocus(target)
     return
   }
+  let narrowed = false
   if (target.dataset.city) {
     s.city = target.dataset.city
     $('#results').innerHTML = ''
@@ -199,11 +203,18 @@ async function action(e) {
   else if (id === 'category') {
     s.category = value
     s.group = 0
-  } else if (['mode', 'metric', 'kind'].includes(id)) s[id] = value
-  else return
+    } else if (['mode', 'metric', 'kind'].includes(id)) {
+    s[id] = value
+    // A rate needs population for every year. With all years selected, fall back to the covered years.
+    if (value === 'rate' && allTime() && summary().rate == null) {
+      s.a = populationPeriod()[0]
+      s.b = populationPeriod().at(-1)
+      narrowed = true
+    }
+  } else return
   render(
     ['tr', 'en', 'reset'].includes(id),
-    {
+    !narrowed && {
       mode: 'map',
       metric: 'compare',
       kind: 'years',
@@ -211,6 +222,10 @@ async function action(e) {
       clear: 'compare',
       remove: 'compare',
     }[id],
+  )
+  if (narrowed)
+    notice(
+  t('Oran için nüfus verisi olan döneme geçildi: ', 'Switched to the years with population data: ') + period(),
   )
   if (e.detail === 0) refocus(target)
   if (target.dataset.city) {
