@@ -1,0 +1,21 @@
+# Tested with Python 3.15. The lower bounds are the versions the pipeline was run with.
+
+# Data preparation
+pandas>=3.1
+openpyxl>=3.1
+
+# Maps and charts
+geopandas>=1.2
+matplotlib>=3.11
+seaborn>=0.13
+plotly>=7.2
+dash>=4.5
+
+# Notebooks (translation and classification experiment)
+jupyter>=1.1
+fuzzywuzzy>=0.18
+scikit-learn>=1.10
+
+# Scrapers (only needed to collect the source records again)
+requests>=2.34
+beautifulsoup4>=4.15
