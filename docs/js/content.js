@@ -155,10 +155,11 @@ export function info() {
     .map(([l, p]) => `<details><summary>${l}</summary><p>${p}</p></details>`)
     .join('')}`
   $('#about').innerHTML = `<h2>${t('Proje hakkında', 'About this project')}</h2><div class="about"><div>
-  <p>${t('Özgür Egemen bu bağımsız çalışmaya 2024 yılında, Türkiye’de kadın cinayetlerine ilişkin dağınık kayıtları bir arada incelemek ve toplumsal farkındalığa katkı sunmak için başladı. Amaç, okurların, araştırmacıların ve sivil toplum kuruluşlarının aynı veriyi farklı yıllar ve iller üzerinden inceleyebilmesi.', 'Özgür Egemen began this independent project in 2024 to bring together dispersed records of femicide in Türkiye and support public awareness. Readers, researchers and civil society groups can examine the same evidence across years and provinces.')}</p>
+  <p>${t('Özgür Egemen ve Muhammed Koç, bu bağımsız çalışmaya 2024 yılında, Türkiye’de kadın cinayetlerine ilişkin dağınık kayıtları bir arada incelemek ve toplumsal farkındalığa katkı sunmak için başladı. Amaç, okurların, araştırmacıların ve sivil toplum kuruluşlarının aynı veriyi farklı yıllar ve iller üzerinden inceleyebilmesi.', 'Özgür Egemen and Muhammed Koç began this independent project in 2024 to bring together dispersed records of femicide in Türkiye and support public awareness. Readers, researchers and civil society groups can examine the same evidence across years and provinces.')}</p>
   <p>${t('Python ile hazırlanan tablolar tarayıcıda JavaScript, SVG ve GeoJSON ile görselleştiriliyor. Gelecek çalışmalar için öncelikler kaynaklar arasındaki uyuşmazlıkları incelemek, kapsam değişikliklerini belgelemek ve nüfus serisini genişletmek.', 'Tables prepared in Python are visualised in the browser using JavaScript, SVG and GeoJSON. Future priorities include reviewing conflicting records, documenting changes in coverage and extending the population series.')}</p></div>
-  <div><h3>Özgür Egemen</h3><p>${t('Ankara Üniversitesi · Fizik Mühendisliği', 'Ankara University · Engineering Physics')}</p>
-  ${link('https://github.com/ozguregemen', 'GitHub')} · ${link(repo, t('Proje deposu', 'Repository'))}
+    <div><h3>Özgür Egemen</h3><p>${link('https://github.com/ozguregemen', 'GitHub')}</p>
+  <h3>Muhammed Koç</h3><p>${link('https://github.com/muhammedkocc45', 'GitHub')}</p>
+  ${link(repo, t('Proje deposu', 'Repository'))}
   <p><small>${t('Özgün depoda kişisel bilgiler içeren arşiv dosyaları bulunur.', 'The original repository includes archive files containing personal data.')}</small></p></div></div>`
   $('footer').innerHTML =
     `<div class="wrap heading"><a href="#overview">↑ ${t('Başa dön', 'Back to top')}</a>${btn('reset', 'reset', t('Filtreleri sıfırla', 'Reset filters'), t('Filtreleri sıfırla', 'Reset filters'))}<a href="#help">${sections().help}</a></div>`
