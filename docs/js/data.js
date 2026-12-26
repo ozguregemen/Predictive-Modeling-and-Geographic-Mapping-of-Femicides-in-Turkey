@@ -67,7 +67,7 @@ export function updateUrl() {
   const p = new URLSearchParams()
   for (const [k, v] of Object.entries({ ...defaults(), lang: 'tr' }))
     if (String(state[k]) !== String(v)) p.set(k, state[k])
-  history.replaceState(null, '', location.pathname + (p.size ? '?' + p : '') + location.hash)
+  history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '') + location.hash)
 }
 export function summary(c = 'TR', a = state.a, b = state.b) {
   const { counts, population } = cities[c],
