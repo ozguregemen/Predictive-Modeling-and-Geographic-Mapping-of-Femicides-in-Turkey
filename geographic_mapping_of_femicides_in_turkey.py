@@ -4,7 +4,6 @@ import geopandas as gpd                 # For working with geospatial data and p
 import pandas as pd                     # For data manipulation and analysis.
 import matplotlib.pyplot as plt         # For creating static, interactive, and animated visualizations.
 import json                             # For handling JSON data structures.
-from rapidfuzz import process, fuzz     # For performing fast and efficient string matching and similarity comparisons.
 import sys                              # For performing fast and efficient string matching and similarity comparisons.
 import locale                           # For localization and formatting settings (e.g., numbers, currencies, and dates).
 import seaborn as sns                   # For creating attractive and informative statistical graphics.
@@ -155,10 +154,10 @@ except Exception as e:
     print(f"Error loading city data from JSON: {e}")
     sys.exit(1)     # Exit the program if an error occurs.
 
-# Load merged_translated_femicide_df.csv data
+# Load the merged dataset. Only the City and Date columns are used here.
 try:
     # Define the path to the CSV file.
-    csv_path = "merged_translated_femicide_df.csv"
+    csv_path = "merged_femicide_df_fixed_turkish.csv"
 
     # Read the CSV file into a DataFrame with UTF-8 encoding.
     femicide_data = pd.read_csv(csv_path, encoding='utf-8')
@@ -393,7 +392,7 @@ plt.savefig('femicide_yearly_distribution_with_annotations.png', dpi=300, bbox_i
 
 # Population data source: TUIK
 # Load the population data from the Excel file. 
-population_file_path = r"C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tuik_population_data_2008-2023.csv"
+population_file_path = "tuik_population_data_2008-2023.csv"
 
 try:
     # Read the file with the correct delimiter and skip metadata rows
@@ -449,32 +448,28 @@ population_data['Nufus'] = (
     .astype(float)  # Convert to numeric
 )
 
-# Merge population and femicide data
+# Merge population and femicide data. A left join keeps province-years without any record (count = 0).
 merged_data = pd.merge(
     population_data, femicide_data,
     on=['City', 'Year'],
-    how='inner'
+    how='left'
 )
+merged_data['Femicide Count'] = merged_data['Femicide Count'].fillna(0)
+merged_data = merged_data[merged_data['City'] != 'Toplam-Total']  # Drop the national total row.
 
-# Calculate femicide rates per year for all cities
-merged_data['Femicide Rate'] = merged_data['Femicide Count'] / merged_data['Nufus']
-
-# Calculate mean femicide rate for each city across all years
-mean_femicide_rates = (
-    merged_data.groupby('City')['Femicide Rate']
-    .mean()
-    .reset_index()
-    .rename(columns={'Femicide Rate': 'Mean Femicide Rate'})
-)
+# Records per 100,000 inhabitants per year over the whole period:
+# total records divided by the sum of the yearly populations.
+totals = merged_data.groupby('City')[['Femicide Count', 'Nufus']].sum().reset_index()
+totals['Mean Femicide Rate'] = totals['Femicide Count'] / totals['Nufus'] * 100000
+mean_femicide_rates = totals[['City', 'Mean Femicide Rate']]
 
 try:
     mean_femicide_rates_path = pd.DataFrame(mean_femicide_rates)
-    mean_femicide_rates_path.to_csv('mean_femicide_rates_by_city_between_2008_2023.csv')
+    mean_femicide_rates_path.to_csv('mean_femicide_rates_by_city_between_2008_2023.csv', index = False)
     print('Successfully converted mean_femicide_rates_by_city_between_2008_2023 to .csv')
 except Exception as e:
     print(f"Error converting mean_femicide_rates_by_city_between_2008_2023 to .csv: {e}")
     sys.exit(1)
-
 
 # Display results
 # print(mean_femicide_rates)
@@ -505,14 +500,14 @@ map_data.plot(
     edgecolor='black',
     legend=True,
     legend_kwds={
-        'label': "Mean Femicide Rate (2008-2023)",
+        'label': "Records per 100,000 inhabitants per year (2008-2023)",
         'orientation': "vertical"
     },
     ax=ax
 )
 
 # Customize the plot
-ax.set_title("Mean Femicide Rates in Turkey (2008-2023)", fontsize=16, weight='bold')
+ax.set_title("Femicide Records per 100,000 Inhabitants in Turkey (2008-2023)", fontsize=16, weight='bold')
 ax.set_axis_off()
 plt.tight_layout()
 
