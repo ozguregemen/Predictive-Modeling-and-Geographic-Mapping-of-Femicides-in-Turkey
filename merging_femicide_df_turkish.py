@@ -266,31 +266,6 @@ def normalize_text(text):
     translation_table = str.maketrans("çğıöşü", "cgiosu")
     return text.translate(translation_table)
 
-def names_match_vectorized(df1, df2, name_column="Name", surname_column="Surname"):
-
-    # Performs a vectorized check for first and last name matches.
-
-    # Standardize and clean the names and surnames in both dataframes
-    df1_names = df1[name_column].str.lower().str.strip().fillna("")
-    df2_names = df2[name_column].str.lower().str.strip().fillna("")
-    
-    df1_surnames = df1[surname_column].str.lower().str.strip().fillna("")
-    df2_surnames = df2[surname_column].str.lower().str.strip().fillna("")
-    
-    # Check for exact or initial-based matches for first names.
-    name_matches = (df1_names.values[:, None] == df2_names.values) | \
-                   (df1_names.str[0].values[:, None] == df2_names.str[0].values)
-    
-    # Check for exact, abbreviation-based, or initial-based matches for surnames.
-    surname_matches = (df1_surnames.values[:, None] == df2_surnames.values) | \
-                      (df1_surnames.str[0].values[:, None] == df2_surnames.str[0].values) | \
-                      (df1_surnames.str.len().values[:, None] == 2) & \
-                      (df1_surnames.str[1].values[:, None] == ".") & \
-                      (df1_surnames.str[0].values[:, None] == df2_surnames.str[0].values)
-    
-    # Combine the results for first and last name matches
-    return name_matches & surname_matches
-
 def resolve_age(age1, age2):
     # Compares age values and selects the most accurate one.
     
@@ -347,54 +322,103 @@ def log_unmatched_records(log_file, unmatched_row):
         file.write(f"Details: {unmatched_row}\n")
         file.write("\n")
 
+MISSING_NAMES = ("", "unknown", "nan", "none", "ismi", "bilinmiyor")
+SIMILAR = 0.8   # two spellings of the same word (typing error)
+VARIANT = 0.7   # looser spelling variant, accepted only when the other name part is identical
+ABBREVIATED = 0.9
+
+def fold_name(text):
+    # Lower-case and remove accents/dots so that "İ/I/ı/i" or "ş/s" compare equal; "A/B" becomes two words.
+    text = unicodedata.normalize("NFKD", str(text).strip().casefold())
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    return " ".join(text.replace("ı", "i").replace("/", " ").split())
+
+def is_abbreviation(text):
+    # "A", "A." -> True
+    return len(text.replace(".", "").strip()) <= 1
+
+def part_score(a, b):
+    # Compare one name part (first name or surname) from each source.
+    # 1.0 identical, 0.95 shared word, 0.9 abbreviation with the same initial,
+    # otherwise spelling similarity (0-1). None when one side has no information.
+    a, b = fold_name(a), fold_name(b)
+    if a in MISSING_NAMES or b in MISSING_NAMES:
+        return None
+    if is_abbreviation(a) or is_abbreviation(b):
+        return ABBREVIATED if a[0] == b[0] else 0.0
+    if a == b:
+        return 1.0
+    words_a, words_b = a.split(), b.split()
+    if set(words_a) & set(words_b):
+        return 0.95
+    return max(SequenceMatcher(None, x, y).ratio() for x in [a] + words_a for y in [b] + words_b)
+
+def match_score(row1, row2):
+    # 0 means "not the same person"; a higher score is a better match.
+    name = part_score(row1["Name"], row2["Name"])
+    surname = part_score(row1["Surname"], row2["Surname"])
+    if name is None:
+        return 0
+    city1, city2 = fold_name(row1["City"]), fold_name(row2["City"])
+    both_cities_known = city1 not in MISSING_NAMES and city2 not in MISSING_NAMES
+    city_conflict = both_cities_known and city1 != city2
+    if surname is None:
+        # No surname: only a full first name in the same known province counts.
+        return name if (name > ABBREVIATED and both_cities_known and not city_conflict) else 0
+    weaker, stronger = sorted((name, surname))
+    if weaker >= SIMILAR:
+        if ABBREVIATED in (name, surname) and city_conflict:
+            return 0
+        return (name + surname) / 2
+    if stronger == 1.0 and weaker >= VARIANT and not city_conflict:
+        return (name + surname) / 2
+    return 0
+
 def merge_records_vectorized(df1, df2, date_column="Date"):
-    # Optimized record merging process.
-
-    # Define date ranges with tolerance.
+    # Match the two sources: strongest pairs first, every record used at most once, nothing dropped.
     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
-    
-    # Check for name matches.
-    name_matches = names_match_vectorized(df1, df2) 
+    rows1 = df1.to_dict("records")
+    rows2 = df2.to_dict("records")
 
-    merged_records = []
-    matched_indices = set()
-    matched_count = 0
+    # 1) Score every pair of records whose dates are within the tolerance.
+    candidates = []
     for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
-        # Check for date matches within the defined range.
-        date_matches = (df2[date_column] >= start) & (df2[date_column] <= end)
-        matches = df2[date_matches & name_matches[idx1]]
+        in_window = (df2[date_column] >= start) & (df2[date_column] <= end)
+        for idx2 in [i for i, ok in enumerate(in_window) if ok]:
+            score = match_score(rows1[idx1], rows2[idx2])
+            if score > 0:
+                gap = abs((rows1[idx1][date_column] - rows2[idx2][date_column]).days)
+                candidates.append((-score, gap, idx1, idx2))
 
-        if not matches.empty:
-            matched_count += len(matches)  # Increment matched record count.
-            for idx2, row2 in matches.iterrows():
-                if idx2 not in matched_indices:
-                    # Merge records prioritizing the first dataset.
-                    merged_row = df1.iloc[idx1].combine_first(row2)
-                    
-                    # Resolve age discrepancies.
-                    merged_row["Age"] = resolve_age(merged_row["Age"], row2["Age"])
+    # 2) Accept the strongest pairs first.
+    candidates.sort()
+    pair_of = {}
+    used2 = set()
+    for _, _, idx1, idx2 in candidates:
+        if idx1 not in pair_of and idx2 not in used2:
+            pair_of[idx1] = idx2
+            used2.add(idx2)
 
-                    # Update City column with the most accurate value.
-                    merged_row["City"] = resolve_city(df1.iloc[idx1]["City"], row2["City"])
-                    
-                    # Log the matched records.
-                    log_matched_records(matched_log_file, df1.iloc[idx1].to_dict(), row2.to_dict(), merged_row.to_dict())
-
-                    merged_records.append(merged_row)
-                    matched_indices.add(idx2)
-                    break
+    # 3) Build the merged table.
+    merged_records = []
+    for idx1 in range(len(df1)):
+        row1 = df1.iloc[idx1]
+        if idx1 in pair_of:
+            row2 = df2.iloc[pair_of[idx1]]
+            merged_row = row1.combine_first(row2)
+            merged_row["Age"] = resolve_age(merged_row["Age"], row2["Age"])
+            merged_row["City"] = resolve_city(row1["City"], row2["City"])
+            log_matched_records(matched_log_file, row1.to_dict(), row2.to_dict(), merged_row.to_dict())
+            merged_records.append(merged_row)
         else:
-            # If no match, retain the original record and log it as unmatched.
-            merged_records.append(df1.iloc[idx1])
-            log_unmatched_records(unmatched_log_file, df1.iloc[idx1].to_dict())
+            merged_records.append(row1)
+            log_unmatched_records(unmatched_log_file, row1.to_dict())
 
-    for idx2, row2 in df2.iterrows():
-        if idx2 not in matched_indices:
-            # Log unmatched records from the second dataset.
+    for idx2 in range(len(df2)):
+        if idx2 not in used2:
+            row2 = df2.iloc[idx2].copy()
             log_unmatched_records(unmatched_log_file, row2.to_dict())
-
-            # Resolve missing age and append the record.
-            row2["Age"] = resolve_age("Unknown", row2["Age"]) 
+            row2["Age"] = resolve_age("Unknown", row2["Age"])
             merged_records.append(row2)
 
     return pd.DataFrame(merged_records)
