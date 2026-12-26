@@ -1,98 +1,81 @@
 from bs4 import BeautifulSoup
 import requests
 import csv
+import sys
+import time
 
-def person(id):
-    url = (f"https://anitsayac.com/{id}")
-    verilist=[]
-# We have downloaded all the necessary data on the website.
-    response = requests.get(url)
+BASE_URL = "https://anitsayac.com/"
 
-# We have parsed the website contents by using BeautifulSoup.
-    soup = BeautifulSoup(response.content, "html.parser")
-
-# We have found all the bold tags.
-    bold_tags = soup.find_all('b')
-
-
-    bold_tags = soup.find_all('b')
-
-# We have converted them to JSON format.
-# We have defined the initial values of the variables.
-    name = age = city = date = reason = Relation_with_murderer = Request_for_protection = Method_of_killing = Murderer_status = None
-
-# We took the text from each bold tag and the text afterward and printed it to the console.
-    for tag in bold_tags:
-        key = tag.text.strip(":")
-        value = tag.next_sibling.strip()
-        data=(f"{key},{value}")
-        verilist.append(data)
-        print(key)
-        if key == "Name":
-            name=value
-        print(name)
-
-        if key == "Ad Soyad":
-            name = value
-        elif key == "Maktülün yaşı: ":
-            age = value
-        elif key == "İl/ilçe: ":
-            city = value
-        elif key == "Tarih: ":
-            date = value
-        elif key == "Neden öldürüldü":
-            reason = value
-        elif key == "Kim tarafından öldürüldü":
-            Relation_with_murderer = value
-        elif key == "Korunma talebi":
-            Request_for_protection = value
-        elif key == "Öldürülme şekli":
-            Method_of_killing = value
-        elif key == "Failin durumu: ":
-            Murderer_status = value
-
-    # We returned the data results as a tuple.
-    result = (name, age, city, date, reason, Relation_with_murderer, Request_for_protection, Method_of_killing, Murderer_status)
-    return result
+# Label on the record page -> column in the CSV.
+FIELDS = {
+    "Ad Soyad": "Name",
+    "Maktülün yaşı": "Age",
+    "İl/ilçe": "City",
+    "Tarih": "Date",
+    "Neden öldürüldü": "Reason",
+    "Kim tarafından öldürüldü": "Relation with murderer",
+    "Korunma talebi": "Request for protection",
+    "Öldürülme şekli": "Method of killing",
+    "Failin durumu": "Murderer status",
+}
+COLUMNS = list(FIELDS.values())
 
 
-# Sample URL
-url = "https://anitsayac.com/"
+def fetch(url):
+    # Download a page and stop with a clear error if the site does not answer properly.
+    response = requests.get(url, timeout=30)
+    response.raise_for_status()
+    return BeautifulSoup(response.content, "html.parser")
 
-# We have downloaded all the necessary data on the website.
-response = requests.get(url)
 
-# We have parsed the website contents by using BeautifulSoup.
-soup = BeautifulSoup(response.content, "html.parser")
+def person(href):
+    # Read the labelled fields (a bold label followed by its value) from one record page.
+    soup = fetch(BASE_URL + href)
+    record = dict.fromkeys(COLUMNS, "")
+    for tag in soup.find_all("b"):
+        label = tag.get_text().strip().rstrip(":").strip()
+        value = tag.next_sibling
+        if label in FIELDS and isinstance(value, str):
+            record[FIELDS[label]] = value.strip()
+    return record
 
-# We have found the form elements inside the body.
-forms = soup.body.find_all("form")
 
-# We scanned the spans within each form.
-for form in forms:
-    spans = form.find_all("span")
-    for span in spans:
-        # We found the "a" tag inside each span.
-        link = span.find("a")
-        if link:
-            href = link.get("href")  # We got the href value.
-            name = link.get_text(strip=True)  # We got the text content.
-            print(f"Link: {href}, Name: {name}")
-            result=person(href)
-            name , age ,city ,date ,reason , Relation_with_murderer , Request_for_protection ,  Method_of_killing , Murderer_status = result
+def record_links():
+    # Every record is a "details.aspx?id=..." link inside a span of a form on the front page.
+    # Other links in the same place (for example a pop-up page) are not records.
+    soup = fetch(BASE_URL)
+    for form in soup.body.find_all("form"):
+        for span in form.find_all("span"):
+            link = span.find("a")
+            href = link.get("href") if link else None
+            if href and href.startswith("details.aspx"):
+                yield href
 
+
+def main():
+    # Optional argument: how many records to fetch, for a quick trial run.
+    # A trial run writes to its own file so that the full table is not replaced by a few rows.
+    limit = int(sys.argv[1]) if len(sys.argv) > 1 else None
+    output_file = "anitsayac.csv" if limit is None else "anitsayac_sample.csv"
+    links = list(record_links())[:limit]
+    failed = 0
+
+    # "w" starts a fresh file, so running the script twice does not duplicate the records.
+    with open(output_file, "w", newline="", encoding="utf-8") as csvfile:
+        writer = csv.DictWriter(csvfile, fieldnames=COLUMNS)
+        writer.writeheader()
+        for number, href in enumerate(links, 1):
             try:
-                with open('anitsayac.csv', 'a', newline='', encoding='utf-8') as csvfile:
-                    fieldnames = ['Name', 'Age', 'City','Date', 'Reason', 'Relation with murderer','Request for protection','Method of killing', 'Murderer status']
-                    writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
-                    # We verified whether the file is empty. If it is, we added the header row.
-                    if csvfile.tell() == 0:
-                        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
-                        writer.writeheader()
+                writer.writerow(person(href))
+            except requests.RequestException as error:
+                failed += 1
+                print(f"Skipped {href}: {error}")
+            if number % 100 == 0:
+                print(f"{number} / {len(links)}")
+            time.sleep(0.5)  # Be gentle with the archive's server.
+
+    print(f"{len(links) - failed} records written to {output_file}, {failed} skipped.")
 
 
-                    new_data = {'Name':{name}, 'Age':{age}, 'City':{city},'Date':{date}, 'Reason':{reason}, 'Relation with murderer':{Relation_with_murderer},'Request for protection':{Request_for_protection},'Method of killing':{Method_of_killing} , 'Murderer status':{Murderer_status}}
-                    writer.writerow(new_data)
-            except:
-                pass
-
+if __name__ == "__main__":
+    main()
