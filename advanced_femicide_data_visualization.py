@@ -4,7 +4,7 @@ import pandas as pd                                 # Import pandas for data man
 import plotly.express as px                         # Import Plotly Express for creating visualizations.
 
 # Preparing the dataset by loading the required data to perform analysis on femicide trends in Türkiye.
-femicide_data = pd.read_excel(r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\merged_translated_femicide_df.xlsx')
+femicide_data = pd.read_excel('merged_translated_femicide_df.xlsx')
 
 # Aggregating the number of femicides per city to visualize regional differences effectively.
 femicide_data['Date'] = pd.to_datetime(femicide_data['Date'], format='%d/%m/%Y', errors='coerce')
@@ -23,18 +23,32 @@ city_counts = femicide_data.groupby('City').agg(
 # Cleaning and organizing the dataset for visualization and analysis.
 # Ensuring the age field is numeric for accurate grouping and calculation.
 
+def classify_minor_adult(age):
+    # "<18" / ">18" mark records where the source gives only minor/adult, not an exact age.
+    if age == '<18':
+        return 'Minor'
+    if age == '>18':
+        return 'Adult'
+    number = pd.to_numeric(age, errors='coerce')
+    if pd.isna(number) or number < 0:
+        return 'Unknown'
+    return 'Minor' if number < 18 else 'Adult'
+
 def preprocess_age_column(age_column):
-    # Removing ambiguous or non-numeric values to standardize the dataset.
-    age_column = age_column.replace(['Unknown','<18', '>18'], None)
-    # Preparing the dataset for numerical computations.
+    # Keep only exact numeric ages; labels such as "Unknown", "<18" and ">18" become missing values.
     return pd.to_numeric(age_column, errors='coerce')
 
-# Processing the Age Column
+# Classify every record as Minor/Adult first, while the "<18" and ">18" labels are still present.
+femicide_data['Age Class'] = femicide_data['Age'].apply(classify_minor_adult)
+age_class_counts = femicide_data['Age Class'].value_counts()
+
+# Then keep the exact ages as numbers for the detailed age groups.
 femicide_data['Age'] = preprocess_age_column(femicide_data['Age'])
 
 # Dividing ages into categories for simplified visualizations and analysis.
 def group_ages(age_series):
-    bins = [-1, 17, 25, 35, 45, 55, float('inf')]
+    # Left edge included, right edge excluded: [0, 18), [18, 26), [26, 36), [36, 46), [46, 56), [56, ...)
+    bins = [0, 18, 26, 36, 46, 56, float('inf')]
     labels = ['Minor (<18)', 'Young Adult (18-25)', 'Early Middle Age (26-35)',
               'Middle Age (36-45)', 'Late Middle Age (46-55)', 'Senior (56+)']
     categorized = pd.cut(age_series, bins=bins, labels=labels, right=False)
@@ -43,19 +57,6 @@ def group_ages(age_series):
 # Structuring age data into meaningful classifications, such as young adults and seniors.
 age_ranges = group_ages(femicide_data['Age'])
 age_range_counts = age_ranges.value_counts()
-
-# Separating data into two major age-based groups for focused analysis.
-def classify_minor_adult(age):
-    if age == '<18' or (pd.notnull(age) and age < 18):
-        return 'Minor'
-    elif age == '>18' or (pd.notnull(age) and age >= 18):
-        return 'Adult'
-    else:
-        return 'Unknown'
-
-# Reapply the function to update the "Age Class" column
-femicide_data['Age Class'] = femicide_data['Age'].apply(classify_minor_adult)
-age_class_counts = femicide_data['Age Class'].value_counts()
 
 # Eliminating entries with unknown age classifications to avoid skewing results.
 filtered_age_classes = femicide_data[femicide_data['Age Class'].isin(['Minor', 'Adult'])]
@@ -115,7 +116,7 @@ fig_age_classes.update_traces(
 # --------------------------------------------------------------------------------------------------------------
 
 # Importing geographic boundaries to enable spatial visualizations on the map.
-geojson_path = r'C:\Users\ozgur\Documents\GitHub\python-ornek-deneme\tr-cities-utf8.json'
+geojson_path = 'tr-cities-utf8.json'
 with open(geojson_path, 'r', encoding='utf-8') as file:
     turkey_geojson = json.load(file)
 
@@ -597,5 +598,5 @@ def update_age_distribution(selected_year):
     return fig_categorized_ages, fig_age_classes, title_text
 
 
-if __name__ == '__main__':          # Ensure the script runs only when executed directly.
-    app.run_server(debug=True)      # Start the Dash server in debug mode for development.
+if __name__ == '__main__':   # Ensure the script runs only when executed directly.
+    app.run(debug=True)      # Start the Dash server in debug mode for development.
