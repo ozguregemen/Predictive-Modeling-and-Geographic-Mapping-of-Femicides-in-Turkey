@@ -1,0 +1,557 @@
+@media (max-width: 1240px) {
+  :root {
+    --edge: 4vw;
+  }
+  nav {
+    gap: 17px;
+  }
+  nav > a,
+  .dropdown > button {
+    font-size: 13px;
+  }
+  .right {
+    gap: 14px;
+  }
+  .stats > div {
+    padding-left: 26px;
+  }
+  .stats dt {
+    font-size: 13px;
+  }
+  .brand {
+    font-size: 24px;
+  }
+  .opening p {
+    max-width: 68ch;
+  }
+  .intro-actions button {
+    padding: 0 11px;
+  }
+}
+@media (max-width: 1100px) {
+  :root {
+    --bar: 65px;
+  }
+  #hamburger {
+    display: inline-flex;
+    padding: 0 4px;
+  }
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    left: 0;
+    background: white;
+    border-bottom: 1px solid var(--line);
+    height: auto;
+    padding: 10px var(--edge) 21px;
+    box-shadow: 0 15px 20px #3921330c;
+  }
+  nav.shown {
+    display: grid;
+    gap: 0;
+  }
+  nav > a,
+  .dropdown a {
+    font-size: 15px;
+    height: auto;
+    padding: 9px 0;
+  }
+  .dropdown > button {
+    display: none;
+  }
+  .dropdown > div {
+    display: grid;
+    position: static;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+  }
+  nav > a[aria-current]::after {
+    display: none;
+  }
+  .stats > div {
+    padding-left: 19px;
+  }
+  .opening p {
+    max-width: 60ch;
+  }
+  .heading {
+    flex-wrap: wrap;
+  }
+  .intro-actions {
+    gap: 6px;
+  }
+  .map-head {
+    padding: 17px;
+  }
+  .legend {
+    gap: 10px;
+  }
+  .map-content:has(#detail:not([hidden])) #atlas {
+    margin-top: 45px;
+  }
+  .map-tools {
+    left: 14px;
+    top: 14px;
+  }
+  .zoom button {
+    width: 32px;
+    min-height: 32px;
+  }
+  .map-area {
+    padding-top: 46px;
+  }
+  .ticks button {
+    font-size: 11px;
+  }
+}
+@media (max-width: 900px) {
+  .stats dt {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .stats > div {
+    padding-left: 11px;
+  }
+  .stats dd {
+    font-size: 30px;
+  }
+  .opening {
+    gap: 15px;
+  }
+  #intro {
+    padding-top: 26px;
+  }
+  .stats {
+    margin: 21px 0;
+    padding: 17px 0;
+  }
+  .map-head {
+    gap: 12px;
+  }
+  .map-content {
+    display: block;
+  }
+  #detail {
+    width: auto;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  #detail:not([hidden]) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+  }
+  #detail .heading,
+  #detail p {
+    grid-column: 1/-1;
+  }
+  #detail dl {
+    grid-area: 3/2/5/3;
+  }
+  .map-content:has(#detail:not([hidden])) #atlas {
+    margin-top: 0;
+  }
+  .twocol,
+  .about {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .timeline {
+    padding: 12px;
+    gap: 7px;
+  }
+  .ticks button:nth-child(even) span {
+    visibility: hidden;
+  }
+  .legend {
+    font-size: 11px;
+  }
+  .map-area {
+    padding-top: 54px;
+  }
+  .resource {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .resource h3 {
+    width: 100%;
+  }
+  .tools {
+    gap: 6px;
+  }
+}
+@media (max-width: 740px) {
+  :root {
+    --bar: 60px;
+    --edge: 4.5vw;
+  }
+  .top {
+    gap: 6px;
+  }
+  .help {
+    padding: 0 9px;
+    font-size: 12px;
+    gap: 5px;
+    min-height: 35px;
+  }
+  .lang {
+    gap: 1px;
+    font-size: 11px;
+  }
+  .lang button {
+    font-size: 12px;
+  }
+  .right {
+    gap: 9px;
+  }
+  .brand {
+    font-size: 21px;
+    gap: 6px;
+  }
+  .brand img {
+    width: 26px;
+  }
+  h1 {
+    font-size: clamp(34px, 8vw, 44px);
+    line-height: 1.1;
+    max-width: 15em;
+  }
+  .opening p {
+    font-size: 14px;
+  }
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+  .intro-actions button {
+    min-height: 36px;
+    font-size: 12px;
+  }
+  .stats {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px 0;
+    margin: 19px 0;
+  }
+  .stats > div {
+    grid-column: span 2;
+    padding-left: 12px;
+  }
+  .stats > div:nth-child(4) {
+    border: 0;
+    padding: 0;
+  }
+  .stats > div:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+  .stats dd {
+    font-size: 28px;
+    margin-top: 4px;
+  }
+  dt svg {
+    width: 15px;
+    height: 15px;
+  }
+  .map-head {
+    padding: 14px;
+  }
+  .map-head .tools {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .map-head .tools > button:last-child {
+    position: absolute;
+    right: 13px;
+    top: 10px;
+  }
+  .map-head {
+    position: relative;
+  }
+  .switch button,
+  button,
+  select,
+  .search {
+    font-size: 12px;
+    min-height: 36px;
+    padding: 0 9px;
+  }
+  .switch button {
+    min-height: 30px;
+    padding: 0 7px;
+  }
+  .date {
+    gap: 6px;
+  }
+  .date svg:last-child {
+    margin: 0;
+  }
+  .map-tools {
+    position: static;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 13px 9px;
+  }
+  .zoom {
+    display: flex;
+  }
+  .zoom button {
+    width: 36px;
+    min-height: 34px;
+  }
+  .zoom button + button {
+    border: 0;
+    border-left: 1px solid var(--line);
+  }
+  .map-area {
+    padding-top: 12px;
+  }
+  .map-meta .note {
+    margin-bottom: 7px;
+  }
+  #map .jump-tools {
+    margin-top: 14px;
+  }
+  .jump-tools button {
+    font-size: 12px;
+  }
+  .map-meta .credit {
+    font-size: 11px;
+  }
+  .tabs button {
+    min-height: 39px;
+  }
+  #compare .heading {
+    position: relative;
+  }
+  #compare .heading [data-act='png-comparisonSvg'] {
+    position: absolute;
+    right: 0;
+    top: -5px;
+  }
+  .map-head .tools {
+    flex-wrap: wrap;
+  }
+  #atlas {
+    width: 98%;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 8px 13px;
+    padding: 12px;
+  }
+  .legend:has(button) {
+    display: flex;
+  }
+  .legend span {
+    gap: 4px;
+  }
+  .legend i {
+    width: 13px;
+    height: 11px;
+  }
+  .timeline {
+    flex-direction: column-reverse;
+    gap: 9px;
+  }
+  .ticks {
+    width: 100%;
+    flex: auto;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    padding: 3px 0 6px;
+  }
+  .ticks button {
+    min-width: 42px;
+  }
+  .timeline .ticks button:nth-child(n) span {
+    visibility: visible;
+  }
+  .ticks button {
+    font-size: 12px;
+  }
+
+  .ticks button:after {
+    width: 6px;
+    height: 6px;
+    left: calc(50% - 3px);
+    top: 5px;
+  }
+  .playback {
+    gap: 16px;
+  }
+  .playback button {
+    width: 42px;
+    min-height: 38px;
+  }
+  .note,
+  small {
+    font-size: 12px;
+  }
+  .heading {
+    gap: 12px;
+  }
+  #detail:not([hidden]) {
+    display: block;
+  }
+  .plot,
+  .twocol {
+    padding: 12px 10px;
+  }
+  .plot svg[aria-hidden] {
+    width: auto;
+  }
+  .resource {
+    display: grid;
+  }
+  .resource div:last-child {
+    margin-top: 3px;
+  }
+  section:not(#map) {
+    padding-top: 24px;
+    margin-top: 32px;
+  }
+  h2 {
+    font-size: 25px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+  p,
+  .resource,
+  summary {
+    font-size: 14px;
+  }
+  .tabs {
+    gap: 6px;
+  }
+  .tabs button {
+    font-size: 12px;
+  }
+  .tools select {
+    max-width: 100%;
+  }
+  dialog {
+    padding: 16px;
+  }
+  .intro-actions {
+    gap: 8px;
+  }
+}
+@media (max-width: 470px) {
+  .stats dt {
+    font-size: 11px;
+  }
+  .stats > div svg {
+    display: none;
+  }
+  .map-head .switch button,
+  .map-head .date {
+    font-size: 11px;
+  }
+  .map-head .date {
+    padding: 0 7px;
+  }
+  .map-head .switch button {
+    padding: 0 6px;
+  }
+  .map-head .date svg {
+    width: 14px;
+  }
+  .map-head .date svg:last-child {
+    display: none;
+  }
+  .map-head .tools {
+    gap: 4px;
+  }
+  .lang button {
+    min-width: 24px;
+  }
+  .map-head h2 {
+    font-size: 23px;
+  }
+  .search input {
+    width: 76px;
+  }
+  .help svg {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  .brand {
+    font-size: 19px;
+  }
+  .right {
+    gap: 5px;
+  }
+  .map-head {
+    padding: 12px 9px;
+  }
+  .stats > div {
+    padding-left: 7px;
+  }
+  .stats dd {
+    font-size: 26px;
+  }
+  .legend {
+    gap: 6px 8px;
+  }
+  .year-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media print {
+  :root {
+    --edge: 0;
+    --bar: 0;
+  }
+  html {
+    background: white;
+    color: black;
+    font-size: 10pt;
+    print-color-adjust: exact;
+  }
+  header,
+  button,
+  .map-tools,
+  .timeline,
+  .intro-actions,
+  .tabs,
+  .tools,
+  .switch,
+  footer,
+  #notice,
+  #tip {
+    display: none !important;
+  }
+  section,
+  .plot,
+  .paper,
+  table,
+  .twocol,
+  .resource,
+  .stats {
+    break-inside: avoid;
+  }
+  #map,
+  #years,
+  #compare,
+  #demographics {
+    margin-top: 16px;
+    padding-top: 10px;
+  }
+  details::details-content {
+    display: block;
+    content-visibility: visible;
+  }
+  .scroll {
+    overflow: visible;
+  }
+  td,
+  th {
+    font-size: 9pt;
+    padding: 4px;
+  }
+}
