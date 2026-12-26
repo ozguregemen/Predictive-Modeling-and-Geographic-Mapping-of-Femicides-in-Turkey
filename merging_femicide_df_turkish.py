@@ -190,20 +190,6 @@ def apply_normalization(df, column_name='City'):
     df[column_name] = df[column_name].apply(normalize_city_name)
     return df
 
-def extract_name_parts(name):
-    # Splits the Name column into first name and last name.
-    if not isinstance(name, str) or name.strip() == "":
-        return "", ""  # Returns empty values if the name is invalid.
-    
-    parts = name.split()
-    if len(parts) > 1:
-        first_name = " ".join(parts[:-1])  # All except the last word are considered the first name.
-        last_name = parts[-1]              # The last word is considered the last name
-    else:
-        first_name = parts[0]              # If only one word exists, it is considered the first name
-        last_name = ""                     # No last name
-    return first_name.strip(), last_name.strip()
-
 def split_name_column(df):
     # Splits the Name column into Name and Surname columns.
     # Handles Name and Surname appropriately in cases of abbreviations.
@@ -231,19 +217,6 @@ def split_name_column(df):
     )
     return df
 
-def resolve_last_name(row1, row2):
-    # Chooses the last name by preferring the longer or non-empty one.
-    last_name1 = row1.get("Surname", "")
-    last_name2 = row2.get("Surname", "")
-
-    if pd.isna(last_name1) or last_name1 in ["Unknown", "", None]:
-        return last_name2
-    if pd.isna(last_name2) or last_name2 in ["Unknown", "", None]:
-        return last_name1
-
-    # If both are non-empty, choose the longer one
-    return last_name1 if len(last_name1) >= len(last_name2) else last_name2
-
 def reorder_columns(df):
 
     # Reorders the columns of the DataFrame for consistent organization.
@@ -259,20 +232,6 @@ def date_within_tolerance_vectorized(df1, df2, date_column, tolerance_days=2):
     df1_end = df1[date_column] + timedelta(days=tolerance_days)
 
     return df1_start, df1_end
-
-def is_similar(a, b, threshold=0.8):
-    """Check if two strings are similar using SequenceMatcher."""
-    if not a or not b:  # Return False for empty values.
-        return False
-    return SequenceMatcher(None, a.lower(), b.lower()).ratio() > threshold
-
-def normalize_text(text):
-    # Normalize the Turkish unique characters.
-    if not isinstance(text, str):
-        return text
-    text = text.strip().lower()
-    translation_table = str.maketrans("çğıöşü", "cgiosu")
-    return text.translate(translation_table)
 
 def resolve_age(age1, age2):
     # Prefer a numeric age, then an adult/minor label, then "Unknown". -1 marks a missing age.
@@ -306,11 +265,6 @@ def resolve_city(city1, city2):
         return city1
     # If both cities are valid, prioritize the more meaningful value.
     return city1 if city1 != "Unknown" else city2
-
-def write_log(log_file, message, stage="INFO"):
-    # Writes a message to the log file.
-    with open(log_file, "a", encoding="utf-8") as file:
-        file.write(f"[{stage}] {message}\n")
 
 def log_matched_records(log_file, source_row, target_row, result_row):
     # Log matched records.
@@ -466,25 +420,6 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
 def fill_missing_values(df):
     #  Fills all missing or empty values in the DataFrame with 'Unknown'.
     return df.fillna("Unknown").replace(["", "None"], "Unknown")
-
-def find_similar_rows_fast(df, columns_to_compare, threshold=5):
-    # Quickly identifies pairs of rows that have at least a specified number (threshold) of matching columns.
-    # Similarity is checked based on the specified columns.
-
-    df_values = df[columns_to_compare].to_numpy(dtype=str)  # Compare only the specified columns
-    similar_rows = []
-
-    num_rows = len(df_values)
-
-    # Compare row pairs
-    for i in range(num_rows):
-        # Calculate the number of matching columns for each row
-        matches = (df_values[i] == df_values).sum(axis=1) 
-        for j in range(i + 1, num_rows):  # Avoid self-comparison by starting from j = i+1
-            if matches[j] >= threshold:
-                similar_rows.append((i, j, matches[j]))
-
-    return similar_rows
 
 def remove_duplicate_matches(df, similar_columns):
     # Retains only one of the rows that match on specified columns.
