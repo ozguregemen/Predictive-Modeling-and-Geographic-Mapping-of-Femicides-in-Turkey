@@ -25,3 +25,12 @@ Bakanlığın [destek başvuruları](https://aile.gov.tr/ksgm/siddete-maruz-kali
 ## Sınırlar
 
 Fiziksel telefonlar, farklı tarayıcı motorları, gerçek ekran okuyucu oturumu, fiziksel çıktılar, canlı Pages yayını ve Ubuntu komutları denenmedi. Otomatik tarama tam WCAG uygunluğu belgesi sağlamaz. Kişi düzeyindeki olay doğruluğu ve tarihsel model performansı doğrulanmadı. Yeniden üretim kontrolleri mevcut yerel kaynaklara dayanır.
+
+## Rapor tarihinden sonraki değişiklikler
+
+Yukarıdaki sonuçlar sitenin ilk sürümüne ve 5.757 kayıtlı veriye aittir. Aynı gün içinde birleştirme kuralı, kaynak tabloları ve sitenin üç davranışı değişti. Güncel veri 5.853 kayıt içeriyor.
+
+- `scripts/validate_web_data.py --report` ve `tests/privacy.py` güncel veriyle yeniden çalıştırıldı ve geçti.
+- `tests/browser.cjs` içindeki beklenen sayılar güncel veriye göre düzeltildi. `tests/math.mjs`, `tests/browser.cjs` ve `tests/accessibility.cjs` yeniden çalıştırılmadı. Kullanılan makinede Node.js kurulu değildi.
+- Değişen üç davranış yerel önizlemede elle denendi: oran grafiğinin ekseni, il seçildiğinde yıllık grafiğin yalnızca o ili göstermesi ve tüm yıllar seçiliyken oran moduna geçince dönemin nüfus verisi olan yıllara inmesi. Konsol hatası görülmedi.
+- Erişilebilirlik taraması oran modunu varsayılan dönemde açıyor. Bu adım artık taralı harita yerine 2008–2023 dönemini gösteriyor. Tarama bu durumda yinelenmedi.
