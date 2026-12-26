@@ -115,6 +115,9 @@ city_mapping = {
 matched_log_file = "log_matched.txt"
 unmatched_log_file = "log_unmatched.txt"
 
+# Pairs of records checked by hand (same person / different people). See load_manual_decisions.
+manual_decisions_file = "manual_match_decisions.csv"
+
 # Cleaning the log file for every restart of the code.
 with open("log_matched.txt", "w", encoding="utf-8") as file:
     file.write("[INFO] Matched records log initialized.\n")
@@ -381,18 +384,44 @@ def match_score(row1, row2):
         return (name + surname) / 2
     return 0
 
+def decision_key(row1, row2):
+    # Identify a pair of records by full name and date in each source.
+    def person(row):
+        date = row["Date"]
+        if not isinstance(date, str):
+            date = date.strftime("%d/%m/%Y") if pd.notna(date) else ""
+        return fold_name(f"{row['Name']} {row['Surname']}"), date
+    return person(row1) + person(row2)
+
+def load_manual_decisions(path):
+    # Pairs that a person has checked by hand: "same" forces a match, "different" forbids one.
+    table = pd.read_csv(path, encoding="utf-8", dtype=str).fillna("")
+    decisions = {}
+    for _, row in table.iterrows():
+        key = decision_key(
+            {"Name": row["name_1"], "Surname": row["surname_1"], "Date": row["date_1"]},
+            {"Name": row["name_2"], "Surname": row["surname_2"], "Date": row["date_2"]},
+        )
+        decisions[key] = row["decision"].strip().lower()
+    return decisions
+
 def merge_records_vectorized(df1, df2, date_column="Date"):
     # Match the two sources: strongest pairs first, every record used at most once, nothing dropped.
     df1_start, df1_end = date_within_tolerance_vectorized(df1, df2, date_column)
     rows1 = df1.to_dict("records")
     rows2 = df2.to_dict("records")
+    manual_decisions = load_manual_decisions(manual_decisions_file)
 
     # 1) Score every pair of records whose dates are within the tolerance.
     candidates = []
     for idx1, (start, end) in enumerate(zip(df1_start, df1_end)):
         in_window = (df2[date_column] >= start) & (df2[date_column] <= end)
         for idx2 in [i for i, ok in enumerate(in_window) if ok]:
-            score = match_score(rows1[idx1], rows2[idx2])
+            # A decision made by hand overrides the similarity rule.
+            decision = manual_decisions.get(decision_key(rows1[idx1], rows2[idx2]))
+            if decision == "different":
+                continue
+            score = 2.0 if decision == "same" else match_score(rows1[idx1], rows2[idx2])
             if score > 0:
                 gap = abs((rows1[idx1][date_column] - rows2[idx2][date_column]).days)
                 candidates.append((-score, gap, idx1, idx2))
