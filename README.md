@@ -1,82 +1,75 @@
-# Predictive Modeling and Geographic Mapping of Femicides in Turkey
+# Femicides in Türkiye: Data, Maps and an Interactive Atlas
 
-This repository is dedicated to analyzing femicides in Turkey through data preprocessing, predictive modeling, and geographic mapping. The project aims to support preventive measures and enhance public awareness regarding femicides. It combines advanced data science techniques with interactive visualization tools to provide a comprehensive overview of the issue.
+**Live atlas:** https://ozguregemen.github.io/Predictive-Modeling-and-Geographic-Mapping-of-Femicides-in-Turkey/
 
-## Overview
+This repository gathers public records of femicides in Türkiye for 2008–2024 from two archives, merges them into one table and publishes aggregate statistics as a bilingual (Turkish/English) interactive atlas. It is an independent project. The figures are not official statistics and the archives do not cover every case.
 
-### Key Features
+## Contents
 
-- **Data Integration and Cleaning**: Consolidates data from various sources while resolving inconsistencies and ensuring accurate information.
-- **Exploratory Data Analysis (EDA)**: Offers insights into the prevalence and patterns of femicides in Turkey.
-- **Machine Learning Models**: Predicts femicide risk based on socioeconomic and geographic factors.
-- **Geographic Mapping**: Visualizes femicides across Turkey to identify hotspots and regional trends.
-- **Interactive Dashboards**: Allows users to explore data dynamically and view detailed statistics for each region.
+| Path | Purpose |
+|---|---|
+| `anitsayac_web_scraping.py`, `kadincinayetleriorg_web_scraping.ipynb` | Collect the records from the two source archives |
+| `merging_femicide_df_turkish.py` | Clean both sources, match records that describe the same person and write `merged_femicide_df_fixed_turkish.csv` |
+| `translate_merged_dataset.ipynb` | Translate the labels into English: `merged_translated_femicide_df.csv` and `.xlsx` |
+| `geographic_mapping_of_femicides_in_turkey.py` | Province charts and maps (PNG), province-year counts and rates per 100,000 inhabitants |
+| `advanced_femicide_data_visualization.py` | Dash dashboard that runs on your own computer |
+| `top10_city_method_of_killing_seaborn_plotly.py` | Plotly chart of killing methods in the ten most populous provinces |
+| `predicting_request_for_protection.ipynb` | Classification experiment on the protection-request field |
+| `scripts/`, `tests/`, `reports/` | Build, validate and document the data behind the atlas |
+| `docs/` | The static site published with GitHub Pages |
 
-## Components
+## Data
 
-### 1. Data Preparation
-- **Data Cleaning**: Handles missing values, resolves duplicates, and normalizes city names.
-- **Translation**: Translates Turkish labels into English for better accessibility.
-- **Merging**: Combines datasets while preserving unique and relevant information.
+- **Sources:** [Anıt Sayaç](https://anitsayac.com/) (2008–2024) and the Kadın Cinayetleri archive (kadincinayetleri.org, 2010–2019 in this copy). Population figures come from TurkStat (ADNKS, 2008–2023). Province boundaries come from [tr-geojson](https://github.com/cihadturhan/tr-geojson), © OpenStreetMap contributors, ODbL.
+- **Size:** 5,825 records in 81 provinces; the province is unknown for 330 of them (December 2026). Current counts are in [reports/VALIDATION.md](reports/VALIDATION.md).
+- **Matching:** records from the two archives are joined when their dates are at most two days apart and the names agree (identical, an abbreviation such as "A. K.", or a spelling variant). Rules of this kind can still merge two people or keep one person twice.
+- **Coverage changes over time.** Two archives cover 2010–2019 and only one covers the other years, so a rise or fall in records between years does not by itself show a change in the number of killings.
 
-### 2. Data Analysis
-- **Age Distribution**: Analyzes victim age groups and their relationship to femicide rates.
-- **Reasons for Femicides**: Categorizes motives, including domestic disputes, financial reasons, and honor-related violence.
-- **Perpetrator Analysis**: Profiles perpetrators based on their relationship to victims and their statuses post-incident.
+## Running the pipeline
 
-### 3. Predictive Modeling
-- Utilizes machine learning algorithms to identify high-risk areas and timeframes.
-- Conducts time series analysis to forecast future trends using tools like ARIMA and Prophet.
+Tested with Python 3.15 and the package versions in `requirements.txt`.
 
-### 4. Visualization
-- **Interactive Maps**: Displays femicide counts geographically using Folium and Plotly.
-- **Graphs and Charts**: Provides insights into key variables through bar charts, pie charts, and scatter plots.
-- **Dash Application**: Enables dynamic exploration of data and visualizations.
+```bash
+git clone https://github.com/ozguregemen/Predictive-Modeling-and-Geographic-Mapping-of-Femicides-in-Turkey.git
+cd Predictive-Modeling-and-Geographic-Mapping-of-Femicides-in-Turkey
+python -m pip install -r requirements.txt
+```
 
-## How It Works
+Run the steps in this order. Each step reads the files written by the previous one.
 
-### Technologies Used
-- **Programming Language**: Python
-- **Libraries**: Pandas, NumPy, Geopandas, Folium, Plotly, Dash, Scikit-learn, Matplotlib, Seaborn
-- **Data Sources**: Datasets include detailed records of femicides compiled from multiple public and private databases.
+```bash
+python merging_femicide_df_turkish.py
+python -m jupyter nbconvert --to notebook --execute --inplace translate_merged_dataset.ipynb
+python geographic_mapping_of_femicides_in_turkey.py
+python -B scripts/prepare_web_data.py
+python -B scripts/validate_web_data.py --report
+python -B tests/privacy.py
+```
 
-### Execution Steps
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-repo-name
-   ```
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Run the data preparation script:
-   ```bash
-   python data_preparation.py
-   ```
-4. Launch the Dash application:
-   ```bash
-   python app.py
-   ```
+- Dashboard: `python advanced_femicide_data_visualization.py`, then open http://127.0.0.1:8050/.
+- Site preview: `python -m http.server 8765 --bind 127.0.0.1 --directory docs`, then open http://127.0.0.1:8765/.
 
-## Results
+The scraping scripts contact the source archives and are not needed to reproduce the results; the collected tables are already in the repository. [DEPLOYMENT.md](DEPLOYMENT.md) describes the site build, the browser tests and publishing.
 
-The project highlights significant correlations between geographic regions and femicide rates. The predictive models offer actionable insights for policymakers and NGOs to target interventions effectively. The geographic mapping provides a user-friendly platform for exploring the distribution and underlying factors of femicides.
+## Findings and limits
 
-## Future Scope
+- **Rates.** For 2008–2023 the highest numbers of records per 100,000 inhabitants per year are in Iğdır, Adana, Antalya, Muğla and Kırşehir. The denominator is the total population, not the female population.
+- **Protection requests.** Among records with a known answer, 4.3 % mention a request for protection. The classification experiment does not predict this field: a decision tree is no better than always answering "No" (95.7 % accuracy), and a class-weighted random forest finds about two thirds of the requests only by also flagging about 30 % of the other records. The notebook explains the evaluation.
+- **No forecasting.** The repository contains no time-series forecast and no model of individual risk. Nothing here can tell how likely a person is to be harmed.
 
-- Expanding the dataset to include global femicide data for comparative analysis.
-- Enhancing the predictive model with more socioeconomic variables.
-- Incorporating natural language processing (NLP) for analyzing victim testimonies and case descriptions.
+## Privacy
 
-## Contributing
+The source tables in the repository root contain the names of victims as published by the archives. The atlas in `docs/` publishes aggregates only and withholds small groups. See [reports/REVIEW.md](reports/REVIEW.md).
 
-Contributions to this repository are welcome. Please submit a pull request or open an issue for discussions about new features or improvements.
+## Support
 
-## Acknowledgments
+If you are in danger in Türkiye, call 112. ALO 183 is a free 24-hour line for reporting violence and getting guidance. The atlas lists further services.
 
-This work is supported by [Name of University/Organization]. Special thanks to collaborators and data providers for their valuable contributions.
+## Author
 
----
+## Authors
 
-For more information, visit [Project Website/Contact Details].
+- Özgür Egemen · [GitHub](https://github.com/ozguregemen)
+- Muhammed Koç · [GitHub](https://github.com/muhammedkocc45)
 
+Issues and pull requests are welcome.
