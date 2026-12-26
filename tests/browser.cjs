@@ -131,7 +131,7 @@ async function screen(browser, width, height) {
   await act('kind:bar')
   await act('category:protection')
   await act('national')
-  assert.match(await at('#bars').textContent(), /4,404/)
+  assert.match(await at('#bars').textContent(), /4,457/)
   await p.selectOption('#demographics select[data-select=group]', '1')
   await p.selectOption('[data-select=add]', 'Bursa')
   assert.equal(await p.locator('#compare tbody tr').count(), 5)
