@@ -137,6 +137,9 @@ def clean_columns(data):
             .str.replace('}', '', regex=False)       # Remove closing curly braces.
             .str.replace('{None}', '', regex=False)  # Remove '{None}' placeholders.
             .str.replace("'", '', regex=False)       # Remove single quotes from values.
+            .str.replace('\\xa0', ' ', regex=False)  # A non-breaking space that was saved as the text "\\xa0".
+            .str.replace('\\x13', '', regex=False)   # Stray control characters that were saved as text.
+            .str.replace('\\x01', '', regex=False)
             .str.strip()                             # Trim leading and trailing whitespace.
         )
     return data
