@@ -25,7 +25,7 @@ city_mapping = {
     'amasya': 'Amasya', 'Amasya': 'Amasya',
     'ankara': 'Ankara', 'Ankara': 'Ankara',
     'ankarae': 'Ankara', 'Ankarae': 'Ankara', 'Polatlı' : 'Ankara', 'Sincan' : 'Ankara',
-    'antalya': 'Antalya', 'Antalya': 'Antalya', 'Kaş':'Antalya', 'Alanya':'Antalya', 'Aksu': 'Antalya',
+    'antalya': 'Antalya', 'Antalya': 'Antalya', 'Kaş':'Antalya', 'Alanya':'Antalya', 'Aksu': 'Antalya', 'Gazipaşa' : 'Antalya',
     'Ardahan' : 'Ardahan',
     'artvin': 'Artvin', 'Artvin': 'Artvin',
     'aydın': 'Aydın', 'Aydın': 'Aydın', 'Aydin': 'Aydın', 'Kuşadası': 'Aydın',
@@ -105,9 +105,9 @@ city_mapping = {
     'tunceli': 'Tunceli', 'Tunceli': 'Tunceli', 'Dersim':'Tunceli',
     'uşak': 'Uşak', 'Uşak': 'Uşak', 'Usak': 'Uşak',
     'van': 'Van', 'Van': 'Van',
-    'yalova': 'Yalova', 'Yalova': 'Yalova', 'Gazipaşa': 'Yalova',
+    'yalova': 'Yalova', 'Yalova': 'Yalova',
     'yozgat': 'Yozgat', 'Yozgat': 'Yozgat',
-    'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak', 'Zinguldak': 'Zonguldak', 'Ereğli': 'Zonguldak',
+    'zonguldak': 'Zonguldak', 'Zonguldak': 'Zonguldak', 'Zinguldak': 'Zonguldak', 'Ereğli': 'Unknown',
     'Devrek' : 'Zonguldak'
 }
 
@@ -164,18 +164,20 @@ def sort_by_date(data, date_column):
     
     return data
 
+folded_city_mapping = {}
+
 def normalize_city_name(city):
     # Normalize the city names.
     if not isinstance(city, str) or city.lower() in ["none", "null", "nan", ""]:
         return "Unknown"
-    
-    # Normalize the city names.
+
+    # Compare without case/accent differences so that "İZMİR", "izmir" and "Izmır" all match.
+    if not folded_city_mapping:
+        folded_city_mapping.update({fold_name(known): province for known, province in city_mapping.items()})
+
     city = city.strip("{}' ").strip()
-    city = unicodedata.normalize('NFKC', city).title()
-    
-    # city_mapping control for the normalization process.
-    normalized_city = city_mapping.get(city, city_mapping.get(city.lower(), city))
-    return normalized_city
+    fallback = unicodedata.normalize('NFKC', city).title().replace('\u0307', '')
+    return folded_city_mapping.get(fold_name(city), fallback)
 
 def apply_normalization(df, column_name='City'):
     # Apply normalization and city_map to a DataFrame.
@@ -267,23 +269,25 @@ def normalize_text(text):
     return text.translate(translation_table)
 
 def resolve_age(age1, age2):
-    # Compares age values and selects the most accurate one.
-    
-    # Priority order: A valid numerical value, followed by a non-empty string value.
+    # Prefer a numeric age, then an adult/minor label, then "Unknown". -1 marks a missing age.
+    def missing(age):
+        return pd.isna(age) or str(age).strip() in ("Unknown", "", "None", "-1")
 
-    # If age1 is invalid or contains labels like "Unknown", "Minor", or "Adult", return age2.
-    if pd.isna(age1) or age1 in ["Unknown", "", None, "Reşit", "Reşit Değil"]:
-        return age2
-    # If age2 is invalid, return age1.
-    if pd.isna(age2) or age2 in ["Unknown", "", None, "Reşit", "Reşit Değil"]:
+    def numeric(age):
+        return str(age).strip().isdigit()
+
+    if missing(age1):
+        return "Unknown" if missing(age2) else age2
+    if missing(age2):
         return age1
-    # If both are valid, prioritize the numerical value.
-    try:
-        age1 = int(age1)
-        age2 = int(age2)
-        return max(age1, age2)  # If both are numeric, return the larger value.
-    except ValueError:
-        return age1  # If non-numeric, return age1.
+    if numeric(age1) and numeric(age2):
+        return max(int(age1), int(age2))  # If both are numeric, return the larger value.
+    return age2 if numeric(age2) else age1
+
+def is_unknown(value):
+    # "Unknown", "Tespit Edilemeyen", "Bilinmiyor", "Belirtilmemiş" and their misspellings.
+    text = fold_name(value)
+    return text == "" or text.startswith(("unknown", "none", "nan", "tespit", "tesbit", "bilinm", "belirtil"))
 
 def resolve_city(city1, city2):
     # Selects the most accurate city value when merging records.
@@ -406,6 +410,10 @@ def merge_records_vectorized(df1, df2, date_column="Date"):
         if idx1 in pair_of:
             row2 = df2.iloc[pair_of[idx1]]
             merged_row = row1.combine_first(row2)
+            # Use the second source when the first one has no information.
+            for column in ("Reason", "Relation with murderer"):
+                if is_unknown(merged_row[column]) and not is_unknown(row2[column]):
+                    merged_row[column] = row2[column]
             merged_row["Age"] = resolve_age(merged_row["Age"], row2["Age"])
             merged_row["City"] = resolve_city(row1["City"], row2["City"])
             log_matched_records(matched_log_file, row1.to_dict(), row2.to_dict(), merged_row.to_dict())
@@ -578,8 +586,8 @@ merged_df_total = sort_by_date(merged_df_total, 'Date')
 merged_df_total = merged_df_total.dropna(how="all")                                 # Remove rows with all empty columns.
 merged_df_total = merged_df_total[~(merged_df_total.eq("Unknown").all(axis=1))]     # Remove rows where all values are "Unknown".
 
-# Remove the last row of the DataFrame for clean-up purposes.
-merged_df_total = merged_df_total.iloc[:-1]
+# Remove records without a valid date (for example an empty row scraped from the source).
+merged_df_total = merged_df_total.dropna(subset=["Date"])
 
 # Remove duplicate rows based on specified columns.
 similar_columns = ["Name", "Surname", "Age", "Date", "City"]   # Columns used for identifying duplicates.
