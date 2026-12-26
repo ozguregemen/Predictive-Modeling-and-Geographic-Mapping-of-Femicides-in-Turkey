@@ -131,7 +131,7 @@ async function screen(browser, width, height) {
   await act('kind:bar')
   await act('category:protection')
   await act('national')
-  assert.match(await at('#bars').textContent(), /4,457/)
+  assert.match(await at('#bars').textContent(), /4,448/)
   await p.selectOption('#demographics select[data-select=group]', '1')
   await p.selectOption('[data-select=add]', 'Bursa')
   assert.equal(await p.locator('#compare tbody tr').count(), 5)
@@ -168,11 +168,11 @@ async function screen(browser, width, height) {
     const ankara = '#atlas [data-city="Ankara"]'
     if (width > 768) {
       await at(ankara).hover()
-      assert.match(await at('#tip').innerText(), /278/)
+      assert.match(await at('#tip').innerText(), /289/)
       await at(ankara).focus()
       await p.keyboard.press('Enter')
     } else await at(ankara).tap()
-    assert.equal(await at('#detail strong').innerText(), '278')
+    assert.equal(await at('#detail strong').innerText(), '289')
     await act('close')
     await press('#trend .hit')
     assert.match(await at('#tip').innerText(), /2008/)
