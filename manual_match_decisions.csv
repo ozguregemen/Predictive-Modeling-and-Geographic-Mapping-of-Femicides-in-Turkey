@@ -1,0 +1,30 @@
+decision,name_1,surname_1,date_1,name_2,surname_2,date_2
+same,Melek,Yılmaz,14/06/2019,Melekşah,Yılmaz,14/06/2019
+same,Güneş,Karabuçan,21/07/2018,Güneş,Karaçuban,21/07/2018
+same,Türkay,İseyeva,18/04/2018,Türkay,İsayova,18/04/2018
+same,Merve,Rençber,11/11/2017,Meryem,Rençber,11/11/2017
+same,Ayşe,Cuma,29/08/2017,Ayşa,Cuma,29/08/2017
+same,Hayriye,Aslan,30/09/2016,Hamiyet,Aslan,29/09/2016
+same,Güneş,Kavlak,22/04/2015,Güneş,Kaval,22/04/2015
+same,Rabiye,Akpınar,04/03/2015,Rabia,Akpınar,04/03/2015
+same,Huriye,Kara,19/10/2014,Huriye,Kaya,18/10/2014
+same,Telli,Duvakoğlu,04/02/2011,Telli,Divanoğlu,04/02/2011
+same,Betül,Zıng,23/11/2010,Betül,Zınk,24/11/2010
+same,Hülya,Üstün,26/09/2019,Hülya,Sülün,26/09/2019
+same,Fatma,Akdağ,21/06/2019,Fatma,Akta,20/06/2019
+different,Hatun,İzollu,21/09/2018,Hanım,İzollu,22/09/2018
+different,Fatoş Mutlu,Güneş,08/02/2017,Fatoş,Mutlugüneş,09/02/2017
+same,Ronava,Kolarx,05/01/2017,Ronava,Kalorx,05/01/2017
+same,Mükerrem,Alemdağ,30/11/2015,Mükerrem,Altındağ,01/12/2015
+different,Serpil,Erdoğan,07/06/2015,Serpil,Eroğlu,09/06/2015
+different,Serime,Balık,16/03/2015,Semire,Balık,17/03/2015
+different,Dilafruz,Ashuralieva,25/08/2014,Dila Furaz,Aşuraliyeva,26/08/2014
+same,Sevginaz,Tığlı,21/04/2014,Sevgi,Zağlı,20/04/2014
+different,Fatma,Kayabaş,22/02/2014,Fatime,Kayabaşlık,22/02/2014
+different,Hacire,Göv,31/01/2014,Hatice,Göv,31/01/2014
+same,Songül,Malçok,25/11/2013,Songül,Malkoç,25/11/2013
+same,Gülbeyaz,Öztürk,26/10/2013,Gülbeyaz,Şentürk,27/10/2013
+different,Şükriye,Karakuş,16/06/2013,Şükran,Karakuş,16/06/2013
+different,İmran,Kahya,05/02/2013,İrem,Kahya,04/02/2013
+different,Hatice,Daşlı,28/12/2012,Hasret,Daşlı,28/12/2012
+different,Songül,Selen,01/04/2010,Songül Selen,Elönü,01/04/2010
