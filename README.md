@@ -21,8 +21,8 @@ This repository gathers public records of femicides in Türkiye for 2008–2024 
 ## Data
 
 - **Sources:** [Anıt Sayaç](https://anitsayac.com/) (2008–2024) and the Kadın Cinayetleri archive (kadincinayetleri.org, 2010–2019 in this copy). Population figures come from TurkStat (ADNKS, 2008–2023). Province boundaries come from [tr-geojson](https://github.com/cihadturhan/tr-geojson), © OpenStreetMap contributors, ODbL.
-- **Size:** 5,825 records in 81 provinces; the province is unknown for 330 of them (December 2026). Current counts are in [reports/VALIDATION.md](reports/VALIDATION.md).
-- **Matching:** records from the two archives are joined when their dates are at most two days apart and the names agree (identical, an abbreviation such as "A. K.", or a spelling variant). Rules of this kind can still merge two people or keep one person twice.
+- **Size:** 5,853 records in 81 provinces; the province is unknown for 311 of them (December 2026). Current counts are in [reports/VALIDATION.md](reports/VALIDATION.md).
+- **Matching:** records from the two archives are joined when their dates are at most two days apart and the names agree (identical, reduced to initials on one side, or a spelling variant). Pairs that were checked by hand are listed in `manual_match_decisions.csv` and override the rule. Rules of this kind can still merge two people or keep one person twice.
 - **Coverage changes over time.** Two archives cover 2010–2019 and only one covers the other years, so a rise or fall in records between years does not by itself show a change in the number of killings.
 
 ## Running the pipeline
@@ -54,7 +54,7 @@ The scraping scripts contact the source archives and are not needed to reproduce
 ## Findings and limits
 
 - **Rates.** For 2008–2023 the highest numbers of records per 100,000 inhabitants per year are in Iğdır, Adana, Antalya, Muğla and Kırşehir. The denominator is the total population, not the female population.
-- **Protection requests.** Among records with a known answer, 4.3 % mention a request for protection. The classification experiment does not predict this field: a decision tree is no better than always answering "No" (95.7 % accuracy), and a class-weighted random forest finds about two thirds of the requests only by also flagging about 30 % of the other records. The notebook explains the evaluation.
+- **Protection requests.** Among records with a known answer, about 4 % mention a request for protection. The classification experiment does not predict this field: a decision tree is no better than always answering "No" (about 96 % accuracy), and a class-weighted random forest finds about two thirds of the requests only by also flagging about 30 % of the other records. The notebook explains the evaluation.
 - **No forecasting.** The repository contains no time-series forecast and no model of individual risk. Nothing here can tell how likely a person is to be harmed.
 
 ## Privacy
