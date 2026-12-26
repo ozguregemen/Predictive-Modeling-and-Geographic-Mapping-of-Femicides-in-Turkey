@@ -65,8 +65,6 @@ The source tables in the repository root contain the names of victims as publish
 
 If you are in danger in Türkiye, call 112. ALO 183 is a free 24-hour line for reporting violence and getting guidance. The atlas lists further services.
 
-## Author
-
 ## Authors
 
 - Özgür Egemen · [GitHub](https://github.com/ozguregemen)
